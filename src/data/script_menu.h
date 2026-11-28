@@ -618,7 +618,12 @@ static const struct MenuAction MultichoiceList_Fossil[] =
 {
     {COMPOUND_STRING("Claw Fossil")},
     {COMPOUND_STRING("Root Fossil")},
-    {gText_Exit},
+    {COMPOUND_STRING("Helix Fossil")},
+    {COMPOUND_STRING("Dome Fossil")},
+    {COMPOUND_STRING("Old Amber")},
+    {COMPOUND_STRING("Skull Fossil")},
+    {COMPOUND_STRING("Armor Fossil")},
+    {gText_Cancel2},
 };
 
 static const struct MenuAction MultichoiceList_YesNo[] =
