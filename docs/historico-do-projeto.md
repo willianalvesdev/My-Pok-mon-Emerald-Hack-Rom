@@ -9,8 +9,11 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 - Chance de encontros em cavernas e no Surf reduzida pela metade onde a taxa ainda não havia sido reduzida. Chance base de Shiny de aproximadamente 1 em 300 e de Pokérus selvagem de 1 em 400.
 - Chansey selvagem sempre carrega Lucky Egg. Lucky Egg multiplica a experiência por 2,5 e Amulet Coin multiplica o dinheiro por 2,5. Vitaminas aumentam os EVs até o limite por atributo configurado para o jogo.
 - Líderes e treinadores de Hoenn atualizados. A Elite Four e Wallace têm equipes revisadas, com níveis em ordem crescente, espécies novas, golpes, itens, Natures, IVs e EVs ajustados.
+- Steven tem Natures e itens revisados na equipe de Meteor Falls. Ao vencê-lo, o jogador recebe uma Gold Bottle Cap uma única vez. Se a Bolsa estiver cheia, dá para voltar e buscar a recompensa depois.
 - IA dos treinadores importantes revisada para trocar em situações desfavoráveis e administrar recuperação e sacrifício do último Pokémon com as informações disponíveis durante a luta.
 - Resumo mostra atributos, IVs e EVs. A captura de cada Regi libera o boneco correspondente para bases secretas.
+- No Hyper Training, segurar uma Bottle Cap dá +1 IV a cada 10 EVs de batalha do mesmo atributo. A Gold Bottle Cap dá +1 IV a cada 5 EVs. O treino funciona mesmo com os EVs no limite. Os IVs aparecem como números e os treinados ficam amarelos, com prioridade para o vermelho e o azul da Nature.
+- Depois de usar uma Mint, a Nature aplicada aparece em amarelo nas **Anotações**, inclusive se outra Mint restaurar a Nature original.
 
 ## Mapas, presentes e eventos
 
@@ -30,6 +33,7 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 
 - Lojas de Hoenn com novos estoques de Pokébolas e progressão das bolas comuns. Onde há Ultra Ball, também há Great Ball e Poké Ball. Onde há Great Ball, também há Poké Ball.
 - Lilycove vende pedras e itens de evolução, incluindo Shiny, Dusk e Dawn Stone, Linking Cord e itens como Metal Coat e Up-Grade. Os itens usam o preço das pedras.
+- A terceira casa da Rota 131, à direita, vende os 21 tipos de Mint por 20.000 cada. As descrições estão em português.
 - As Apricorn Balls foram transferidas das lojas para a oficina. Premier, Master, Safari e Cherish não entram no estoque comum. Sport e Park estão disponíveis por 500 em Mauville e Lilycove.
 - Earthquake custa 7.000 fichas no cassino. O limite da Coin Case voltou ao original. As chances de ganhar nas máquinas e na roleta foram aumentadas. A loteria de Lilycove foi facilitada mantendo a comparação de dígitos dos IDs.
 - A Bolsa comporta simultaneamente as Pokébolas das gerações I a IV. TMs e HMs têm bolsos separados.
@@ -44,6 +48,8 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 - Interface de batalha com **Lutar**, **Bolsa**, **Pokémon** e **Fugir**. Ajustes do Sim/Não, do relógio e dos nomes do PC. O armazenamento agora mostra **MOVER POKéMON** e o menu de Boxes começa em **NOME** e termina em **PULAR**.
 - Glifos do til e das letras Ã, ã, Õ e õ. Revisões de espaçamento após “não”, de grafias com til e de margens, sem ampliar as janelas.
 - Ajustes de interface em **APERTE START**, Bolsa, Summary, Pokédex, Pokénav, cartão e cassino. Os últimos retoques incluem a busca da Pokédex, os contadores VISTO/CAPT., os ícones TERRA e DRAGÃO, os cabeçalhos do mapa e os rótulos do PC.
+- Na tela da equipe, **FNT** virou **DES** e o botão mostra **VOLTAR**. O rótulo **HABILIDADE** aparece inteiro no resumo. Na Bolsa, o descarte mostra o nome do item na segunda linha.
+- Na lista da Pokédex, os Pokémon ainda não vistos aparecem como silhuetas pretas da própria sprite. O nome fica oculto até o primeiro encontro.
 
 ## Ferramentas do projeto
 
@@ -75,4 +81,7 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 | `7ac2621c83` | Diálogos aprovados em português brasileiro |
 | `fc78a54e34` | Sete fósseis aceitos na Devon |
 | `5f90b4db84` | Tradução da interface e correções acumuladas, incluindo os mapas de Flower Paradise e FullMoon |
-| Commit deste documento | Acertos de Pokédex, Pokénav, PC e ícones de tipo, nome MOVER POKéMON, revisão de tis e histórico |
+| `998ed63d0b` | Acertos de Pokédex, Pokénav, PC e ícones de tipo, nome MOVER POKéMON, revisão de tis e histórico |
+| `624bc7bb5b` | Recompensa e equipe do Steven, Hyper Training com Bottle Caps e ajustes na equipe, no resumo e na Bolsa |
+| `ccc24677f2` | Loja de Mints na Rota 131, descrições traduzidas e Nature aplicada em amarelo |
+| `6e132d3482` | Silhuetas dos Pokémon ainda não vistos na Pokédex |
