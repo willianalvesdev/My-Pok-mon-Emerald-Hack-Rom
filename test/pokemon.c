@@ -111,7 +111,7 @@ TEST("Shininess set on an Egg persists after hatching")
     EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_IS_SHINY), TRUE);
 }
 
-TEST("Hyper Training increases stats without affecting IVs")
+TEST("Hyper Training marks do not override the Pokémon's actual IVs")
 {
     u32 data, hp, atk, def, speed, spatk, spdef, friendship = 0;
     struct Pokemon mon;
@@ -144,12 +144,55 @@ TEST("Hyper Training increases stats without affecting IVs")
     EXPECT_EQ(GetMonData(&mon, MON_DATA_SPDEF_IV), 3);
     EXPECT_EQ(GetMonData(&mon, MON_DATA_SPEED_IV), 3);
 
-    EXPECT_EQ(hp - 3 + MAX_PER_STAT_IVS, GetMonData(&mon, MON_DATA_HP));
-    EXPECT_EQ(atk - 3 + MAX_PER_STAT_IVS, GetMonData(&mon, MON_DATA_ATK));
-    EXPECT_EQ(def - 3 + MAX_PER_STAT_IVS, GetMonData(&mon, MON_DATA_DEF));
-    EXPECT_EQ(speed - 3 + MAX_PER_STAT_IVS, GetMonData(&mon, MON_DATA_SPEED));
-    EXPECT_EQ(spatk - 3 + MAX_PER_STAT_IVS, GetMonData(&mon, MON_DATA_SPATK));
-    EXPECT_EQ(spdef - 3 + MAX_PER_STAT_IVS, GetMonData(&mon, MON_DATA_SPDEF));
+    EXPECT_EQ(hp, GetMonData(&mon, MON_DATA_HP));
+    EXPECT_EQ(atk, GetMonData(&mon, MON_DATA_ATK));
+    EXPECT_EQ(def, GetMonData(&mon, MON_DATA_DEF));
+    EXPECT_EQ(speed, GetMonData(&mon, MON_DATA_SPEED));
+    EXPECT_EQ(spatk, GetMonData(&mon, MON_DATA_SPATK));
+    EXPECT_EQ(spdef, GetMonData(&mon, MON_DATA_SPDEF));
+}
+
+TEST("Hyper Training with Bottle Caps builds permanent IVs at the EV cap")
+{
+    struct Pokemon mon, withdrawn;
+    u16 cap;
+    u32 evsPerIv;
+    const u8 maxEVs = MAX_PER_STAT_EVS;
+    const u8 initialAttackIv = 29;
+    PARAMETRIZE { cap = ITEM_BOTTLE_CAP; evsPerIv = 10; }
+    PARAMETRIZE { cap = ITEM_GOLD_BOTTLE_CAP; evsPerIv = 5; }
+    CreateRandomMonWithIVs(&mon, SPECIES_WOBBUFFET, 100, 0);
+    SetMonData(&mon, MON_DATA_ATK_IV, &initialAttackIv);
+    SetMonData(&mon, MON_DATA_HP_EV, &maxEVs);
+    SetMonData(&mon, MON_DATA_ATK_EV, &maxEVs);
+    const u8 remainingEVs = MAX_TOTAL_EVS - 2 * MAX_PER_STAT_EVS;
+    SetMonData(&mon, MON_DATA_DEF_EV, &remainingEVs);
+    SetMonData(&mon, MON_DATA_HELD_ITEM, &cap);
+    EXPECT_EQ(GetMonEVCount(&mon), MAX_TOTAL_EVS);
+
+    for (u32 i = 0; i < evsPerIv - 1; i++)
+        MonGainEVs(&mon, SPECIES_MACHOP);
+    MonGainEVs(&mon, SPECIES_RATTATA);
+    EXPECT_EQ(GetMonData(&mon, MON_DATA_ATK_IV), 29);
+    EXPECT(!GetMonData(&mon, MON_DATA_HYPER_TRAINED_ATK));
+
+    BoxMonToMon(&mon.box, &withdrawn);
+    MonGainEVs(&withdrawn, SPECIES_MACHOP);
+    EXPECT_EQ(GetMonData(&withdrawn, MON_DATA_ATK_IV), 30);
+    EXPECT(GetMonData(&withdrawn, MON_DATA_HYPER_TRAINED_ATK));
+    EXPECT(!GetMonData(&withdrawn, MON_DATA_HYPER_TRAINED_SPEED));
+    EXPECT_EQ(GetMonEVCount(&withdrawn), MAX_TOTAL_EVS);
+
+    for (u32 i = 0; i < evsPerIv + 2; i++)
+        MonGainEVs(&withdrawn, SPECIES_MACHOP);
+    EXPECT_EQ(GetMonData(&withdrawn, MON_DATA_ATK_IV), 31);
+    EXPECT(GetMonData(&withdrawn, MON_DATA_HYPER_TRAINED_ATK));
+
+    const u16 noItem = ITEM_NONE;
+    SetMonData(&withdrawn, MON_DATA_HELD_ITEM, &noItem);
+    for (u32 i = 0; i < 10; i++)
+        MonGainEVs(&withdrawn, SPECIES_RATTATA);
+    EXPECT_EQ(GetMonData(&withdrawn, MON_DATA_SPEED_IV), 0);
 }
 
 TEST("Status1 round-trips through BoxPokemon")
@@ -195,6 +238,7 @@ TEST("canhypertrain/hypertrain affect MON_DATA_HYPER_TRAINED_* and recalculate s
         canhypertrain STAT_ATK, 0;
     );
     EXPECT(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HYPER_TRAINED_ATK));
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_ATK_IV), MAX_PER_STAT_IVS);
     EXPECT_EQ(atk + 31, GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_ATK));
     EXPECT(!VarGet(VAR_RESULT));
 }

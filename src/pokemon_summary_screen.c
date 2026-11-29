@@ -333,7 +333,6 @@ static const u8 *GetLetterGrade(u32 stat);
 static u8 AddWindowFromTemplateList(const struct WindowTemplate *template, u8 templateId);
 static u8 IncrementSkillsStatsMode(u8 mode);
 static void ClearStatLabel(u32 length, u32 statsCoordX, u32 statsCoordY);
-u32 GetAdjustedIvData(struct Pokemon *mon, u32 stat);
 static void UpdateMoveRelearnerState();
 static void UpdateRelearnPrompt(void);
 static struct BoxPokemon *GetCurrentBoxmon(void);
@@ -651,6 +650,8 @@ static const struct WindowTemplate sPageInfoTemplate[] =
         .baseBlock = 575,
     },
 };
+#define SKILLS_STATS_PALETTE 9
+
 static const struct WindowTemplate sPageSkillsTemplate[] =
 {
     [PSS_DATA_WINDOW_SKILLS_HELD_ITEM] = {
@@ -677,7 +678,7 @@ static const struct WindowTemplate sPageSkillsTemplate[] =
         .tilemapTop = 7,
         .width = 6,
         .height = 6,
-        .paletteNum = 6,
+        .paletteNum = SKILLS_STATS_PALETTE,
         .baseBlock = 507,
     },
     [PSS_DATA_WINDOW_SKILLS_STATS_RIGHT] = {
@@ -686,7 +687,7 @@ static const struct WindowTemplate sPageSkillsTemplate[] =
         .tilemapTop = 7,
         .width = 3,
         .height = 6,
-        .paletteNum = 6,
+        .paletteNum = SKILLS_STATS_PALETTE,
         .baseBlock = 543,
     },
     [PSS_DATA_WINDOW_EXP] = {
@@ -1182,13 +1183,6 @@ static void DestroyCategoryIcon(void)
     sMonSummaryScreen->categoryIconSpriteId = 0xFF;
 }
 
-u32 GetAdjustedIvData(struct Pokemon *mon, u32 stat)
-{
-    if (P_SUMMARY_SCREEN_IV_HYPERTRAIN && GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat))
-        return MAX_PER_STAT_IVS;
-    return GetMonData(mon, MON_DATA_HP_IV + stat);
-}
-
 void ShowPokemonSummaryScreen(u8 mode, void *mons, u8 monIndex, u8 maxMonIndex, void (*callback)(void))
 {
     sMonSummaryScreen = AllocZeroed(sizeof(*sMonSummaryScreen));
@@ -1464,6 +1458,9 @@ static bool8 DecompressGraphics(void)
         break;
     case 6:
         LoadPalette(gSummaryScreen_Pal, BG_PLTT_ID(0), 8 * PLTT_SIZE_4BPP);
+        LoadPalette(gSummaryScreen_Pal + BG_PLTT_ID(6), BG_PLTT_ID(SKILLS_STATS_PALETTE), PLTT_SIZE_4BPP);
+        const u16 trainedIvYellow = RGB(24, 18, 0);
+        LoadPalette(&trainedIvYellow, BG_PLTT_ID(SKILLS_STATS_PALETTE) + 15, sizeof(trainedIvYellow));
         LoadPalette(&gPPTextPalette, BG_PLTT_ID(8) + 1, PLTT_SIZEOF(16 - 1));
         sMonSummaryScreen->switchCounter++;
         break;
@@ -1902,12 +1899,12 @@ void ExtractMonSkillStatsData(struct Pokemon *mon, struct PokeSummary *sum)
 
 void ExtractMonSkillIvData(struct Pokemon *mon, struct PokeSummary *sum)
 {
-    sum->currentHP = GetAdjustedIvData(mon, STAT_HP);
-    sum->atk = GetAdjustedIvData(mon, STAT_ATK);
-    sum->def =  GetAdjustedIvData(mon, STAT_DEF);
-    sum->spatk = GetAdjustedIvData(mon, STAT_SPATK);
-    sum->spdef = GetAdjustedIvData(mon, STAT_SPDEF);
-    sum->speed = GetAdjustedIvData(mon, STAT_SPEED);
+    sum->currentHP = GetMonData(mon, MON_DATA_HP_IV);
+    sum->atk = GetMonData(mon, MON_DATA_ATK_IV);
+    sum->def = GetMonData(mon, MON_DATA_DEF_IV);
+    sum->spatk = GetMonData(mon, MON_DATA_SPATK_IV);
+    sum->spdef = GetMonData(mon, MON_DATA_SPDEF_IV);
+    sum->speed = GetMonData(mon, MON_DATA_SPEED_IV);
 }
 
 void ExtractMonSkillEvData(struct Pokemon *mon, struct PokeSummary *sum)
@@ -3831,14 +3828,20 @@ static void BufferStat(u8 *dst, enum Stat statIndex, u32 stat, u32 strId, u32 n)
     static const u8 sTextNatureDown[] = _("{COLOR}{08}");
     static const u8 sTextNatureUp[] = _("{COLOR}{05}");
     static const u8 sTextNatureNeutral[] = _("{COLOR}{01}");
+    static const u8 sTextTrainedIv[] = _("{COLOR DYNAMIC_COLOR6}");
     u8 *txtPtr;
+    u8 nature = sMonSummaryScreen->summary.mintNature;
+    enum Stat statUp = gNaturesInfo[nature].statUp;
+    enum Stat statDown = gNaturesInfo[nature].statDown;
+    bool32 showNatureColor = P_SUMMARY_SCREEN_NATURE_COLORS && statIndex != STAT_HP && statUp != statDown;
 
-    if (statIndex == 0 || !P_SUMMARY_SCREEN_NATURE_COLORS || gNaturesInfo[sMonSummaryScreen->summary.mintNature].statUp == gNaturesInfo[sMonSummaryScreen->summary.mintNature].statDown)
-        txtPtr = StringCopy(dst, sTextNatureNeutral);
-    else if (statIndex == gNaturesInfo[sMonSummaryScreen->summary.mintNature].statUp)
+    if (showNatureColor && statIndex == statUp)
         txtPtr = StringCopy(dst, sTextNatureUp);
-    else if (statIndex == gNaturesInfo[sMonSummaryScreen->summary.mintNature].statDown)
+    else if (showNatureColor && statIndex == statDown)
         txtPtr = StringCopy(dst, sTextNatureDown);
+    else if (P_SUMMARY_SCREEN_IV_HYPERTRAIN && sMonSummaryScreen->skillsPageMode == SUMMARY_SKILLS_MODE_IVS
+        && GetMonData(&sMonSummaryScreen->currentMon, MON_DATA_HYPER_TRAINED_HP + statIndex))
+        txtPtr = StringCopy(dst, sTextTrainedIv);
     else
         txtPtr = StringCopy(dst, sTextNatureNeutral);
 

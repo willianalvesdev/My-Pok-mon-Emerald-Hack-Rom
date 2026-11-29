@@ -103,10 +103,11 @@ const u8 gText_CantWriteMail[] = _("Não pode escrever uma carta aqui.");
 const u8 gText_NoPokemon[] = _("Não há Pokémon.");
 const u8 gText_MoveVar1Where[] = _("Mover {STR_VAR_1} para onde?");
 const u8 gText_Var1CantBeHeld[] = _("Não pode equipar {STR_VAR_1}.");
-const u8 gText_TossHowManyVar1s[] = _("Jogar fora quantos {STR_VAR_1}?");
+const u8 gText_TossHowManyVar1s[] = _("Quantos jogar fora?\n"
+        "{STR_VAR_1}");
 const u8 gText_ThrewAwayVar2Var1s[] = _("Jogou fora {STR_VAR_2}\n"
         "{STR_VAR_1}.");
-const u8 gText_ConfirmTossItems[] = _("Pode jogar fora {STR_VAR_2}\n"
+const u8 gText_ConfirmTossItems[] = _("Jogar fora x{STR_VAR_2}\n"
         "{STR_VAR_1}?");
 const u8 gText_DadsAdvice[] = _("Conselho do pai... {PLAYER}, tudo\n"
         "tem sua hora e seu lugar!{PAUSE_UNTIL_PRESS}");

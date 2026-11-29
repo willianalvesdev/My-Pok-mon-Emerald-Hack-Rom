@@ -2387,9 +2387,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Bottle Cap"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 5000,
-        .description = COMPOUND_STRING("A beautiful bottle\n"
-        "cap that gives off\n"
-        "a silver gleam."),
+        .description = COMPOUND_STRING("Ao segurar, ganha\n"
+        "+1 IV a cada 10 EVs\n"
+        "do mesmo atributo."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2403,9 +2403,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Gold Bottle Cap"),
         .price = (I_PRICE >= GEN_9) ? 60000 : 10000,
-        .description = COMPOUND_STRING("A beautiful bottle\n"
-        "cap that gives off\n"
-        "a golden gleam."),
+        .description = COMPOUND_STRING("Ao segurar, ganha\n"
+        "+1 IV a cada 5 EVs\n"
+        "do mesmo atributo."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,

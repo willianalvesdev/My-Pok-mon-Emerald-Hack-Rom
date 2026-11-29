@@ -14,17 +14,35 @@ MeteorFalls_StevensCave_EventScript_Steven::
 	waitmovement 0
 	msgbox MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_STEVEN, MeteorFalls_StevensCave_Text_StevenDefeat
-	msgbox MeteorFalls_StevensCave_Text_MyPredictionCameTrue, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_METEOR_FALLS_STEVEN
+	msgbox MeteorFalls_StevensCave_Text_MyPredictionCameTrue, MSGBOX_DEFAULT
+	call MeteorFalls_StevensCave_EventScript_GiveReward
 	release
 	end
 
 MeteorFalls_StevensCave_EventScript_Defeated::
 	applymovement LOCALID_METEOR_FALLS_STEVEN, Common_Movement_FacePlayer
 	waitmovement 0
+	goto_if_unset FLAG_RECEIVED_STEVEN_GOLD_BOTTLE_CAP, MeteorFalls_StevensCave_EventScript_ClaimReward
 	msgbox MeteorFalls_StevensCave_Text_MyPredictionCameTrue, MSGBOX_DEFAULT
 	release
 	end
+
+MeteorFalls_StevensCave_EventScript_ClaimReward::
+	call MeteorFalls_StevensCave_EventScript_GiveReward
+	release
+	end
+
+MeteorFalls_StevensCave_EventScript_GiveReward::
+	msgbox MeteorFalls_StevensCave_Text_Reward, MSGBOX_DEFAULT
+	giveitem ITEM_GOLD_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_RewardBagFull
+	setflag FLAG_RECEIVED_STEVEN_GOLD_BOTTLE_CAP
+	return
+
+MeteorFalls_StevensCave_EventScript_RewardBagFull::
+	msgbox MeteorFalls_StevensCave_Text_RewardBagFull, MSGBOX_DEFAULT
+	return
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
 	.string "STEVEN: Nossa, {PLAYER}{KUN}. Me\n"
@@ -54,4 +72,12 @@ MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
 	.string "E agora, pra onde você vai?\p"
 	.string "...\p"
 	.string "Fufufu, nem eu consigo dizer.$"
+
+MeteorFalls_StevensCave_Text_Reward:
+	.string "STEVEN: Quero que fique com isto.\n"
+	.string "Você merece.$"
+
+MeteorFalls_StevensCave_Text_RewardBagFull:
+	.string "Sua Bolsa está cheia. Abra espaço\n"
+	.string "e volte pra buscar seu prêmio.$"
 

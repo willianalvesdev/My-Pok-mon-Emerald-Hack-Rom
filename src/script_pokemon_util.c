@@ -273,15 +273,7 @@ void CanHyperTrain(struct ScriptContext *ctx)
         return;
     }
 
-    if (!GetMonData(&gParties[B_TRAINER_PLAYER][partyIndex], MON_DATA_HYPER_TRAINED_HP + stat)
-     && GetMonData(&gParties[B_TRAINER_PLAYER][partyIndex], MON_DATA_HP_IV + stat) < MAX_PER_STAT_IVS)
-    {
-        gSpecialVar_Result = TRUE;
-    }
-    else
-    {
-        gSpecialVar_Result = FALSE;
-    }
+    gSpecialVar_Result = GetMonData(&gParties[B_TRAINER_PLAYER][partyIndex], MON_DATA_HP_IV + stat) < MAX_PER_STAT_IVS;
 }
 
 void HyperTrain(struct ScriptContext *ctx)
@@ -302,9 +294,15 @@ void HyperTrain(struct ScriptContext *ctx)
         return;
     }
 
-    bool32 data = TRUE;
-    SetMonData(&gParties[B_TRAINER_PLAYER][partyIndex], MON_DATA_HYPER_TRAINED_HP + stat, &data);
-    CalculateMonStats(&gParties[B_TRAINER_PLAYER][partyIndex]);
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][partyIndex];
+    if (GetMonData(mon, MON_DATA_HP_IV + stat) < MAX_PER_STAT_IVS)
+    {
+        const u8 iv = MAX_PER_STAT_IVS;
+        const u8 trained = TRUE;
+        SetMonData(mon, MON_DATA_HP_IV + stat, &iv);
+        SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat, &trained);
+        CalculateMonStats(mon);
+    }
 }
 
 void HasGigantamaxFactor(struct ScriptContext *ctx)

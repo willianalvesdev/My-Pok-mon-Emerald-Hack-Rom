@@ -1390,23 +1390,18 @@ void CalculateMonStatsCont(struct Pokemon *mon, bool32 updateSpeedStat)
 
     SetMonData(mon, MON_DATA_LEVEL, &level);
 
-    bool32 hyperTrained[NUM_STATS]; //In a battle test, hyper training flag indicates a fixed stat
     s32 iv[NUM_STATS];
     s32 ev[NUM_STATS];
     for (u32 i = 0; i < NUM_STATS; i++)
     {
-        hyperTrained[i] = GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + i);
         iv[i] = GetMonData(mon, MON_DATA_HP_IV + i);
         ev[i] = GetMonData(mon, MON_DATA_HP_EV + i);
 
-        if (hyperTrained[i])
-        {
-        #if TESTING
-            if (gMain.inBattle)
-                continue;
-        #endif
-            iv[i] = MAX_PER_STAT_IVS;
-        }
+#if TESTING
+        // The battle test runner uses these flags to pin manually assigned stats.
+        if (gMain.inBattle && GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + i))
+            continue;
+#endif
 
         if (i == STAT_HP)
             continue;
@@ -1420,7 +1415,7 @@ void CalculateMonStatsCont(struct Pokemon *mon, bool32 updateSpeedStat)
     }
 
 #if TESTING
-    if (hyperTrained[STAT_HP] && gMain.inBattle)
+    if (gMain.inBattle && GetMonData(mon, MON_DATA_HYPER_TRAINED_HP))
         return;
 #endif
 
@@ -2390,6 +2385,19 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
         case MON_DATA_HYPER_TRAINED_SPDEF:
             retVal = GetSubstruct1(boxMon)->hyperTrainedSpDefense;
             break;
+        case MON_DATA_HYPER_TRAINING_PROGRESS:
+        {
+            const struct PokemonSubstruct0 *substruct0 = GetSubstruct0(boxMon);
+            const struct PokemonSubstruct1 *substruct1 = GetSubstruct1(boxMon);
+            // Six base-10 counters fit in 20 previously unused bits.
+            retVal = substruct0->hyperTrainingProgress0
+                   | (substruct0->hyperTrainingProgress1 << 6)
+                   | (substruct0->hyperTrainingProgress2 << 9)
+                   | (substruct1->hyperTrainingProgress3 << 11)
+                   | (substruct1->hyperTrainingProgress4 << 16)
+                   | (GetSubstruct3(boxMon)->hyperTrainingProgress5 << 19);
+            break;
+        }
         case MON_DATA_IS_SHADOW:
             retVal = GetSubstruct3(boxMon)->isShadow;
             break;
@@ -2837,6 +2845,20 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
         case MON_DATA_HYPER_TRAINED_SPDEF:
             SET8(GetSubstruct1(boxMon)->hyperTrainedSpDefense);
             break;
+        case MON_DATA_HYPER_TRAINING_PROGRESS:
+        {
+            struct PokemonSubstruct0 *substruct0 = GetSubstruct0(boxMon);
+            struct PokemonSubstruct1 *substruct1 = GetSubstruct1(boxMon);
+            u32 progress;
+            SET32(progress);
+            substruct0->hyperTrainingProgress0 = progress & 0x3F;
+            substruct0->hyperTrainingProgress1 = (progress >> 6) & 7;
+            substruct0->hyperTrainingProgress2 = (progress >> 9) & 3;
+            substruct1->hyperTrainingProgress3 = (progress >> 11) & 0x1F;
+            substruct1->hyperTrainingProgress4 = (progress >> 16) & 7;
+            GetSubstruct3(boxMon)->hyperTrainingProgress5 = (progress >> 19) & 1;
+            break;
+        }
         case MON_DATA_IS_SHADOW:
             SET8(GetSubstruct3(boxMon)->isShadow);
             break;
@@ -4908,6 +4930,27 @@ s32 CalculateFriendshipBonuses(struct Pokemon *mon, s32 modifier, enum HoldEffec
     return bonus;
 }
 
+static void AccumulateHyperTraining(struct Pokemon *mon, enum Stat stat, u32 points, u32 place, u32 *progress)
+{
+    const u32 iv = GetMonData(mon, MON_DATA_HP_IV + stat);
+    if (iv >= MAX_PER_STAT_IVS)
+        return;
+
+    const u32 previous = (*progress / place) % 10;
+    const u32 earned = previous + points;
+    const u32 newIv = min(iv + earned / 10, MAX_PER_STAT_IVS);
+    const u32 remainder = newIv < MAX_PER_STAT_IVS ? earned % 10 : 0;
+    *progress = *progress - previous * place + remainder * place;
+
+    if (newIv > iv)
+    {
+        const u8 trained = TRUE;
+        const u8 ivValue = newIv;
+        SetMonData(mon, MON_DATA_HP_IV + stat, &ivValue);
+        SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat, &trained);
+    }
+}
+
 void MonGainEVs(struct Pokemon *mon, enum Species defeatedSpecies)
 {
     u8 evs[NUM_STATS];
@@ -4916,12 +4959,16 @@ void MonGainEVs(struct Pokemon *mon, enum Species defeatedSpecies)
     enum Item heldItem;
     enum HoldEffect holdEffect;
     enum Stat i;
-    int multiplier;
     u8 stat;
     u8 bonus;
     u32 currentEVCap = GetCurrentEVCap();
 
     heldItem = GetMonData(mon, MON_DATA_HELD_ITEM, 0);
+    const bool32 canHyperTrain = heldItem == ITEM_BOTTLE_CAP || heldItem == ITEM_GOLD_BOTTLE_CAP;
+    const u32 hyperTrainingMultiplier = heldItem == ITEM_GOLD_BOTTLE_CAP ? 2 : 1;
+    const u32 previousProgress = canHyperTrain ? GetMonData(mon, MON_DATA_HYPER_TRAINING_PROGRESS) : 0;
+    u32 progress = previousProgress;
+    const u32 multiplier = CheckMonHasHadPokerus(mon) ? 2 : 1;
     holdEffect = GetItemHoldEffect(heldItem);
 
     stat = GetItemSecondaryId(heldItem);
@@ -4933,15 +4980,11 @@ void MonGainEVs(struct Pokemon *mon, enum Species defeatedSpecies)
         totalEVs += evs[i];
     }
 
-    for (i = 0; i < NUM_STATS; i++)
+    u32 place = 1;
+    for (i = 0; i < NUM_STATS; i++, place *= 10)
     {
-        if (totalEVs >= currentEVCap)
+        if (totalEVs >= currentEVCap && !canHyperTrain)
             break;
-
-        if (CheckMonHasHadPokerus(mon))
-            multiplier = 2;
-        else
-            multiplier = 1;
 
         switch (i)
         {
@@ -4988,6 +5031,12 @@ void MonGainEVs(struct Pokemon *mon, enum Species defeatedSpecies)
         if (holdEffect == HOLD_EFFECT_MACHO_BRACE)
             evIncrease *= 2;
 
+        // Count the battle yield even when the Pokémon cannot gain more EVs.
+        if (canHyperTrain && evIncrease != 0)
+            AccumulateHyperTraining(mon, i, evIncrease * hyperTrainingMultiplier, place, &progress);
+        if (totalEVs >= currentEVCap)
+            continue;
+
         if (totalEVs + (s16)evIncrease > currentEVCap)
             evIncrease = ((s16)evIncrease + currentEVCap) - (totalEVs + evIncrease);
 
@@ -5002,6 +5051,9 @@ void MonGainEVs(struct Pokemon *mon, enum Species defeatedSpecies)
         totalEVs += evIncrease;
         SetMonData(mon, MON_DATA_HP_EV + i, &evs[i]);
     }
+
+    if (progress != previousProgress)
+        SetMonData(mon, MON_DATA_HYPER_TRAINING_PROGRESS, &progress);
 }
 
 u16 GetMonEVCount(struct Pokemon *mon)

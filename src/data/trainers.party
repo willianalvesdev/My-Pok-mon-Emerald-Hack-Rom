@@ -15991,6 +15991,7 @@ AI: Basic Trainer
 
 Skarmory @ ITEM_LEFTOVERS
 Level: 80
+Nature: Impish
 Ability: ABILITY_KEEN_EYE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Def / 4 SpD
@@ -15999,8 +16000,9 @@ EVs: 252 HP / 252 Def / 4 SpD
 - Spikes
 - Steel Wing
 
-Claydol @ ITEM_LEFTOVERS
+Claydol @ ITEM_LIGHT_CLAY
 Level: 80
+Nature: Relaxed
 Ability: ABILITY_LEVITATE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 128 Def / 128 SpD
@@ -16009,8 +16011,9 @@ EVs: 252 HP / 128 Def / 128 SpD
 - Ancient Power
 - Earthquake
 
-Aggron @ ITEM_LEFTOVERS
+Aggron @ ITEM_EXPERT_BELT
 Level: 80
+Nature: Quiet
 Ability: ABILITY_STURDY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 4 Atk / 252 SpA
@@ -16021,6 +16024,7 @@ EVs: 252 HP / 4 Atk / 252 SpA
 
 Cradily @ ITEM_LEFTOVERS
 Level: 80
+Nature: Calm
 Ability: ABILITY_SUCTION_CUPS
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 4 Def / 252 SpD
@@ -16029,8 +16033,9 @@ EVs: 252 HP / 4 Def / 252 SpD
 - Ingrain
 - Confuse Ray
 
-Armaldo @ ITEM_SCOPE_LENS
+Armaldo @ ITEM_LIFE_ORB
 Level: 80
+Nature: Brave
 Ability: ABILITY_BATTLE_ARMOR
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Atk / 4 SpA
@@ -16041,6 +16046,7 @@ EVs: 252 HP / 252 Atk / 4 SpA
 
 Metagross @ ITEM_LUM_BERRY
 Level: 90
+Nature: Adamant
 Ability: ABILITY_CLEAR_BODY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Atk / 4 SpA
