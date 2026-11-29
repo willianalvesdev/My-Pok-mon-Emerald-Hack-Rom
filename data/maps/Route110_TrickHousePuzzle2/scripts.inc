@@ -106,14 +106,14 @@ Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
 	.string "A fechadura abriu com um clique!$"
 
 Route110_TrickHousePuzzle2_Text_TedIntro:
-	.string "Qual botao fecha qual buraco?$"
+	.string "Qual botão fecha qual buraco?$"
 
 Route110_TrickHousePuzzle2_Text_TedDefeat:
 	.string "Depois dessa batalha, fiquei mais\n"
 	.string "confuso ainda!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-	.string "Você pode apertar todos os botoes\n"
+	.string "Você pode apertar todos os botões\n"
 	.string "por mim?$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
@@ -133,7 +133,7 @@ Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
 	.string "como preparar armadilhas.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
-	.string "Nao estudei batalhas o suficiente!$"
+	.string "Não estudei batalhas o suficiente!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
 	.string "Você é forte, hein? Talvez já\n"

@@ -695,10 +695,11 @@ static const u8 sText_SearchingPleaseWait[] = _("Buscando…\n"
 static const u8 sText_SearchCompleted[] = _("Busca concluída.");
 static const u8 sText_NoMatchingPkmnWereFound[] = _("Nenhum POKéMON foi encontrado.");
 static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Busque POKéMON com base\n"
-        "nas opçoes selecionadas.");
-static const u8 sText_SwitchPokedexListings[] = _("Altere a lista da");
+        "nas opções selecionadas.");
+static const u8 sText_SwitchPokedexListings[] = _("Mude o modo ou a ordem da Pokédex.");
 static const u8 sText_ReturnToPokedex[] = _("Voltar para a POKéDEX.");
-static const u8 sText_SelectPokedexMode[] = _("Escolha o modo da");
+static const u8 sText_SelectPokedexMode[] = _("Escolha entre a Pokédex de Hoenn\n"
+        "e a Pokédex Nacional.");
 static const u8 sText_SelectPokedexListingMode[] = _("Escolha a ordem da POKéDEX.");
 static const u8 sText_ListByFirstLetter[] = _("Liste pela primeira letra do nome.\n"
         "Apenas POKéMON vistos.");
@@ -706,10 +707,10 @@ static const u8 sText_ListByBodyColor[] = _("Liste pela cor do corpo.\n"
         "Apenas POKéMON vistos.");
 static const u8 sText_ListByType[] = _("Liste por tipo.\n"
         "Apenas POKéMON capturados.");
-static const u8 sText_ExecuteSearchSwitch[] = _("Execute a busca ou");
+static const u8 sText_ExecuteSearchSwitch[] = _("Confirme a busca ou aplique\n"
+        "as mudanças na lista.");
 static const u8 sText_DexEmptyString[] = _("");
-static const u8 sText_DexSearchDontSpecify[] = _("NAO");
-static const u8 sText_DexSearchTypeNone[] = _("NONE");
+static const u8 sText_DexSearchDontSpecify[] = _("NÃO ESPECIFICAR");
 
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
 
@@ -1187,8 +1188,8 @@ static const u8 sSearchMovementMap_ShiftHoennDex[SEARCH_COUNT][4] =
 
 static const struct SearchOptionText sDexModeOptions[] =
 {
-    [DEX_MODE_HOENN]    = {COMPOUND_STRING("POKéDEX da regiao de"),   COMPOUND_STRING("DEX HOENN")},
-    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("Ediçao nacional da"), COMPOUND_STRING("DEX NACIONAL")},
+    [DEX_MODE_HOENN]    = {COMPOUND_STRING("Mostra os Pokémon de Hoenn."), COMPOUND_STRING("DEX HOENN")},
+    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("Mostra Pokémon de todas as regiões."), COMPOUND_STRING("DEX NACIONAL")},
     {},
 };
 
@@ -1197,7 +1198,7 @@ static const struct SearchOptionText sDexOrderOptions[] =
     [ORDER_NUMERICAL]    = {COMPOUND_STRING("Liste POKéMON conforme\n"
         "o número."),               COMPOUND_STRING("ORDEM NUMÉRICA")},
     [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Liste POKéMON vistos e capturados\n"
-        "em ordem alfabética."),        COMPOUND_STRING("ORDEM DE A A")},
+        "em ordem alfabética."),        COMPOUND_STRING("ORDEM A-Z")},
     [ORDER_HEAVIEST]     = {COMPOUND_STRING("Liste os capturados do\n"
         "mais pesado ao mais leve."), COMPOUND_STRING("MAIS PESADOS")},
     [ORDER_LIGHTEST]     = {COMPOUND_STRING("Liste os capturados do\n"
@@ -1227,7 +1228,7 @@ static const struct SearchOptionText sDexSearchNameOptions[] =
 static const struct SearchOptionText sDexSearchColorOptions[] =
 {
     {sText_DexEmptyString, sText_DexSearchDontSpecify},
-    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("RED")},
+    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("VERMELHO")},
     [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("AZUL")},
     [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("AMARELO")},
     [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("VERDE")},
@@ -1242,25 +1243,25 @@ static const struct SearchOptionText sDexSearchColorOptions[] =
 
 static const struct SearchOptionText sDexSearchTypeOptions[] =
 {
-    {sText_DexEmptyString, gTypesInfo[TYPE_NONE].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_NORMAL].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_FIGHTING].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_FLYING].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_POISON].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_GROUND].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_ROCK].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_BUG].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_GHOST].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_STEEL].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_FIRE].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_WATER].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_GRASS].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_ELECTRIC].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_PSYCHIC].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_ICE].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_DRAGON].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_DARK].name},
-    {sText_DexEmptyString, gTypesInfo[TYPE_FAIRY].name},
+    {sText_DexEmptyString, COMPOUND_STRING("NENHUM")},
+    {sText_DexEmptyString, COMPOUND_STRING("NORMAL")},
+    {sText_DexEmptyString, COMPOUND_STRING("LUTADOR")},
+    {sText_DexEmptyString, COMPOUND_STRING("VOADOR")},
+    {sText_DexEmptyString, COMPOUND_STRING("VENENO")},
+    {sText_DexEmptyString, COMPOUND_STRING("TERRA")},
+    {sText_DexEmptyString, COMPOUND_STRING("PEDRA")},
+    {sText_DexEmptyString, COMPOUND_STRING("INSETO")},
+    {sText_DexEmptyString, COMPOUND_STRING("FANTASMA")},
+    {sText_DexEmptyString, COMPOUND_STRING("AÇO")},
+    {sText_DexEmptyString, COMPOUND_STRING("FOGO")},
+    {sText_DexEmptyString, COMPOUND_STRING("ÁGUA")},
+    {sText_DexEmptyString, COMPOUND_STRING("PLANTA")},
+    {sText_DexEmptyString, COMPOUND_STRING("ELÉTRICO")},
+    {sText_DexEmptyString, COMPOUND_STRING("PSÍQUICO")},
+    {sText_DexEmptyString, COMPOUND_STRING("GELO")},
+    {sText_DexEmptyString, COMPOUND_STRING("DRAGÃO")},
+    {sText_DexEmptyString, COMPOUND_STRING("SOMBRIO")},
+    {sText_DexEmptyString, COMPOUND_STRING("FADA")},
     {},
 };
 

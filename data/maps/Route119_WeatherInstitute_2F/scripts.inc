@@ -228,7 +228,7 @@ Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
 	.string "Aqua quer! Sai do nosso caminho!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
-	.string "Nao vai dizer que também quer\n"
+	.string "Não vai dizer que também quer\n"
 	.string "aquele Pokémon do clima?\p"
 	.string "Pode esquecer! A gente chegou\n"
 	.string "primeiro!$"
@@ -247,7 +247,7 @@ Route119_WeatherInstitute_2F_Text_ShellyIntro:
 	.string "Vai se meter nos assuntos da Team\n"
 	.string "Aqua?\p"
 	.string "Ou você não tem medo de nada, ou\n"
-	.string "nao entende nada. Talvez os dois!\p"
+	.string "não entende nada. Talvez os dois!\p"
 	.string "Essa sua carinha chega a irritar.\n"
 	.string "Vou acabar com você!$"
 
@@ -265,11 +265,11 @@ Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
 	.string "Temos um problema!\p"
 	.string "Um grupo da Team Magma acabou de\n"
 	.string "passar pelo Weather Institute.\p"
-	.string "Parece que tao indo pro Mt. Pyre!$"
+	.string "Parece que tão indo pro Mt. Pyre!$"
 
 Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre:
 	.string "Oque?!\p"
-	.string "Nao podemos perder mais tempo!\n"
+	.string "Não podemos perder mais tempo!\n"
 	.string "Também precisamos ir pro Mt. Pyre!\p"
 	.string "Ahahahaha! Team Magma, esperem\n"
 	.string "só!$"
@@ -317,7 +317,7 @@ Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "perto de {STR_VAR_1}...$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
-	.string "Nao recebemos mais relatos de\n"
+	.string "Não recebemos mais relatos de\n"
 	.string "clima fora do normal.\p"
 	.string "Uma chuva de vez em quando faz\n"
 	.string "bem.$"

@@ -53,8 +53,8 @@ static const u8 sHappyMsg16[] = _("{STR_VAR_1} se aconchegou\n"
         "feliz em você!");
 static const u8 sHappyMsg17[] = _("{STR_VAR_1} está cheio de vida!");
 static const u8 sHappyMsg18[] = _("{STR_VAR_1} parece muito feliz!");
-static const u8 sHappyMsg19[] = _("{STR_VAR_1} está tao feliz que\n"
-        "nao para quieto!");
+static const u8 sHappyMsg19[] = _("{STR_VAR_1} está tão feliz que\n"
+        "não para quieto!");
 static const u8 sHappyMsg20[] = _("{STR_VAR_1} nodded slowly.");
 static const u8 sHappyMsg21[] = _("{STR_VAR_1} está cheio de\n"
         "vontade!");
@@ -101,7 +101,7 @@ const struct FollowerMsgInfo gFollowerHappyMessages[] = {
 
 // Unconditional neutral messages
 static const u8 sNeutralMsg00[] = _("{STR_VAR_1} está cutucando o\n"
-        "chao sem parar.");
+        "chão sem parar.");
 static const u8 sNeutralMsg01[] = _("{STR_VAR_1} está de guarda.");
 static const u8 sNeutralMsg02[] = _("{STR_VAR_1} olha para o nada\n"
         "com paciência.");
@@ -113,7 +113,7 @@ static const u8 sNeutralMsg05[] = _("Seu Pokémon olha ao redor sem\n"
 static const u8 sNeutralMsg06[] = _("{STR_VAR_1} está olhando para\n"
         "você e sorrindo.");
 static const u8 sNeutralMsg07[] = _("{STR_VAR_1} olha ao redor com\n"
-        "inquietaçao.");
+        "inquietação.");
 static const u8 sNeutralMsg08[] = _("{STR_VAR_1} soltou um grito de\n"
         "batalha.");
 static const u8 sNeutralMsg09[] = _("{STR_VAR_1} fez uma dança\n"
@@ -121,7 +121,7 @@ static const u8 sNeutralMsg09[] = _("{STR_VAR_1} fez uma dança\n"
 static const u8 sNeutralMsg10[] = _("{STR_VAR_1} está cheio de\n"
         "vontade.");
 static const u8 sNeutralMsg11[] = _("{STR_VAR_1} está olhando para\n"
-        "longe com atençao.");
+        "longe com atenção.");
 static const u8 sNeutralMsg12[] = _("{STR_VAR_1} está de olho em\n"
         "tudo!");
 static const u8 sNeutralMsg13[] = _("{STR_VAR_1} olhou para longe e\n"
@@ -208,21 +208,21 @@ static const u8 sPensiveMsg03[] = _("{STR_VAR_1} está lutando\n"
 static const u8 sPensiveMsg04[] = _("{STR_VAR_1} parece estar\n"
         "andando por aí.");
 static const u8 sPensiveMsg05[] = _("{STR_VAR_1} olha ao redor sem\n"
-        "prestar atençao.");
+        "prestar atenção.");
 static const u8 sPensiveMsg06[] = _("{STR_VAR_1} deu um bocejo\n"
         "muito alto!");
 static const u8 sPensiveMsg07[] = _("{STR_VAR_1} está relaxando à\n"
         "vontade.");
 static const u8 sPensiveMsg08[] = _("{STR_VAR_1} não tira os olhos\n"
         "do seu rosto.");
-static const u8 sPensiveMsg09[] = _("{STR_VAR_1} olha com atençao\n"
+static const u8 sPensiveMsg09[] = _("{STR_VAR_1} olha com atenção\n"
         "para seu rosto.");
 static const u8 sPensiveMsg10[] = _("{STR_VAR_1} está prestando\n"
-        "atençao em você.");
+        "atenção em você.");
 static const u8 sPensiveMsg11[] = _("{STR_VAR_1} está olhando para\n"
         "as profundezas.");
 static const u8 sPensiveMsg12[] = _("{STR_VAR_1} está cheirando o\n"
-        "chao.");
+        "chão.");
 static const u8 sPensiveMsg13[] = _("Seu Pokémon olha fixamente para o\n"
         "nada.");
 static const u8 sPensiveMsg14[] = _("{STR_VAR_1} lançou um olhar\n"
@@ -253,7 +253,7 @@ const struct FollowerMsgInfo gFollowerPensiveMessages[] = {
 static const u8 sLoveMsg00[] = _("{STR_VAR_1} de repente começou\n"
         "a chegar mais perto!");
 static const u8 sLoveMsg01[] = _("As bochechas de {STR_VAR_1}\n"
-        "estao ficando rosadas!");
+        "estão ficando rosadas!");
 static const u8 sLoveMsg02[] = _("Opa! {STR_VAR_1} abraçou você\n"
         "do nada!");
 static const u8 sLoveMsg03[] = _("Opa! Deu vontade de brincar em\n"
@@ -387,7 +387,7 @@ static const u8 sMusicMsg10[] = _("Opa! {STR_VAR_1} começou a\n"
         "dançar de felicidade!");
 static const u8 sMusicMsg11[] = _("{STR_VAR_1} está alegre!");
 static const u8 sMusicMsg12[] = _("{STR_VAR_1} pula por aí sem\n"
-        "preocupaçao!");
+        "preocupação!");
 static const u8 sMusicMsg13[] = _("Your POKéMON seems to be smelling a\nnostalgically familiar scent…");
 // Conditional music messages, index 14
 static const u8 sMusicMsg14[] = _("{STR_VAR_1} está muito feliz\n"

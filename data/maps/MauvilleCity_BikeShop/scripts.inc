@@ -183,13 +183,13 @@ MauvilleCity_BikeShop_Text_RydelGreeting:
 	.string "dono desta loja de bicicletas.$"
 
 MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
-	.string "RYDEL: Seus Running Shoes tao bem\n"
+	.string "RYDEL: Seus Running Shoes tão bem\n"
 	.string "sujos...\p"
 	.string "Você veio de longe?$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
 	.string "RYDEL: Ah, é?\p"
-	.string "Entao acho que você não precisa\n"
+	.string "Então acho que você não precisa\n"
 	.string "de uma das minhas bicicletas.$"
 
 MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
@@ -257,7 +257,7 @@ MauvilleCity_BikeShop_Text_MachHandbookWhichPage:
 	.string "Qual página quer ler?$"
 
 MauvilleCity_BikeShop_Text_HowToRideMachBike:
-	.string "A bicicleta anda na direçao que\n"
+	.string "A bicicleta anda na direção que\n"
 	.string "você aperta no direcional.\p"
 	.string "Ela ganha velocidade enquanto\n"
 	.string "pedala.\p"
@@ -302,11 +302,11 @@ MauvilleCity_BikeShop_Text_BunnyHops:
 	.string "Quer ler outra página?$"
 
 MauvilleCity_BikeShop_Text_Jumps:
-	.string "Aperte B e uma direçao ao mesmo\n"
+	.string "Aperte B e uma direção ao mesmo\n"
 	.string "tempo pra saltar.\p"
-	.string "Aperte uma direçao pro lado pra\n"
+	.string "Aperte uma direção pro lado pra\n"
 	.string "saltar de lado.\p"
-	.string "Aperte na direçao oposta pra virar\n"
+	.string "Aperte na direção oposta pra virar\n"
 	.string "durante o salto.\p"
 	.string "Quer ler outra página?$"
 

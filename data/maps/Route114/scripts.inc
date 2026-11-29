@@ -191,7 +191,7 @@ Route114_Text_MeteorFallsSign:
 
 Route114_Text_FossilManiacsHouseSign:
 	.string "Casa do Fossil Maniac\p"
-	.string "“Fósseis sao sempre bem-vindos!”$"
+	.string "“Fósseis são sempre bem-vindos!”$"
 
 Route114_Text_LanettesHouse:
 	.string "Casa de Lanette$"

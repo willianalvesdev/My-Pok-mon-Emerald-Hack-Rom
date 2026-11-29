@@ -150,7 +150,7 @@ LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
 	.string "Ainda sou pequeno pra cuidar de\n"
-	.string "Pokémon, entao vou levar um\l"
+	.string "Pokémon, então vou levar um\l"
 	.string "boneco fofo.$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:

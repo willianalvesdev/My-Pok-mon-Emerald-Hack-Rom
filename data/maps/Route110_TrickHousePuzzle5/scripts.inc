@@ -927,7 +927,7 @@ Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
 	.string "PASSAR, POR FAVOR.$"
 
 Route110_TrickHousePuzzle5_Text_DisappointmentError:
-	.string "BZZZT. DECEPÇAO. ERRO.$"
+	.string "BZZZT. DECEPÇÃO. ERRO.$"
 
 Route110_TrickHousePuzzle5_Text_Wahahahaha:
 	.string "WAHAHAHAHA! WAHAHAHAHA!\n"
@@ -938,7 +938,7 @@ Route110_TrickHousePuzzle5_Text_WaitForNextChallenge:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
 	.string "CLIC-CLAC... SOU MECHADOLL 2!\p"
-	.string "AS PERGUNTAS DO MECHADOLL 1 SAO\n"
+	.string "AS PERGUNTAS DO MECHADOLL 1 SÃO\n"
 	.string "FÁCEIS DEMAIS.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
@@ -977,7 +977,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
 	.string "CLIC-CLAC... SOU MECHADOLL 4!\p"
-	.string "MINHAS PERGUNTAS SAO UMA BELEZA.$"
+	.string "MINHAS PERGUNTAS SÃO UMA BELEZA.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
 	.string "PERGUNTA DO MECHADOLL 4.\p"
@@ -996,12 +996,12 @@ Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
 	.string "CLIC-CLAC... SOU MECHADOLL 5!\p"
-	.string "SOU A MELHOR CRIAÇAO DO MESTRE, O\n"
+	.string "SOU A MELHOR CRIAÇÃO DO MESTRE, O\n"
 	.string "ORGULHO DELE.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
 	.string "PERGUNTA DO MECHADOLL 5.\p"
-	.string "Quantos Pokémon tinha no fa-clube\n"
+	.string "Quantos Pokémon tinha no fã-clube\n"
 	.string "de Slateport?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:

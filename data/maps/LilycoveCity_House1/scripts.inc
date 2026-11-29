@@ -16,10 +16,10 @@ LilycoveCity_House1_EventScript_Kecleon::
 	end
 
 LilycoveCity_House1_Text_PokemonPartnersNotTools:
-	.string "Os Pokémon sao nossos parceiros,\n"
-	.string "nao ferramentas.\p"
+	.string "Os Pokémon são nossos parceiros,\n"
+	.string "não ferramentas.\p"
 	.string "Infelizmente, tem gente que ainda\n"
-	.string "nao entende isso...$"
+	.string "não entende isso...$"
 
 LilycoveCity_House1_Text_Kecleon:
 	.string "KECLEON: Ruroro?$"

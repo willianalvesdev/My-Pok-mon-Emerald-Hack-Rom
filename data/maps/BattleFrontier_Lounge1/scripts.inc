@@ -214,20 +214,20 @@ BattleFrontier_Lounge1_Text_BestAspectSpeed:
 
 BattleFrontier_Lounge1_Text_StatRelativelyGood:
 	.string "Esse atributo é bom. ...Hum... Essa\n"
-	.string "é a minha avaliaçao.$"
+	.string "é a minha avaliação.$"
 
 BattleFrontier_Lounge1_Text_StatImpressive:
 	.string "Esse atributo é impressionante.\n"
-	.string "...Hum... Essa é a minha avaliaçao.$"
+	.string "...Hum... Essa é a minha avaliação.$"
 
 BattleFrontier_Lounge1_Text_StatOutstanding:
 	.string "Esse atributo é excelente!\n"
-	.string "...Hum... Essa é a minha avaliaçao.$"
+	.string "...Hum... Essa é a minha avaliação.$"
 
 BattleFrontier_Lounge1_Text_StatFlawless:
 	.string "É perfeito! Não tem o que\n"
 	.string "melhorar! ...Hum... Essa é a minha\l"
-	.string "avaliaçao.$"
+	.string "avaliação.$"
 
 BattleFrontier_Lounge1_Text_NoTimeForMyAdvice:
 	.string "O quê? Não tem tempo para os meus\n"

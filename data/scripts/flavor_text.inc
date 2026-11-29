@@ -130,7 +130,7 @@ Text_PokeMartShelf::
 	.string "Pokémon!$"
 
 Text_DishesPlatesNeatlyLinedUp::
-	.string "Os pratos e as louças estao bem\n"
+	.string "Os pratos e as louças estão bem\n"
 	.string "arrumados.$"
 
 Text_Kitchen::
@@ -176,7 +176,7 @@ Text_Painting::
 
 Text_PowerPlantMachine::
 	.string "Pra que será esta máquina? Melhor\n"
-	.string "nao mexer!$"
+	.string "não mexer!$"
 
 Text_Telephone::
 	.string "É um telefone. Melhor não usar.$"
@@ -196,7 +196,7 @@ Text_TastyFood::
 Text_TrashBin::
 	.string "Dentro disto...\p"
 	.string "...\p"
-	.string "Nao tem nada!$"
+	.string "Não tem nada!$"
 
 Text_Cup::
 	.string "É uma xícara com um desenho de\n"
@@ -230,5 +230,5 @@ Text_Burglary::
 	.string "este lugar...$"
 
 Text_PlayerFacingTVScreen::
-	.string "Tem um Pokémon na televisao! Ele\n"
+	.string "Tem um Pokémon na televisão! Ele\n"
 	.string "parece se divertir.$"

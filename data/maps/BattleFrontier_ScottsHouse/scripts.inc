@@ -228,7 +228,7 @@ BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal:
 	.string "isso acontecer.$"
 
 BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing:
-	.string "Mas isso ficou no passado. Nao\n"
+	.string "Mas isso ficou no passado. Não\n"
 	.string "vale a pena ficar pensando nisso!\p"
 	.string "Só quero que você batalhe aqui o\n"
 	.string "quanto tiver vontade.\p"
@@ -272,7 +272,7 @@ BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain:
 	.string "treinadores mais fortes que\l"
 	.string "encontrei.\p"
 	.string "Mas tenho certeza de que até eles\n"
-	.string "vao se surpreender com sua força!$"
+	.string "vão se surpreender com sua força!$"
 
 BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier:
 	.string "SCOTT: Você faz mais do que\n"
@@ -293,7 +293,7 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 	.string "Que incrível! Você é forte mesmo,\n"
 	.string "como eu imaginava!\p"
 	.string "Normalmente eu não faria isso, mas\n"
-	.string "a ocasiao é especial!\p"
+	.string "a ocasião é especial!\p"
 	.string "Quero que fique com isto. Tenho\n"
 	.string "certeza de que vai aproveitar bem.$"
 

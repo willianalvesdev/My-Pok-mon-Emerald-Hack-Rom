@@ -176,18 +176,18 @@ SootopolisCity_Gym_1F_EventScript_GymStatue::
 	end
 
 SootopolisCity_Gym_1F_Text_GymGuideAdvice:
-	.string "E aí, {PLAYER}, futuro campeao!\p"
+	.string "E aí, {PLAYER}, futuro campeão!\p"
 	.string "Juan, líder de Sootopolis, é\n"
 	.string "especialista em Pokémon Water.\p"
 	.string "Pra chegar até ele, você precisa\n"
-	.string "passar pelo chao de gelo...\p"
+	.string "passar pelo chão de gelo...\p"
 	.string "Desculpa, mas é só isso que sei. O\n"
 	.string "resto é com você!$"
 
 SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
 	.string "Nossa! Venceu até Juan, que diziam\n"
 	.string "ser o melhor de Hoenn!\p"
-	.string "Confira seu cartao de treinador.\p"
+	.string "Confira seu cartão de treinador.\p"
 	.string "Se já tem todas as insígnias, pode\n"
 	.string "desafiar a Liga Pokémon!$"
 
@@ -204,7 +204,7 @@ SootopolisCity_Gym_1F_Text_JuanIntro:
 	.string "Já conversamos bastante. Vamos\n"
 	.string "começar?\p"
 	.string "Quero que veja nossa arte: uma\n"
-	.string "grande ilusao de água criada por\l"
+	.string "grande ilusão de água criada por\l"
 	.string "mim e meus Pokémon!$"
 
 @ NOTE: This defeat text actually causes a buffer overflow. It's about 50 bytes too long for
@@ -230,7 +230,7 @@ SootopolisCity_Gym_1F_Text_ReceivedRainBadge:
 
 SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
 	.string "Com a Rain Badge, todos os seus\n"
-	.string "Pokémon vao obedecer a você.\p"
+	.string "Pokémon vão obedecer a você.\p"
 	.string "Ela também permite usar Waterfall\n"
 	.string "pra subir cachoeiras.\p"
 	.string "E, pra lembrar da nossa batalha,\n"
@@ -271,7 +271,7 @@ SootopolisCity_Gym_1F_Text_GymStatueCertified:
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
 	.string "JUAN: Ah, este ginásio tinha\n"
 	.string "voltado à paz de sempre...\p"
-	.string "Mas nosso jovem furacao voltou\n"
+	.string "Mas nosso jovem furacão voltou\n"
 	.string "pra testar a gente!\p"
 	.string "Claro, meu amigo! Vou adorar\n"
 	.string "dançar com você quantas vezes\l"
@@ -292,10 +292,10 @@ SootopolisCity_Gym_1F_Text_JuanPostRematch:
 SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
 	.string "JUAN: Ah, este ginásio tinha\n"
 	.string "voltado à paz de sempre...\p"
-	.string "Mas nosso jovem furacao voltou\n"
+	.string "Mas nosso jovem furacão voltou\n"
 	.string "pra testar a gente!\p"
 	.string "Vou adorar dançar com você...\p"
-	.string "Ah, nao. Você só trouxe um\n"
+	.string "Ah, não. Você só trouxe um\n"
 	.string "Pokémon.\p"
 	.string "Volte com pelo menos dois, por\n"
 	.string "favor.$"

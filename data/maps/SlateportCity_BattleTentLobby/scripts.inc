@@ -289,7 +289,7 @@ SlateportCity_BattleTentLobby_Text_ExplainTorment:
 	.string "você, ta?$"
 
 SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons:
-	.string "Nao gosto muito de Pokémon Bug,\n"
+	.string "Não gosto muito de Pokémon Bug,\n"
 	.string "mas talvez use alguns pra variar.\p"
 	.string "Vai que começo a gostar!$"
 
@@ -298,6 +298,6 @@ SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons:
 	.string "mesmo sem ter Pokémon fortes.$"
 
 SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection:
-	.string "Nao seria bom se tivesse mais\n"
-	.string "opçoes pra escolher?$"
+	.string "Não seria bom se tivesse mais\n"
+	.string "opções pra escolher?$"
 

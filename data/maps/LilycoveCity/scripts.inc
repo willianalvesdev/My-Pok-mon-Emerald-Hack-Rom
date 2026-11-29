@@ -420,7 +420,7 @@ LilycoveCity_Text_MayShoppingLetsBattle:
 	.string "você me mostra!$"
 
 LilycoveCity_Text_MayNotRaisingPokemon:
-	.string "MAY: Ué, por que nao, {PLAYER}{KUN}? Nao\n"
+	.string "MAY: Ué, por que não, {PLAYER}{KUN}? Não\n"
 	.string "anda treinando seus Pokémon?\p"
 	.string "Assim fica difícil levar você a\n"
 	.string "sério como treinador...$"
@@ -430,7 +430,7 @@ LilycoveCity_Text_MayBattleMe:
 	.string "ver seus Pokémon!$"
 
 LilycoveCity_Text_MayWontBeBeaten:
-	.string "MAY: Meus Pokémon não vao perder\n"
+	.string "MAY: Meus Pokémon não vão perder\n"
 	.string "pros seus, {PLAYER}{KUN}!$"
 
 LilycoveCity_Text_MayDefeat:
@@ -479,7 +479,7 @@ LilycoveCity_Text_MayYouGoingToBattleFrontier:
 LilycoveCity_Text_BrendanShoppingLetsBattle:
 	.string "BRENDAN: Opa, {PLAYER}!\p"
 	.string "Vim resolver umas coisas pro meu\n"
-	.string "pai. Nao, não tô comprando\l"
+	.string "pai. Não, não tô comprando\l"
 	.string "bonecos.\p"
 	.string "Faz um tempo que a gente não se\n"
 	.string "vê.\p"
@@ -551,7 +551,7 @@ LilycoveCity_Text_ChanceToDoBigThings:
 	.string "Mas na Team Aqua eu ainda vou\n"
 	.string "fazer algo grande!\p"
 	.string "Q-quem é você?! Eu tava ensaiando\n"
-	.string "meu discurso de promoçao!$"
+	.string "meu discurso de promoção!$"
 
 LilycoveCity_Text_DontGoNearCaveInCove:
 	.string "Ei, você!\p"
@@ -563,7 +563,7 @@ LilycoveCity_Text_DontGoNearCaveInCove:
 
 LilycoveCity_Text_IfWorldBecomesOurs:
 	.string "Quando esse mundo todo for da\n"
-	.string "Team Aqua, os Pokémon também vao\l"
+	.string "Team Aqua, os Pokémon também vão\l"
 	.string "viver mais felizes.$"
 
 LilycoveCity_Text_WailmerLeapOutOfWater:
@@ -576,7 +576,7 @@ LilycoveCity_Text_GetLostMessingUpTraining:
 	.string "pra sair daqui?$"
 
 LilycoveCity_Text_ContestHallInTown:
-	.string "Tem um salao de concursos Pokémon\n"
+	.string "Tem um salão de concursos Pokémon\n"
 	.string "aqui na cidade.\p"
 	.string "Isso atrai Pokémon bem cuidados de\n"
 	.string "todo canto.\p"
@@ -602,7 +602,7 @@ LilycoveCity_Text_ImFromKanto:
 LilycoveCity_Text_TeamAquaBeenTrainingWailmer:
 	.string "A Team Aqua anda treinando Wailmer\n"
 	.string "na enseada.\p"
-	.string "Com eles na frente, a gente nao\n"
+	.string "Com eles na frente, a gente não\n"
 	.string "consegue sair de barco!$"
 
 LilycoveCity_Text_SomeonePuntedTeamAquaOut:
@@ -624,14 +624,14 @@ LilycoveCity_Text_MissingPokemonCameBack:
 	.string "perceber!\p"
 	.string "Acho que ele só foi dar uma volta.\n"
 	.string "Eu já tava montando uma\l"
-	.string "investigaçao.$"
+	.string "investigação.$"
 
 LilycoveCity_Text_ImArtDealer:
 	.string "Trabalho comprando e vendendo\n"
 	.string "obras de arte, principalmente\l"
 	.string "pinturas.\p"
 	.string "Ouvi dizer que o museu daqui tem\n"
-	.string "uma coleçao maravilhosa...$"
+	.string "uma coleção maravilhosa...$"
 
 LilycoveCity_Text_SeaRemainsForeverYoung:
 	.string "A gente envelhece e fica cheio de\n"
@@ -668,7 +668,7 @@ LilycoveCity_Text_CitySign:
 	.string "começa.”$"
 
 LilycoveCity_Text_ContestHallSign:
-	.string "Salao de concursos Pokémon\p"
+	.string "Salão de concursos Pokémon\p"
 	.string "“O ponto de encontro dos\n"
 	.string "treinadores!”$"
 
@@ -679,19 +679,19 @@ LilycoveCity_Text_MotelSign:
 
 LilycoveCity_Text_MuseumSign:
 	.string "Lilycove Museum\p"
-	.string "“Exposiçao de grandes obras sobre\n"
+	.string "“Exposição de grandes obras sobre\n"
 	.string "Pokémon!”$"
 
 LilycoveCity_Text_MuseumSignPlayersExhibit:
 	.string "Lilycove Museum\p"
-	.string "“Coleçao de Pokémon de {PLAYER} em\n"
-	.string "exposiçao!”$"
+	.string "“Coleção de Pokémon de {PLAYER} em\n"
+	.string "exposição!”$"
 
 LilycoveCity_Text_HarborSignUnderConstruction:
 	.string "Porto de Lilycove City\p"
 	.string "“O S.S. Tidal está sendo\n"
 	.string "construído em Slateport City.\p"
-	.string "As viagens vao começar em breve.”$"
+	.string "As viagens vão começar em breve.”$"
 
 LilycoveCity_Text_HarborSign:
 	.string "Porto de Lilycove City\p"
@@ -699,7 +699,7 @@ LilycoveCity_Text_HarborSign:
 	.string "do S.S. Tidal.”$"
 
 LilycoveCity_Text_TrainerFanClubSign:
-	.string "Fa-clube dos treinadores Pokémon\p"
+	.string "Fã-clube dos treinadores Pokémon\p"
 	.string "Tem nomes de treinadores\n"
 	.string "rabiscados por toda a placa...$"
 
@@ -728,7 +728,7 @@ LilycoveCity_Text_ExplainBerryBlender:
 	.string "Ela faz um tipo de doce chamado\n"
 	.string "{POKEBLOCK}.\p"
 	.string "Um bom {POKEBLOCK} melhora bastante\n"
-	.string "as condiçoes de um Pokémon.$"
+	.string "as condições de um Pokémon.$"
 
 LilycoveCity_Text_HeardTowerCalledSkyPillar:
 	.string "Ouvi dizer que tem uma torre em\n"

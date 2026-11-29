@@ -4,7 +4,7 @@ EventTicket_Text_OldSeaMapTooFar:
 	.string "rasgado? Deixe eu ver...\p"
 	.string "...\p"
 	.string "Nossa, é longe demais. Acho que\n"
-	.string "nao posso ajudar...$"
+	.string "não posso ajudar...$"
 
 EventTicket_Text_BrineyHoldOnASecond:
 	.string "BRINEY: Espera um pouco!\p"
@@ -31,7 +31,7 @@ EventTicket_Text_OddTicketGetOnBoard:
 	.string "Suba a bordo, jovem!$"
 
 FarawayIsland_Entrance_Text_SailorReturn:
-	.string "O capitao Briney muda de ideia que\n"
+	.string "O capitão Briney muda de ideia que\n"
 	.string "é uma beleza...\p"
 	.string "Quer voltar pra Lilycove?$"
 
@@ -46,7 +46,7 @@ EventTicket_Text_OddTicketsWhereTo:
 	.string "distantes.\p"
 	.string "Ninguém sabe oque tem lá ou oque\n"
 	.string "pode acontecer. Isso anima meu\l"
-	.string "coraçao de marinheiro!\p"
+	.string "coração de marinheiro!\p"
 	.string "Suba a bordo! Pra onde vamos\n"
 	.string "primeiro?$"
 
@@ -62,7 +62,7 @@ FarawayIsland_Entrance_Text_Sign:
 	.string "tempo...\p"
 	.string "“...bro, dia 6. Se algum humano...\n"
 	.string "pisar aqui... de novo... que seja\l"
-	.string "uma pessoa de bom coraçao... com\l"
+	.string "uma pessoa de bom coração... com\l"
 	.string "essa esperança, eu par...”$"
 
 FarawayIsland_Interior_Text_Mew:

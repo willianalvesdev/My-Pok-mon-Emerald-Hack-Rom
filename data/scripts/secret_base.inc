@@ -673,7 +673,7 @@ SecretBase_EventScript_CushionInteract::
 
 SecretBase_Text_AllDecorationsWillBeReturned:
 	.string "Todos os móveis e enfeites da sua\n"
-	.string "base secreta vao voltar pro PC.\p"
+	.string "base secreta vão voltar pro PC.\p"
 	.string "Tudo bem?$"
 
 SecretBase_Text_WantToRegisterSecretBase:
@@ -681,7 +681,7 @@ SecretBase_Text_WantToRegisterSecretBase:
 	.string "{STR_VAR_1}?$"
 
 SecretBase_Text_AlreadyRegisteredDelete:
-	.string "Estes dados já estao registrados.\n"
+	.string "Estes dados já estão registrados.\n"
 	.string "Quer apagar?$"
 
 SecretBase_Text_TooManyBasesDeleteSome:
@@ -715,17 +715,17 @@ SecretBase_Text_BattleTowerShield:
 	.string "seguidas na Battle Tower.$"
 
 SecretBase_Text_ToyTV:
-	.string "Uma televisao de brinquedo bem\n"
+	.string "Uma televisão de brinquedo bem\n"
 	.string "realista. Dá pra confundir com uma\l"
 	.string "de verdade.$"
 
 SecretBase_Text_SeedotTV:
-	.string "Uma televisao de brinquedo em\n"
+	.string "Uma televisão de brinquedo em\n"
 	.string "forma de Seedot. Parece que vai\l"
 	.string "sair rolando sozinha...$"
 
 SecretBase_Text_SkittyTV:
-	.string "Uma televisao de brinquedo em\n"
+	.string "Uma televisão de brinquedo em\n"
 	.string "forma de Skitty. Parece que vai\l"
 	.string "sair andando...$"
 

@@ -2,15 +2,15 @@ BerryBlender_Text_BlendWithTheBlendMaster:
 	.string "BLEND MASTER: Sim, sou eu! O Blend\n"
 	.string "Master!\p"
 	.string "Misture Berries comigo e veja um\n"
-	.string "mestre em açao!$"
+	.string "mestre em ação!$"
 
 BerryBlender_Text_SeeMyMasteryInAction:
 	.string "BLEND MASTER: Hum! Quer ver minha\n"
-	.string "habilidade em açao?$"
+	.string "habilidade em ação?$"
 
 BerryBlender_Text_TooBusyNowIsee:
-	.string "Hum! Entao você ta ocupado agora!\p"
-	.string "Nao se preocupe, vou ficar aqui o\n"
+	.string "Hum! Então você ta ocupado agora!\p"
+	.string "Não se preocupe, vou ficar aqui o\n"
 	.string "dia todo. Resolva suas coisas e\l"
 	.string "volte!$"
 
@@ -65,10 +65,10 @@ BerryBlender_Text_MadeAmazingPokeblocksWithMaster:
 BerryBlender_Text_QualitiesOfBlendMaster:
 	.string "Olhos que acompanham a seta como\n"
 	.string "uma máquina...\p"
-	.string "Uma mao que aperta A no tempo\n"
+	.string "Uma mão que aperta A no tempo\n"
 	.string "exato...\p"
 	.string "É isso que faz o Blend Master ser\n"
-	.string "tao bom.$"
+	.string "tão bom.$"
 
 BerryBlender_Text_MasterWorksOnSkillsInMountains:
 	.string "Dizem que o Blend Master treina\n"

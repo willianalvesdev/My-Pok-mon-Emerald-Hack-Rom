@@ -64,7 +64,7 @@ ApricornTree_Text_Intro:
 	.string "É uma árvore de Apricorns!$"
 
 ApricornTree_Text_Empty:
-	.string "Nao tem nenhum Apricorn...$"
+	.string "Não tem nenhum Apricorn...$"
 
 ApricornTree_Text_WantToPick:
 	.string "Tem {STR_VAR_2}\n"

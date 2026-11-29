@@ -38,7 +38,7 @@ LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether:
 LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate:
 	.string "É quase mágica. Você fica sentado\n"
 	.string "na água quente e já sai com outra\l"
-	.string "disposiçao.\p"
+	.string "disposição.\p"
 	.string "Queria que meus Pokémon pudessem\n"
 	.string "entrar também.$"
 

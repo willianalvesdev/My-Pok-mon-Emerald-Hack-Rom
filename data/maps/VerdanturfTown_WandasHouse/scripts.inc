@@ -114,10 +114,10 @@ VerdanturfTown_WandasHouse_Text_WallySlippedOff:
 	.string "Wally foi embora... Saiu sozinho...$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
-	.string "TIO: É mesmo? Wally foi tao longe\n"
+	.string "TIO: É mesmo? Wally foi tão longe\n"
 	.string "sozinho...\p"
 	.string "Preciso dar valor a ele. É filho do\n"
-	.string "meu irmao, afinal.$"
+	.string "meu irmão, afinal.$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
 	.string "WANDA: Você é...? Ah, entendi!\p"
@@ -149,7 +149,7 @@ VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven:
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
 	.string "É incrível. O namorado da minha\n"
 	.string "filha tava cavando o túnel com as\l"
-	.string "próprias maos!$"
+	.string "próprias mãos!$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
 	.string "Se acontecesse alguma coisa com\n"

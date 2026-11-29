@@ -64,4 +64,4 @@ PokemonLeague_EventScript_DoLightingEffect::
 	return
 
 Text_VoiceRangOutDontRunAway::
-	.string "Alguém gritou: “Nao fuja!”$"
+	.string "Alguém gritou: “Não fuja!”$"

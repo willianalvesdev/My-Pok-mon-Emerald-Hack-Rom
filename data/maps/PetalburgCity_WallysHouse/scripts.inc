@@ -92,7 +92,7 @@ PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
 	.string "eu, como pai, também fiquei.\p"
 	.string "É bom saber que ele tem uma\n"
 	.string "amizade como a sua.\p"
-	.string "Nao é pra comprar sua amizade nem\n"
+	.string "Não é pra comprar sua amizade nem\n"
 	.string "nada, mas queria dar isto a você.$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
@@ -109,20 +109,20 @@ PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
 	.string "Grande City?\p"
 	.string "Ah, {PLAYER}{KUN}, não brinca.\p"
 	.string "Ele pode estar melhor, mas não iria\n"
-	.string "tao longe sozinho.$"
+	.string "tão longe sozinho.$"
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
-	.string "Wally contou tao feliz que tinha\n"
+	.string "Wally contou tão feliz que tinha\n"
 	.string "capturado um Pokémon...\p"
 	.string "Fazia tempo que não via ele sorrir\n"
 	.string "assim.$"
 
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
-	.string "Nao conta pro meu marido...\p"
+	.string "Não conta pro meu marido...\p"
 	.string "Mas Wally saiu de Verdanturf Town\n"
 	.string "sem avisar ninguém.\p"
 	.string "Ele pode ter a saúde frágil, mas\n"
 	.string "tem uma vontade enorme.\p"
 	.string "Tenho certeza que um dia volta pra\n"
-	.string "casa sao e salvo!$"
+	.string "casa são e salvo!$"
 

@@ -269,7 +269,7 @@ static const struct WindowTemplate sOptionDescWindowTemplate =
 
 static const u8 *const sPageDescriptions[] =
 {
-    [POKENAV_MENUITEM_MAP]                     = COMPOUND_STRING("Veja o mapa da regiao de HOENN."),
+    [POKENAV_MENUITEM_MAP]                     = COMPOUND_STRING("Veja o mapa da região de HOENN."),
     [POKENAV_MENUITEM_CONDITION]               = COMPOUND_STRING("Olha POKéMON em detalhe."),
     [POKENAV_MENUITEM_MATCH_CALL]              = COMPOUND_STRING("Liga para um TRAINADOR."),
     [POKENAV_MENUITEM_RIBBONS]                 = COMPOUND_STRING("Veja as fitas que"),

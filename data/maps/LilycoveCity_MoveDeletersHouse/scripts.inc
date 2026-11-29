@@ -81,7 +81,7 @@ LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
 
 LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
 	.string "{STR_VAR_1} só sabe um golpe,\n"
-	.string "entao não pode esquecer...$"
+	.string "então não pode esquecer...$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
 	.string "Hum! Quer que {STR_VAR_1}\n"

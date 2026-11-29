@@ -32,7 +32,7 @@ gText_Birch_WhatsYourName::
 	.string "Certo. Qual é seu nome?$"
 
 gText_Birch_SoItsPlayer::
-	.string "Entao seu nome é {PLAYER}, né?$"
+	.string "Então seu nome é {PLAYER}, né?$"
 
 gText_Birch_YourePlayer::
 	.string "Ah, entendi! Você é {PLAYER} e ta\n"

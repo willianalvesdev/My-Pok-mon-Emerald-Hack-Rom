@@ -83,12 +83,12 @@ FallarborTown_PokemonCenter_1F_Movement_LanetteExitWest:
 
 FallarborTown_PokemonCenter_1F_Text_LanetteGreeting:
 	.string "Ah, oi. Quem é você?\p"
-	.string "Entao seu nome é {PLAYER}{KUN}. Vejo\n"
+	.string "Então seu nome é {PLAYER}{KUN}. Vejo\n"
 	.string "que é um treinador.\p"
 	.string "Isso significa que usa o Sistema\n"
 	.string "de Armazenamento Pokémon que eu\l"
 	.string "desenvolvi.\p"
-	.string "Cheguei a essa conclusao por um\n"
+	.string "Cheguei a essa conclusão por um\n"
 	.string "raciocínio bem simples.\p"
 	.string "Você falou comigo porque queria\n"
 	.string "usar alguma coisa neste PC.\p"
@@ -107,5 +107,5 @@ FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown:
 FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees:
 	.string "Nos campos de FALLARBOR,\n"
 	.string "plantamos árvores resistentes que\l"
-	.string "crescem até nas cinzas do vulcao.$"
+	.string "crescem até nas cinzas do vulcão.$"
 

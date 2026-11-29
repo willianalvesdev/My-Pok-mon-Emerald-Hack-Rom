@@ -49,14 +49,14 @@ MtPyre_2F_Text_MemoriesOfSkitty:
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
 	.string "Ai, ai... Tem buracos espalhados\n"
-	.string "pelo chao.\p"
-	.string "Nao percebi e caí do andar de\n"
+	.string "pelo chão.\p"
+	.string "Não percebi e caí do andar de\n"
 	.string "cima.$"
 
 MtPyre_2F_Text_MarkIntro:
 	.string "Ei! Ta procurando Pokémon? Você\n"
 	.string "veio atrás de mim! Que falta de\l"
-	.string "educaçao!$"
+	.string "educação!$"
 
 MtPyre_2F_Text_MarkDefeat:
 	.string "Aiiih! Desculpa, me perdoa!$"
@@ -83,7 +83,7 @@ MtPyre_2F_Text_LukePostBattle:
 MtPyre_2F_Text_LukeNotEnoughMons:
 	.string "LUKE: Se quiser enfrentar a gente,\n"
 	.string "traga mais Pokémon.\p"
-	.string "Senao não vou conseguir mostrar\n"
+	.string "Senão não vou conseguir mostrar\n"
 	.string "pra minha garota como sou bom!$"
 
 MtPyre_2F_Text_DezIntro:
@@ -98,14 +98,14 @@ MtPyre_2F_Text_DezDefeat:
 	.string "DEZ: Uaaaah! Tô com medo!$"
 
 MtPyre_2F_Text_DezPostBattle:
-	.string "DEZ: A gente se ama, entao nem\n"
+	.string "DEZ: A gente se ama, então nem\n"
 	.string "liga se perder!$"
 
 MtPyre_2F_Text_DezNotEnoughMons:
 	.string "DEZ: Se quiser desafiar a gente,\n"
 	.string "traga pelo menos dois Pokémon.\p"
 	.string "Meu namorado é forte. Com um só,\n"
-	.string "nao vai dar.$"
+	.string "não vai dar.$"
 
 MtPyre_2F_Text_LeahIntro:
 	.string "Nunca vi você por aqui... Vá\n"
@@ -130,5 +130,5 @@ MtPyre_2F_Text_ZanderDefeat:
 MtPyre_2F_Text_ZanderPostBattle:
 	.string "Me assusto com qualquer coisa que\n"
 	.string "se mexe...\p"
-	.string "Nao devia ter vindo treinar aqui.$"
+	.string "Não devia ter vindo treinar aqui.$"
 

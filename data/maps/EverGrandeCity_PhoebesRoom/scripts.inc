@@ -65,18 +65,18 @@ EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
 	.string "Enquanto treinava, aprendi a me\n"
 	.string "comunicar com POKÉMONS do tipo\l"
 	.string "Fantasma.\p"
-	.string "A ligaçao entre a gente ficou\n"
+	.string "A ligação entre a gente ficou\n"
 	.string "muito forte.\p"
-	.string "Entao vem! Quero ver se você\n"
+	.string "Então vem! Quero ver se você\n"
 	.string "consegue machucar meus POKÉMONS!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
 	.string "Ah, droga. Acabei perdendo.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "Você também tem uma ligaçao forte\n"
+	.string "Você também tem uma ligação forte\n"
 	.string "com seus POKÉMONS.\p"
-	.string "Eu não percebi isso, entao não é\n"
+	.string "Eu não percebi isso, então não é\n"
 	.string "surpresa que tenha perdido.\p"
 	.string "Quero ver até onde vocês\n"
 	.string "conseguem chegar juntos.\p"

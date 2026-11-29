@@ -421,10 +421,10 @@ static const u8 Roulette_Text_PlayMinimumWagerIsX[] = _("A aposta mïnima nessa 
 static const u8 Roulette_Text_NotEnoughCoins[] = _("Você não tem moedas");
 static const u8 Roulette_Text_SpecialRateTable[] = _("Tabela de prêmios especiais");
 static const u8 Roulette_Text_ControlsInstruction[] = _("Faça a sua aposta com + do Controle,\n"
-        "depois, aperte o botao A.");
+        "depois, aperte o botão A.");
 static const u8 Roulette_Text_ItsAHit[] = _("Ganhou!!");
 static const u8 Roulette_Text_Jackpot[] = _("Prêmio");
-static const u8 Roulette_Text_NothingDoing[] = _("Nao ganhou!!");
+static const u8 Roulette_Text_NothingDoing[] = _("Não ganhou!!");
 static const u8 Roulette_Text_YouveWonXCoins[] = _("Ganhou {STR_VAR_1} MOEDAS!");
 static const u8 Roulette_Text_NoCoinsLeft[] = _("Acabaram as");
 static const u8 Roulette_Text_KeepPlaying[] = _("Fica");

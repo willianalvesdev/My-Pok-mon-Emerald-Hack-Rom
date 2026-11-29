@@ -28,7 +28,7 @@ MtPyre_1F_EventScript_Man::
 MtPyre_1F_Text_TakeThisForYourOwnGood:
 	.string "Todo tipo de ser anda pelas\n"
 	.string "encostas do Mt. Pyre...\p"
-	.string "Nao dá pra saber oque pode\n"
+	.string "Não dá pra saber oque pode\n"
 	.string "acontecer. Leve isto, é pro seu\l"
 	.string "bem.$"
 

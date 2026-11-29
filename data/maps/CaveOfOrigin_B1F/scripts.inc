@@ -60,7 +60,7 @@ CaveOfOrigin_B1F_EventScript_AtSkyPillar::
 	end
 
 CaveOfOrigin_B1F_Text_WallaceStory:
-	.string "Entao você é {PLAYER}{KUN}? Já ouvi\n"
+	.string "Então você é {PLAYER}{KUN}? Já ouvi\n"
 	.string "falar do que você fez.\p"
 	.string "Meu nome é WALLACE.\p"
 	.string "Eu era o líder do ginásio de\n"
@@ -70,8 +70,8 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "ginásio.\p"
 	.string "... ... ... ... ... ...\p"
 	.string "GROUDON e KYOGRE, os dois\n"
-	.string "POKÉMONS causando essa destruiçao,\l"
-	.string "sao considerados superantigos.\p"
+	.string "POKÉMONS causando essa destruição,\l"
+	.string "são considerados superantigos.\p"
 	.string "Mas não existem só esses dois.\p"
 	.string "Tem mais um em algum lugar.\p"
 	.string "Um POKÉMON superantigo chamado\n"

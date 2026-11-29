@@ -60,7 +60,7 @@ LavaridgeTown_HerbShop_Text_ExplainCharcoal:
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
 	.string "Os remédios de ervas funcionam\n"
-	.string "muito bem, mas seus POKÉMONS nao\l"
-	.string "vao gostar de você por usar. Devem\l"
+	.string "muito bem, mas seus POKÉMONS não\l"
+	.string "vão gostar de você por usar. Devem\l"
 	.string "ser amargos demais!$"
 

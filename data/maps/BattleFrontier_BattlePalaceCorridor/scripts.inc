@@ -120,7 +120,7 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "Pessoas e Pokémon sao parecidos...\p"
+	.string "Pessoas e Pokémon são parecidos...\p"
 	.string "Cada um tem seu jeito, e isso faz\n"
 	.string "com que tenham facilidade para\l"
 	.string "algumas coisas e dificuldade para\l"
@@ -138,7 +138,7 @@ BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
 	.string "A natureza de um Pokémon é uma\n"
 	.string "coisa curiosa...\p"
 	.string "Alguns mudam totalmente de\n"
-	.string "comportamento quando estao em\l"
+	.string "comportamento quando estão em\l"
 	.string "apuros.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
@@ -147,7 +147,7 @@ BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
 	.string "jeito dele?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah... Vejo uma ligaçao forte e\n"
+	.string "Ah... Vejo uma ligação forte e\n"
 	.string "sincera entre você e seus\l"
 	.string "Pokémon...$"
 

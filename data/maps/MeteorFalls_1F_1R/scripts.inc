@@ -238,13 +238,13 @@ MeteorFalls_1F_1R_Text_WithThisMeteorite:
 
 MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma:
 	.string "Hein?\p"
-	.string "Nao sei quem você é, mas, se\n"
-	.string "atrapalhar a Team Magma, nao\l"
+	.string "Não sei quem você é, mas, se\n"
+	.string "atrapalhar a Team Magma, não\l"
 	.string "espere nenhuma piedade!$"
 
 MeteorFalls_1F_1R_Text_HoldItRightThereMagma:
 	.string "Parados aí, Team Magma!\p"
-	.string "Estao muito enganados se acham\n"
+	.string "Estão muito enganados se acham\n"
 	.string "que podem fazer oque quiserem com\l"
 	.string "o mundo!$"
 
@@ -252,7 +252,7 @@ MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
 	.string "Hehehe! Até a Team Aqua apareceu!\p"
 	.string "Mas lidar com vocês todos dá\n"
 	.string "trabalho demais...\p"
-	.string "Nao importa! Já temos o Meteorite.\n"
+	.string "Não importa! Já temos o Meteorite.\n"
 	.string "Vamos pro Mt. Chimney!\p"
 	.string "Até mais, seus patetas da Team\n"
 	.string "Aqua!$"
@@ -269,7 +269,7 @@ MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
 	.string "obcecado pelo próprio plano.\p"
 	.string "Eles destroem tudo dizendo que\n"
 	.string "querem aumentar os continentes.\p"
-	.string "Sao os rivais da nossa Team Aqua,\n"
+	.string "São os rivais da nossa Team Aqua,\n"
 	.string "que ama o mar!$"
 
 MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
@@ -279,7 +279,7 @@ MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
 MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
 	.string "ARCHIE: Sim, precisamos nos\n"
 	.string "apressar.\p"
-	.string "Nao dá pra saber oque a Team\n"
+	.string "Não dá pra saber oque a Team\n"
 	.string "Magma vai fazer no Mt. Chimney!$"
 
 MeteorFalls_1F_1R_Text_ArchieFarewell:
@@ -295,12 +295,12 @@ MeteorFalls_1F_1R_Text_MeetProfCozmo:
 	.string "Meteorite...\p"
 	.string "Depois apareceu outro grupo\n"
 	.string "parecido, a Team Aqua.\p"
-	.string "Nao entendi mais nada.\p"
-	.string "Mas a Team Magma... Oque vao fazer\n"
+	.string "Não entendi mais nada.\p"
+	.string "Mas a Team Magma... Oque vão fazer\n"
 	.string "com aquele Meteorite no Mt.\l"
 	.string "Chimney?$"
 
 MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
 	.string "PROF. COZMO: Mas a Team Magma...\p"
-	.string "Oque vao fazer com aquele\n"
+	.string "Oque vão fazer com aquele\n"
 	.string "Meteorite no Mt. Chimney?$"

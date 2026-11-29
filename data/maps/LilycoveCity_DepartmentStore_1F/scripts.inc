@@ -147,10 +147,10 @@ LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
 	.string "comprando um monte de coisa. É bom\l"
 	.string "demais!\p"
 	.string "Minha carteira discorda, mas ela\n"
-	.string "nao manda em mim.$"
+	.string "não manda em mim.$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Hoje minha mae vai comprar móveis\n"
+	.string "Hoje minha mãe vai comprar móveis\n"
 	.string "novos pra mim!$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
@@ -170,18 +170,18 @@ LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "A comunicaçao sem fio é bem\n"
+	.string "A comunicação sem fio é bem\n"
 	.string "divertida, né?\p"
-	.string "Dá pra fazer coisas que antes nao\n"
+	.string "Dá pra fazer coisas que antes não\n"
 	.string "dava.\p"
 	.string "Por exemplo, trocar Pokémon com\n"
-	.string "pessoas com quem você nao\l"
+	.string "pessoas com quem você não\l"
 	.string "conseguia trocar.\p"
 	.string "Acho que vai ser muito legal!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
 	.string "Quero mostrar pra todo mundo como\n"
-	.string "a comunicaçao sem fio pode ser\l"
+	.string "a comunicação sem fio pode ser\l"
 	.string "divertida.$"
 

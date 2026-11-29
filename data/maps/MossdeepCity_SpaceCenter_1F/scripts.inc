@@ -281,20 +281,20 @@ MossdeepCity_SpaceCenter_1F_Text_RocketLaunchImminent:
 
 MossdeepCity_SpaceCenter_1F_Text_SuccessfulLaunchNumber:
 	.string "O foguete decolou em segurança!\n"
-	.string "Já sao {STR_VAR_1} lançamentos\l"
+	.string "Já são {STR_VAR_1} lançamentos\l"
 	.string "bem-sucedidos!$"
 
 MossdeepCity_SpaceCenter_1F_Text_HaywireButRocketLaunchImminent:
-	.string "Sei que as coisas tao meio fora de\n"
+	.string "Sei que as coisas tão meio fora de\n"
 	.string "controle, mas...\p"
 	.string "O foguete ta quase pronto pra\n"
 	.string "decolar!$"
 
 MossdeepCity_SpaceCenter_1F_Text_HaywireButSuccessfulLaunchNumber:
-	.string "Sei que as coisas tao meio fora de\n"
+	.string "Sei que as coisas tão meio fora de\n"
 	.string "controle, mas...\p"
 	.string "O foguete decolou em segurança!\n"
-	.string "Já sao {STR_VAR_1} lançamentos\l"
+	.string "Já são {STR_VAR_1} lançamentos\l"
 	.string "bem-sucedidos!$"
 
 MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection:
@@ -304,12 +304,12 @@ MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection:
 	.string "Mesmo com 99% certo, aquele 1%\n"
 	.string "pode estragar tudo.\p"
 	.string "Ainda assim, continuamos tentando.\n"
-	.string "Por quê? Porque esse sonho nao\l"
+	.string "Por quê? Porque esse sonho não\l"
 	.string "acaba.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter:
 	.string "Aqueles bandidos da Team Magma\n"
-	.string "tao de olho no nosso centro\l"
+	.string "tão de olho no nosso centro\l"
 	.string "espacial.\p"
 	.string "Mas isso não vai atrapalhar o\n"
 	.string "lançamento do foguete!$"
@@ -317,14 +317,14 @@ MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter:
 MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt:
 	.string "Achei isto enquanto caminhava na\n"
 	.string "praia.\p"
-	.string "Nao preciso, entao pode ficar.$"
+	.string "Não preciso, então pode ficar.$"
 
 MossdeepCity_SpaceCenter_1F_Text_HoennFamousForMeteorShowers:
 	.string "Hoenn é conhecida pelas chuvas de\n"
 	.string "meteoros faz muito tempo.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaCantStealFuelTakeThis:
-	.string "Nao podemos deixar a Team Magma\n"
+	.string "Não podemos deixar a Team Magma\n"
 	.string "roubar o combustível do foguete.\p"
 	.string "Ah, e pode ficar com esta pedra\n"
 	.string "que achei na praia.$"
@@ -348,7 +348,7 @@ MossdeepCity_SpaceCenter_1F_Text_RocketsBoggleMyMind:
 	.string "Um pedaço enorme de metal\n"
 	.string "atravessa o céu e vai pro\l"
 	.string "espaço...\p"
-	.string "Nao consigo nem imaginar!$"
+	.string "Não consigo nem imaginar!$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream:
 	.string "Um pedaço enorme de metal\n"
@@ -356,15 +356,15 @@ MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream:
 	.string "espaço...\p"
 	.string "Mas a Team Magma quer acabar com\n"
 	.string "esse meu sonho!\p"
-	.string "Nao vou aceitar isso!$"
+	.string "Não vou aceitar isso!$"
 
 MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel:
 	.string "STEVEN: {PLAYER}{KUN}, já leu aquele\n"
 	.string "aviso?\p"
 	.string "A Team Magma quer o combustível\n"
 	.string "dos foguetes desta ilha.\p"
-	.string "Nao sei pra que precisam dele, mas\n"
-	.string "nao podemos deixar levarem.\p"
+	.string "Não sei pra que precisam dele, mas\n"
+	.string "não podemos deixar levarem.\p"
 	.string "Vou ficar de olho por aqui.\n"
 	.string "Enquanto isso, por que não conhece\l"
 	.string "a cidade?$"
@@ -377,11 +377,11 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt3Defeat:
 	.string "Acabou meu combustível...$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle:
-	.string "Nao fica se achando só porque me\n"
+	.string "Não fica se achando só porque me\n"
 	.string "venceu!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Intro:
-	.string "A gente avisou que vinha! Ladrao\n"
+	.string "A gente avisou que vinha! Ladrão\n"
 	.string "educado manda convite!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Defeat:
@@ -418,14 +418,14 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle:
 	.string "Por favor, fala pro líder que eu\n"
-	.string "nao abandonei meu posto. Fiquei\l"
+	.string "não abandonei meu posto. Fiquei\l"
 	.string "aqui até o final...\p"
 	.string "Derrotado, mas dentro do horário.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice:
 	.string "Isto é... Um aviso de roubo?\p"
 	.string "“Aos funcionários do centro\n"
-	.string "espacial: como vao? Estamos bem.\p"
+	.string "espacial: como vão? Estamos bem.\p"
 	.string "Vamos visitar vocês em breve pra\n"
 	.string "levar o combustível dos foguetes.\p"
 	.string "Por favor, não tentem impedir.\n"

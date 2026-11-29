@@ -45,7 +45,7 @@ FortreeCity_House1_Text_YouWillTradeWontYou:
 	.string "{STR_VAR_1}! Faço qualquer\l"
 	.string "coisa pra conseguir!\p"
 	.string "...É... Você ouviu? Foi um grito\n"
-	.string "que veio do coraçao.\p"
+	.string "que veio do coração.\p"
 	.string "Depois disso, vai trocar seu\n"
 	.string "{STR_VAR_1} pelo meu\l"
 	.string "{STR_VAR_2}, né?$"
@@ -56,12 +56,12 @@ FortreeCity_House1_Text_MonYouTakeCare:
 	.string "Se cuida, {STR_VAR_2}!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
-	.string "É, nao. Isso aí não é um\n"
+	.string "É, não. Isso aí não é um\n"
 	.string "{STR_VAR_1}.$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "Nao? Não vai trocar? Mesmo depois\n"
-	.string "de eu abrir meu coraçao?$"
+	.string "Não? Não vai trocar? Mesmo depois\n"
+	.string "de eu abrir meu coração?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
 	.string "Vou deixar VOLBEAT muito forte\n"

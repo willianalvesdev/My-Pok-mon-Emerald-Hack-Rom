@@ -297,14 +297,14 @@ BerryTree_Text_BerryGrowthStageTrunk:
 
 BerryTree_Text_BerryGrowthStageBudding:
 	.string "A árvore de {STR_VAR_1} tem\n"
-	.string "botoes de flor!$"
+	.string "botões de flor!$"
 
 BerryTree_Text_BerryGrowthStage4:
 .if OW_BERRY_SIX_STAGES == TRUE
 	.string "A árvore de {STR_VAR_1} está\n"
 	.string "florida!$"
 .else
-	.string "As flores de {STR_VAR_1} estao\n"
+	.string "As flores de {STR_VAR_1} estão\n"
 	.string "abrindo {STR_VAR_2}.$"
 .endif
 
@@ -334,7 +334,7 @@ BerryTree_Text_PutAwayBerry:
 BerryTree_Text_BerryPocketFull:
 	.string "O bolso de Berries da bolsa está\n"
 	.string "cheio.\p"
-	.string "Nao foi possível pegar\n"
+	.string "Não foi possível pegar\n"
 	.string "{STR_VAR_1}.$"
 
 BerryTree_Text_BerryLeftUnpicked:
@@ -401,7 +401,7 @@ BerryTree_Text_BerryLeftUnpicked_Mutation:
 BerryTree_Text_BerryPocketFull_Mutation:
 	.string "O bolso de Berries da bolsa está\n"
 	.string "cheio.\p"
-	.string "Nao foi possível pegar\n"
+	.string "Não foi possível pegar\n"
 	.string "{STR_VAR_1} nem\l"
 	.string "{STR_VAR_3}.$"
 

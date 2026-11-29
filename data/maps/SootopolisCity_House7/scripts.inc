@@ -10,8 +10,8 @@ SootopolisCity_House7_EventScript_PokefanF::
 	end
 
 SootopolisCity_House7_Text_CityFromEruptedVolcano:
-	.string "Um vulcao submarino entrou em\n"
-	.string "erupçao e subiu do fundo do mar.\p"
+	.string "Um vulcão submarino entrou em\n"
+	.string "erupção e subiu do fundo do mar.\p"
 	.string "Sua cratera ficou acima da água e\n"
 	.string "foi preenchida pela chuva.\p"
 	.string "Foi assim que Sootopolis City\n"
@@ -22,5 +22,5 @@ SootopolisCity_House7_Text_CaveMadeToKeepSomething:
 	.string "mundo de fora...\p"
 	.string "Parece que foi feita pra impedir\n"
 	.string "alguma coisa de sair.\p"
-	.string "Ou será só minha imaginaçao?$"
+	.string "Ou será só minha imaginação?$"
 

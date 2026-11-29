@@ -456,14 +456,14 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
 
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
 	.string "Pelo seu conhecimento e pelas boas\n"
-	.string "decisoes, você recebe estes Pontos\l"
+	.string "decisões, você recebe estes Pontos\l"
 	.string "de Batalha.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
 	.string "Vou devolver seus Pokémon e\n"
 	.string "recolher os de aluguel.\p"
 	.string "Preciso salvar os dados das\n"
-	.string "batalhas, entao espere um pouco.$"
+	.string "batalhas, então espere um pouco.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch:
 	.string "Quer gravar sua última batalha da\n"
@@ -475,7 +475,7 @@ BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
 	.string "porque não precisa treinar sua\l"
 	.string "própria equipe?\p"
 	.string "Eu não contaria com uma vitória\n"
-	.string "tao fácil.\p"
+	.string "tão fácil.\p"
 	.string "Sem conhecer bem os Pokémon e\n"
 	.string "seus golpes, vai ser difícil\l"
 	.string "continuar ganhando.$"
@@ -490,11 +490,11 @@ BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons:
 	.string "Nada tem dado certo pra mim.\p"
 	.string "Durante a batalha, você precisa\n"
 	.string "observar os Pokémon do adversário\l"
-	.string "pra ver se eles sao bons.$"
+	.string "pra ver se eles são bons.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
 	.string "Sabe aquelas dicas que os\n"
-	.string "funcionários dao sobre o próximo\l"
+	.string "funcionários dão sobre o próximo\l"
 	.string "adversário?\p"
 	.string "Sou um homem adulto, mas tenho\n"
 	.string "dificuldade pra entender o que\l"
@@ -503,14 +503,14 @@ BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
 	.string "Eu sou forte, mas enjoo fácil das\n"
-	.string "coisas, entao fiquei trocando e\l"
+	.string "coisas, então fiquei trocando e\l"
 	.string "batalhando sem parar.\p"
 	.string "De tanto participar do Desafio de\n"
 	.string "Trocas, percebi que os Pokémon de\l"
 	.string "aluguel mudavam.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras do Desafio de\n"
+	.string "Aqui estão as regras do Desafio de\n"
 	.string "Trocas.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading:
@@ -520,7 +520,7 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules:
 	.string "No Desafio de Trocas, você só pode\n"
 	.string "usar três Pokémon.\p"
 	.string "Ao alugar ou trocar, sua equipe\n"
-	.string "nao pode ficar com dois Pokémon da\l"
+	.string "não pode ficar com dois Pokémon da\l"
 	.string "mesma espécie.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules:
@@ -533,7 +533,7 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
 	.string "Depois de cada vitória, você pode\n"
 	.string "trocar por um dos Pokémon do\l"
 	.string "adversário.\p"
-	.string "Nao é possível fazer uma troca\n"
+	.string "Não é possível fazer uma troca\n"
 	.string "com o sétimo treinador do desafio.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
@@ -550,5 +550,5 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules:
 	.string "No Nível Livre, os Pokémon de\n"
-	.string "aluguel e os dos adversários estao\l"
+	.string "aluguel e os dos adversários estão\l"
 	.string "todos no nível 100.$"

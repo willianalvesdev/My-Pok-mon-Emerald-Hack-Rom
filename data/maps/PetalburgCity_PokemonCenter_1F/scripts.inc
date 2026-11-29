@@ -66,7 +66,7 @@ PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon:
 	.string "Existem vários tipos de Pokémon.\p"
 	.string "Cada tipo tem vantagens e\n"
 	.string "fraquezas contra outros.\p"
-	.string "Dependendo da combinaçao, uma\n"
+	.string "Dependendo da combinação, uma\n"
 	.string "batalha pode ser fácil ou difícil.$"
 
 PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:

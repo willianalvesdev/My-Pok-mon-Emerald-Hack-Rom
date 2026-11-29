@@ -124,8 +124,8 @@ AquaHideout_B1F_Text_Grunt2PostBattle:
 AquaHideout_B1F_Text_Grunt3Intro:
 	.string "combustível OK! Lanches para mais\n"
 	.string "tarde OK!\p"
-	.string "Nao estamos esquecendo nada, a\n"
-	.string "nao ser esse intrometido aqui!$"
+	.string "Não estamos esquecendo nada, a\n"
+	.string "não ser esse intrometido aqui!$"
 
 AquaHideout_B1F_Text_Grunt3Defeat:
 	.string "Levei uma surra daquelas!$"
@@ -133,7 +133,7 @@ AquaHideout_B1F_Text_Grunt3Defeat:
 AquaHideout_B1F_Text_Grunt3PostBattle:
 	.string "Ahahah! Isso tudo estava nos meus\n"
 	.string "planos!\p"
-	.string "A minha missao era atrasar você!$"
+	.string "A minha missão era atrasar você!$"
 
 AquaHideout_B1F_Text_Grunt5Intro:
 	.string "Aff... Ficar só vigiando o\n"

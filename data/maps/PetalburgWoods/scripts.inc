@@ -352,7 +352,7 @@ PetalburgWoods_Text_YouveGotSomeNerve:
 	.string "Team Aqua! Vamos batalhar de\l"
 	.string "novo!\p"
 	.string "Era oque eu queria dizer, mas meus\n"
-	.string "Pokémon já pediram demissao...\p"
+	.string "Pokémon já pediram demissão...\p"
 	.string "Também temos coisa pra resolver em\n"
 	.string "Rustboro. Hoje vou deixar você ir!$"
 
@@ -364,16 +364,16 @@ PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "pra agradecer!$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
-	.string "Aquele bandido da Team Aqua nao\n"
+	.string "Aquele bandido da Team Aqua não\n"
 	.string "disse que também queria alguma\l"
 	.string "coisa em Rustboro?$"
 
 PetalburgWoods_Text_ICantBeWastingTime:
-	.string "Eita! A situaçao é séria! Nao\n"
+	.string "Eita! A situação é séria! Não\n"
 	.string "posso perder tempo!$"
 
 PetalburgWoods_Text_YoureLoadedWithItems:
-	.string "Você ta cheio de itens. Nao\n"
+	.string "Você ta cheio de itens. Não\n"
 	.string "consigo dar esta Great Ball.$"
 
 PetalburgWoods_Text_GoBugPokemonTeam:
@@ -382,7 +382,7 @@ PetalburgWoods_Text_GoBugPokemonTeam:
 	.string "Bug!$"
 
 PetalburgWoods_Text_ICouldntWin:
-	.string "Com tanto Pokémon assim, ainda nao\n"
+	.string "Com tanto Pokémon assim, ainda não\n"
 	.string "consegui ganhar...$"
 
 PetalburgWoods_Text_ImOutOfPokeBalls:
@@ -394,7 +394,7 @@ PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
 	.string "você fica popular na hora!$"
 
 PetalburgWoods_Text_CantBePopularIfILose:
-	.string "Nao dá pra ser popular perdendo...$"
+	.string "Não dá pra ser popular perdendo...$"
 
 PetalburgWoods_Text_PeopleRespectYou:
 	.string "Com um Pokémon Bug bem grande,\n"
@@ -417,7 +417,7 @@ PetalburgWoods_Text_MyPokemonHaveGrown:
 	.string "ficar popular de novo!$"
 
 PetalburgWoods_Text_CantBePopularIfLose:
-	.string "Nao dá pra ser popular perdendo...$"
+	.string "Não dá pra ser popular perdendo...$"
 
 PetalburgWoods_Text_IveBeenTrainingHard:
 	.string "Com Pokémon fortes, a gente fica\n"
@@ -425,13 +425,13 @@ PetalburgWoods_Text_IveBeenTrainingHard:
 	.string "muito.$"
 
 PetalburgWoods_Text_StayOutOfTallGrass:
-	.string "Ei! Seus Pokémon tao bem?\p"
+	.string "Ei! Seus Pokémon tão bem?\p"
 	.string "Se estiverem fracos e você quiser\n"
 	.string "evitar batalhas, fique fora do\l"
 	.string "mato alto.$"
 
 PetalburgWoods_Text_HiddenItemsExplanation:
-	.string "Às vezes tem coisas no chao que\n"
+	.string "Às vezes tem coisas no chão que\n"
 	.string "você não consegue ver.\p"
 	.string "Por isso sempre olho por onde\n"
 	.string "ando.$"

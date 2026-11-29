@@ -28,10 +28,10 @@ sText_MysteryGiftBattleCountCard:
 	.string "Mystery Gift.\p"
 	.string "Seu Battle Count Card registra\n"
 	.string "suas batalhas contra treinadores\l"
-	.string "que têm o mesmo cartao.\p"
+	.string "que têm o mesmo cartão.\p"
 	.string "Procure essas pessoas e batalhe\n"
 	.string "com elas.\p"
-	.string "Você pode conferir a classificaçao\n"
+	.string "Você pode conferir a classificação\n"
 	.string "geral nas notícias. Experimente!$"
 
 sText_MysteryGiftBattleCountCard_WonPrize:

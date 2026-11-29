@@ -18,8 +18,8 @@ SeafloorCavern_Room4_Text_Grunt3Defeat:
 	.string "Perdi...$"
 
 SeafloorCavern_Room4_Text_Grunt3PostBattle:
-	.string "Nao encontro a saída!\p"
-	.string "Nao é medo, ta? Só não quero\n"
+	.string "Não encontro a saída!\p"
+	.string "Não é medo, ta? Só não quero\n"
 	.string "morrer aqui.$"
 
 SeafloorCavern_Room4_Text_Grunt4Intro:
@@ -27,7 +27,7 @@ SeafloorCavern_Room4_Text_Grunt4Intro:
 	.string "onde?$"
 
 SeafloorCavern_Room4_Text_Grunt4Defeat:
-	.string "Nao consegui vencer!$"
+	.string "Não consegui vencer!$"
 
 SeafloorCavern_Room4_Text_Grunt4PostBattle:
 	.string "Meu parceiro esqueceu o mapa no\n"

@@ -40,11 +40,11 @@ MossdeepCity_House4_EventScript_Skitty::
 	end
 
 MossdeepCity_House4_Text_BrotherLikesToFindBases:
-	.string "Meu irmaozinho gosta de procurar\n"
+	.string "Meu irmãozinho gosta de procurar\n"
 	.string "as bases secretas dos outros.$"
 
 MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle:
-	.string "Meu irmaozinho gosta de visitar\n"
+	.string "Meu irmãozinho gosta de visitar\n"
 	.string "bases secretas e batalhar com o\l"
 	.string "pessoal.$"
 

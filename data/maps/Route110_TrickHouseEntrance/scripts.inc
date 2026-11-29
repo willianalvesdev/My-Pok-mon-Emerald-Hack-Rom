@@ -754,7 +754,7 @@ Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster:
 
 Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse:
 	.string "Veio desafiar minha Trick House,\n"
-	.string "nao veio?\p"
+	.string "não veio?\p"
 	.string "É claro que sim! Desafio aceito!\p"
 	.string "Passe por aquele pergaminho e\n"
 	.string "comece o desafio!\p"
@@ -778,7 +778,7 @@ Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
 	.string "Na próxima vez, vou usar este\n"
 	.string "truque, aquele plano e mais umas\l"
 	.string "ideias...\p"
-	.string "Mufufufu... Vai ser tao difícil que\n"
+	.string "Mufufufu... Vai ser tão difícil que\n"
 	.string "até eu vou me perder!$"
 
 Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges:
@@ -798,13 +798,13 @@ Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
 	.string "SOU MECHADOLL 5! SEM PEGAR A\n"
-	.string "RECOMPENSA, VOCÊ NAO PODE SEGUIR\l"
+	.string "RECOMPENSA, VOCÊ NÃO PODE SEGUIR\l"
 	.string "TRICK MASTER.\p"
 	.string "RED TENT OU BLUE TENT. QUAL\n"
 	.string "PREFERE?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "ENTAO, ATÉ MAIS.$"
+	.string "ENTÃO, ATÉ MAIS.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
 	.string "ESTADO DO SEU PC: CHEIO DE NOVO.\n"

@@ -49,7 +49,7 @@ const struct EasyChatWordInfo gEasyChatGroup_People[] = {
     },
     [EC_INDEX(EC_WORD_MOTHER)] =
     {
-        .text = COMPOUND_STRING("MAE"),
+        .text = COMPOUND_STRING("MÃE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CHILDREN),
         .enabled = TRUE,
     },
@@ -85,13 +85,13 @@ const struct EasyChatWordInfo gEasyChatGroup_People[] = {
     },
     [EC_INDEX(EC_WORD_BROTHER)] =
     {
-        .text = COMPOUND_STRING("IRMAO"),
+        .text = COMPOUND_STRING("IRMÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GIRL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SISTER)] =
     {
-        .text = COMPOUND_STRING("IRMA"),
+        .text = COMPOUND_STRING("IRMÃ"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GRANDFATHER),
         .enabled = TRUE,
     },
@@ -187,13 +187,13 @@ const struct EasyChatWordInfo gEasyChatGroup_People[] = {
     },
     [EC_INDEX(EC_WORD_AREN_T)] =
     {
-        .text = COMPOUND_STRING("NAO SAO"),
+        .text = COMPOUND_STRING("NÃO SÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ME),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SIBLINGS)] =
     {
-        .text = COMPOUND_STRING("IRMAOS"),
+        .text = COMPOUND_STRING("IRMÃOS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MOTHER),
         .enabled = TRUE,
     },
@@ -355,7 +355,7 @@ const struct EasyChatWordInfo gEasyChatGroup_People[] = {
     },
     [EC_INDEX(EC_WORD_THEY_RE)] =
     {
-        .text = COMPOUND_STRING("ELES SAO"),
+        .text = COMPOUND_STRING("ELES SÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TO_US),
         .enabled = TRUE,
     },

@@ -16,7 +16,7 @@ gPokeNewsTextSlateport_Ongoing::
 	.string "Oi! Começa agora o Pokémon News.\n"
 	.string "Chegou a notícia que todo mundo\l"
 	.string "esperava! O Energy Guru de\l"
-	.string "Slateport ta com uma promoçao\l"
+	.string "Slateport ta com uma promoção\l"
 	.string "incrível no mercado! Ele promete\l"
 	.string "preços imbatíveis em Calcium e\l"
 	.string "Protein. Que tal passar em\l"
@@ -27,7 +27,7 @@ gPokeNewsTextSlateport_Ending::
 	.string "Oi! Começa agora o Pokémon News.\n"
 	.string "Chegou a notícia que todo mundo\l"
 	.string "esperava! O Energy Guru de\l"
-	.string "Slateport ta com uma promoçao\l"
+	.string "Slateport ta com uma promoção\l"
 	.string "incrível no mercado! Ele promete\l"
 	.string "preços imbatíveis em Calcium e\l"
 	.string "Protein e diz que ainda tem\l"
@@ -68,28 +68,28 @@ gPokeNewsTextLilycove_Upcoming::
 	.string "notícia da loja de departamentos\l"
 	.string "de Lilycove. Faltam só\l"
 	.string "{STR_VAR_1} dias pra\l"
-	.string "liquidaçao! Aquela coisa que você\l"
+	.string "liquidação! Aquela coisa que você\l"
 	.string "sempre quis pode finalmente ser\l"
 	.string "sua! Esse foi o Pokémon News.$"
 
 gPokeNewsTextLilycove_Ongoing::
 	.string "Oi! Começa agora o Pokémon News.\n"
 	.string "Chegou a notícia que todo mundo\l"
-	.string "esperava! A liquidaçao da loja de\l"
+	.string "esperava! A liquidação da loja de\l"
 	.string "departamentos de Lilycove começou!\l"
 	.string "Todas aquelas coisas que você\l"
 	.string "sonhava em comprar... Quem sabe\l"
-	.string "nao é hoje que você encontra?\l"
+	.string "não é hoje que você encontra?\l"
 	.string "Esse foi o Pokémon News.$"
 
 gPokeNewsTextLilycove_Ending::
 	.string "Oi! Começa agora o Pokémon News.\n"
 	.string "Chegou a notícia que todo mundo\l"
-	.string "esperava! A liquidaçao da loja de\l"
+	.string "esperava! A liquidação da loja de\l"
 	.string "departamentos de Lilycove começou!\l"
 	.string "Todas aquelas coisas que você\l"
 	.string "sonhava em comprar... Quem sabe\l"
-	.string "nao é hoje que você encontra?\l"
+	.string "não é hoje que você encontra?\l"
 	.string "Esse foi o Pokémon News.$"
 
 gPokeNewsTextBlendMaster_Upcoming::
@@ -101,7 +101,7 @@ gPokeNewsTextBlendMaster_Upcoming::
 	.string "ninguém em Hoenn usa o Berry\l"
 	.string "Blender melhor que ele. Quer fazer\l"
 	.string "bons {POKEBLOCK}S ou ver o mestre\l"
-	.string "trabalhando? Entao guarde suas\l"
+	.string "trabalhando? Então guarde suas\l"
 	.string "Berries! Esse foi o Pokémon News.$"
 
 gPokeNewsTextBlendMaster_Ongoing::

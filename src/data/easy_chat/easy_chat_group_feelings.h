@@ -20,7 +20,7 @@ const u8 gEasyChatWord_Think[] = _("PENSAR");
 const u8 gEasyChatWord_Hear[] = _("OUVIR");
 const u8 gEasyChatWord_Wants[] = _("QUER");
 const u8 gEasyChatWord_Misheard[] = _("OUVIU");
-const u8 gEasyChatWord_Dislike[] = _("NAO");
+const u8 gEasyChatWord_Dislike[] = _("NÃO");
 const u8 gEasyChatWord_Angry[] = _("IRRITADO");
 const u8 gEasyChatWord_Anger[] = _("RAIVA");
 const u8 gEasyChatWord_Scary[] = _("ASSUSTAD");
@@ -33,7 +33,7 @@ const u8 gEasyChatWord_Darn[] = _("DROGA");
 const u8 gEasyChatWord_Downcast[] = _("ABATIDO");
 const u8 gEasyChatWord_Incredible[] = _("INCRÍVEL");
 const u8 gEasyChatWord_Likes[] = _("GOSTA");
-const u8 gEasyChatWord_Dislikes[] = _("NAO");
+const u8 gEasyChatWord_Dislikes[] = _("NÃO");
 const u8 gEasyChatWord_Boring[] = _("CHATO");
 const u8 gEasyChatWord_Care[] = _("CUIDAR");
 const u8 gEasyChatWord_Cares[] = _("SE");
@@ -203,7 +203,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Feelings[] = {
     },
     [EC_INDEX(EC_WORD_DISLIKE)] =
     {
-        .text = COMPOUND_STRING("NAO"),
+        .text = COMPOUND_STRING("NÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ENJOY),
         .enabled = TRUE,
     },
@@ -281,7 +281,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Feelings[] = {
     },
     [EC_INDEX(EC_WORD_DISLIKES)] =
     {
-        .text = COMPOUND_STRING("NAO"),
+        .text = COMPOUND_STRING("NÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HARD),
         .enabled = TRUE,
     },

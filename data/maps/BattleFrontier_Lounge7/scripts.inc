@@ -309,7 +309,7 @@ BattleFrontier_Lounge7_Text_LeftTutorIntro:
 	.string "entre as belas treinadoras!\p"
 	.string "... ... ... ... ... ...\p"
 	.string "O que foi? Não acredita em mim?\p"
-	.string "Nao sou como aquela convencida\n"
+	.string "Não sou como aquela convencida\n"
 	.string "ali. Eu tenho talento de verdade!\p"
 	.string "Vou provar. Posso ensinar golpes\n"
 	.string "especiais e fofos aos seus\l"
@@ -358,7 +358,7 @@ BattleFrontier_Lounge7_Text_RightTutorIntro:
 	.string "imbatível!\p"
 	.string "... ... ... ... ... ...\p"
 	.string "O que foi? Não acredita em mim?\p"
-	.string "Nao sou como aquela boba ali. Eu\n"
+	.string "Não sou como aquela boba ali. Eu\n"
 	.string "tenho experiência de verdade!\p"
 	.string "Posso provar. Ensino golpes fortes\n"
 	.string "e bonitos aos seus Pokémon.\p"
@@ -374,8 +374,8 @@ BattleFrontier_Lounge7_Text_RightTutorWelcomeBack:
 BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong:
 	.string "Pelo jeito que essas senhoras\n"
 	.string "falam mal uma da outra, parece que\l"
-	.string "elas não se dao bem.\p"
-	.string "Mas, se fosse verdade, nao\n"
+	.string "elas não se dão bem.\p"
+	.string "Mas, se fosse verdade, não\n"
 	.string "ficariam aqui juntas, né?$"
 
 BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
@@ -385,9 +385,9 @@ BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
 	.string "treinadores.\p"
 	.string "Mesmo hoje, a idade não diminuiu o\n"
 	.string "talento delas.\p"
-	.string "Na verdade, estao ainda melhores\n"
+	.string "Na verdade, estão ainda melhores\n"
 	.string "com os golpes Pokémon.\p"
-	.string "Mas... Por algum motivo, nao\n"
+	.string "Mas... Por algum motivo, não\n"
 	.string "consigo deixar de pensar...\p"
 	.string "O tempo é cruel...$"
 
@@ -441,7 +441,7 @@ BattleFrontier_Lounge7_Text_SnoreDesc::
 
 BattleFrontier_Lounge7_Text_MudSlapDesc::
 	.string "Joga lama no rosto do adversário\n"
-	.string "para reduzir sua precisao.$"
+	.string "para reduzir sua precisão.$"
 
 BattleFrontier_Lounge7_Text_SwiftDesc::
 	.string "Dispara raios em forma de estrela\n"

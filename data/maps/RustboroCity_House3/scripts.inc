@@ -28,7 +28,7 @@ RustboroCity_House3_Text_IGivePerfectlySuitedNicknames:
 
 RustboroCity_House3_Text_NamingPikachuPekachu:
 	.string "Mas chamar um Pikachu de Pekachu?\n"
-	.string "Nao muda quase nada.\p"
+	.string "Não muda quase nada.\p"
 	.string "É bom ter um nome fácil de\n"
 	.string "entender, mas...$"
 

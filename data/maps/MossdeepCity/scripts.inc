@@ -327,7 +327,7 @@ MossdeepCity_Text_WailmerWatching:
 	.string "de Mossdeep.\p"
 	.string "Como era o nome disso mesmo?\p"
 	.string "Wai, wai, wai...\p"
-	.string "Observaçao de Wailmer!$"
+	.string "Observação de Wailmer!$"
 
 MossdeepCity_Text_SpaceCenterReceivedLetter:
 	.string "O centro espacial da ilha lança\n"
@@ -347,17 +347,17 @@ MossdeepCity_Text_MossdeepTargetedByMagma:
 	.string "acabou com eles!\p"
 	.string "Mas agora a Team Magma ta de olho\n"
 	.string "em Mossdeep.\p"
-	.string "Se quiser saber oque estao\n"
+	.string "Se quiser saber oque estão\n"
 	.string "fazendo, vá ao centro espacial.$"
 
 MossdeepCity_Text_FeelReliefOnLand:
-	.string "Sou marinheiro, entao o mar é muito\n"
+	.string "Sou marinheiro, então o mar é muito\n"
 	.string "importante pra mim.\p"
 	.string "Mas sabe? Voltar pra terra depois\n"
 	.string "de uma viagem longa dá um alívio!$"
 
 MossdeepCity_Text_NiceIfWorldCoveredByFlowers:
-	.string "Nao seria bom se o mundo todo\n"
+	.string "Não seria bom se o mundo todo\n"
 	.string "fosse coberto de plantas e flores,\l"
 	.string "igual a esta ilha?$"
 
@@ -373,7 +373,7 @@ MossdeepCity_Text_SurfExhilarating:
 	.string "Viajar de barco é bom.\p"
 	.string "Mas atravessar o mar com um\n"
 	.string "Pokémon usando Surf...\p"
-	.string "Isso sim é uma aventura! Nao\n"
+	.string "Isso sim é uma aventura! Não\n"
 	.string "acha?$"
 
 MossdeepCity_Text_SpecialSpaceCenterRock:
@@ -407,7 +407,7 @@ MossdeepCity_Text_ScottSomethingWrongWithTown:
 	.string "SCOTT: Tudo bem, {PLAYER}{KUN}? Comigo\n"
 	.string "ta ótimo!\p"
 	.string "Ouvi dizer que os líderes de\n"
-	.string "Mossdeep sao fortes e vim\l"
+	.string "Mossdeep são fortes e vim\l"
 	.string "conferir.\p"
 	.string "Mas a cidade ta estranha. Só falam\n"
 	.string "de uma carta de ameaça e do\l"

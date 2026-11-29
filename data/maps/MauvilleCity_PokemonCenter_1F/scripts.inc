@@ -38,17 +38,17 @@ MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
 	.string "estranha!\p"
 	.string "Ele é engraçado de um jeito\n"
 	.string "esquisito. Não vou esquecer dele\l"
-	.string "tao cedo!$"
+	.string "tão cedo!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
 	.string "Quando usei o Record Corner, a\n"
 	.string "moda de Dewford foi atualizada.\p"
-	.string "Agora a informaçao ta igual à do\n"
+	.string "Agora a informação ta igual à do\n"
 	.string "meu amigo!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
 	.string "Abriram um Record Corner no andar\n"
 	.string "de cima do Centro Pokémon.\p"
-	.string "Nao sei direito oque é, mas parece\n"
+	.string "Não sei direito oque é, mas parece\n"
 	.string "divertido. Vou olhar!$"
 

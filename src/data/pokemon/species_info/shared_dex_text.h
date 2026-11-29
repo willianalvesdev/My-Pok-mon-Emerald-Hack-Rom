@@ -1,8 +1,8 @@
 // fallback
 const u8 gFallbackPokedexText[] = _(
     "Este Pokémon foi descoberto recentemente\n"
-        "e ainda está sendo estudado. Informaçoes\n"
-        "detalhadas não estao disponíveis.");
+        "e ainda está sendo estudado. Informações\n"
+        "detalhadas não estão disponíveis.");
 
 // Gen 1 families
 const u8 gRaticateAlolaPokedexText[] = _(
@@ -28,7 +28,7 @@ const u8 gMarowakAlolaPokedexText[] = _(
     "pain that will never fade.");
 
 const u8 gEeveePokedexText[] = _(
-    "Seus genes sao instáveis e mudam conforme\n"
+    "Seus genes são instáveis e mudam conforme\n"
         "o ambiente. A energia de várias pedras faz\n"
         "com que ele evolua.");
 
@@ -40,7 +40,7 @@ const u8 gUnownPokedexText[] = _(
 
 // Gen 4 families
 const u8 gMothimPokedexText[] = _(
-    "Nao faz ninhos. Adora mel, mas não o\n"
+    "Não faz ninhos. Adora mel, mas não o\n"
         "recolhe. Em vez disso, tenta roubar o mel\n"
         "que Combee juntou.");
 

@@ -35,21 +35,21 @@ MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
 	.string "Batalhamos lado a lado no centro\n"
 	.string "espacial de Sootopolis. Você sabe\l"
 	.string "do que sou capaz.\p"
-	.string "Entao, {PLAYER}{KUN}, se veio me\n"
+	.string "Então, {PLAYER}{KUN}, se veio me\n"
 	.string "desafiar pra valer, prepare-se pra\l"
 	.string "dar tudo de si!$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat:
 	.string "Você... Não imaginava que tinha\n"
-	.string "ficado tao forte...$"
+	.string "ficado tão forte...$"
 
 MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
 	.string "STEVEN: Desde nosso primeiro\n"
 	.string "encontro na Granite Cave, em\l"
 	.string "Dewford, eu já sentia isso.\p"
 	.string "Achei que você um dia chegaria ao\n"
-	.string "posto de campeao.\p"
-	.string "Minhas previsoes costumam dar\n"
+	.string "posto de campeão.\p"
+	.string "Minhas previsões costumam dar\n"
 	.string "certo.\p"
 	.string "E agora, pra onde você vai?\p"
 	.string "...\p"

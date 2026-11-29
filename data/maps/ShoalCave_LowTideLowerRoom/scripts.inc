@@ -48,11 +48,11 @@ ShoalCave_LowTideLowerRoom_EventScript_ReceivedFocusBand::
 
 ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus:
 	.string "Esse frio atrapalha o treino.\p"
-	.string "Mas, com concentraçao, dá pra\n"
+	.string "Mas, com concentração, dá pra\n"
 	.string "superar!\p"
 	.string "Use esta Focus Band, mantenha o\n"
 	.string "foco e resista ao frio!$"
 
 ShoalCave_LowTideLowerRoom_Text_EverythingStartsWithFocus:
-	.string "Tudo começa com concentraçao!$"
+	.string "Tudo começa com concentração!$"
 

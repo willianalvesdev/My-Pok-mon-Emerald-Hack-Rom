@@ -33,7 +33,7 @@ VictoryRoad_B2F_EventScript_Dianne::
 
 VictoryRoad_B2F_Text_VitoIntro:
 	.string "Treinei com minha família inteira!\n"
-	.string "Nao vou perder pra ninguém!$"
+	.string "Não vou perder pra ninguém!$"
 
 VictoryRoad_B2F_Text_VitoDefeat:
 	.string "Melhor que minha família?! Como é\n"
@@ -64,12 +64,12 @@ VictoryRoad_B2F_Text_CarolineDefeat:
 	.string "Nenhum sinal de cansaço!$"
 
 VictoryRoad_B2F_Text_CarolinePostBattle:
-	.string "Victory Road e Liga Pokémon sao\n"
+	.string "Victory Road e Liga Pokémon são\n"
 	.string "desafios longos e difíceis. Cuidado\l"
 	.string "com o cansaço!$"
 
 VictoryRoad_B2F_Text_JulieIntro:
-	.string "Nao fique se achando só porque\n"
+	.string "Não fique se achando só porque\n"
 	.string "tem várias insígnias.\p"
 	.string "Sempre vai ter alguém melhor que\n"
 	.string "você!$"
@@ -90,8 +90,8 @@ VictoryRoad_B2F_Text_FelixDefeat:
 	.string "Ah... Ta doendo...$"
 
 VictoryRoad_B2F_Text_FelixPostBattle:
-	.string "Nao consigo evitar o nervoso de\n"
-	.string "estar tao perto da Liga Pokémon.\p"
+	.string "Não consigo evitar o nervoso de\n"
+	.string "estar tão perto da Liga Pokémon.\p"
 	.string "Finjo tranquilidade, mas minha\n"
 	.string "barriga não colabora.$"
 

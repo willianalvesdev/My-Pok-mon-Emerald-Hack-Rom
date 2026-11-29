@@ -83,7 +83,7 @@ Route104_Text_DadPokenavCall:
 	.string "bastante vento aí.\p"
 	.string "Mr. Stone, da Devon, contou do seu\n"
 	.string "PokéNav. Resolvi ligar pra você.\p"
-	.string "Pelo jeito ta tudo bem, entao fico\n"
+	.string "Pelo jeito ta tudo bem, então fico\n"
 	.string "tranquilo.\p"
 	.string "Se cuida.\p"
 	.string "... Clic!$"

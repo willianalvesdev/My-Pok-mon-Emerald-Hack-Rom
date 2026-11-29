@@ -305,18 +305,18 @@ TrainerHill_Entrance_Text_SaveGameBeforeEnter:
 
 TrainerHill_Entrance_Text_TrainersUpToFloorX:
 	.string "Vamos ver... Os treinadores de\n"
-	.string "hoje estao...\p"
+	.string "hoje estão...\p"
 	.string "Até o andar {STR_VAR_1}.$"
 
 TrainerHill_Entrance_Text_TrainersInEveryRoom:
 	.string "Vamos ver... Os treinadores de\n"
 	.string "hoje...\p"
-	.string "Parece que estao em todas as\n"
+	.string "Parece que estão em todas as\n"
 	.string "salas.$"
 
 TrainerHill_Entrance_Text_LikeToChallengeTrainers:
 	.string "Quer desafiar os treinadores que\n"
-	.string "estao esperando?$"
+	.string "estão esperando?$"
 
 TrainerHill_Entrance_Text_TimeProgessGetSetGo:
 	.string "Vou marcar seu tempo. Boa sorte!\p"
@@ -339,7 +339,7 @@ TrainerHill_Entrance_Text_HopeYouGiveItYourBest:
 TrainerHill_Entrance_Text_MovedReceptionHereForSwitch:
 	.string "Quando os treinadores trocam de\n"
 	.string "lugar, fica uma correria.\p"
-	.string "Mudamos o balcao pra cá pra nao\n"
+	.string "Mudamos o balcão pra cá pra não\n"
 	.string "ficar no caminho.\p"
 	.string "Desculpa o transtorno.$"
 
@@ -350,12 +350,12 @@ TrainerHill_Entrance_Text_ExplainTrainerHill:
 	.string "Em Trainer Hill temos o desafio\n"
 	.string "Time Attack.\p"
 	.string "Medimos quanto tempo você leva\n"
-	.string "deste balcao até nosso dono no\l"
+	.string "deste balcão até nosso dono no\l"
 	.string "terraço.\p"
 	.string "Os melhores tempos ficam no\n"
 	.string "quadro. Tente competir com seus\l"
 	.string "amigos.\p"
-	.string "As batalhas do caminho não dao\n"
+	.string "As batalhas do caminho não dão\n"
 	.string "experiência nem dinheiro.$"
 
 @ Unused
@@ -414,7 +414,7 @@ TrainerHill_Entrance_Text_ChallengeTime:
 	.string "seg.$"
 
 TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead:
-	.string "Quem sabe quais combinaçoes de\n"
+	.string "Quem sabe quais combinações de\n"
 	.string "treinadores e Pokémon vêm pela\l"
 	.string "frente?\p"
 	.string "Só sei que vou vencer todo mundo\n"
@@ -439,4 +439,4 @@ TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen:
 	.string "desafiante!$"
 
 TrainerHill_Elevator_Text_ReturnToReception:
-	.string "Quer voltar à recepçao?$"
+	.string "Quer voltar à recepção?$"

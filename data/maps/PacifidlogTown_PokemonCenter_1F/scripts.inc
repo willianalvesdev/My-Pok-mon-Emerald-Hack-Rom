@@ -28,7 +28,7 @@ PacifidlogTown_PokemonCenter_1F_EventScript_OldMan::
 	end
 
 PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
-	.string "Qual é a cor do seu cartao de\n"
+	.string "Qual é a cor do seu cartão de\n"
 	.string "treinador? O meu é de cobre!$"
 
 PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:

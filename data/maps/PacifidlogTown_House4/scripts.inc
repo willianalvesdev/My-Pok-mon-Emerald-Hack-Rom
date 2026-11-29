@@ -31,7 +31,7 @@ PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
 	.string "Disseram que viram um Pokémon\n"
 	.string "voando bem alto sobre Hoenn.\p"
 	.string "Será que ele voa o tempo todo?\n"
-	.string "Nao precisa descansar em algum\l"
+	.string "Não precisa descansar em algum\l"
 	.string "lugar?$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
@@ -46,7 +46,7 @@ PacifidlogTown_House4_Text_YesTown:
 	.string "Nunca ouvi falar desse lugar.$"
 
 PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere:
-	.string "Nao? Como assim? Você precisa ter\n"
+	.string "Não? Como assim? Você precisa ter\n"
 	.string "vindo de algum lugar.\p"
 	.string "Espera! Não vai me dizer que\n"
 	.string "nasceu no fundo do mar?$"

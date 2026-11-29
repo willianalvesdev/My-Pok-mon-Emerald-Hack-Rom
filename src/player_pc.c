@@ -177,7 +177,7 @@ static const u8 sText_WithdrawHowManyItems[] = _("Retirar quantos\n"
         "{STR_VAR_1}?");
 static const u8 sText_WithdrawXItems[] = _("Retirou {STR_VAR_2}\n"
         "{STR_VAR_1}.");
-static const u8 sText_NoRoomInBag[] = _("Nao há mais\n"
+static const u8 sText_NoRoomInBag[] = _("Não há mais\n"
         "espaço na Bolsa.");
 static const u8 sText_TooImportantToToss[] = _("É importante\n"
         "demais pra\n"
@@ -195,7 +195,7 @@ static const struct MenuAction sPlayerPCMenuActions[] =
 {
     [MENU_ITEMSTORAGE] = { COMPOUND_STRING("GUARDAR ITEM"), {PlayerPC_ItemStorage} },
     [MENU_MAILBOX]     = { sText_Mailbox,                   {PlayerPC_Mailbox} },
-    [MENU_DECORATION]  = { COMPOUND_STRING("DECORAÇAO"),   {PlayerPC_Decoration} },
+    [MENU_DECORATION]  = { COMPOUND_STRING("DECORAÇÃO"),   {PlayerPC_Decoration} },
     [MENU_TURNOFF]     = { COMPOUND_STRING("DESLIGAR"),     {PlayerPC_TurnOff} }
 };
 

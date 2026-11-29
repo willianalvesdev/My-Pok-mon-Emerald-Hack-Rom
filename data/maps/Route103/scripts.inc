@@ -288,7 +288,7 @@ Route103_EventScript_Isabelle::
 
 Route103_Text_MayRoute103Pokemon:
 	.string "MAY: Vamos ver... Os Pokémon da\n"
-	.string "Route 103 sao...$"
+	.string "Route 103 são...$"
 
 Route103_Text_MayLetsBattle:
 	.string "Oi, {PLAYER}{KUN}!\p"
@@ -305,7 +305,7 @@ Route103_Text_MayDefeated:
 
 Route103_Text_MayTimeToHeadBack:
 	.string "MAY: Agora entendo por que meu pai\n"
-	.string "presta tanta atençao em você.\p"
+	.string "presta tanta atenção em você.\p"
 	.string "Você acabou de ganhar esse\n"
 	.string "Pokémon e ele já gosta de você.\p"
 	.string "Talvez consiga fazer amizade com\n"
@@ -314,7 +314,7 @@ Route103_Text_MayTimeToHeadBack:
 	.string "laboratório.$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "BRENDAN: Certo, entao é este e\n"
+	.string "BRENDAN: Certo, então é este e\n"
 	.string "aquele que vivem na Route 103...$"
 
 Route103_Text_BrendanLetsBattle:
@@ -333,7 +333,7 @@ Route103_Text_BrendanDefeated:
 Route103_Text_BrendanTimeToHeadBack:
 	.string "BRENDAN: Acho que agora entendo\n"
 	.string "por que meu pai presta tanta\l"
-	.string "atençao em você.\p"
+	.string "atenção em você.\p"
 	.string "Seu Pokémon já gosta de você,\n"
 	.string "mesmo tendo acabado de chegar.\p"
 	.string "Sinto que você consegue fazer\n"

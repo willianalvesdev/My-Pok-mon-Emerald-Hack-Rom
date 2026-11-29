@@ -544,7 +544,7 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
 	.string "Na Jornada de Batalha, você\n"
 	.string "explora a PYRAMID e tenta chegar\l"
 	.string "ao topo.\p"
-	.string "Sao sete andares de labirintos,\n"
+	.string "São sete andares de labirintos,\n"
 	.string "cheios de treinadores fortes e\l"
 	.string "Pokémon selvagens.\p"
 	.string "Você precisa entrar com três\n"
@@ -565,14 +565,14 @@ BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode:
 
 BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
 	.string "Muito bem. Agora escolha os três\n"
-	.string "Pokémon que vao com você.$"
+	.string "Pokémon que vão com você.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Temos um probleminha!\p"
 	.string "Você não tem os três Pokémon\n"
 	.string "necessários para o desafio.\p"
 	.string "Lembre também de tirar todos os\n"
-	.string "itens que eles estao segurando.\p"
+	.string "itens que eles estão segurando.\p"
 	.string "OVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
@@ -583,7 +583,7 @@ BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "diferentes e estar no nível 50 ou\l"
 	.string "abaixo.\p"
 	.string "Lembre também de tirar todos os\n"
-	.string "itens que eles estao segurando.\p"
+	.string "itens que eles estão segurando.\p"
 	.string "OVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd:
@@ -641,11 +641,11 @@ BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake:
 	.string "Pelo menos um Pokémon está\n"
 	.string "segurando um item.\p"
 	.string "Os itens encontrados na PYRAMID\n"
-	.string "nao podem ser levados embora.$"
+	.string "não podem ser levados embora.$"
 
 BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag:
 	.string "Todos os itens que seus Pokémon\n"
-	.string "estao segurando serao guardados\l"
+	.string "estão segurando serão guardados\l"
 	.string "na Bolsa de Batalha, {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep:
@@ -738,7 +738,7 @@ BattleFrontier_BattlePyramidLobby_Text_HintBurn:
 BattleFrontier_BattlePyramidLobby_Text_HintPPWaste:
 	.string "Sinto o peso de uma raiva sem\n"
 	.string "fim...\p"
-	.string "É uma maldiçao...\p"
+	.string "É uma maldição...\p"
 	.string "...E vejo seus Pokémon ficando sem\n"
 	.string "PP, obrigados a usar STRUGGLE...$"
 
@@ -750,7 +750,7 @@ BattleFrontier_BattlePyramidLobby_Text_HintLevitate:
 
 BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility:
 	.string "Sinto uma grande força vindo do\n"
-	.string "chao...\p"
+	.string "chão...\p"
 	.string "...E seus Pokémon sem conseguir\n"
 	.string "escapar dela...$"
 
@@ -833,7 +833,7 @@ BattleFrontier_BattlePyramidLobby_Text_HintNormal:
 
 BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot:
 	.string "Você decide se acredita nas minhas\n"
-	.string "previsoes...\p"
+	.string "previsões...\p"
 	.string "O futuro pode mudar a qualquer\n"
 	.string "momento... Desejo uma boa\l"
 	.string "viagem...$"
@@ -863,7 +863,7 @@ BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints:
 	.string "Pontos de Batalha!$"
 
 BattleFrontier_BattlePyramidLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras da Jornada de\n"
+	.string "Aqui estão as regras da Jornada de\n"
 	.string "Batalha.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading:
@@ -887,7 +887,7 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules:
 BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules:
 	.string "Os labirintos da PYRAMID mudam\n"
 	.string "toda vez que você entra.\p"
-	.string "É bem escuro lá dentro, entao\n"
+	.string "É bem escuro lá dentro, então\n"
 	.string "avance com cuidado.\p"
 	.string "A luz aumenta sempre que você\n"
 	.string "derrota um Pokémon selvagem ou um\l"

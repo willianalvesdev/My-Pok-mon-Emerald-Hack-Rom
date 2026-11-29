@@ -50,7 +50,7 @@ Route114_LanettesHouse_Text_EverythingClutteredKeepThis:
 	.string "Desculpa a bagunça. Quando me\n"
 	.string "concentro nas pesquisas, tudo fica\l"
 	.string "assim...\p"
-	.string "Que vergonha... Tome isto e nao\n"
+	.string "Que vergonha... Tome isto e não\n"
 	.string "conte pra ninguém.$"
 
 Route114_LanettesHouse_Text_OrganizeYourBoxes:
@@ -61,8 +61,8 @@ Route114_LanettesHouse_Text_OrganizeYourBoxes:
 	.string "Pokémon.$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage1:
-	.string "Sao as anotaçoes de pesquisa de\n"
-	.string "Lanette. Tem informaçoes sobre as\l"
+	.string "São as anotações de pesquisa de\n"
+	.string "Lanette. Tem informações sobre as\l"
 	.string "Boxes.\p"
 	.string "Cada Box deve guardar 30 Pokémon.\p"
 	.string "Cada treinador deve conseguir\n"
@@ -71,7 +71,7 @@ Route114_LanettesHouse_Text_ResearchNotesPage1:
 
 Route114_LanettesHouse_Text_ResearchNotesPage2:
 	.string "Adicionar marcas pra facilitar a\n"
-	.string "organizaçao dos Pokémon.\p"
+	.string "organização dos Pokémon.\p"
 	.string "Permitir mudar os nomes e papéis\n"
 	.string "de parede das Boxes pra deixar os\l"
 	.string "Pokémon mais à vontade.\p"
@@ -94,7 +94,7 @@ Route114_LanettesHouse_Text_EmailFromBill:
 	.string "...\p"
 	.string "“Seu sistema de armazenamento é\n"
 	.string "mais prático que o meu.\p"
-	.string "Tem funçoes fáceis de usar que\n"
+	.string "Tem funções fáceis de usar que\n"
 	.string "deixam ele útil e divertido.\p"
 	.string "Tenho orgulho de ter ajudado no\n"
 	.string "desenvolvimento.\p"

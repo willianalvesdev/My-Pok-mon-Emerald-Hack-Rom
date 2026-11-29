@@ -121,7 +121,7 @@ Text_TellMeWhatsYourProfile:
 Text_ExplainProfile:
 	.string "Você escreve um perfil com quatro\n"
 	.string "palavras ou frases.\p"
-	.string "Tem várias opçoes, separadas em\n"
+	.string "Tem várias opções, separadas em\n"
 	.string "grupos pra facilitar.\p"
 	.string "Primeiro escolha um grupo, depois\n"
 	.string "uma palavra ou frase.\p"

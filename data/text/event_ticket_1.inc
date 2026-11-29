@@ -13,7 +13,7 @@ EventTicket_Text_ShowEonTicket:
 	.string "estranho, camarada?\p"
 	.string "Seu destino é uma ilhazinha bem\n"
 	.string "longe ao sul.\p"
-	.string "Nao sabemos oque vamos encontrar\n"
+	.string "Não sabemos oque vamos encontrar\n"
 	.string "lá. Dá um arrepio!\p"
 	.string "Todos a bordo!$"
 
@@ -29,9 +29,9 @@ EventTicket_Text_AsYouLike:
 	.string "Certo, como você quiser.$"
 
 SouthernIsland_Interior_Text_Sign:
-	.string "“Todos os sonhos sao outra\n"
+	.string "“Todos os sonhos são outra\n"
 	.string "realidade. Nunca esqueça...”$"
 
 SouthernIsland_Exterior_Text_Sign:
 	.string "“Quem sente as lembranças sumirem\n"
-	.string "tenta guardar elas no coraçao...”$"
+	.string "tenta guardar elas no coração...”$"

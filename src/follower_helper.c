@@ -33,7 +33,7 @@ static const u8 sCondMsg08[] = _("Snif, snif… Que cheiro bom!");
 static const u8 sCondMsg09[] = _("Seu POKéMON observa as\n"
         "prateleiras sem parar.");
 static const u8 sCondMsg10[] = _("{STR_VAR_1} observa as\n"
-        "prateleiras com atençao.");
+        "prateleiras com atenção.");
 static const u8* const sShopTexts[] = {sCondMsg09, sCondMsg10, NULL};
 static const u8 sCondMsg11[] = _("{STR_VAR_1} lançou um olhar\n"
         "atento!");
@@ -81,7 +81,7 @@ static const u8 sCondMsg31[] = _("{STR_VAR_1} está se abrigando da\n"
 static const u8 sCondMsg32[] = _("{STR_VAR_1} parece com muito");
 static const u8 sCondMsg33[] = _("{STR_VAR_1} está olhando o mar.");
 static const u8 sCondMsg34[] = _("Seu POKéMON está olhando\n"
-        "o mar com atençao!");
+        "o mar com atenção!");
 static const u8 sCondMsg35[] = _("{STR_VAR_1} observa o\n"
         "mar agitado.");
 static const u8* const sSeaTexts[] = {sCondMsg33, sCondMsg34, sCondMsg35, NULL};

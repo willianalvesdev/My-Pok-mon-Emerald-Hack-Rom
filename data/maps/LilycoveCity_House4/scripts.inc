@@ -11,7 +11,7 @@ LilycoveCity_House4_EventScript_Man2::
 
 LilycoveCity_House4_Text_MysteriesAtBottomOfSea:
 	.string "Os maiores mistérios do planeta\n"
-	.string "estao no fundo do mar.\p"
+	.string "estão no fundo do mar.\p"
 	.string "Foi oque me disseram, pelo menos...$"
 
 LilycoveCity_House4_Text_UnderwaterTrenchMossdeepSootopolis:

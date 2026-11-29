@@ -335,7 +335,7 @@ VerdanturfTown_BattleTentLobby_Text_MonsReluctantToUseDislikedMoves:
 	.string "golpe que não combina com ele.$"
 
 VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry:
-	.string "Minha irma costuma ser gentil. Mas,\n"
+	.string "Minha irmã costuma ser gentil. Mas,\n"
 	.string "quando fica brava, dá muito medo!\p"
 	.string "Aposto que um Pokémon gentil\n"
 	.string "também assusta quando fica com\l"
@@ -344,7 +344,7 @@ VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry:
 VerdanturfTown_BattleTentLobby_Text_AttractionRunsDeep:
 	.string "Meu carinho pelo meu Pokémon... É\n"
 	.string "muito forte...\p"
-	.string "Ah, oi! Não viu isso, né? Bom, nao\n"
+	.string "Ah, oi! Não viu isso, né? Bom, não\n"
 	.string "importa.\p"
 	.string "Quer esta TM pro seu Pokémon?$"
 
@@ -366,7 +366,7 @@ VerdanturfTown_BattleTentLobby_Text_ScottCanMeetToughTrainers:
 	.string "encontraria você aqui.\p"
 	.string "Uma Battle Tent é um bom lugar pra\n"
 	.string "conhecer treinadores fortes.\p"
-	.string "Nao importa a regra nem o jeito de\n"
+	.string "Não importa a regra nem o jeito de\n"
 	.string "batalhar.\p"
 	.string "Quero ver você dar o seu melhor,\n"
 	.string "{PLAYER}{KUN}!$"
@@ -374,4 +374,4 @@ VerdanturfTown_BattleTentLobby_Text_ScottCanMeetToughTrainers:
 VerdanturfTown_BattleTentLobby_Text_ScottVisitRegularly:
 	.string "SCOTT: Venho sempre pra ver\n"
 	.string "treinadores fortes lidando com\l"
-	.string "todo tipo de situaçao.$"
+	.string "todo tipo de situação.$"

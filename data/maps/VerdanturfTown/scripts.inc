@@ -65,7 +65,7 @@ VerdanturfTown_Text_ManTryingToDigTunnel:
 	.string "Meu pai contou que este túnel ta\n"
 	.string "cheio de Pokémon medrosos.\p"
 	.string "Eles se assustam com barulhos\n"
-	.string "altos e fazem uma confusao. Por\l"
+	.string "altos e fazem uma confusão. Por\l"
 	.string "isso pararam a obra.\p"
 	.string "Mas tem um homem tentando cavar o\n"
 	.string "túnel sozinho!$"
@@ -73,11 +73,11 @@ VerdanturfTown_Text_ManTryingToDigTunnel:
 VerdanturfTown_Text_ManDugTunnelForLove:
 	.string "Um homem cavou um túnel pra\n"
 	.string "encontrar a mulher que ama.\p"
-	.string "Nao entendi muito, mas ta bom!$"
+	.string "Não entendi muito, mas ta bom!$"
 
 VerdanturfTown_Text_AirCleanHere:
 	.string "O vento nunca traz cinzas do\n"
-	.string "vulcao pra cá.\p"
+	.string "vulcão pra cá.\p"
 	.string "O ar é limpo e gostoso. Morar aqui\n"
 	.string "deve fazer bem até pra quem tem a\l"
 	.string "saúde frágil.$"
@@ -119,6 +119,6 @@ VerdanturfTown_Text_BattleTentSign:
 VerdanturfTown_Text_RusturfTunnelSign:
 	.string "Rusturf Tunnel\p"
 	.string "“Ligando Rustboro e Verdanturf.\p"
-	.string "A construçao do túnel foi\n"
+	.string "A construção do túnel foi\n"
 	.string "cancelada.”$"
 

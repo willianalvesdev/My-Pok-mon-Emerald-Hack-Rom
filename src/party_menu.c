@@ -511,9 +511,9 @@ static const u8 sText_doneText[] = _("A habilidade de {STR_VAR_1} virou\n"
         "{STR_VAR_2}!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_BasePointsResetToZero[] = _("Todos os EVs de {STR_VAR_1}\n"
         "foram zerados!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotSendMonToBoxHM[] = _("Nao dá pra mandar pra caixa,\n"
+static const u8 sText_CannotSendMonToBoxHM[] = _("Não dá pra mandar pra caixa,\n"
         "pois sabe um golpe de HM.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotSendMonToBoxPartner[] = _("Nao dá pra guardar um Pokémon\n"
+static const u8 sText_CannotSendMonToBoxPartner[] = _("Não dá pra guardar um Pokémon\n"
         "que não é seu.{PAUSE_UNTIL_PRESS}");
 
 // static const data

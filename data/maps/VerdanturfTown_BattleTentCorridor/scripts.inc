@@ -46,7 +46,7 @@ VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
 	.string "Vai participar de qual concurso?\n"
 	.string "Quer uma dica?\p"
 	.string "Mesmo num concurso de fofura, a\n"
-	.string "primeira avaliaçao não olha só a\l"
+	.string "primeira avaliação não olha só a\l"
 	.string "fofura.\p"
 	.string "Você precisa pensar em como cuidar\n"
 	.string "melhor dos seus Pokémon.$"

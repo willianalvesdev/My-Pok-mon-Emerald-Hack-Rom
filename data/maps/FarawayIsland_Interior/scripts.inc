@@ -183,5 +183,5 @@ FarawayIsland_Interior_EventScript_HideMewWhenGrassCut::
 	end
 
 FarawayIsland_Interior_Text_TheFeelingOfBeingWatchedFaded:
-	.string "A sensaçao de estar sendo\n"
+	.string "A sensação de estar sendo\n"
 	.string "observado passou...$"

@@ -257,13 +257,13 @@ MauvilleCity_Gym_EventScript_GymStatue::
 	end
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
-	.string "E aí, {PLAYER}, futuro campeao!\p"
+	.string "E aí, {PLAYER}, futuro campeão!\p"
 	.string "Wattson, o líder daqui, usa\n"
 	.string "Pokémon do tipo Electric.\p"
 	.string "Se vier com Pokémon do tipo Water,\n"
 	.string "vai tomar choque! Bzzt!\p"
 	.string "Ele também encheu o ginásio de\n"
-	.string "portas controladas por botoes. Uma\l"
+	.string "portas controladas por botões. Uma\l"
 	.string "figura!\p"
 	.string "Vai com tudo!$"
 
@@ -281,11 +281,11 @@ MauvilleCity_Gym_Text_KirkDefeat:
 
 MauvilleCity_Gym_Text_KirkPostBattle:
 	.string "Pokémon e rock precisam de\n"
-	.string "coraçao! Uou, yeah!$"
+	.string "coração! Uou, yeah!$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
 	.string "Treinei com Wattson! Não vou\n"
-	.string "perder tao fácil!$"
+	.string "perder tão fácil!$"
 
 MauvilleCity_Gym_Text_ShawnDefeat:
 	.string "Desligado da tomada...$"
@@ -305,11 +305,11 @@ MauvilleCity_Gym_Text_BenDefeat:
 
 MauvilleCity_Gym_Text_BenPostBattle:
 	.string "Wattson gosta de preparar umas\n"
-	.string "armadilhas com botoes.$"
+	.string "armadilhas com botões.$"
 
 MauvilleCity_Gym_Text_VivianIntro:
 	.string "Meu charme e os golpes dos meus\n"
-	.string "Pokémon vao deixar você em\l"
+	.string "Pokémon vão deixar você em\l"
 	.string "choque!$"
 
 MauvilleCity_Gym_Text_VivianDefeat:
@@ -325,13 +325,13 @@ MauvilleCity_Gym_Text_AngeloIntro:
 	.string "Eu adoro coisas brilhantes!$"
 
 MauvilleCity_Gym_Text_AngeloDefeat:
-	.string "Ah... Meus olhos tao até\n"
+	.string "Ah... Meus olhos tão até\n"
 	.string "cansados...$"
 
 MauvilleCity_Gym_Text_AngeloPostBattle:
 	.string "Wattson tem a testa brilhante.\n"
 	.string "Gosto disso!\p"
-	.string "Nem precisa de lanterna no apagao.$"
+	.string "Nem precisa de lanterna no apagão.$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
 	.string "Desisti de reformar a cidade\n"
@@ -342,7 +342,7 @@ MauvilleCity_Gym_Text_WattsonIntro:
 	.string "Opa! Oque você faz aqui?\p"
 	.string "Passou por todas as minhas portas?\p"
 	.string "Wahahahah! Que divertido!\p"
-	.string "Entao eu, Wattson, líder do\n"
+	.string "Então eu, Wattson, líder do\n"
 	.string "ginásio de Mauville, vou deixar\l"
 	.string "você eletrizado!$"
 

@@ -175,7 +175,7 @@ const struct EasyChatWordInfo gEasyChatGroup_TrendySaying[] = {
     },
     [EC_INDEX(EC_WORD_HEART)] =
     {
-        .text = COMPOUND_STRING("CORAÇAO"),
+        .text = COMPOUND_STRING("CORAÇÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_WINNER),
         .enabled = TRUE,
     },

@@ -43,7 +43,7 @@ OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
 	.string "Isso inclui você, claro.$"
 
 OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
-	.string "Os Centros Pokémon sao ótimos!\p"
+	.string "Os Centros Pokémon são ótimos!\p"
 	.string "Você pode usar o quanto quiser e\n"
 	.string "tudo é de graça. Não precisa se\l"
 	.string "preocupar!$"
@@ -52,7 +52,7 @@ OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable:
 	.string "O Pokémon Wireless Club do segundo\n"
 	.string "andar foi construído faz pouco\l"
 	.string "tempo.\p"
-	.string "Mas dizem que ainda tao ajustando\n"
+	.string "Mas dizem que ainda tão ajustando\n"
 	.string "algumas coisas.$"
 
 OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub:

@@ -73,11 +73,11 @@ Route110_TrickHousePuzzle6_Text_BennyPostBattle:
 	.string "tava tentando trapacear.$"
 
 Route110_TrickHousePuzzle6_Text_SebastianIntro:
-	.string "Essas portas giratórias tao me\n"
+	.string "Essas portas giratórias tão me\n"
 	.string "deixando tonto...$"
 
 Route110_TrickHousePuzzle6_Text_SebastianDefeat:
-	.string "Ta tudo rodando sem parar. Nao\n"
+	.string "Ta tudo rodando sem parar. Não\n"
 	.string "aguento mais...$"
 
 Route110_TrickHousePuzzle6_Text_SebastianPostBattle:

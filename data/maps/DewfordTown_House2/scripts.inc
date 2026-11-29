@@ -51,6 +51,6 @@ DewfordTown_House2_Text_BrawlySoCool:
 	.string "Nossa, você atravessou o mar pra\n"
 	.string "visitar DEWFORD?\p"
 	.string "Veio porque ouviu falar do BRAWLY?\p"
-	.string "Ele é tao legal... Todo mundo\n"
+	.string "Ele é tão legal... Todo mundo\n"
 	.string "admira ele.$"
 

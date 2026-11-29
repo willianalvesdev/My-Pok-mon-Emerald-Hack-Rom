@@ -24,7 +24,7 @@ MauvilleCity_PokemonCenter_2F_EventScript_Youngster::
 
 MauvilleCity_PokemonCenter_2F_Text_Youngster:
 	.string "Sabia que dá pra batalhar por\n"
-	.string "conexao no Colosseum daqui?\p"
+	.string "conexão no Colosseum daqui?\p"
 	.string "Seu placar fica na parede pra todo\n"
 	.string "mundo ver.\p"
 	.string "É meio vergonhoso quando você\n"

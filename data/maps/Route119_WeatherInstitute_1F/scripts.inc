@@ -93,7 +93,7 @@ Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
 	.string "Hein? Eu perdi?!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
-	.string "Ah, nao... Vao reclamar muito por\n"
+	.string "Ah, não... Vão reclamar muito por\n"
 	.string "eu ter perdido pra uma criança...\p"
 	.string "Vou deitar naquela cama e fingir\n"
 	.string "que já tava dormindo.$"
@@ -111,7 +111,7 @@ Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
 	.string "O professor adora chuva. Isso é\n"
 	.string "fato.\p"
 	.string "Mas, se não parar de chover, as\n"
-	.string "pessoas vao ter problemas. Isso\l"
+	.string "pessoas vão ter problemas. Isso\l"
 	.string "também é fato.\p"
 	.string "Por isso ele estuda como\n"
 	.string "aproveitar melhor a chuva.$"

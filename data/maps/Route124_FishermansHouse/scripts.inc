@@ -41,5 +41,5 @@ Route124_FishermansHouse_Text_ReceivedMagikarp:
 	.string "Você recebeu um Magikarp shiny!$"
 
 Route124_FishermansHouse_Text_NoRoom:
-	.string "Nao há espaço no time nem no PC.\n"
+	.string "Não há espaço no time nem no PC.\n"
 	.string "A Poké Ball ficou na mesa.$"

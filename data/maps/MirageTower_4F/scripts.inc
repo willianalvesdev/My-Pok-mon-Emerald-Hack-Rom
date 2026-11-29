@@ -60,7 +60,7 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 
 MirageTower_4F_Text_TakeRootFossil:
 	.string "Você encontrou o Root Fossil.\p"
-	.string "Se tirar ele daqui, o chao ao redor\n"
+	.string "Se tirar ele daqui, o chão ao redor\n"
 	.string "pode desabar...\p"
 	.string "Pegar o Root Fossil mesmo assim?$"
 
@@ -70,7 +70,7 @@ MirageTower_4F_Text_LeftRootFossilAlone:
 
 MirageTower_4F_Text_TakeClawFossil:
 	.string "Você encontrou o Claw Fossil.\p"
-	.string "Se tirar ele daqui, o chao ao redor\n"
+	.string "Se tirar ele daqui, o chão ao redor\n"
 	.string "pode desabar...\p"
 	.string "Pegar o Claw Fossil mesmo assim?$"
 

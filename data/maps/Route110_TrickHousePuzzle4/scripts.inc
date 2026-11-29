@@ -52,10 +52,10 @@ Route110_TrickHousePuzzle4_Text_YujiIntro:
 
 Route110_TrickHousePuzzle4_Text_YujiDefeat:
 	.string "Consigo empurrar as pedras, mas\n"
-	.string "nao resolver o desafio...$"
+	.string "não resolver o desafio...$"
 
 Route110_TrickHousePuzzle4_Text_YujiPostBattle:
-	.string "Nao basta ter força... Tem que\n"
+	.string "Não basta ter força... Tem que\n"
 	.string "usar a cabeça também!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaIntro:

@@ -7,13 +7,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Time[] = {
     },
     [EC_INDEX(EC_WORD_MORNING)] =
     {
-        .text = COMPOUND_STRING("MANHA"),
+        .text = COMPOUND_STRING("MANHÃ"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ALMOST),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOMORROW)] =
     {
-        .text = COMPOUND_STRING("AMANHA"),
+        .text = COMPOUND_STRING("AMANHÃ"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ALWAYS),
         .enabled = TRUE,
     },
@@ -187,7 +187,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Time[] = {
     },
     [EC_INDEX(EC_WORD_SUMMER)] =
     {
-        .text = COMPOUND_STRING("VERAO"),
+        .text = COMPOUND_STRING("VERÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SPRING),
         .enabled = TRUE,
     },

@@ -274,7 +274,7 @@ PlayersHouse_2F_Text_ClockIsStopped:
 	.string "acertar a hora$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "MAE: Eai {PLAYER}, gostou do quarto\n"
+	.string "MÃE: Eai {PLAYER}, gostou do quarto\n"
 	.string "novo?\p"
 	.string "Que bom! Tá tudo no lugar! Lá\n"
 	.string "embaixo também já terminaram a\l"
@@ -290,7 +290,7 @@ PlayersHouse_2F_Text_Notebook:
 	.string "menu apertando START.\p"
 	.string "REGRA DA AVENTURA Nº 2 Use SALVAR\n"
 	.string "pra registrar seu progresso.\p"
-	.string "As outras páginas estao em\n"
+	.string "As outras páginas estão em\n"
 	.string "branco...$"
 
 Common_Text_LookCloserAtMap:

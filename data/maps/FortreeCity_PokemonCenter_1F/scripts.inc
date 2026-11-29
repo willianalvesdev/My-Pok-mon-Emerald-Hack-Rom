@@ -30,7 +30,7 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
 	.string "Ei, você ta completando uma\n"
 	.string "POKéDEX?\p"
-	.string "Hum... Minha sugestao é ir pra\n"
+	.string "Hum... Minha sugestão é ir pra\n"
 	.string "SAFARI ZONE.$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
@@ -38,7 +38,7 @@ FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
 	.string "É bem legal. Ele mistura e\n"
 	.string "compartilha os registros dos\l"
 	.string "treinadores.\p"
-	.string "Nao sei bem como funciona, mas é\n"
+	.string "Não sei bem como funciona, mas é\n"
 	.string "interessante!$"
 
 FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav:

@@ -26,7 +26,7 @@ BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains:
 	.string "Conhece os FRONTIER BRAINS?\p"
 	.string "É como SCOTT chama os sete\n"
 	.string "treinadores especiais que cuidam\l"
-	.string "das sete instalaçoes da BATTLE\l"
+	.string "das sete instalações da BATTLE\l"
 	.string "FRONTIER.$"
 
 BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling:
@@ -37,5 +37,5 @@ BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling:
 	.string "Pokémon!\p"
 	.string "Só que sou ruim nos Concursos!\p"
 	.string "Acho que ter talento e gostar de\n"
-	.string "algo sao coisas diferentes.$"
+	.string "algo são coisas diferentes.$"
 

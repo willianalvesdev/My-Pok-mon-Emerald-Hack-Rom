@@ -33,7 +33,7 @@ Route116_TunnelersRestHouse_Text_WeHadToStopBoring:
 	.string "máquinas modernas pra abrir caminho\l"
 	.string "pela pedra. Mas tivemos que parar.\p"
 	.string "O trabalho ia prejudicar os\n"
-	.string "Pokémon selvagens da regiao.\p"
+	.string "Pokémon selvagens da região.\p"
 	.string "Agora só ficamos aqui sem fazer\n"
 	.string "nada.$"
 

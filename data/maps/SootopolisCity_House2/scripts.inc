@@ -26,7 +26,7 @@ SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs:
 SootopolisCity_House2_Text_YesTwoOrbsSideBySide:
 	.string "Sim, duas Orbs lado a lado...\p"
 	.string "Ver as duas juntas dá uma\n"
-	.string "sensaçao de paz...$"
+	.string "sensação de paz...$"
 
 SootopolisCity_House2_Text_OughtToVisitAndSee:
 	.string "Ah, é? Talvez você devesse visitar\n"

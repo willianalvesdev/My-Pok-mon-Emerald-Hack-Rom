@@ -159,7 +159,7 @@ static void SpriteCB_Condition(struct Sprite *);
 static const u8 sText_GetsAPokeBlockQuestion[] = _(" ganha {POKEBLOCK}?");
 static const u8 sText_WasEnhanced[] = _("melhorou!");
 static const u8 sText_NothingChanged[] = _("Nada mudou!");
-static const u8 sText_WontEatAnymore[] = _("Nao quer comer mais…");
+static const u8 sText_WontEatAnymore[] = _("Não quer comer mais…");
 static const u8 sText_NatureSlash[] = _("NATUREZA");
 
 extern const u16 gConditionGraphData_Pal[];

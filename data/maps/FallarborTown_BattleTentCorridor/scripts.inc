@@ -43,9 +43,9 @@ FallarborTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Unused
 FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
 	.string "A gente se sai bem na primeira\n"
-	.string "avaliaçao, mas nunca ganha na\l"
-	.string "parte das apresentaçoes...\p"
-	.string "Talvez eu precise prestar atençao\n"
+	.string "avaliação, mas nunca ganha na\l"
+	.string "parte das apresentações...\p"
+	.string "Talvez eu precise prestar atenção\n"
 	.string "no que os outros participantes\l"
 	.string "fazem...$"
 
@@ -58,8 +58,8 @@ FallarborTown_ContestHall_Text_MonAllTheseRibbons:
 
 @ Unused
 FallarborTown_ContestHall_Text_CantWinEverywhere:
-	.string "Nao venço os líderes de ginásio...\p"
-	.string "Nao ganho nenhum Concurso...\p"
+	.string "Não venço os líderes de ginásio...\p"
+	.string "Não ganho nenhum Concurso...\p"
 	.string "Já fui pra todo lado, e nada...\p"
 	.string "Meu maior talento até agora é\n"
 	.string "passear.$"

@@ -76,7 +76,7 @@ EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
 	.string "Olha só, eu perdi! Mas foi\n"
-	.string "divertido, entao ta valendo.$"
+	.string "divertido, então ta valendo.$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
 	.string "Escuta oque esse perdedor aqui tem\n"

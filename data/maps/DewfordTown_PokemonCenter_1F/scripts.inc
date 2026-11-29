@@ -32,7 +32,7 @@ DewfordTown_PokemonCenter_1F_Text_StoneCavern:
 
 DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
 	.string "Mesmo que um POKÉMON desmaie e\n"
-	.string "nao consiga batalhar, ainda pode\l"
+	.string "não consiga batalhar, ainda pode\l"
 	.string "usar fora da batalha um golpe que\l"
 	.string "aprendeu por HM.$"
 

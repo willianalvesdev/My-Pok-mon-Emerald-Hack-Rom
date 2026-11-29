@@ -480,7 +480,7 @@ Route119_Text_MayIntro:
 	.string "Procurei por você!\p"
 	.string "Quero ver o quanto ficou mais\n"
 	.string "forte!\p"
-	.string "Seus Pokémon tao prontos? Claro\n"
+	.string "Seus Pokémon tão prontos? Claro\n"
 	.string "que sim! Vamos lá!$"
 
 Route119_Text_MayDefeat:
@@ -501,12 +501,12 @@ Route119_Text_MayExplainFly:
 	.string "Mas precisa da insígnia de Fortree\n"
 	.string "City pra usar, não esquece.\p"
 	.string "Aproveita pra voltar a Littleroot.\n"
-	.string "Sua mae deve estar preocupada,\l"
+	.string "Sua mãe deve estar preocupada,\l"
 	.string "{PLAYER}{KUN}.\p"
 	.string "Até a próxima!$"
 
 Route119_Text_BrendanIntro:
-	.string "BRENDAN: {PLAYER}! Entao é aqui\n"
+	.string "BRENDAN: {PLAYER}! Então é aqui\n"
 	.string "que anda procurando Pokémon?\p"
 	.string "Vou testar o quanto você\n"
 	.string "melhorou!\p"
@@ -549,7 +549,7 @@ Route119_Text_ScottYouWonAtFortreeGym:
 	.string "ginásio de Fortree.\p"
 	.string "Com essa força... Talvez seja\n"
 	.string "mesmo o treinador que eu procuro.\p"
-	.string "Lembre que tem um fa aqui. Vou\n"
+	.string "Lembre que tem um fã aqui. Vou\n"
 	.string "continuar torcendo. Manda ver!\p"
 	.string "... Clic!$"
 

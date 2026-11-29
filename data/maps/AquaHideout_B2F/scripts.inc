@@ -94,11 +94,11 @@ AquaHideout_B2F_Text_MattIntro:
 	.string "Sou muito superior aos meros\n"
 	.string "campangas que você enfrentou até\l"
 	.string "agora.\p"
-	.string "Sem mais enrolaçoes, AGORA VOU TE\n"
+	.string "Sem mais enrolações, AGORA VOU TE\n"
 	.string "ANIQUILAR!$"
 
 AquaHideout_B2F_Text_MattDefeat:
-	.string "Hehehe... Entao, eu também perdi...$"
+	.string "Hehehe... Então, eu também perdi...$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
 	.string "Hehehe!\p"

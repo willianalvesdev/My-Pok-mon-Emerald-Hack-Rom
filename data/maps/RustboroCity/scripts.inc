@@ -1044,7 +1044,7 @@ RustboroCity_Text_GymLeaderIsntEasyWithFire:
 	.string "Desafiei a líder, mas...\p"
 	.string "Vai ser difícil ganhar com meus\n"
 	.string "Pokémon Fire.\p"
-	.string "Eles não se dao bem contra\n"
+	.string "Eles não se dão bem contra\n"
 	.string "Pokémon Rock...$"
 
 RustboroCity_Text_MrBrineyWalksInTheTunnel:
@@ -1091,28 +1091,28 @@ RustboroCity_Text_OutOfTheWay:
 
 RustboroCity_Text_WaitDontTakeMyGoods:
 	.string "Espera! Por favor!\p"
-	.string "Nao leva minha encomenda!$"
+	.string "Não leva minha encomenda!$"
 
 RustboroCity_Text_HelpMeIWasRobbed:
 	.string "Ah, é você! O treinador que me\n"
 	.string "ajudou em Petalburg Woods!\p"
 	.string "Me ajuda! A Team Aqua me roubou!\n"
 	.string "Preciso recuperar os Devon Goods!\p"
-	.string "Senao... Vou ter um problemao.$"
+	.string "Senão... Vou ter um problemão.$"
 
 RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel:
 	.string "Acho que aquele sujeito estranho\n"
-	.string "correu em direçao ao túnel.$"
+	.string "correu em direção ao túnel.$"
 
 RustboroCity_Text_YouGotItThankYou:
-	.string "Ah! E entao, os Devon Goods?\p"
+	.string "Ah! E então, os Devon Goods?\p"
 	.string "Você conseguiu recuperar! Que\n"
 	.string "ótimo treinador!\p"
 	.string "Já sei! Vou dar outra Great Ball\n"
 	.string "pra agradecer!$"
 
 RustboroCity_Text_YoureLoadedWithItems:
-	.string "Você ta cheio de itens. Nao\n"
+	.string "Você ta cheio de itens. Não\n"
 	.string "consigo dar esta Great Ball.$"
 
 RustboroCity_Text_PleaseComeWithMe:
@@ -1137,17 +1137,17 @@ RustboroCity_Text_MayPassedBrineyWantToBattle:
 	.string "à beira-mar.\p"
 	.string "Como ta sua Pokédex, {PLAYER}{KUN}? A\n"
 	.string "minha ta ficando boa!\p"
-	.string "Entao... Que tal uma batalha?$"
+	.string "Então... Que tal uma batalha?$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
 	.string "MAY: Ué, oque foi?\p"
-	.string "Nao anda capturando ou treinando\n"
+	.string "Não anda capturando ou treinando\n"
 	.string "seus Pokémon?\p"
 	.string "Assim não dá pra ser um bom\n"
 	.string "treinador!$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "MAY: E entao? Vamos batalhar aqui\n"
+	.string "MAY: E então? Vamos batalhar aqui\n"
 	.string "mesmo?$"
 
 RustboroCity_Text_MayImNotGoingToLose:
@@ -1163,7 +1163,7 @@ RustboroCity_Text_MayMrBrineyHint:
 	.string "MAY: Aliás, aquele Mr. Briney que\n"
 	.string "acabei de encontrar...\p"
 	.string "Você se mudou faz pouco tempo,\n"
-	.string "entao talvez não saiba, {PLAYER}{KUN},\l"
+	.string "então talvez não saiba, {PLAYER}{KUN},\l"
 	.string "mas ele já foi um marinheiro muito\l"
 	.string "respeitado.$"
 
@@ -1249,7 +1249,7 @@ RustboroCity_Text_CuttersHouse:
 	.string "Casa do Cutter$"
 
 RustboroCity_Text_DevelopedNewPokenavFeature:
-	.string "Eu tava criando uma funçao nova\n"
+	.string "Eu tava criando uma função nova\n"
 	.string "pro PokéNav...\p"
 	.string "E ficou ótima!\p"
 	.string "Posso ver o seu, {PLAYER}? Aquele\n"
@@ -1257,7 +1257,7 @@ RustboroCity_Text_DevelopedNewPokenavFeature:
 
 RustboroCity_Text_AddedMatchCallPleaseCallMrStone:
 	.string "Pronto, {PLAYER}!\p"
-	.string "Coloquei uma funçao chamada Match\n"
+	.string "Coloquei uma função chamada Match\n"
 	.string "Call no seu PokéNav.\p"
 	.string "Ela permite conversar com as\n"
 	.string "pessoas que você registrar.\p"

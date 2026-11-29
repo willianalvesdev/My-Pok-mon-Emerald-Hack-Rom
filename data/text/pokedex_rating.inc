@@ -11,7 +11,7 @@ gBirchDexRatingText_SoYouveSeenAndCaught::
 	.string "Pokémon e pegou {STR_VAR_2}...$"
 
 gBirchDexRatingText_LessThan10::
-	.string "Procura com mais atençao nas áreas\n"
+	.string "Procura com mais atenção nas áreas\n"
 	.string "com mato. Tem muito Pokémon por\l"
 	.string "lá.$"
 
@@ -114,7 +114,7 @@ PokedexRating_Text_SeenXOwnedY::
 	.string "Seu progresso na Pokédex é:\n"
 	.string "{STR_VAR_1} Pokémon vistos e\l"
 	.string "{STR_VAR_2} capturados.\l"
-	.string "{FONT_NORMAL}Avaliaçao do Prof. Oak:$"
+	.string "{FONT_NORMAL}Avaliação do Prof. Oak:$"
 
 PokedexRating_Text_LessThan10::
 	.string "Você ainda tem bastante trabalho\n"
@@ -168,7 +168,7 @@ PokedexRating_Text_LessThan100::
 
 PokedexRating_Text_LessThan110::
 	.string "Finalmente chegou às 100 espécies!\n"
-	.string "Nao acredito como você é bom\l"
+	.string "Não acredito como você é bom\l"
 	.string "nisso!$"
 
 PokedexRating_Text_LessThan120::
@@ -210,7 +210,7 @@ PokedexRating_Text_Wroooaaarrr::
 
 PokedexRating_Text_ThankYouMadeDreamReality::
 	.string "Obrigado, {PLAYER}! Obrigado de\n"
-	.string "coraçao! Você realizou meu sonho!$"
+	.string "coração! Você realizou meu sonho!$"
 
 PokedexRating_Text_LoveSeeingYourPokedex::
 	.string "OAK: Ah, bem-vindo! Como anda sua\n"

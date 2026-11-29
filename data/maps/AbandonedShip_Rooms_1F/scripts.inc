@@ -32,7 +32,7 @@ AbandonedShip_Rooms_1F_EventScript_ThaliaRematch::
 	end
 
 AbandonedShip_Rooms_1F_Text_TakingALookAround:
-	.string "Navios deste tipo sao raros, por\n"
+	.string "Navios deste tipo são raros, por\n"
 	.string "isso estou vasculhando tudo por\l"
 	.string "aqui.\p"
 	.string "Parece que há outras cabines...$"
@@ -76,7 +76,7 @@ AbandonedShip_Rooms_1F_Text_DemetriusDefeat:
 	.string "minha mainha$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusPostBattle:
-	.string "Acabei com o cartao de crédito\n"
+	.string "Acabei com o cartão de crédito\n"
 	.string "dela em robux, por favor não diga\l"
 	.string "onde eu estou$"
 

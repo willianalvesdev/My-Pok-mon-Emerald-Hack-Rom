@@ -554,7 +554,7 @@ LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe:
 	.string "Sério? Oque vai me dar?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye:
-	.string "Ah, é? Entao, até mais...$"
+	.string "Ah, é? Então, até mais...$"
 
 LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare:
 	.string "Ah... Não quer dividir?$"
@@ -569,15 +569,15 @@ LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt:
 LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis:
 	.string "Ah... Esse {STR_VAR_2} é bem\n"
 	.string "{STR_VAR_1}...\p"
-	.string "Nao é bom? Que maravilha...\p"
+	.string "Não é bom? Que maravilha...\p"
 	.string "Obrigada... Vou cuidar bem disso...$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis:
 	.string "Ah, ah, ah...\p"
 	.string "Que incrível! É {STR_VAR_1} de\n"
 	.string "verdade!\p"
-	.string "Nao sabia que {STR_VAR_2} podia\n"
-	.string "ser tao {STR_VAR_1}!\p"
+	.string "Não sabia que {STR_VAR_2} podia\n"
+	.string "ser tão {STR_VAR_1}!\p"
 	.string "Obrigada! Vou guardar isso pelo\n"
 	.string "resto da vida!$"
 
@@ -587,7 +587,7 @@ LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn:
 	.string "Espero que guarde com carinho...$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt:
-	.string "Ah, não posso dar se você nao\n"
+	.string "Ah, não posso dar se você não\n"
 	.string "tiver espaço.\p"
 	.string "Arrume sua bolsa e volte aqui...$"
 
@@ -660,7 +660,7 @@ LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime:
 LilycoveCity_PokemonCenter_1F_Text_PickYourPrize:
 	.string "Primeiro, escolha o prêmio pra quem\n"
 	.string "acertar sua pergunta.\p"
-	.string "Mas atençao: se a pessoa errar, o\n"
+	.string "Mas atenção: se a pessoa errar, o\n"
 	.string "prêmio fica comigo!$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize:
@@ -718,7 +718,7 @@ LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock:
 	.string "{POKEBLOCK}?!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
-	.string "Nossa, que pao-duro!$"
+	.string "Nossa, que pão-duro!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
 	.string "Oba! Obrigada!\p"

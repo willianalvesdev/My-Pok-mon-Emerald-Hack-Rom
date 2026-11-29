@@ -279,7 +279,7 @@ LavaridgeTown_Text_MayNiceBadgesTakeThis:
 	.string "águas termais, você ganhou a\l"
 	.string "insígnia de LAVARIDGE.\p"
 	.string "Deve ter conseguido bons\n"
-	.string "POKÉMONS... Nao, acho que treinou\l"
+	.string "POKÉMONS... Não, acho que treinou\l"
 	.string "bem os seus.\p"
 	.string "Acho que já pode ficar com isto.$"
 
@@ -298,7 +298,7 @@ LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
 	.string "BRENDAN: Ei, {PLAYER}, quanto\n"
 	.string "tempo. Tudo certo?\p"
-	.string "Hum... Você já tem uma boa coleçao\n"
+	.string "Hum... Você já tem uma boa coleção\n"
 	.string "de insígnias.\p"
 	.string "Ta bom, pode ficar com isto.$"
 
@@ -326,7 +326,7 @@ LavaridgeTown_Text_HaveEggWillYouTakeIt:
 	.string "Você é um treinador, né? Seus\n"
 	.string "POKÉMONS parecem cheios de\l"
 	.string "energia.\p"
-	.string "Entao, aceita levar este Ovo pra\n"
+	.string "Então, aceita levar este Ovo pra\n"
 	.string "chocar?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
@@ -337,7 +337,7 @@ LavaridgeTown_Text_ReceivedTheEgg:
 	.string "{PLAYER} recebeu o Ovo.$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Ah? Sua equipe já ta cheia. Nao\n"
+	.string "Ah? Sua equipe já ta cheia. Não\n"
 	.string "tem espaço pro Ovo...$"
 
 LavaridgeTown_Text_AsYouWishThen:
@@ -352,22 +352,22 @@ LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
 LavaridgeTown_Text_HotSpringsNeverRunDry:
 	.string "A gente usa toda a água quente\n"
 	.string "que precisa, e a fonte nunca seca.\p"
-	.string "Nao é incrível?\p"
+	.string "Não é incrível?\p"
 	.string "Essas fontes aparecem perto de\n"
-	.string "vulcoes ativos. O magma aquece a\l"
+	.string "vulcões ativos. O magma aquece a\l"
 	.string "água debaixo da terra, que sobe e\l"
 	.string "forma as águas termais.$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
 	.string "Ficar enterrado nessa areia quente\n"
 	.string "é... Ah...\p"
-	.string "Tao quentinho e gostoso...\p"
+	.string "Tão quentinho e gostoso...\p"
 	.string "Hein? Aaah! Ai!\p"
 	.string "Um POKÉMON mordeu minha bunda!$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
 	.string "Ah, você gosta de águas termais?\p"
-	.string "Que surpresa pra alguém tao jovem.$"
+	.string "Que surpresa pra alguém tão jovem.$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
 	.string "Venho nas águas termais todo dia.\p"
@@ -397,7 +397,7 @@ LavaridgeTown_Text_TownSign:
 LavaridgeTown_Text_GymSign:
 	.string "Ginásio Pokémon de LAVARIDGE TOWN\p"
 	.string "Líder: FLANNERY\p"
-	.string "“Uma paixao que queima como fogo!”$"
+	.string "“Uma paixão que queima como fogo!”$"
 
 LavaridgeTown_Text_HerbShopSign:
 	.string "Loja de ervas Pokémon\p"

@@ -91,10 +91,10 @@ FortreeCity_Text_SawGiganticPokemonInSky:
 	.string "Ninguém acredita, mas vi um\n"
 	.string "POKÉMON enorme no céu.\p"
 	.string "Ele se mexia enquanto voava na\n"
-	.string "direçao da ROUTE 131.\p"
+	.string "direção da ROUTE 131.\p"
 	.string "Aliás... Snif... Você ta com cheiro\n"
 	.string "de queimado.\p"
-	.string "Passou por um vulcao?$"
+	.string "Passou por um vulcão?$"
 
 FortreeCity_Text_SomethingBlockingGym:
 	.string "Quero ir ao ginásio, mas tem alguma\n"
@@ -107,7 +107,7 @@ FortreeCity_Text_ThisTimeIllBeatWinona:
 	.string "vez eu venço a WINONA.$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater:
-	.string "O chao absorve a água da chuva, e\n"
+	.string "O chão absorve a água da chuva, e\n"
 	.string "as árvores crescem bebendo essa\l"
 	.string "água...\p"
 	.string "FORTREE CITY existe graças à água\n"
@@ -131,7 +131,7 @@ FortreeCity_Text_BugPokemonComeThroughWindow:
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
 	.string "Ouvi dizer que alguns POKÉMONS\n"
-	.string "evoluem quando sao trocados!$"
+	.string "evoluem quando são trocados!$"
 
 FortreeCity_Text_SomethingUnseeable:
 	.string "Tem algo invisível no caminho.$"

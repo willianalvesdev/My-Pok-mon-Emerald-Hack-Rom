@@ -92,8 +92,8 @@ PacifidlogTown_House2_EventScript_UnhappyAzurill::
 
 PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation:
 	.string "Aham!\p"
-	.string "Sou o irmao mais novo do\n"
-	.string "presidente do fa-clube Pokémon.\l"
+	.string "Sou o irmão mais novo do\n"
+	.string "presidente do fã-clube Pokémon.\l"
 	.string "Uma pessoa muito importante!\p"
 	.string "Vim aproveitar as férias com meus\n"
 	.string "Pokémon.$"
@@ -103,11 +103,11 @@ PacifidlogTown_House2_Text_AhYourPokemon:
 
 PacifidlogTown_House2_Text_AdoringPokemonTakeThis:
 	.string "Ele gosta muito de você.\p"
-	.string "Um Pokémon tao carinhoso merece\n"
+	.string "Um Pokémon tão carinhoso merece\n"
 	.string "uma TM como esta, não acha?$"
 
 PacifidlogTown_House2_Text_PutInSomeMoreEffort:
-	.string "Hum... Não ta ruim, mas também nao\n"
+	.string "Hum... Não ta ruim, mas também não\n"
 	.string "ta bom.\p"
 	.string "Como treinador, você precisa se\n"
 	.string "esforçar um pouco mais.$"
@@ -140,6 +140,6 @@ PacifidlogTown_House2_Text_Rururi:
 	.string "AZURILL: Rururi!$"
 
 PacifidlogTown_House2_Text_DoesntLikeTrainerVeryMuch:
-	.string "Nao parece gostar muito do\n"
+	.string "Não parece gostar muito do\n"
 	.string "treinador.$"
 

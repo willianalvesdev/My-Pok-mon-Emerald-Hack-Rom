@@ -14,7 +14,7 @@ FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
 	.string "Na Battle Tent de Fallarbor,\n"
 	.string "fazemos o Set KO Tourney.\p"
 	.string "Você entra com três Pokémon, na\n"
-	.string "ordem em que vao batalhar. Cada um\l"
+	.string "ordem em que vão batalhar. Cada um\l"
 	.string "entra sozinho e não pode ser\l"
 	.string "trocado até a rodada acabar.\p"
 	.string "Se ninguém vencer em três turnos,\n"
@@ -114,7 +114,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent:
 	.string "Na Battle Tent de Verdanturf,\n"
 	.string "existe uma regra importante.\p"
 	.string "Você só pode trocar os Pokémon.\n"
-	.string "Nao pode escolher os golpes.\p"
+	.string "Não pode escolher os golpes.\p"
 	.string "Eles batalham sozinhos, de acordo\n"
 	.string "com a natureza de cada um. Confie\l"
 	.string "neles e acompanhe a luta.\p"
@@ -167,7 +167,7 @@ VerdanturfTown_BattleTentLobby_Text_NowFollowMe:
 
 VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded:
 	.string "Foi um prazer ver seus Pokémon em\n"
-	.string "açao.\p"
+	.string "ação.\p"
 	.string "Vou registrar os resultados.\n"
 	.string "Aguarde um instante.$"
 
@@ -280,7 +280,7 @@ SlateportCity_BattleTentLobby_Text_ReceivedPrize:
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_RulesAreListed:
-	.string "As regras do Battle Swap estao\n"
+	.string "As regras do Battle Swap estão\n"
 	.string "escritas aqui.$"
 
 @ Unused
@@ -304,7 +304,7 @@ SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
 	.string "Depois de cada vitória, pode trocar\n"
 	.string "um Pokémon seu por um do\l"
 	.string "adversário.\p"
-	.string "Nao tem troca depois do terceiro\n"
+	.string "Não tem troca depois do terceiro\n"
 	.string "treinador.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
@@ -319,13 +319,13 @@ SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
 
 SlateportCity_BattleTentLobby_Text_ExplainMonRules:
 	.string "Todos os Pokémon da Battle Tent\n"
-	.string "de Slateport sao emprestados.\p"
+	.string "de Slateport são emprestados.\p"
 	.string "Todos ficam no nível 30.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
 	.string "As regras da Battle Tent de\n"
-	.string "Verdanturf estao escritas aqui.$"
+	.string "Verdanturf estão escritas aqui.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading:
@@ -369,7 +369,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
 	.string "Ele tem dificuldade com golpes de\n"
 	.string "que não gosta.\p"
 	.string "Se todos os golpes não combinarem\n"
-	.string "com a natureza, talvez ele nao\l"
+	.string "com a natureza, talvez ele não\l"
 	.string "mostre toda sua força.$"
 
 @ Unused
@@ -379,7 +379,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
 	.string "que normalmente evita.\p"
 	.string "Se começar a agir diferente quando\n"
 	.string "estiver em dificuldade, observe com\l"
-	.string "atençao.$"
+	.string "atenção.$"
 
 BattleTentLobby_Text_ExplainLevelRules:
 	.string "Nesta Battle Tent, os níveis dos\n"
@@ -390,4 +390,4 @@ BattleTentLobby_Text_ExplainLevelRules:
 
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed:
 	.string "As regras da Battle Tent de\n"
-	.string "Verdanturf estao escritas aqui.$"
+	.string "Verdanturf estão escritas aqui.$"

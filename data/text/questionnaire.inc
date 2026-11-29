@@ -4,12 +4,12 @@ Questionnaire_Text_FillOut::
 
 Questionnaire_Text_ThankYou::
 	.string "Obrigado por responder ao\n"
-	.string "questionário. Suas respostas vao\l"
+	.string "questionário. Suas respostas vão\l"
 	.string "ajudar a gente no futuro.$"
 
 Questionnaire_Text_YouKnowThoseWordsGift::
 	.string "Ah, oi! Você conhece essas\n"
-	.string "palavras? Entao deve conhecer o\l"
+	.string "palavras? Então deve conhecer o\l"
 	.string "Mystery Gift. Daqui pra frente,\l"
 	.string "você vai poder receber Mystery\l"
 	.string "Gifts!$"
@@ -20,7 +20,7 @@ Questionnaire_Text_YouCanAccessMysteryGift::
 
 Questionnaire_Text_YouKnowThoseWordsEvent::
 	.string "Ah, oi! Você conhece essas\n"
-	.string "palavras? Entao deve conhecer o\l"
+	.string "palavras? Então deve conhecer o\l"
 	.string "Mystery Event.$"
 
 Questionnaire_Text_YouCanAccessMysteryEvent::

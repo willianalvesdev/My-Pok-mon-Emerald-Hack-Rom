@@ -243,7 +243,7 @@ Route128_EventScript_Carlee::
 
 Route128_Text_ArchieWhatHappened:
 	.string "ARCHIE: Oque aconteceu...? Oque é\n"
-	.string "essa destruiçao...?\p"
+	.string "essa destruição...?\p"
 	.string "Eu... Cometi um erro terrível?$"
 
 Route128_Text_ArchieIOnlyWanted:
@@ -282,12 +282,12 @@ Route128_Text_StevenWholeWorldWillDrown:
 	.string "Isso é terrível...\p"
 	.string "Depois daquele calor extremo,\n"
 	.string "começou esta chuva sem fim.\p"
-	.string "Se não parar, Hoenn inteira... Nao,\n"
+	.string "Se não parar, Hoenn inteira... Não,\n"
 	.string "o mundo inteiro vai afundar.\p"
 	.string "Essa nuvem enorme vem de\n"
 	.string "Sootopolis. Oque estará\l"
 	.string "acontecendo lá?\p"
-	.string "Nao adianta ficar discutindo aqui.\n"
+	.string "Não adianta ficar discutindo aqui.\n"
 	.string "Talvez encontremos respostas em\l"
 	.string "Sootopolis...$"
 

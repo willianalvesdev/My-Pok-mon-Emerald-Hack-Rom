@@ -352,14 +352,14 @@ MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
 	.string "Se eu fosse um pouco mais jovem,\n"
 	.string "queria ser astronauta...\p"
-	.string "Nao... Ainda dá tempo! Posso\n"
+	.string "Não... Ainda dá tempo! Posso\n"
 	.string "tentar, e vou!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
 	.string "Se a Team Magma levar o\n"
 	.string "combustível, não vou poder ir pro\l"
 	.string "espaço!\p"
-	.string "Nao podemos deixar isso acontecer!$"
+	.string "Não podemos deixar isso acontecer!$"
 
 MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
 	.string "Queria que um dia as pessoas\n"
@@ -380,14 +380,14 @@ MossdeepCity_SpaceCenter_2F_Text_GoodAnswer:
 	.string "esperta faria!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro:
-	.string "Corajoso ou sem noçao? Ta bom, eu\n"
+	.string "Corajoso ou sem noção? Ta bom, eu\n"
 	.string "vou primeiro!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat:
 	.string "Perdi! Mas...$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro:
-	.string "Nao comemora ainda! Agora é minha\n"
+	.string "Não comemora ainda! Agora é minha\n"
 	.string "vez!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat:
@@ -402,7 +402,7 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat:
 	.string "descansado...$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle:
-	.string "Éramos três e olha a situaçao que\n"
+	.string "Éramos três e olha a situação que\n"
 	.string "a gente arrumou...$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle:
@@ -417,7 +417,7 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "Hehehe!\p"
 	.string "Viemos até aqui buscar combustível\n"
-	.string "e tao atrapalhando a gente de\l"
+	.string "e tão atrapalhando a gente de\l"
 	.string "novo!\p"
 	.string "Se você também vai se meter, vamos\n"
 	.string "dar um jeito em você junto!$"
@@ -436,12 +436,12 @@ MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
 	.string "saber, vou explicar.\p"
 	.string "Vamos jogar todo o combustível no\n"
 	.string "Mt. Chimney!\p"
-	.string "Sem Groudon, aquela montanha nao\n"
+	.string "Sem Groudon, aquela montanha não\n"
 	.string "serve mais pra nada!\p"
 	.string "Vamos usar a energia do\n"
-	.string "combustível pra fazer o vulcao\l"
-	.string "entrar em erupçao!\p"
-	.string "Será uma destruiçao terrível!$"
+	.string "combustível pra fazer o vulcão\l"
+	.string "entrar em erupção!\p"
+	.string "Será uma destruição terrível!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
 	.string "STEVEN: {PLAYER}{KUN}! Vai me ajudar?\p"
@@ -449,7 +449,7 @@ MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
 	.string "pronto?$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "STEVEN: Entao se apresse!\n"
+	.string "STEVEN: Então se apresse!\n"
 	.string "Prepare-se logo!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
@@ -461,8 +461,8 @@ MossdeepCity_SpaceCenter_Text_TabithaDefeat:
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
 	.string "MAXIE: Não conseguimos provocar a\n"
-	.string "erupçao...\p"
-	.string "Nao conseguimos controlar Groudon\n"
+	.string "erupção...\p"
+	.string "Não conseguimos controlar Groudon\n"
 	.string "depois de acordá-lo...\p"
 	.string "Será que nosso objetivo de\n"
 	.string "aumentar os continentes está\l"

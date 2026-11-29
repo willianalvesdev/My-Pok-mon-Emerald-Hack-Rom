@@ -89,7 +89,7 @@ Route102_Text_LetsGoBack:
 	.string "pro ginásio!$"
 
 Route102_Text_ImNotVeryTall:
-	.string "Nao sou muito alto, entao quase\n"
+	.string "Não sou muito alto, então quase\n"
 	.string "sumo no mato.\p"
 	.string "A grama entra no meu nariz e...\n"
 	.string "Fwafwafwafwa...\p"

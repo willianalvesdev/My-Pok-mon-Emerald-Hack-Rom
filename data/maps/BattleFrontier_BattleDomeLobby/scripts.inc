@@ -453,7 +453,7 @@ BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain:
 BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge:
 	.string "O Torneio de Batalhas Individuais\n"
 	.string "funciona como o nome diz: todas as\l"
-	.string "batalhas sao individuais.\p"
+	.string "batalhas são individuais.\p"
 	.string "Cada treinador entra com três\n"
 	.string "Pokémon.\p"
 	.string "Em cada partida, um deles fica de\n"
@@ -461,7 +461,7 @@ BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge:
 	.string "Os outros dois lutam, um por vez.\p"
 	.string "Confira os três Pokémon do\n"
 	.string "adversário antes de escolher os\l"
-	.string "dois que vao lutar.\p"
+	.string "dois que vão lutar.\p"
 	.string "Para ganhar o torneio, você\n"
 	.string "precisa vencer quatro treinadores.\p"
 	.string "Quem vence o torneio ganha Pontos\n"
@@ -481,7 +481,7 @@ BattleFrontier_BattleDomeLobby_Text_WhichLevelMode:
 	.string "escolhe?$"
 
 BattleFrontier_BattleDomeLobby_Text_SelectThreeMons:
-	.string "Escolha os três Pokémon que vao\n"
+	.string "Escolha os três Pokémon que vão\n"
 	.string "participar.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen:
@@ -564,7 +564,7 @@ BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge:
 BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge:
 	.string "O Torneio de Batalhas em Dupla\n"
 	.string "funciona como o nome diz: todas as\l"
-	.string "batalhas sao em dupla.\p"
+	.string "batalhas são em dupla.\p"
 	.string "Cada treinador entra com três\n"
 	.string "Pokémon.\p"
 	.string "Em cada partida, um deles fica de\n"
@@ -572,7 +572,7 @@ BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge:
 	.string "Os outros dois lutam juntos.\p"
 	.string "Confira os três Pokémon do\n"
 	.string "adversário antes de escolher os\l"
-	.string "dois que vao lutar.\p"
+	.string "dois que vão lutar.\p"
 	.string "Para ganhar o torneio, você\n"
 	.string "precisa vencer quatro treinadores.\p"
 	.string "Quem vence o torneio ganha Pontos\n"
@@ -583,22 +583,22 @@ BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge:
 	.string "eliminado do desafio.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50:
-	.string "Estes sao os resultados do último\n"
+	.string "Estes são os resultados do último\n"
 	.string "Torneio de Batalhas Individuais de\l"
 	.string "Nível 50.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50:
-	.string "Estes sao os resultados do último\n"
+	.string "Estes são os resultados do último\n"
 	.string "Torneio de Batalhas em Dupla de\l"
 	.string "Nível 50.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen:
-	.string "Estes sao os resultados do último\n"
+	.string "Estes são os resultados do último\n"
 	.string "Torneio de Batalhas Individuais de\l"
 	.string "Nível Livre.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen:
-	.string "Estes sao os resultados do último\n"
+	.string "Estes são os resultados do último\n"
 	.string "Torneio de Batalhas em Dupla de\l"
 	.string "Nível Livre.$"
 
@@ -621,7 +621,7 @@ BattleFrontier_OutsideWest_Text_BattleDomeSign2:
 
 @ Functionally unused
 BattleFrontier_OutsideWest_Text_QuestionMarkUnderConstruction:
-	.string "?????? Em construçao!$"
+	.string "?????? Em construção!$"
 
 BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation:
 	.string "Quem ganha vários torneios no\n"
@@ -659,24 +659,24 @@ BattleFrontier_BattleDomeLobby_Text_RecordLastMatch:
 	.string "BATTLE DOME no FRONTIER PASS?$"
 
 BattleFrontier_BattleDomeLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras do Torneio de\n"
+	.string "Aqui estão as regras do Torneio de\n"
 	.string "Batalha.$"
 
 BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading:
 	.string "Sobre o que você quer ler?$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainMatchupRules:
-	.string "Os confrontos do torneio sao\n"
+	.string "Os confrontos do torneio são\n"
 	.string "definidos pela força dos Pokémon\l"
 	.string "de cada treinador.\p"
 	.string "Assim, os treinadores mais fortes\n"
-	.string "nao se enfrentam logo de cara.$"
+	.string "não se enfrentam logo de cara.$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainTourneyTree:
 	.string "Você pode ver a chave do torneio\n"
 	.string "com qualquer guia na sala de\l"
 	.string "espera.\p"
-	.string "Ela mostra várias informaçoes.\p"
+	.string "Ela mostra várias informações.\p"
 	.string "Você pode conferir os resultados\n"
 	.string "do torneio anterior, os Pokémon de\l"
 	.string "cada treinador e o jeito de lutar\l"

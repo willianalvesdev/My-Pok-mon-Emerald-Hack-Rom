@@ -973,7 +973,7 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 	.string "Oba!\p"
-	.string "A moça da recepçao me deu uma\n"
+	.string "A moça da recepção me deu uma\n"
 	.string "caixa pra guardar {POKEBLOCK}S!$"
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
@@ -986,7 +986,7 @@ LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint:
 	.string "Parabéns!\p"
 	.string "Fiz uma pintura do seu Pokémon pra\n"
 	.string "comemorar a vitória.\p"
-	.string "A apresentaçao foi tao incrível\n"
+	.string "A apresentação foi tão incrível\n"
 	.string "que me deu vontade de caprichar\l"
 	.string "ainda mais. Olha só!$"
 
@@ -1001,11 +1001,11 @@ LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum:
 	.string "pra lá?$"
 
 LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum:
-	.string "Sério? Entao vou levar a pintura\n"
+	.string "Sério? Então vou levar a pintura\n"
 	.string "agora mesmo!\p"
 	.string "Também vou escolher um bom título.\p"
 	.string "Tomara que gostem e coloquem ela\n"
-	.string "na exposiçao.\p"
+	.string "na exposição.\p"
 	.string "Depois passa lá pra ver se\n"
 	.string "aceitaram. Obrigado!$"
 
@@ -1025,7 +1025,7 @@ LilycoveCity_ContestLobby_Text_OkaySeeYou:
 	.string "Certo, até mais!$"
 
 LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum:
-	.string "Ah... Entao acho que vou levar a\n"
+	.string "Ah... Então acho que vou levar a\n"
 	.string "pintura pra casa...\p"
 	.string "Mas eu queria muito mostrar ela no\n"
 	.string "museu, sabe?$"
@@ -1057,7 +1057,7 @@ LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
 	.string "O concurso de força é demais!\p"
-	.string "Aquelas apresentaçoes cheias de\n"
+	.string "Aquelas apresentações cheias de\n"
 	.string "músculo... O suor... Eu até perco\l"
 	.string "o rumo!$"
 
@@ -1068,8 +1068,8 @@ LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
 	.string "vitória é minha!$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
-	.string "Fiz {POKEBLOCK}S com minha mae, meu\n"
-	.string "pai e minha irma. Ficaram ótimos!\p"
+	.string "Fiz {POKEBLOCK}S com minha mãe, meu\n"
+	.string "pai e minha irmã. Ficaram ótimos!\p"
 	.string "Acho que com mais gente dá pra\n"
 	.string "fazer {POKEBLOCK}S melhores e mais\l"
 	.string "macios.$"

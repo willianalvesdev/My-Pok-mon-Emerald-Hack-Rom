@@ -101,7 +101,7 @@ MauvilleCity_PokemonCenter_1F_Text_PickADecorItem:
 	.string "é só falar.$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything:
-	.string "Nao quer nada? Me sinto deixado de\n"
+	.string "Não quer nada? Me sinto deixado de\n"
 	.string "lado...$"
 
 MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt:
@@ -118,16 +118,16 @@ MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade:
 	.string "dar em troca.$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade:
-	.string "Nao quer trocar comigo? Me sinto\n"
+	.string "Não quer trocar comigo? Me sinto\n"
 	.string "deixado de lado...$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis:
 	.string "Você já tem o máximo de\n"
 	.string "{STR_VAR_2}S que pode guardar.\l"
-	.string "Nao tem espaço pra mais.$"
+	.string "Não tem espaço pra mais.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor:
-	.string "Entao vamos trocar meu\n"
+	.string "Então vamos trocar meu\n"
 	.string "{STR_VAR_3} pelo seu\l"
 	.string "{STR_VAR_2}?$"
 
@@ -136,7 +136,7 @@ MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse:
 	.string "pra trocar.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC:
-	.string "Entao vamos trocar! Vou mandar\n"
+	.string "Então vamos trocar! Vou mandar\n"
 	.string "meu enfeite pro seu PC.$"
 
 MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne:
@@ -243,7 +243,7 @@ MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell:
 
 MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales:
 	.string "Mas não conheço nenhum treinador\n"
-	.string "lendário. Entao não tenho\l"
+	.string "lendário. Então não tenho\l"
 	.string "histórias.\p"
 	.string "Onde vou encontrar alguém que\n"
 	.string "mereça uma lenda?$"
@@ -349,7 +349,7 @@ MauvilleCity_PokemonCenter_1F_Text_InterviewsStory::
 	.string "Esse treinador deu entrevistas\n"
 	.string "{STR_VAR_1} vezes!\p"
 	.string "{STR_VAR_3} chama muita\n"
-	.string "atençao!$"
+	.string "atenção!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle::
 	.string "O treinador que adora batalhar$"
@@ -408,7 +408,7 @@ MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory::
 	.string "manter os ovos quentinhos!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle::
-	.string "O treinador das evoluçoes$"
+	.string "O treinador das evoluções$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction::
 	.string "Evoluiu Pokémon$"
@@ -419,10 +419,10 @@ MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory::
 	.string "Esse treinador evoluiu\n"
 	.string "{STR_VAR_1} Pokémon!\p"
 	.string "{STR_VAR_3} é um grande mestre\n"
-	.string "das evoluçoes!$"
+	.string "das evoluções!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle::
-	.string "O fa dos Centros Pokémon$"
+	.string "O fã dos Centros Pokémon$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction::
 	.string "Usou Centros Pokémon$"
@@ -536,7 +536,7 @@ MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory::
 	.string "quando tudo dá errado!$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle::
-	.string "O campeao das máquinas$"
+	.string "O campeão das máquinas$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction::
 	.string "Ganhou a bolada nas máquinas$"
@@ -550,7 +550,7 @@ MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory::
 	.string "no cassino!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle::
-	.string "O campeao da roleta$"
+	.string "O campeão da roleta$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction::
 	.string "Teve vitórias seguidas na roleta$"
@@ -645,7 +645,7 @@ MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory::
 	.string "Esse treinador usou Itemfinder\n"
 	.string "{STR_VAR_1} vezes!\p"
 	.string "{STR_VAR_3} adora procurar\n"
-	.string "itens escondidos pelo chao!$"
+	.string "itens escondidos pelo chão!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle::
 	.string "O treinador encharcado$"
@@ -705,15 +705,15 @@ MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory::
 	.string "resistir!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle::
-	.string "A lenda da televisao$"
+	.string "A lenda da televisão$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction::
-	.string "Assistiu televisao$"
+	.string "Assistiu televisão$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory::
 	.string "Esta é a história de\n"
 	.string "{STR_VAR_3}.\p"
-	.string "Esse treinador assistiu televisao\n"
+	.string "Esse treinador assistiu televisão\n"
 	.string "{STR_VAR_1} vezes!\p"
 	.string "{STR_VAR_3} ta quase ganhando\n"
 	.string "uma insígnia do sofá!$"
@@ -761,7 +761,7 @@ MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory::
 	.string "dos seus Pokémon muito a sério!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle::
-	.string "O fa do teleférico$"
+	.string "O fã do teleférico$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction::
 	.string "Andou de teleférico$"
@@ -775,7 +775,7 @@ MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory::
 	.string "baixo!$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle::
-	.string "O fa das fontes termais$"
+	.string "O fã das fontes termais$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction::
 	.string "Entrou nas fontes termais$"
@@ -927,8 +927,8 @@ MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers:
 	.string "cantar pra outras pessoas...$"
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics:
-	.string "E entao? Gostou da música?\p"
-	.string "Nao tô muito feliz com a letra.\p"
+	.string "E então? Gostou da música?\p"
+	.string "Não tô muito feliz com a letra.\p"
 	.string "Quer escrever uma nova pra mim?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2:
@@ -958,10 +958,10 @@ MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou:
 MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach:
 	.string "Você já conhece um monte de\n"
 	.string "novidades.\p"
-	.string "Nao tenho mais nada pra ensinar!$"
+	.string "Não tenho mais nada pra ensinar!$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord:
 	.string "Ei, já ouviu falar de\n"
 	.string "“{STR_VAR_1}”?\p"
 	.string "Oque significa? Bem... Pergunte pro\n"
-	.string "seu pai ou sua mae, ta?$"
+	.string "seu pai ou sua mãe, ta?$"

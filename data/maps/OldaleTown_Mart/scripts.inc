@@ -56,7 +56,7 @@ OldaleTown_Mart_EventScript_Boy::
 
 OldaleTown_Mart_Text_PokeBallsAreSoldOut:
 	.string "O vendedor disse que acabou tudo.\n"
-	.string "Nao consigo comprar nenhuma Poké\l"
+	.string "Não consigo comprar nenhuma Poké\l"
 	.string "Ball.$"
 
 OldaleTown_Mart_Text_ImGoingToBuyPokeBalls:
@@ -65,7 +65,7 @@ OldaleTown_Mart_Text_ImGoingToBuyPokeBalls:
 
 OldaleTown_Mart_Text_RestoreHPWithPotion:
 	.string "Se um Pokémon se machuca e perde\n"
-	.string "todo o HP, ele desmaia e nao\l"
+	.string "todo o HP, ele desmaia e não\l"
 	.string "consegue batalhar.\p"
 	.string "Use Potion pra recuperar o HP\n"
 	.string "antes disso acontecer.$"

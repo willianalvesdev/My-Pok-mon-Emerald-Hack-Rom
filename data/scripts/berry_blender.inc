@@ -15,7 +15,7 @@ BerryBlender_Text_KnowHowToMakePokeblocks:
 	.string "Sabe fazer um {POKEBLOCK}?$"
 
 BerryBlender_Text_LetsBerryBlender:
-	.string "Entao vamos começar!\p"
+	.string "Então vamos começar!\p"
 	.string "Hora de usar o Berry Blender!$"
 
 BerryBlender_Text_ExplainBerryBlending:
@@ -79,7 +79,7 @@ BerryBlender_Text_KnowHowToMakePokeblocks2:
 	.string "Você sabe fazer {POKEBLOCK}S, né?$"
 
 BerryBlender_Text_LetsBerryBlender2:
-	.string "Entao vamos começar!\p"
+	.string "Então vamos começar!\p"
 	.string "Hora de usar o Berry Blender!$"
 
 BerryBlender_Text_ExplainBerryBlending2:
@@ -117,10 +117,10 @@ BerryBlender_Text_OhDear:
 
 BerryBlender_Text_LeftUsInShock:
 	.string "Ah... Você deixou a gente sem\n"
-	.string "reaçao!$"
+	.string "reação!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks3:
-	.string "Você sabe fazer {POKEBLOCK}S, nao\n"
+	.string "Você sabe fazer {POKEBLOCK}S, não\n"
 	.string "sabe?$"
 
 BerryBlender_Text_LetsBerryBlender3:
@@ -175,7 +175,7 @@ BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
 
 BerryBlender_Text_SearchingForFriends:
 	.string "Procurando seus amigos...\p"
-	.string "Botao B: Cancelar$"
+	.string "Botão B: Cancelar$"
 
 BerryBlender_Text_Player1Arrived:
 	.string "{STR_VAR_1} chegou.$"
@@ -194,7 +194,7 @@ BerryBlender_Text_NoBerriesLink:
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
 	.string "Sua caixa de {POKEBLOCK} está cheia.\n"
-	.string "Nao é possível usar o Berry\l"
+	.string "Não é possível usar o Berry\l"
 	.string "Blender.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:

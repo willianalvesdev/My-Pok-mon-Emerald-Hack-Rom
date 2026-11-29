@@ -79,7 +79,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Voices[] = {
     },
     [EC_INDEX(EC_WORD_NOPE)] =
     {
-        .text = COMPOUND_STRING("NAO"),
+        .text = COMPOUND_STRING("NÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_AWW),
         .enabled = TRUE,
     },

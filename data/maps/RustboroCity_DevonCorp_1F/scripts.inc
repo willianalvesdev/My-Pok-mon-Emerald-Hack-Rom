@@ -89,7 +89,7 @@ RustboroCity_DevonCorp_1F_Text_StaffGotRobbed:
 	.string "importante.$"
 
 RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct:
-	.string "Ei, esses Running Shoes sao um dos\n"
+	.string "Ei, esses Running Shoes são um dos\n"
 	.string "nossos produtos!\p"
 	.string "Fico feliz de ver alguém usando\n"
 	.string "oque a gente faz.$"
@@ -98,7 +98,7 @@ RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
 	.string "Aquela encomenda roubada...\p"
 	.string "Ela é importante, mas não é\n"
 	.string "qualquer um que sabe usar.\p"
-	.string "Acho que aquele ladrao não era\n"
+	.string "Acho que aquele ladrão não era\n"
 	.string "muito esperto.$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
@@ -110,7 +110,7 @@ RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
 	.string "podem entrar aqui.$"
 
 RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed:
-	.string "Que falta de atençao. Como\n"
+	.string "Que falta de atenção. Como\n"
 	.string "deixaram roubarem a gente?$"
 
 RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere:

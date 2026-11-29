@@ -288,17 +288,17 @@ Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
 Route110_TrickHouseEnd_Text_AllNightToInstallDoors:
 	.string "Passei a noite inteira instalando\n"
 	.string "aquelas portas...\p"
-	.string "Você ta quase tao incrível quanto\n"
+	.string "Você ta quase tão incrível quanto\n"
 	.string "eu!$"
 
 Route110_TrickHouseEnd_Text_AllNightSettingUpArrows:
 	.string "Passei a noite inteira preparando\n"
 	.string "aquelas setas...\p"
-	.string "Você é tao incrível quanto eu!$"
+	.string "Você é tão incrível quanto eu!$"
 
 Route110_TrickHouseEnd_Text_AllNightPolishingFloors:
 	.string "Passei a noite inteira polindo o\n"
-	.string "chao...\p"
+	.string "chão...\p"
 	.string "Você é mais incrível que eu!\n"
 	.string "Talvez...$"
 
@@ -318,12 +318,12 @@ Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
 	.string "Pra lembrar da amizade entre você,\n"
 	.string "que se esforça, e eu, que sou um\l"
 	.string "gênio, aceite esta lembrança!\p"
-	.string "Na verdade sao duas: Red Tent e\n"
+	.string "Na verdade são duas: Red Tent e\n"
 	.string "Blue Tent. Qual prefere?$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:
 	.string "Oque? Seu PC ta cheio? Oque eu\n"
-	.string "faço com essa informaçao?\p"
+	.string "faço com essa informação?\p"
 	.string "Era isso que eu ia dizer, mas sou\n"
 	.string "gentil demais. Volte depois!$"
 
@@ -356,5 +356,5 @@ Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
 
 Route110_TrickHouseEnd_Text_YoureIgnoringMe:
 	.string "Ei! Agora vai me ignorar? Assim\n"
-	.string "você parte meu coraçao!$"
+	.string "você parte meu coração!$"
 

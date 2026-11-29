@@ -91,7 +91,7 @@ EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou:
 	.string "POKéMON LEAGUE!\p"
 	.string "Fico feliz por você! Valeu a pena\n"
 	.string "torcer!\p"
-	.string "Se você virar campeao, {PLAYER}{KUN}...\p"
+	.string "Se você virar campeão, {PLAYER}{KUN}...\p"
 	.string "Eu entro em contato.\p"
 	.string "Agora vai lá, {PLAYER}{KUN}! Mostre sua\n"
 	.string "força!$"

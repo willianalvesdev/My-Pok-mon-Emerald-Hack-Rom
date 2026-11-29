@@ -566,7 +566,7 @@ BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight:
 	.string "É mesmo? Hum... Hmm...$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy:
-	.string "Nao sei bem como dizer, mas... Vou\n"
+	.string "Não sei bem como dizer, mas... Vou\n"
 	.string "falar logo: você parece meio\l"
 	.string "fraco. Tem certeza de que dá\l"
 	.string "conta de me enfrentar?\p"
@@ -601,7 +601,7 @@ BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain:
 	.string "novo!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady:
-	.string "... ... ... Entao, tudo pronto?$"
+	.string "... ... ... Então, tudo pronto?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort:
 	.string "Quero ver você dar tudo de si! Se\n"

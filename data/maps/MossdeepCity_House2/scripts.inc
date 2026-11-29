@@ -52,13 +52,13 @@ MossdeepCity_House2_Movement_WingullExitEast:
 	step_end
 
 MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
-	.string "Minha irma troca cartas com o\n"
+	.string "Minha irmã troca cartas com o\n"
 	.string "namorado dela em Fortree.\p"
-	.string "Nao tenho inveja nenhuma. Nenhuma\n"
+	.string "Não tenho inveja nenhuma. Nenhuma\n"
 	.string "mesmo.$"
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
-	.string "Nao consigo visitar meu amigo em\n"
+	.string "Não consigo visitar meu amigo em\n"
 	.string "Fortree, mas meu Pokémon leva\l"
 	.string "nossas cartas.\p"
 	.string "Mesmo longe, não me sinto sozinha.$"

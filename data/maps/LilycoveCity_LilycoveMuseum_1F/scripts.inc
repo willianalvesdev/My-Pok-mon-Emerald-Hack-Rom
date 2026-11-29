@@ -161,16 +161,16 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_FatMan::
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
 	.string "Bem-vindo ao Lilycove Museum.\p"
 	.string "Fique à vontade pra conhecer nossa\n"
-	.string "coleçao de obras sobre Pokémon.$"
+	.string "coleção de obras sobre Pokémon.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
 	.string "Sou o responsável pelo museu.\p"
-	.string "Fico feliz em ver alguém tao jovem\n"
+	.string "Fico feliz em ver alguém tão jovem\n"
 	.string "por aqui.\p"
 	.string "Já deu uma olhada nas pinturas?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
-	.string "Ah, entao não vou atrapalhar. Pode\n"
+	.string "Ah, então não vou atrapalhar. Pode\n"
 	.string "olhar com calma.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
@@ -247,11 +247,11 @@ LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
 	.string "E o responsável por ele é uma\n"
 	.string "ótima pessoa.\p"
 	.string "Pra artistas como eu, este lugar é\n"
-	.string "uma inspiraçao.$"
+	.string "uma inspiração.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
 	.string "Essa moça é bonita! Parece a\n"
-	.string "mamae!$"
+	.string "mamãe!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
 	.string "Esse Pokémon é uma graça! Igual\n"
@@ -260,10 +260,10 @@ LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
 LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
 	.string "Ouvi dizer que chegaram pinturas\n"
 	.string "novas e vim correndo.\p"
-	.string "Elas estao no segundo andar?$"
+	.string "Elas estão no segundo andar?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful:
-	.string "O responsável pelo museu anda tao\n"
+	.string "O responsável pelo museu anda tão\n"
 	.string "alegre!\p"
 	.string "Aposto que aconteceu alguma coisa\n"
 	.string "boa.$"
@@ -272,7 +272,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
 	.string "Quero aprender olhando as grandes\n"
 	.string "pinturas daqui.\p"
 	.string "Meu sonho é ter uma obra minha em\n"
-	.string "exposiçao neste museu.$"
+	.string "exposição neste museu.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
 	.string "O museu virou um dos lugares\n"

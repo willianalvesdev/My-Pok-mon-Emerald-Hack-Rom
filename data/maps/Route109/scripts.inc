@@ -479,7 +479,7 @@ Route109_EventScript_Elijah::
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
 	.string "MR. BRINEY: Opa! Chegamos a\n"
 	.string "Slateport!\p"
-	.string "Vai procurar o capitao Stern pra\n"
+	.string "Vai procurar o capitão Stern pra\n"
 	.string "entregar os Devon Goods?$"
 
 Route109_Text_BrineySailToDewfordQuestion:
@@ -489,12 +489,12 @@ Route109_Text_BrineySailToDewfordQuestion:
 	.string "assim?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "MR. BRINEY: Dewford, entao!\p"
+	.string "MR. BRINEY: Dewford, então!\p"
 	.string "Levantem a âncora! Peeko, vamos\n"
 	.string "navegar, minha querida!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "MR. BRINEY: Entao vá entregar os\n"
+	.string "MR. BRINEY: Então vá entregar os\n"
 	.string "Devon Goods. Vou esperar aqui.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
@@ -506,7 +506,7 @@ DewfordTown_Text_BrineyLandedInSlateport:
 Route109_Text_BrineyWhereAreWeBound:
 	.string "MR. BRINEY: Opa! Por você, saio\n"
 	.string "pro mar a qualquer hora!\p"
-	.string "Entao, pra onde vamos?$"
+	.string "Então, pra onde vamos?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
 	.string "MR. BRINEY: É só avisar quando\n"
@@ -517,11 +517,11 @@ Route109_Text_ChillAtMyPapasSpot:
 	.string "Passem no lugar do meu pai!$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "As crianças correm tao rápido...\p"
-	.string "Nao dá pra tirar os olhos delas\n"
+	.string "As crianças correm tão rápido...\p"
+	.string "Não dá pra tirar os olhos delas\n"
 	.string "nem por um segundo. Cansa demais.\p"
-	.string "As minhas tao com meus Pokémon,\n"
-	.string "entao devem estar bem, mas...$"
+	.string "As minhas tão com meus Pokémon,\n"
+	.string "então devem estar bem, mas...$"
 
 Route109_Text_SandCastleTakingLongTime:
 	.string "Nosso castelo de areia ta\n"

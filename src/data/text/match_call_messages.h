@@ -3,7 +3,7 @@ const u8 gText_MatchCallAromaLady_Rose_Pokemon[] = _("Fragrant GRASS POKéMON.")
 const u8 gText_MatchCallAromaLady_Rose_Intro1[] = _("Soothing aromas make the");
 const u8 gText_MatchCallAromaLady_Rose_Intro2[] = _("o corpo e a mente saudáveis.");
 
-const u8 gText_MatchCallRuinManiac_Andres_Strategy[] = _("Nao sou muito bom nisso.");
+const u8 gText_MatchCallRuinManiac_Andres_Strategy[] = _("Não sou muito bom nisso.");
 const u8 gText_MatchCallRuinManiac_Andres_Pokemon[] = _("Ruin-exploration partners.");
 const u8 gText_MatchCallRuinManiac_Andres_Intro1[] = _("I am searching for undersea");
 const u8 gText_MatchCallRuinManiac_Andres_Intro2[] = _("ruins and relics.");
@@ -18,15 +18,15 @@ const u8 gText_MatchCallTuber_Lola_Pokemon[] = _("Good swimmer POKéMON.");
 const u8 gText_MatchCallTuber_Lola_Intro1[] = _("I wish I could swim without");
 const u8 gText_MatchCallTuber_Lola_Intro2[] = _("usando uma boia.");
 
-const u8 gText_MatchCallTuber_Ricky_Strategy[] = _("Nao sei. Vou tentar.");
-const u8 gText_MatchCallTuber_Ricky_Pokemon[] = _("Pokémon de Água sao amigos.");
-const u8 gText_MatchCallTuber_Ricky_Intro1[] = _("Nao é que eu não saiba nadar.");
+const u8 gText_MatchCallTuber_Ricky_Strategy[] = _("Não sei. Vou tentar.");
+const u8 gText_MatchCallTuber_Ricky_Pokemon[] = _("Pokémon de Água são amigos.");
+const u8 gText_MatchCallTuber_Ricky_Intro1[] = _("Não é que eu não saiba nadar.");
 const u8 gText_MatchCallTuber_Ricky_Intro2[] = _("É que gosto da minha boia.");
 
 const u8 gText_MatchCallSisAndBro_LilaAndRoy_Strategy[] = _("A gente divide as tarefas.");
 const u8 gText_MatchCallSisAndBro_LilaAndRoy_Pokemon[] = _("Gostamos dos Pokémon amigáveis.");
 const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro1[] = _("We enjoy POKéMON together");
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro2[] = _("como irma e irmao.");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro2[] = _("como irmã e irmão.");
 
 const u8 gText_MatchCallCooltrainer_Cristin_Strategy[] = _("Termino com golpes fortes!");
 const u8 gText_MatchCallCooltrainer_Cristin_Pokemon[] = _("Uma mistura de tipos.");
@@ -44,7 +44,7 @@ const u8 gText_MatchCallCooltrainer_Wilton_Intro1[] = _("I'm a top student at th
 const u8 gText_MatchCallCooltrainer_Wilton_Intro2[] = _("TRAINER'S SCHOOL.");
 
 const u8 gText_MatchCallHexManiac_Valerie_Strategy[] = _("Slow, steady suffering.");
-const u8 gText_MatchCallHexManiac_Valerie_Pokemon[] = _("Dao medo de encontrar à noite.");
+const u8 gText_MatchCallHexManiac_Valerie_Pokemon[] = _("Dão medo de encontrar à noite.");
 const u8 gText_MatchCallHexManiac_Valerie_Intro1[] = _("I see things that others");
 const u8 gText_MatchCallHexManiac_Valerie_Intro2[] = _("can't see...");
 
@@ -71,7 +71,7 @@ const u8 gText_MatchCallRichBoy_Winston_Intro2[] = _("custom POKéMON bed.");
 const u8 gText_MatchCallPokeManiac_Steve_Strategy[] = _("Derrubar com força.");
 const u8 gText_MatchCallPokeManiac_Steve_Pokemon[] = _("Levei a noite toda pra pegar.");
 const u8 gText_MatchCallPokeManiac_Steve_Intro1[] = _("Big, burly, and buff");
-const u8 gText_MatchCallPokeManiac_Steve_Intro2[] = _("Pokémon sao os melhores...");
+const u8 gText_MatchCallPokeManiac_Steve_Intro2[] = _("Pokémon são os melhores...");
 
 const u8 gText_MatchCallSwimmer_Tony_Strategy[] = _("Atacar a toda velocidade!");
 const u8 gText_MatchCallSwimmer_Tony_Pokemon[] = _("O tipo Água cheio de estilo!");
@@ -91,12 +91,12 @@ const u8 gText_MatchCallBlackBelt_Koji_Intro2[] = _("o mundo com meus punhos!");
 const u8 gText_MatchCallGuitarist_Fernando_Strategy[] = _("Rock com som de deixar tonto!");
 const u8 gText_MatchCallGuitarist_Fernando_Pokemon[] = _("Eletricidade e som juntos!");
 const u8 gText_MatchCallGuitarist_Fernando_Intro1[] = _("My compositions will shock");
-const u8 gText_MatchCallGuitarist_Fernando_Intro2[] = _("você e deixar sem reaçao!");
+const u8 gText_MatchCallGuitarist_Fernando_Intro2[] = _("você e deixar sem reação!");
 
 const u8 gText_MatchCallGuitarist_Dalton_Strategy[] = _("Vou eletrizar você!");
-const u8 gText_MatchCallGuitarist_Dalton_Pokemon[] = _("Sao ELÉTRICOS!");
+const u8 gText_MatchCallGuitarist_Dalton_Pokemon[] = _("São ELÉTRICOS!");
 const u8 gText_MatchCallGuitarist_Dalton_Intro1[] = _("I want to make people cry");
-const u8 gText_MatchCallGuitarist_Dalton_Intro2[] = _("com músicas do coraçao.");
+const u8 gText_MatchCallGuitarist_Dalton_Intro2[] = _("com músicas do coração.");
 
 const u8 gText_MatchCallKindler_Bernie_Strategy[] = _("Queimar tudo!");
 const u8 gText_MatchCallKindler_Bernie_Pokemon[] = _("Burn-inducing POKéMON.");
@@ -109,12 +109,12 @@ const u8 gText_MatchCallCamper_Ethan_Intro1[] = _("POKéMON raised in the wild")
 const u8 gText_MatchCallCamper_Ethan_Intro2[] = _("ficar forte!");
 
 const u8 gText_MatchCallOldCouple_JohnAndJay_Strategy[] = _("Nosso amor nos faz vencer.");
-const u8 gText_MatchCallOldCouple_JohnAndJay_Pokemon[] = _("Estao com a gente há anos.");
+const u8 gText_MatchCallOldCouple_JohnAndJay_Pokemon[] = _("Estão com a gente há anos.");
 const u8 gText_MatchCallOldCouple_JohnAndJay_Intro1[] = _("Married 50 years, we've");
 const u8 gText_MatchCallOldCouple_JohnAndJay_Intro2[] = _("devotedly raised POKéMON.");
 
 const u8 gText_MatchCallBugManiac_Jeffrey_Strategy[] = _("Atacar em ondas!");
-const u8 gText_MatchCallBugManiac_Jeffrey_Pokemon[] = _("Pokémon Inseto sao demais.");
+const u8 gText_MatchCallBugManiac_Jeffrey_Pokemon[] = _("Pokémon Inseto são demais.");
 const u8 gText_MatchCallBugManiac_Jeffrey_Intro1[] = _("I go into the forest every");
 const u8 gText_MatchCallBugManiac_Jeffrey_Intro2[] = _("dia pra pegar Pokémon Inseto.");
 
@@ -148,8 +148,8 @@ const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Pokemon[] = _("Os Pokémon de que nó
 const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro1[] = _("We're senior and junior");
 const u8 gText_MatchCallSrAndJr_AnnaAndMeg_Intro2[] = _("colegas a gostar de Pokémon!");
 
-const u8 gText_MatchCallPokefan_Isabel_Strategy[] = _("Vao com tudo, meus queridos!");
-const u8 gText_MatchCallPokefan_Isabel_Pokemon[] = _("Nao tenho preferidos.");
+const u8 gText_MatchCallPokefan_Isabel_Strategy[] = _("Vão com tudo, meus queridos!");
+const u8 gText_MatchCallPokefan_Isabel_Pokemon[] = _("Não tenho preferidos.");
 const u8 gText_MatchCallPokefan_Isabel_Intro1[] = _("While out shopping for");
 const u8 gText_MatchCallPokefan_Isabel_Intro2[] = _("jantar, também batalho.");
 
@@ -199,7 +199,7 @@ const u8 gText_MatchCallTriathlete_Dylan_Intro1[] = _("If you ran and ran, you'd
 const u8 gText_MatchCallTriathlete_Dylan_Intro2[] = _("virar um só com o vento.");
 
 const u8 gText_MatchCallTriathlete_Katelyn_Strategy[] = _("Ataque com tudo!");
-const u8 gText_MatchCallTriathlete_Katelyn_Pokemon[] = _("Pokémon de Água sao demais!");
+const u8 gText_MatchCallTriathlete_Katelyn_Pokemon[] = _("Pokémon de Água são demais!");
 const u8 gText_MatchCallTriathlete_Katelyn_Intro1[] = _("I must swim over 6 miles");
 const u8 gText_MatchCallTriathlete_Katelyn_Intro2[] = _("every day.");
 
@@ -214,7 +214,7 @@ const u8 gText_MatchCallTriathlete_Pablo_Intro1[] = _("Training POKéMON is good
 const u8 gText_MatchCallTriathlete_Pablo_Intro2[] = _("mas não descuide de você.");
 
 const u8 gText_MatchCallDragonTamer_Nicolas_Strategy[] = _("Oque vale é a força do Pokémon!");
-const u8 gText_MatchCallDragonTamer_Nicolas_Pokemon[] = _("Veja a força dos Dragoes!");
+const u8 gText_MatchCallDragonTamer_Nicolas_Pokemon[] = _("Veja a força dos Dragões!");
 const u8 gText_MatchCallDragonTamer_Nicolas_Intro1[] = _("I'll become legendary as the");
 const u8 gText_MatchCallDragonTamer_Nicolas_Intro2[] = _("o mais forte um dia!");
 
@@ -233,14 +233,14 @@ const u8 gText_MatchCallBattleGirl_Cyndy_Pokemon[] = _("Speedy FIGHTING type.");
 const u8 gText_MatchCallBattleGirl_Cyndy_Intro1[] = _("If my POKéMON lose,");
 const u8 gText_MatchCallBattleGirl_Cyndy_Intro2[] = _("vou continuar lutando!");
 
-const u8 gText_MatchCallParasolLady_Madeline_Strategy[] = _("Vao, vao, meus Pokémon!");
+const u8 gText_MatchCallParasolLady_Madeline_Strategy[] = _("Vão, vão, meus Pokémon!");
 const u8 gText_MatchCallParasolLady_Madeline_Pokemon[] = _("I'll raise anything.");
 const u8 gText_MatchCallParasolLady_Madeline_Intro1[] = _("UV rays are your skin's");
 const u8 gText_MatchCallParasolLady_Madeline_Intro2[] = _("enemy. Get protected.");
 
 const u8 gText_MatchCallSwimmer_Jenny_Strategy[] = _("Sem piedade!");
 const u8 gText_MatchCallSwimmer_Jenny_Pokemon[] = _("Cute WATER POKéMON.");
-const u8 gText_MatchCallSwimmer_Jenny_Intro1[] = _("Tenho fas demais.");
+const u8 gText_MatchCallSwimmer_Jenny_Intro1[] = _("Tenho fãs demais.");
 const u8 gText_MatchCallSwimmer_Jenny_Intro2[] = _("Dei entrevista na TV.");
 
 const u8 gText_MatchCallPicnicker_Diana_Strategy[] = _("Penso nisso e naquilo.");
@@ -255,8 +255,8 @@ const u8 gText_MatchCallTwins_AmyAndLiv_Intro2[] = _("but different desserts.");
 
 const u8 gText_MatchCallSailor_Ernest_Strategy[] = _("Resolvo tudo com força!");
 const u8 gText_MatchCallSailor_Ernest_Pokemon[] = _("Tipos Água e Lutador.");
-const u8 gText_MatchCallSailor_Ernest_Intro1[] = _("Marinheiro é durao!");
-const u8 gText_MatchCallSailor_Ernest_Intro2[] = _("Alguma reclamaçao?");
+const u8 gText_MatchCallSailor_Ernest_Intro1[] = _("Marinheiro é durão!");
+const u8 gText_MatchCallSailor_Ernest_Intro2[] = _("Alguma reclamação?");
 
 const u8 gText_MatchCallSailor_Cory_Strategy[] = _("Pronto pra lutar sempre!");
 const u8 gText_MatchCallSailor_Cory_Pokemon[] = _("Adoro Pokémon de Água!");
@@ -269,7 +269,7 @@ const u8 gText_MatchCallCollector_Edwin_Intro1[] = _("I want to collect all the"
 const u8 gText_MatchCallCollector_Edwin_Intro2[] = _("world's rare POKéMON.");
 
 const u8 gText_MatchCallPkmnBreeder_Lydia_Strategy[] = _("Conto com a força.");
-const u8 gText_MatchCallPkmnBreeder_Lydia_Pokemon[] = _("Pokémon sao meus filhos.");
+const u8 gText_MatchCallPkmnBreeder_Lydia_Pokemon[] = _("Pokémon são meus filhos.");
 const u8 gText_MatchCallPkmnBreeder_Lydia_Intro1[] = _("It takes knowledge and");
 const u8 gText_MatchCallPkmnBreeder_Lydia_Intro2[] = _("adoro criar Pokémon.");
 
@@ -328,8 +328,8 @@ const u8 gText_MatchCallRockinWhiz_Roxanne_Pokemon[] = _("Prefiro Pokémon duros
 const u8 gText_MatchCallRockinWhiz_Roxanne_Intro1[] = _("A LEADER of a big GYM bears");
 const u8 gText_MatchCallRockinWhiz_Roxanne_Intro2[] = _("muita responsabilidade.");
 
-const u8 gText_MatchCallTheBigHit_Brawly_Strategy[] = _("Açao física direta!");
-const u8 gText_MatchCallTheBigHit_Brawly_Pokemon[] = _("Pokémon Lutadores sao demais!");
+const u8 gText_MatchCallTheBigHit_Brawly_Strategy[] = _("Ação física direta!");
+const u8 gText_MatchCallTheBigHit_Brawly_Pokemon[] = _("Pokémon Lutadores são demais!");
 const u8 gText_MatchCallTheBigHit_Brawly_Intro1[] = _("The world awaits me as the");
 const u8 gText_MatchCallTheBigHit_Brawly_Intro2[] = _("próxima onda grande!");
 
@@ -339,11 +339,11 @@ const u8 gText_MatchCallSwellShock_Wattson_Intro1[] = _("One must never throw a"
 const u8 gText_MatchCallSwellShock_Wattson_Intro2[] = _("batalha. Nem eu posso.");
 
 const u8 gText_MatchCallPassionBurn_Flannery_Strategy[] = _("Battle aggressively.");
-const u8 gText_MatchCallPassionBurn_Flannery_Pokemon[] = _("Queimam de paixao!");
+const u8 gText_MatchCallPassionBurn_Flannery_Pokemon[] = _("Queimam de paixão!");
 const u8 gText_MatchCallPassionBurn_Flannery_Intro1[] = _("Completely wash away daily");
 const u8 gText_MatchCallPassionBurn_Flannery_Intro2[] = _("cansaço nas águas quentes!");
 
-const u8 gText_MatchCallReliableOne_Dad_Strategy[] = _("Adapto meu estilo à situaçao.");
+const u8 gText_MatchCallReliableOne_Dad_Strategy[] = _("Adapto meu estilo à situação.");
 const u8 gText_MatchCallReliableOne_Dad_Pokemon[] = _("Criados de forma equilibrada.");
 const u8 gText_MatchCallReliableOne_Dad_Intro1[] = _("I walk the 30 minutes from");
 const u8 gText_MatchCallReliableOne_Dad_Intro2[] = _("casa pra cá todo dia.");
@@ -371,15 +371,15 @@ const u8 gText_MatchCallEliteFour_Sidney_Intro2[] = _("faço parte da Elite Four
 const u8 gText_MatchCallEliteFour_Phoebe_Strategy[] = _("Confuse and confound.");
 const u8 gText_MatchCallEliteFour_Phoebe_Pokemon[] = _("There's nothing definite.");
 const u8 gText_MatchCallEliteFour_Phoebe_Intro1[] = _("I wonder how my grandma at");
-const u8 gText_MatchCallEliteFour_Phoebe_Intro2[] = _("do Mt. Pyre estao?");
+const u8 gText_MatchCallEliteFour_Phoebe_Intro2[] = _("do Mt. Pyre estão?");
 
 const u8 gText_MatchCallEliteFour_Glacia_Strategy[] = _("Uso itens pra ajudar.");
-const u8 gText_MatchCallEliteFour_Glacia_Pokemon[] = _("Paixao quente no frio do gelo!");
+const u8 gText_MatchCallEliteFour_Glacia_Pokemon[] = _("Paixão quente no frio do gelo!");
 const u8 gText_MatchCallEliteFour_Glacia_Intro1[] = _("The ICE type can be better");
 const u8 gText_MatchCallEliteFour_Glacia_Intro2[] = _("treinados nessa terra quente.");
 
 const u8 gText_MatchCallEliteFour_Drake_Strategy[] = _("Harness strong abilities.");
-const u8 gText_MatchCallEliteFour_Drake_Pokemon[] = _("A força pura dos Dragoes!");
+const u8 gText_MatchCallEliteFour_Drake_Pokemon[] = _("A força pura dos Dragões!");
 const u8 gText_MatchCallEliteFour_Drake_Intro1[] = _("I dedicate myself to the");
 const u8 gText_MatchCallEliteFour_Drake_Intro2[] = _("Pokémon que me salvaram.");
 

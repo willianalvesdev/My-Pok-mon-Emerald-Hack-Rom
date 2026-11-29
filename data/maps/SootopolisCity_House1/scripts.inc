@@ -36,7 +36,7 @@ SootopolisCity_House1_Text_DevelopedThisTM:
 
 SootopolisCity_House1_Text_ExplainBrickBreak:
 	.string "A TM31 tem Brick Break! É um golpe\n"
-	.string "tao terrível que nem consigo\l"
+	.string "tão terrível que nem consigo\l"
 	.string "explicar.$"
 
 SootopolisCity_House1_Text_Kecleon:

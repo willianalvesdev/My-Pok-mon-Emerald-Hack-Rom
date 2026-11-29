@@ -105,8 +105,8 @@ Route109_SeashoreHouse_Text_SeashoreHouseIntro:
 	.string "Sou o dono da Seashore House, mas\n"
 	.string "pode me chamar de Mr. Sea!\p"
 	.string "Adoro ver batalhas Pokémon cheias\n"
-	.string "de emoçao. Mostre esse fogo no\l"
-	.string "coraçao!\p"
+	.string "de emoção. Mostre esse fogo no\l"
+	.string "coração!\p"
 	.string "Se vencer todos os treinadores\n"
 	.string "daqui, vou recompensar seu\l"
 	.string "esforço.$"
@@ -121,7 +121,7 @@ Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
 	.string "batalhas incríveis!\p"
 	.string "Pra agradecer pelo espetáculo,\n"
 	.string "quero dar isto a você.\p"
-	.string "Sao seis garrafas de Soda Pop!$"
+	.string "São seis garrafas de Soda Pop!$"
 
 Route109_SeashoreHouse_Text_BagFull:
 	.string "Opa, sua bolsa ta cheia. Vou\n"
@@ -139,7 +139,7 @@ Route109_SeashoreHouse_Text_NotEnoughMoney:
 	.string "Você não tem dinheiro suficiente.$"
 
 Route109_SeashoreHouse_Text_ThatsTooBad:
-	.string "Nao? Que pena.$"
+	.string "Não? Que pena.$"
 
 Route109_SeashoreHouse_Text_DwayneIntro:
 	.string "Se quer batalhar na Seashore\n"
@@ -158,7 +158,7 @@ Route109_SeashoreHouse_Text_DwaynePostBattle:
 Route109_SeashoreHouse_Text_JohannaIntro:
 	.string "Batalha sem graça nem vale o\n"
 	.string "esforço.\p"
-	.string "É a emoçao que deixa treinadores e\n"
+	.string "É a emoção que deixa treinadores e\n"
 	.string "Pokémon mais fortes!$"
 
 Route109_SeashoreHouse_Text_JohannaDefeated:
@@ -169,7 +169,7 @@ Route109_SeashoreHouse_Text_JohannaPostBattle:
 	.string "tomar Soda Pop.$"
 
 Route109_SeashoreHouse_Text_SimonIntro:
-	.string "Vou mostrar como meus Pokémon sao\n"
+	.string "Vou mostrar como meus Pokémon são\n"
 	.string "incríveis, mas não vai chorar!$"
 
 Route109_SeashoreHouse_Text_SimonDefeated:
@@ -178,5 +178,5 @@ Route109_SeashoreHouse_Text_SimonDefeated:
 Route109_SeashoreHouse_Text_SimonPostBattle:
 	.string "Se um dos meus Pokémon soubesse\n"
 	.string "me levar nas costas pela água, eu\l"
-	.string "nao precisava mais desta boia.$"
+	.string "não precisava mais desta boia.$"
 

@@ -1403,7 +1403,7 @@ SootopolisCity_Text_GiantPokemonSuddenlyAppeared:
 	.string "Esses Pokémon gigantes apareceram\n"
 	.string "do nada no meio da cidade! Nunca\l"
 	.string "vi eles antes!\p"
-	.string "Por que tao brigando assim? Nao\n"
+	.string "Por que tão brigando assim? Não\n"
 	.string "podiam ser amigos?$"
 
 SootopolisCity_Text_WhatIsThatGreenPokemon:
@@ -1413,12 +1413,12 @@ SootopolisCity_Text_WhatIsThatGreenPokemon:
 SootopolisCity_Text_WhereDidLegendariesGo:
 	.string "Groudon e Kyogre... Pra onde\n"
 	.string "foram?\p"
-	.string "Será que vao causar seca ou chuva\n"
+	.string "Será que vão causar seca ou chuva\n"
 	.string "forte em outro lugar?$"
 
 SootopolisCity_Text_TwoPokemonArentAngry:
-	.string "Tenho a impressao de que esses\n"
-	.string "dois Pokémon não estao com raiva.\p"
+	.string "Tenho a impressão de que esses\n"
+	.string "dois Pokémon não estão com raiva.\p"
 	.string "Acho que não conseguem controlar\n"
 	.string "o próprio poder...$"
 
@@ -1438,7 +1438,7 @@ SootopolisCity_Text_ThatWasWicked:
 	.string "Nossa! Aquilo foi uma loucura!$"
 
 SootopolisCity_Text_GoRedAndBlueMon:
-	.string "Vai, Pokémon vermelho! Nao\n"
+	.string "Vai, Pokémon vermelho! Não\n"
 	.string "desiste, Pokémon azul!$"
 
 SootopolisCity_Text_DoYouKnowMonNames:
@@ -1480,14 +1480,14 @@ SootopolisCity_Text_PrettyMonCameFromSky:
 	.string "Um Pokémon bonito desceu do céu...$"
 
 SootopolisCity_Text_SootopolisWillBeWrecked:
-	.string "Ah, nao! Sootopolis City vai ser\n"
+	.string "Ah, não! Sootopolis City vai ser\n"
 	.string "destruída!$"
 
 SootopolisCity_Text_SootopolisDidntGetWrecked:
 	.string "Sootopolis City não foi destruída!$"
 
 SootopolisCity_Text_NoOrdinaryTourist:
-	.string "Hum! Veio até Sootopolis? Você nao\n"
+	.string "Hum! Veio até Sootopolis? Você não\n"
 	.string "é um turista comum.\p"
 	.string "Mas acho que isso também não faz\n"
 	.string "de você um turista extraordinário.$"
@@ -1525,7 +1525,7 @@ SootopolisCity_Text_CaveOfOriginSleepsToo:
 
 SootopolisCity_Text_SootopolisSkyBeautiful:
 	.string "Sootopolis nasceu na cratera de um\n"
-	.string "vulcao.\p"
+	.string "vulcão.\p"
 	.string "Quando você olha pra cima, vê as\n"
 	.string "bordas da cratera e o céu parece\l"
 	.string "um círculo.\p"
@@ -1533,7 +1533,7 @@ SootopolisCity_Text_SootopolisSkyBeautiful:
 	.string "mais bonito.$"
 
 SootopolisCity_Text_GiganticPokemonFight:
-	.string "Com dois Pokémon tao grandes\n"
+	.string "Com dois Pokémon tão grandes\n"
 	.string "brigando desse jeito, não tem\l"
 	.string "muito oque a gente possa fazer.$"
 
@@ -1552,7 +1552,7 @@ SootopolisCity_Text_WeatherWentWild:
 	.string "O tempo tava aberto hoje cedo,\n"
 	.string "mas...\p"
 	.string "Do nada vieram nuvens escuras,\n"
-	.string "chuva forte, raios e trovoes. O\l"
+	.string "chuva forte, raios e trovões. O\l"
 	.string "clima enlouqueceu!\p"
 	.string "Tudo por causa daqueles Pokémon?$"
 
@@ -1569,7 +1569,7 @@ SootopolisCity_Text_GroudonPleaseStop:
 	.string "inteira, não só Sootopolis!$"
 
 SootopolisCity_Text_AfterAllOurScheming:
-	.string "MAXIE: Entao Groudon e Kyogre nao\n"
+	.string "MAXIE: Então Groudon e Kyogre não\n"
 	.string "eram os únicos Pokémon antigos...\p"
 	.string "Depois de tantos planos e esforços\n"
 	.string "sem resultado, um único Pokémon\l"
@@ -1582,7 +1582,7 @@ SootopolisCity_Text_KyogreCalmDown:
 	.string "pra cá! É a Red Orb! Acalme-se,\l"
 	.string "Kyogre!\p"
 	.string "...\p"
-	.string "Nao adianta! Ele não responde!$"
+	.string "Não adianta! Ele não responde!$"
 
 SootopolisCity_Text_TryingMeaninglessToPokemon:
 	.string "ARCHIE: Kyogre e Groudon foram pra\n"
@@ -1599,7 +1599,7 @@ SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
 	.string "e Kyogre...\p"
 	.string "Os dois acordaram de um sono muito\n"
 	.string "longo.\p"
-	.string "Agora estao lutando com uma\n"
+	.string "Agora estão lutando com uma\n"
 	.string "energia que não conseguem\l"
 	.string "controlar.\p"
 	.string "{PLAYER}{KUN}, estar aqui deve significar\n"
@@ -1611,7 +1611,7 @@ SootopolisCity_Text_DoesThisMakeYourFearPokemon:
 	.string "STEVEN: Escute, {PLAYER}{KUN}.\p"
 	.string "Ver Groudon e Kyogre faz você ter\n"
 	.string "medo dos Pokémon?\p"
-	.string "Mas eles sao muito mais do que\n"
+	.string "Mas eles são muito mais do que\n"
 	.string "isso...\p"
 	.string "Por que estou perguntando? Você\n"
 	.string "já sabe.$"
@@ -1632,7 +1632,7 @@ SootopolisCity_Text_NeverBeenToSkyPillar:
 	.string "Nunca fui lá. Onde será que fica?$"
 
 SootopolisCity_Text_SoThatsRayquaza:
-	.string "STEVEN: Entao aquele é Rayquaza...\p"
+	.string "STEVEN: Então aquele é Rayquaza...\p"
 	.string "É incrível ver aqueles dois\n"
 	.string "Pokémon fugirem dele com medo...$"
 
@@ -1660,7 +1660,7 @@ SootopolisCity_Text_ThankYouForHelpAcceptThis:
 	.string "WALLACE: {PLAYER}{KUN}... Eu não me\n"
 	.string "enganei sobre você.\p"
 	.string "Graças à sua ajuda, Sootopolis...\n"
-	.string "Nao, Hoenn inteira foi salva.\p"
+	.string "Não, Hoenn inteira foi salva.\p"
 	.string "Em nome de todos, muito obrigado.\p"
 	.string "Aceite este presente.$"
 

@@ -38,7 +38,7 @@ RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon:
 	.string "Assim como as pessoas, tem\n"
 	.string "Pokémon machos e fêmeas.\p"
 	.string "Mas parece que ninguém sabe\n"
-	.string "direito como eles sao diferentes.$"
+	.string "direito como eles são diferentes.$"
 
 RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor:
 	.string "O homem da casa ao lado me deu\n"

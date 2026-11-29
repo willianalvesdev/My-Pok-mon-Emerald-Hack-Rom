@@ -57,6 +57,6 @@ RustboroCity_House1_Text_AnyPokemonCanBeCute:
 RustboroCity_House1_Text_AllSortsOfPlaces:
 	.string "Em todo lugar tem gente e Pokémon\n"
 	.string "diferentes.\p"
-	.string "Acho isso tao legal que quero\n"
+	.string "Acho isso tão legal que quero\n"
 	.string "conhecer todos os cantos.$"
 

@@ -619,7 +619,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_PATTERN)] =
     {
-        .text = COMPOUND_STRING("PADRAO"),
+        .text = COMPOUND_STRING("PADRÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_VOLT_ABSORB),
         .enabled = TRUE,
     },

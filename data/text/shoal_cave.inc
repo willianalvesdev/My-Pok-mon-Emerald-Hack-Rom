@@ -27,20 +27,20 @@ ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
 	.string "vai gostar, pode ter certeza. O\l"
 	.string "som da Shell Bell é bonito demais!\l"
 	.string "Dá pra buscar os ingredientes todo\l"
-	.string "dia, entao posso fazer outras.$"
+	.string "dia, então posso fazer outras.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell:
 	.string "Ah... É mesmo... Eu queria fazer\n"
 	.string "uma Shell Bell...$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
-	.string "Nao vai caber na sua bolsa. Libera\n"
+	.string "Não vai caber na sua bolsa. Libera\n"
 	.string "espaço e volta pra buscar uma\l"
 	.string "Shell Bell.$"
 
 ShoalCave_Text_WasShoalSaltNowNothing:
 	.string "Tinha Shoal Salt aqui, mas agora\n"
-	.string "nao tem nada.$"
+	.string "não tem nada.$"
 
 ShoalCave_Text_WasShoallShellNowNothing:
 	.string "Tinha uma Shoal Shell aqui, mas\n"

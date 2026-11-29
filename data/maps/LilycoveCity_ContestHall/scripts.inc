@@ -316,16 +316,16 @@ LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
 	.string "E hoje ganhou o de inteligência\n"
 	.string "também!\p"
 	.string "Daqui a pouco ele faz minha\n"
-	.string "declaraçao de imposto.$"
+	.string "declaração de imposto.$"
 
 LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
 	.string "Já participei de vários concursos e\n"
 	.string "tô entendendo como funciona.\p"
 	.string "Num concurso de estilo, os golpes\n"
 	.string "estilosos rendem boas\l"
-	.string "apresentaçoes.\p"
+	.string "apresentações.\p"
 	.string "Mas golpes de inteligência ou\n"
-	.string "fofura não funcionam tao bem, por\l"
+	.string "fofura não funcionam tão bem, por\l"
 	.string "exemplo.$"
 
 LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
@@ -336,8 +336,8 @@ LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
 
 LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous:
 	.string "Nossa, esse lugar é enorme!\p"
-	.string "Até o clima aqui é diferente. Nao\n"
-	.string "parece um salao de concurso do\l"
+	.string "Até o clima aqui é diferente. Não\n"
+	.string "parece um salão de concurso do\l"
 	.string "interior.$"
 
 LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal:
@@ -354,7 +354,7 @@ LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest:
 LilycoveCity_ContestHall_Text_EnteredWrongContest:
 	.string "Ai, ai, ai... Entrei no concurso\n"
 	.string "errado.\p"
-	.string "Meu Pokémon é durao, mas inscrevi\n"
+	.string "Meu Pokémon é durão, mas inscrevi\n"
 	.string "ele no concurso de inteligência...\p"
 	.string "Vai lá! Usa Rock Smash com cara de\n"
 	.string "quem sabe matemática!$"
@@ -362,7 +362,7 @@ LilycoveCity_ContestHall_Text_EnteredWrongContest:
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
 	.string "Passei anos usando tudo oque sei\n"
 	.string "pra criar este Pokémon inteligente.\p"
-	.string "Ele não vai perder tao fácil pro\n"
+	.string "Ele não vai perder tão fácil pro\n"
 	.string "Pokémon de um novato.\p"
 	.string "Minha querida, você ta vendo isso?$"
 
@@ -370,12 +370,12 @@ LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext:
 	.string "É agora!\p"
 	.string "Se meu Pokémon usar um golpe de\n"
 	.string "inteligência na próxima\l"
-	.string "apresentaçao, o público vai à\l"
+	.string "apresentação, o público vai à\l"
 	.string "loucura!$"
 
 LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife:
-	.string "Ah, nao!\p"
-	.string "O Leech Life do meu Zubat é tao\n"
+	.string "Ah, não!\p"
+	.string "O Leech Life do meu Zubat é tão\n"
 	.string "fofo que eu usei várias vezes!\p"
 	.string "Mas esse povo não gostou nada!$"
 
@@ -386,7 +386,7 @@ LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves:
 	.string "Mesmo quando usam a mesma espécie\n"
 	.string "de Pokémon, os treinadores\l"
 	.string "escolhem golpes diferentes nas\l"
-	.string "apresentaçoes.\p"
+	.string "apresentações.\p"
 	.string "Cada um tem seu estilo, igual nas\n"
 	.string "batalhas.$"
 
@@ -394,13 +394,13 @@ LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
 	.string "Esses Pokémon parecem bem mais\n"
 	.string "inteligentes que os treinadores\l"
 	.string "deles.\p"
-	.string "E olha que uns ainda tao comendo\n"
+	.string "E olha que uns ainda tão comendo\n"
 	.string "o próprio troféu.$"
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
 	.string "No fim das contas, ainda prefiro\n"
 	.string "os concursos de inteligência.\p"
-	.string "Aquele verde... É tao... Tao...\n"
+	.string "Aquele verde... É tão... Tão...\n"
 	.string "legal.$"
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
@@ -410,11 +410,11 @@ LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
 	.string "JUIZ: Ah, que Pokémon lindos!\p"
-	.string "Fiquei tao distraído olhando que\n"
+	.string "Fiquei tão distraído olhando que\n"
 	.string "quase esqueci de dar as notas!$"
 
 LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty:
-	.string "Nao existe outro Pokémon tao lindo\n"
+	.string "Não existe outro Pokémon tão lindo\n"
 	.string "quanto o meu.\p"
 	.string "Todo mundo vai ficar olhando só\n"
 	.string "pra ele.$"
@@ -431,7 +431,7 @@ LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam:
 	.string "Esse Aurora Beam brilha tanto que\n"
 	.string "o juiz nem vai conseguir enxergar!\p"
 	.string "Espera... Assim ele também não vai\n"
-	.string "ver a apresentaçao!$"
+	.string "ver a apresentação!$"
 
 LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
 	.string "Esse Pokémon lindo parece comigo\n"
@@ -461,17 +461,17 @@ LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone:
 LilycoveCity_ContestHall_Text_InTheMiddleOfContest:
 	.string "APRESENTADOR: Opa! Estamos no\n"
 	.string "meio de um concurso!\p"
-	.string "Faça sua inscriçao no balcao e\n"
+	.string "Faça sua inscrição no balcão e\n"
 	.string "depois venha participar, tudo bem?$"
 
 LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals:
-	.string "JUIZ: Que apresentaçoes mais\n"
+	.string "JUIZ: Que apresentações mais\n"
 	.string "fofas!\p"
 	.string "Meu Deus! Que Water Sport\n"
 	.string "adorável!$"
 
 LilycoveCity_ContestHall_Text_MyAzurillWasDistracted:
-	.string "Ah, nao... Meu querido Azurill se\n"
+	.string "Ah, não... Meu querido Azurill se\n"
 	.string "distraiu olhando outro Pokémon.$"
 
 LilycoveCity_ContestHall_Text_NeverWonBattleButContest:
@@ -483,14 +483,14 @@ LilycoveCity_ContestHall_Text_NeverWonBattleButContest:
 LilycoveCity_ContestHall_Text_PetalDanceIsMarvel:
 	.string "O Petal Dance do meu Pokémon é\n"
 	.string "lindo.\p"
-	.string "Nao vou deixar ninguém atrapalhar\n"
-	.string "a apresentaçao dele.$"
+	.string "Não vou deixar ninguém atrapalhar\n"
+	.string "a apresentação dele.$"
 
 LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter:
-	.string "Os Pokémon de todo mundo sao\n"
+	.string "Os Pokémon de todo mundo são\n"
 	.string "muito fofos.\p"
 	.string "Mas quando o meu fizer uma\n"
-	.string "apresentaçao de fofura...\p"
+	.string "apresentação de fofura...\p"
 	.string "Tenho certeza que vai ser o mais\n"
 	.string "fofo de todos.$"
 

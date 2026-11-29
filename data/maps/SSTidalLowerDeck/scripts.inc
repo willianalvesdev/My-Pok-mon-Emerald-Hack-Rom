@@ -17,11 +17,11 @@ SSTidalLowerDeck_Text_PhillipIntro:
 	.string "Vamos fazer uma batalha rápida!$"
 
 SSTidalLowerDeck_Text_PhillipDefeat:
-	.string "Irmaozinho, perdi!$"
+	.string "Irmãozinho, perdi!$"
 
 SSTidalLowerDeck_Text_PhillipPostBattle:
-	.string "Somos os irmaos da limpeza!\p"
-	.string "O mais velho joga o sabao e o mais\n"
+	.string "Somos os irmãos da limpeza!\p"
+	.string "O mais velho joga o sabão e o mais\n"
 	.string "novo esfrega!$"
 
 SSTidalLowerDeck_Text_LeonardIntro:
@@ -30,10 +30,10 @@ SSTidalLowerDeck_Text_LeonardIntro:
 	.string "aqui sem problema.$"
 
 SSTidalLowerDeck_Text_LeonardDefeat:
-	.string "Irmao, perdi!$"
+	.string "Irmão, perdi!$"
 
 SSTidalLowerDeck_Text_LeonardPostBattle:
-	.string "Somos os irmaos da limpeza!\p"
-	.string "O mais velho joga o sabao e o mais\n"
+	.string "Somos os irmãos da limpeza!\p"
+	.string "O mais velho joga o sabão e o mais\n"
 	.string "novo esfrega!$"
 

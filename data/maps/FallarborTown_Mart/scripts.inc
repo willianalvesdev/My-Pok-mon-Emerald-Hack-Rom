@@ -47,7 +47,7 @@ FallarborTown_Mart_EventScript_Skitty::
 	end
 
 FallarborTown_Mart_Text_DecidingSkittyEvolve:
-	.string "Nao consigo decidir se faço meu\n"
+	.string "Não consigo decidir se faço meu\n"
 	.string "SKITTY evoluir.\p"
 	.string "É só usar esta MOON STONE, mas ta\n"
 	.string "difícil escolher...\p"

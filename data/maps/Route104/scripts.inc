@@ -998,7 +998,7 @@ Route104_Text_BrineyLivesInSeasideCottage:
 	.string "Mr. Briney mora naquela casa à\n"
 	.string "beira-mar.\p"
 	.string "Ele já foi um grande marinheiro e\n"
-	.string "nao tinha medo nem das piores\l"
+	.string "não tinha medo nem das piores\l"
 	.string "tempestades.$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
@@ -1043,9 +1043,9 @@ Route104_Text_TMsAreOneTimeUse:
 Route104_Text_DontNeedThisTakeIt:
 	.string "A floricultura começou a vender\n"
 	.string "mudas.\p"
-	.string "Fiquei tao feliz que comprei mais\n"
+	.string "Fiquei tão feliz que comprei mais\n"
 	.string "do que precisava.\p"
-	.string "Nao preciso mais desta White Herb.\n"
+	.string "Não preciso mais desta White Herb.\n"
 	.string "Quer ficar com ela?$"
 
 Route104_Text_FlowerShopSellingSaplings:
@@ -1091,17 +1091,17 @@ Route104_Text_MayHowsYourPokedex:
 
 Route104_Text_MayMinesDecentLetsBattle:
 	.string "A minha ta ficando bem completa.\n"
-	.string "Entao... Que tal uma batalha?$"
+	.string "Então... Que tal uma batalha?$"
 
 Route104_Text_MayHaventRaisedPokemon:
 	.string "MAY: Ué, oque foi?\p"
-	.string "Nao anda capturando ou treinando\n"
+	.string "Não anda capturando ou treinando\n"
 	.string "seus Pokémon?\p"
 	.string "Assim não dá pra ser um bom\n"
 	.string "treinador!$"
 
 Route104_Text_MayLetsBattle:
-	.string "MAY: E entao? Vamos batalhar aqui\n"
+	.string "MAY: E então? Vamos batalhar aqui\n"
 	.string "mesmo?$"
 
 Route104_Text_MayIntro:

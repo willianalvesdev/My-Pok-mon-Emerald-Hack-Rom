@@ -419,7 +419,7 @@ RusturfTunnel_EventScript_Mike::
 	end
 
 RusturfTunnel_Text_ComeAndGetSome:
-	.string "Oque, você vem? Entao vem\n"
+	.string "Oque, você vem? Então vem\n"
 	.string "enfrentar!$"
 
 RusturfTunnel_Text_Peeko:
@@ -442,7 +442,7 @@ RusturfTunnel_Text_GruntTakePackage:
 	.string "O chefe disse que era um trabalho\n"
 	.string "fácil. Só precisava roubar um\l"
 	.string "pacote da Devon.\p"
-	.string "Tsc! Quer tanto de volta? Entao\n"
+	.string "Tsc! Quer tanto de volta? Então\n"
 	.string "pega!$"
 
 RusturfTunnel_Text_PeekoGladToSeeYouSafe:
@@ -501,13 +501,13 @@ RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
 	.string "Do outro lado desta pedra... Meu\n"
 	.string "namorado ta lá.\p"
 	.string "Ele não cava só pra vir me ver.\p"
-	.string "Machuca as maos trabalhando pra\n"
+	.string "Machuca as mãos trabalhando pra\n"
 	.string "ajudar todo mundo.$"
 
 RusturfTunnel_Text_MikeIntro:
 	.string "Um homem selvagem das montanhas é\n"
 	.string "um montanhês, né?\p"
-	.string "Entao por que um Pokémon das\n"
+	.string "Então por que um Pokémon das\n"
 	.string "montanhas não é um pokémonhês?$"
 
 RusturfTunnel_Text_MikeDefeat:

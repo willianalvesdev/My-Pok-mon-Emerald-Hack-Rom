@@ -103,13 +103,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Lifestyle[] = {
     },
     [EC_INDEX(EC_WORD_LESSONS)] =
     {
-        .text = COMPOUND_STRING("LIÇOES"),
+        .text = COMPOUND_STRING("LIÇÕES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LETTER),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_INFORMATION)] =
     {
-        .text = COMPOUND_STRING("INFORMAÇOES"),
+        .text = COMPOUND_STRING("INFORMAÇÕES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LIFE),
         .enabled = TRUE,
     },
@@ -163,7 +163,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Lifestyle[] = {
     },
     [EC_INDEX(EC_WORD_TELEVISION)] =
     {
-        .text = COMPOUND_STRING("TELEVISAO"),
+        .text = COMPOUND_STRING("TELEVISÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_PHONE),
         .enabled = TRUE,
     },

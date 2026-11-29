@@ -23,7 +23,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_GREAT_APPEAL_BUT_NO_MORE_MOVES] =
     {
-        .description = COMPOUND_STRING("Grande apelo, mas nao\n"
+        .description = COMPOUND_STRING("Grande apelo, mas não\n"
         "poderá agir mais depois."),
         .effectType = CONTEST_EFFECT_TYPE_APPEAL,
         .appeal = 80,
@@ -160,10 +160,10 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_SHIFT_JUDGE_ATTENTION] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Tira a atençao do JUIZ dos\n"
+        .description = COMPOUND_STRING("Tira a atenção do JUIZ dos\n"
         "outros."),
         #else
-        .description = COMPOUND_STRING("Tira a atençao do JUIZ dos\n"
+        .description = COMPOUND_STRING("Tira a atenção do JUIZ dos\n"
         "outros."),
         #endif
         .effectType = CONTEST_EFFECT_TYPE_WORSEN,
@@ -174,7 +174,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_STARTLE_MON_WITH_JUDGES_ATTENTION] =
     {
         .description = COMPOUND_STRING("Assusta o POKéMON que\n"
-        "chamou a atençao do JUIZ."),
+        "chamou a atenção do JUIZ."),
         .effectType = CONTEST_EFFECT_TYPE_STARTLE_MONS,
         .appeal = 20,
         .jam = 10,
@@ -256,7 +256,7 @@ const struct ContestEffect gContestEffects[] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
         .description = COMPOUND_STRING("Deixa nervosos os POKéMON\n"
-        "que agirao depois."),
+        "que agirão depois."),
         #else
         .description = COMPOUND_STRING("Makes all POKéMON after\nthe user nervous."),
         #endif
@@ -267,7 +267,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_WORSEN_CONDITION_OF_PREV_MONS] =
     {
-        .description = COMPOUND_STRING("Piora a condiçao de quem já\n"
+        .description = COMPOUND_STRING("Piora a condição de quem já\n"
         "se apresentou."),
         .effectType = CONTEST_EFFECT_TYPE_WORSEN,
         .appeal = 30,
@@ -277,7 +277,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_BADLY_STARTLES_MONS_IN_GOOD_CONDITION] =
     {
         .description = COMPOUND_STRING("Assusta muito POKéMON em\n"
-        "boa condiçao."),
+        "boa condição."),
         .effectType = CONTEST_EFFECT_TYPE_STARTLE_MONS,
         .appeal = 30,
         .jam = 10,
@@ -303,7 +303,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_APPEAL_AS_GOOD_AS_PREV_ONES] =
     {
-        .description = COMPOUND_STRING("O apelo fica tao bom quanto\n"
+        .description = COMPOUND_STRING("O apelo fica tão bom quanto\n"
         "os anteriores."),
         .effectType = CONTEST_EFFECT_TYPE_SPECIAL_APPEAL,
         .appeal = 10,
@@ -312,7 +312,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_APPEAL_AS_GOOD_AS_PREV_ONE] =
     {
-        .description = COMPOUND_STRING("O apelo fica tao bom quanto\n"
+        .description = COMPOUND_STRING("O apelo fica tão bom quanto\n"
         "o anterior."),
         .effectType = CONTEST_EFFECT_TYPE_SPECIAL_APPEAL,
         .appeal = 10,
@@ -375,7 +375,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_IMPROVE_CONDITION_PREVENT_NERVOUSNESS] =
     {
-        .description = COMPOUND_STRING("Melhora a condiçao e evita o\n"
+        .description = COMPOUND_STRING("Melhora a condição e evita o\n"
         "nervosismo."),
         .effectType = CONTEST_EFFECT_TYPE_SPECIAL_APPEAL,
         .appeal = 10,
@@ -385,7 +385,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_BETTER_WITH_GOOD_CONDITION] =
     {
         .description = COMPOUND_STRING("Funciona melhor se estiver\n"
-        "em boa condiçao."),
+        "em boa condição."),
         .effectType = CONTEST_EFFECT_TYPE_SPECIAL_APPEAL,
         .appeal = 10,
         .jam = 0,

@@ -97,7 +97,7 @@ ProfileMan_Text_CollectTrainerProfiles:
 	.string "de treinadores Pokémon.$"
 
 ProfileMan_Text_MayISeeYourProfile:
-	.string "E entao, posso ver seu perfil?$"
+	.string "E então, posso ver seu perfil?$"
 
 ProfileMan_Text_EasyChatExplanation:
 	.string "Você cria um perfil juntando\n"
@@ -105,11 +105,11 @@ ProfileMan_Text_EasyChatExplanation:
 	.string "Vou mostrar um exemplo com quatro\n"
 	.string "partes. Pode trocar cada uma delas\l"
 	.string "pra deixar do seu jeito.\p"
-	.string "Tem várias opçoes, organizadas em\n"
+	.string "Tem várias opções, organizadas em\n"
 	.string "grupos como Pokémon, dia a dia e\l"
 	.string "passatempos.\p"
 	.string "Escolha um grupo pra abrir a lista\n"
-	.string "e depois escolha uma opçao.\p"
+	.string "e depois escolha uma opção.\p"
 	.string "Repita com as outras partes e seu\n"
 	.string "perfil vai ficar pronto.$"
 
@@ -151,5 +151,5 @@ ProfileMan_Text_FantasticProfile:
 @ Unused
 ProfileMan_Text_YouKnowSecretSaying:
 	.string "Ah, conhece a frase secreta!\p"
-	.string "Entao agora faz parte do Mystery\n"
+	.string "Então agora faz parte do Mystery\n"
 	.string "Event Club!$"

@@ -494,13 +494,13 @@ BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven:
 
 BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser:
 	.string "Recebam com uma grande\n"
-	.string "comemoraçao o PALACE MAVEN,\l"
+	.string "comemoração o PALACE MAVEN,\l"
 	.string "SPENSER!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro:
 	.string "SPENSER: Meu corpo está sempre ao\n"
 	.string "lado dos Pokémon!\p"
-	.string "Meu coraçao bate junto com o\n"
+	.string "Meu coração bate junto com o\n"
 	.string "deles!\p"
 	.string "Jovem treinador! Você acredita nos\n"
 	.string "seus Pokémon?\p"
@@ -510,7 +510,7 @@ BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro:
 	.string "companheiros!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons:
-	.string "Mostre aqui a ligaçao que você tem\n"
+	.string "Mostre aqui a ligação que você tem\n"
 	.string "com seus Pokémon!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle:
@@ -532,7 +532,7 @@ BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol:
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime:
 	.string "SPENSER: Seus Pokémon têm um\n"
-	.string "olhar tao puro...\p"
+	.string "olhar tão puro...\p"
 	.string "Vou esperar pela chance de\n"
 	.string "encontrar vocês de novo.$"
 
@@ -552,7 +552,7 @@ BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah:
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable:
 	.string "SPENSER: Que show! Mesmo dando\n"
-	.string "tudo de si, meus companheiros nao\l"
+	.string "tudo de si, meus companheiros não\l"
 	.string "venceram você.\p"
 	.string "O trabalho em equipe de vocês é de\n"
 	.string "admirar!\p"

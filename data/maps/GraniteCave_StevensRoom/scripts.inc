@@ -81,7 +81,7 @@ GraniteCave_StevensRoom_Movement_StevenExitSouth:
 
 GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
 	.string "Meu nome é STEVEN.\p"
-	.string "Gosto de pedras raras, entao vivo\n"
+	.string "Gosto de pedras raras, então vivo\n"
 	.string "viajando por aí.\p"
 	.string "Ah? Uma LETTER pra mim?$"
 
@@ -99,7 +99,7 @@ GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
 	.string "STEVEN: Seus POKÉMONS parecem\n"
 	.string "muito bons.\p"
 	.string "Se continuar treinando, acho que\n"
-	.string "um dia pode até virar campeao da\l"
+	.string "um dia pode até virar campeão da\l"
 	.string "POKéMON LEAGUE.\p"
 	.string "Já que a gente se conheceu, vamos\n"
 	.string "registrar nossos contatos no\l"

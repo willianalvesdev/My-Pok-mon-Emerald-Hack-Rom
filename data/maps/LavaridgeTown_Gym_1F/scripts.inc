@@ -180,12 +180,12 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 	end
 
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
-	.string "Ei, tudo certo, futuro campeao\n"
+	.string "Ei, tudo certo, futuro campeão\n"
 	.string "{PLAYER}?\p"
 	.string "FLANNERY, a líder de LAVARIDGE,\n"
 	.string "usa POKÉMONS do tipo Fogo.\p"
-	.string "A paixao dela pelos POKÉMONS\n"
-	.string "queima mais que um vulcao.\p"
+	.string "A paixão dela pelos POKÉMONS\n"
+	.string "queima mais que um vulcão.\p"
 	.string "Cuidado pra não se queimar! Use\n"
 	.string "Água pra esfriar essa batalha e vá\l"
 	.string "com tudo!$"
@@ -203,7 +203,7 @@ LavaridgeTown_Gym_1F_Text_ColeDefeat:
 
 LavaridgeTown_Gym_1F_Text_ColePostBattle:
 	.string "Ficar enterrado na areia quente\n"
-	.string "ajuda a circulaçao.\p"
+	.string "ajuda a circulação.\p"
 	.string "Também alivia dores nas juntas.$"
 
 LavaridgeTown_Gym_1F_Text_AxleIntro:
@@ -264,10 +264,10 @@ LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
 
 LavaridgeTown_Gym_B1F_Text_JaceIntro:
 	.string "Vamos logo! Antes que minha\n"
-	.string "empolgaçao esfrie!$"
+	.string "empolgação esfrie!$"
 
 LavaridgeTown_Gym_B1F_Text_JaceDefeat:
-	.string "Ta tao quente, mas meu coraçao\n"
+	.string "Ta tão quente, mas meu coração\n"
 	.string "parece de gelo...$"
 
 LavaridgeTown_Gym_B1F_Text_JacePostBattle:
@@ -276,7 +276,7 @@ LavaridgeTown_Gym_B1F_Text_JacePostBattle:
 	.string "nossa líder.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
-	.string "Viu como as chamas estao fortes?\n"
+	.string "Viu como as chamas estão fortes?\n"
 	.string "É porque já sabem que vou ganhar!$"
 
 LavaridgeTown_Gym_B1F_Text_JeffDefeat:
@@ -289,22 +289,22 @@ LavaridgeTown_Gym_B1F_Text_JeffPostBattle:
 
 LavaridgeTown_Gym_B1F_Text_EliIntro:
 	.string "Adoro montanhas, principalmente\n"
-	.string "vulcoes.$"
+	.string "vulcões.$"
 
 LavaridgeTown_Gym_B1F_Text_EliDefeat:
 	.string "Parece que eu perdi sem conseguir\n"
 	.string "tomar o controle da luta.$"
 
 LavaridgeTown_Gym_B1F_Text_EliPostBattle:
-	.string "Fiquei aqui porque virei fa da\n"
+	.string "Fiquei aqui porque virei fã da\n"
 	.string "força de FLANNERY.\p"
 	.string "Hehehehe.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
-	.string "Bem-vindo... Nao, espera.\p"
+	.string "Bem-vindo... Não, espera.\p"
 	.string "Treinador insignificante, que bom\n"
 	.string "que chegou até aqui!\p"
-	.string "Confiaram a mim o... Nao, espera.\p"
+	.string "Confiaram a mim o... Não, espera.\p"
 	.string "Sou FLANNERY, a líder deste\n"
 	.string "ginásio!\p"
 	.string "É... Não me subestime só porque\n"
@@ -317,10 +317,10 @@ LavaridgeTown_Gym_1F_Text_FlanneryIntro:
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "Ah... Acho que exagerei...\p"
 	.string "Faz pouco tempo que virei líder.\p"
-	.string "Tentei demais ser alguém que nao\n"
+	.string "Tentei demais ser alguém que não\n"
 	.string "sou.\p"
 	.string "Preciso fazer as coisas do meu\n"
-	.string "jeito. Senao, meus POKÉMONS ficam\l"
+	.string "jeito. Senão, meus POKÉMONS ficam\l"
 	.string "confusos.\p"
 	.string "Obrigada por me ensinar isso. Você\n"
 	.string "merece isto.$"
@@ -342,7 +342,7 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 	.string "Esse golpe causa muito dano.\p"
 	.string "Mas também reduz bastante o\n"
 	.string "Ataque Especial de quem usa. Pode\l"
-	.string "nao ser a melhor escolha pra\l"
+	.string "não ser a melhor escolha pra\l"
 	.string "batalhas longas.$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
@@ -371,13 +371,13 @@ LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
 	.string "batalha!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
-	.string "Ufa! Quase entrando em erupçao!$"
+	.string "Ufa! Quase entrando em erupção!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
 	.string "FLANNERY: Perdi, mas tô muito\n"
 	.string "satisfeita.\p"
-	.string "Nao é sempre que consigo\n"
-	.string "aproveitar uma batalha tao quente.\p"
+	.string "Não é sempre que consigo\n"
+	.string "aproveitar uma batalha tão quente.\p"
 	.string "Vamos fazer outra dessas um dia!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
@@ -388,6 +388,6 @@ LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
 	.string "Vamos esquentar tudo com outra\n"
 	.string "batalha!\p"
 	.string "Ah, espera. Você só tem um\n"
-	.string "POKÉMON em condiçoes de lutar?\p"
+	.string "POKÉMON em condições de lutar?\p"
 	.string "Volte com pelo menos dois quando\n"
 	.string "vier me desafiar.$"

@@ -31,26 +31,26 @@ CableClub_Text_NeedTwoMonsToTrade:
 	.string "pelo menos dois Pokémon.$"
 
 CableClub_Text_CantTradeEnigmaBerry:
-	.string "Nao dá pra trocar um Pokémon\n"
+	.string "Não dá pra trocar um Pokémon\n"
 	.string "segurando {STR_VAR_1} Berry.$"
 
 gText_PleaseWaitForLink::
 	.string "Aguarde...\p"
-	.string "Botao B: Cancelar$"
+	.string "Botão B: Cancelar$"
 
 gText_ConfirmLinkWhenPlayersReady::
 	.string "Quando todos estiverem prontos...\n"
-	.string "Botao A: Confirmar Botao B:\l"
+	.string "Botão A: Confirmar Botão B:\l"
 	.string "Cancelar$"
 
 gText_ConfirmStartLinkWithXPlayers::
 	.string "Conectar {STR_VAR_1}\n"
-	.string "jogadores. Botao A: Confirmar\l"
-	.string "Botao B: Cancelar$"
+	.string "jogadores. Botão A: Confirmar\l"
+	.string "Botão B: Cancelar$"
 
 gText_AwaitingLinkup::
-	.string "Aguardando conexao...\p"
-	.string "Botao B: Cancelar$"
+	.string "Aguardando conexão...\p"
+	.string "Botão B: Cancelar$"
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
@@ -71,7 +71,7 @@ Text_SomeoneIsNotReadyToLink:
 
 Text_LinkErrorPleaseReset:
 	.string "Desculpa, houve um erro de\n"
-	.string "conexao... Reinicie e tente de\l"
+	.string "conexão... Reinicie e tente de\l"
 	.string "novo.$"
 
 Text_PlayersMadeDifferentSelections:
@@ -86,11 +86,11 @@ CableClub_Text_IncorrectNumberOfParticipants:
 	.string "errado.$"
 
 CableClub_Text_CantSingleBattleWithXPlayers:
-	.string "O modo de batalha individual nao\n"
+	.string "O modo de batalha individual não\n"
 	.string "aceita {STR_VAR_1} jogadores.$"
 
 CableClub_Text_CantDoubleBattleWithXPlayers:
-	.string "O modo de batalha em dupla nao\n"
+	.string "O modo de batalha em dupla não\n"
 	.string "aceita {STR_VAR_1} jogadores.$"
 
 CableClub_Text_NeedFourPlayers:
@@ -102,11 +102,11 @@ CableClub_Text_PleaseConfirmNumberAndRestart:
 	.string "comece de novo.$"
 
 Text_TerminateLinkConfirmation:
-	.string "A conexao vai terminar se você\n"
+	.string "A conexão vai terminar se você\n"
 	.string "sair da sala. Tudo bem?$"
 
 Text_TerminateLinkPleaseWait:
-	.string "Encerrando a conexao... Você será\n"
+	.string "Encerrando a conexão... Você será\n"
 	.string "levado pra fora da sala. Aguarde.$"
 
 CableClub_Text_TooBusyToNotice:
@@ -114,13 +114,13 @@ CableClub_Text_TooBusyToNotice:
 	.string "pra perceber...$"
 
 CableClub_Text_GotToLookAtTrainerCard:
-	.string "Legal! Você viu o cartao de\n"
+	.string "Legal! Você viu o cartão de\n"
 	.string "treinador de {STR_VAR_1}!$"
 
 CableClub_Text_GotToLookAtColoredTrainerCard:
-	.string "Legal! Você viu o cartao de\n"
+	.string "Legal! Você viu o cartão de\n"
 	.string "treinador de {STR_VAR_1}!\p"
-	.string "É um cartao {STR_VAR_2}!$"
+	.string "É um cartão {STR_VAR_2}!$"
 
 BattleColosseum_2P_Text_TakePlaceStartBattle:
 	.string "Vá ao seu lugar e comece a\n"
@@ -134,8 +134,8 @@ RecordCorner_Text_ThanksForComing:
 	.string "Obrigado pela visita.$"
 
 CableClub_Text_TrainerCardDataOverwritten:
-	.string "Os dados do cartao de treinador\n"
-	.string "serao substituídos.$"
+	.string "Os dados do cartão de treinador\n"
+	.string "serão substituídos.$"
 
 CableClub_Text_HopeToSeeYouAgain:
 	.string "Espero ver você de novo!$"
@@ -143,7 +143,7 @@ CableClub_Text_HopeToSeeYouAgain:
 CableClub_Text_NotSetUpForFarAwayRegion:
 	.string "Desculpa. Ainda não estamos\n"
 	.string "preparados pra fazer trocas com\l"
-	.string "treinadores de outra regiao\l"
+	.string "treinadores de outra região\l"
 	.string "distante...$"
 
 CableClub_Text_OtherTrainerNotReady:
@@ -162,9 +162,9 @@ RecordCorner_Text_PlayerSentOverOneX:
 
 CableClub_Text_CantMixWithJapaneseGame:
 	.string "Desculpa, houve um erro de\n"
-	.string "transmissao.\p"
-	.string "Nao é possível misturar registros\n"
-	.string "com versoes japonesas de Ruby ou\l"
+	.string "transmissão.\p"
+	.string "Não é possível misturar registros\n"
+	.string "com versões japonesas de Ruby ou\l"
 	.string "Sapphire.\p"
 	.string "Também não dá pra misturar ao\n"
 	.string "mesmo tempo Emerald japonês e\l"
@@ -176,7 +176,7 @@ CableClub_Text_AdapterNotConnected:
 
 CableClub_Text_ParticipantsStepUpToCounter:
 	.string "Os participantes devem ir até o\n"
-	.string "balcao de atendimento.$"
+	.string "balcão de atendimento.$"
 
 @ Unused
 CableClub_Text_Hello:
@@ -207,7 +207,7 @@ CableClub_Text_GuideToVariousServices:
 	.string "Guia dos serviços do Wireless Club.$"
 
 CableClub_Text_CancelSelectedItem::
-	.string "Cancela a opçao escolhida no menu.$"
+	.string "Cancela a opção escolhida no menu.$"
 
 @ Unused
 CableClub_Text_WhichBattleMode:
@@ -257,7 +257,7 @@ MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo:
 	.string "Só participam Pokémon pequenos, de\n"
 	.string "até cerca de 70 centímetros.\p"
 	.string "Os que só nadam, cavam ou voam\n"
-	.string "nao sabem pular bem e não podem\l"
+	.string "não sabem pular bem e não podem\l"
 	.string "participar.\p"
 	.string "Se todos pularem no tempo certo,\n"
 	.string "coisas boas acontecem.$"
@@ -277,7 +277,7 @@ MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay:
 
 MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait:
 	.string "Oi, bem-vindo! Veio jogar por\n"
-	.string "comunicaçao sem fio?\p"
+	.string "comunicação sem fio?\p"
 	.string "Pode esperar um pouquinho?$"
 
 MossdeepCity_GameCorner_1F_Text_ComeAgain:
@@ -402,7 +402,7 @@ CableClub_Text_FirstTimeRightThisWay:
 	.string "Oi! Sou Teala.\p"
 	.string "Deve ser sua primeira vez aqui em\n"
 	.string "cima. Vou mostrar como funciona a\l"
-	.string "comunicaçao sem fio.\p"
+	.string "comunicação sem fio.\p"
 	.string "Primeiro vou apresentar este andar\n"
 	.string "do Centro Pokémon. Por aqui, por\l"
 	.string "favor.$"
@@ -426,7 +426,7 @@ CableClub_Text_AskAboutLinking:
 	.string "Sou Teala, atendente do segundo\n"
 	.string "andar do Centro Pokémon.\p"
 	.string "Quer perguntar alguma coisa sobre\n"
-	.string "as conexoes?$"
+	.string "as conexões?$"
 
 CableClub_Text_ExplainWirelessClub:
 	.string "Vou explicar como funciona o\n"
@@ -447,5 +447,5 @@ CableClub_Text_ExplainWirelessClub:
 	.string "Espero que aproveite!$"
 
 CableClub_Text_HopeYouEnjoyWirelessSystem:
-	.string "Espero que aproveite a comunicaçao\n"
+	.string "Espero que aproveite a comunicação\n"
 	.string "sem fio.$"

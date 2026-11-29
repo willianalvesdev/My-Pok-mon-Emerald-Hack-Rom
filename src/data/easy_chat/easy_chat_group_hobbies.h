@@ -13,7 +13,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_SONG)] =
     {
-        .text = COMPOUND_STRING("CANÇAO"),
+        .text = COMPOUND_STRING("CANÇÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BALL),
         .enabled = TRUE,
     },
@@ -103,7 +103,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_COLLECTION)] =
     {
-        .text = COMPOUND_STRING("COLEÇAO"),
+        .text = COMPOUND_STRING("COLEÇÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DIET),
         .enabled = TRUE,
     },
@@ -151,7 +151,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_SONGS)] =
     {
-        .text = COMPOUND_STRING("CANÇOES"),
+        .text = COMPOUND_STRING("CANÇÕES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HEROINE),
         .enabled = TRUE,
     },

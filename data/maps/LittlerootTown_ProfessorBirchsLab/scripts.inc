@@ -662,7 +662,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ScottAboardSSTidalCall::
 LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork:
 	.string "Hein? O professor Birch?\p"
 	.string "Ele saiu pra pesquisar. Por isso\n"
-	.string "nao ta aqui.\p"
+	.string "não ta aqui.\p"
 	.string "Pesquisa de campo é quando você\n"
 	.string "estuda os Pokémon onde eles vivem,\l"
 	.string "no mato ou nas montanhas.\p"
@@ -683,7 +683,7 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:
 	.string "pra ver o carinho entre os dois.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
-	.string "PROF. BIRCH: Entao, {PLAYER}{KUN}...\p"
+	.string "PROF. BIRCH: Então, {PLAYER}{KUN}...\p"
 	.string "Seu pai já me falou muito de você.\p"
 	.string "Sei que ainda não tinha seu próprio\n"
 	.string "Pokémon, mas mandou muito bem\l"
@@ -776,7 +776,7 @@ LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext:
 	.string "Pokémon agora?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese:
-	.string "BRENDAN: Entao você também ganhou\n"
+	.string "BRENDAN: Então você também ganhou\n"
 	.string "uma Pokédex.\p"
 	.string "Toma, vou te dar isto.$"
 
@@ -813,14 +813,14 @@ LittlerootTown_ProfessorBirchsLab_Text_BookTooHardToRead:
 	.string "É um livro difícil de entender.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational:
-	.string "PROF. BIRCH: Entao...\p"
+	.string "PROF. BIRCH: Então...\p"
 	.string "{PLAYER}{KUN} e {RIVAL}, vocês dois\n"
 	.string "ajudaram muito nas minhas\l"
 	.string "pesquisas.\p"
 	.string "Graças a vocês, estamos\n"
 	.string "descobrindo coisas novas.\p"
 	.string "Parece que Hoenn também tem\n"
-	.string "Pokémon de outras regioes. Isso\l"
+	.string "Pokémon de outras regiões. Isso\l"
 	.string "mostra como a natureza daqui é\l"
 	.string "variada.\p"
 	.string "Por isso vou atualizar a Pokédex\n"
@@ -851,8 +851,8 @@ LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational:
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
 	.string "PROF. BIRCH: Você chegou ao posto\n"
-	.string "de campeao, mas sua jornada ainda\l"
-	.string "nao acabou.\p"
+	.string "de campeão, mas sua jornada ainda\l"
+	.string "não acabou.\p"
 	.string "O caminho dos Pokémon não tem fim.\p"
 	.string "Em algum lugar, tem um pedaço de\n"
 	.string "mato esperando por você!$"
@@ -873,18 +873,18 @@ LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
 	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}! Vamos\n"
 	.string "olhar sua Pokédex.\p"
 	.string "...\p"
-	.string "Nao tem dúvida. Você completou a\n"
+	.string "Não tem dúvida. Você completou a\n"
 	.string "Pokédex de Hoenn!\p"
 	.string "É impressionante demais. Tenho um\n"
 	.string "presente pra agradecer pelo seu\l"
 	.string "trabalho.\p"
 	.string "É um Pokémon raro, encontrado em\n"
-	.string "outra regiao!\p"
+	.string "outra região!\p"
 	.string "Pode escolher um destes três!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CanHaveAnyOneOfRarePokemon:
 	.string "PROF. BIRCH: Estes Pokémon raros\n"
-	.string "sao de outra regiao!\p"
+	.string "são de outra região!\p"
 	.string "Pode escolher um dos três!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeCyndaquil:
@@ -908,7 +908,7 @@ LittlerootTown_ProfessorBirchsLab_Text_YoullTakeChikorita:
 LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable:
 	.string "PROF. BIRCH: Pode escolher com\n"
 	.string "calma.\p"
-	.string "Todos eles sao Pokémon especiais.$"
+	.string "Todos eles são Pokémon especiais.$"
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon:

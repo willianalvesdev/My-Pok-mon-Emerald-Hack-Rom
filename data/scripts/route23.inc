@@ -218,7 +218,7 @@ Text_OnlySkilledTrainersAllowedThrough::
 	.string "{STR_VAR_1}!$"
 
 Text_CantLetYouPass::
-	.string "Regras sao regras. Não posso\n"
+	.string "Regras são regras. Não posso\n"
 	.string "deixar você passar.$"
 
 Text_OhThatsBadgeGoRightAhead::

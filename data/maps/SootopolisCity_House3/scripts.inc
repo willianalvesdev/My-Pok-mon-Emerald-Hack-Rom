@@ -21,22 +21,22 @@ SootopolisCity_House3_EventScript_Girl::
 
 SootopolisCity_House3_Text_JuanHasManyFansDoYou:
 	.string "Você é treinador Pokémon, né?\p"
-	.string "Juan tem muitos fas. Até mais que\n"
+	.string "Juan tem muitos fãs. Até mais que\n"
 	.string "seu aluno Wallace!\p"
 	.string "Você também tem?$"
 
 SootopolisCity_House3_Text_YouMustBePrettyStrong:
-	.string "Ah, entao deve ser bem forte.$"
+	.string "Ah, então deve ser bem forte.$"
 
 SootopolisCity_House3_Text_LonesomeTryWorkingHarder:
 	.string "Ah... Deve ser meio solitário.\p"
 	.string "Se esforce mais um pouco pra\n"
-	.string "conquistar uns fas.$"
+	.string "conquistar uns fãs.$"
 
 SootopolisCity_House3_Text_TrainerFanClubWasWild:
-	.string "Tem fas que vêm até de fora de\n"
+	.string "Tem fãs que vêm até de fora de\n"
 	.string "Hoenn.\p"
-	.string "Quando fui ao fa-clube de\n"
+	.string "Quando fui ao fã-clube de\n"
 	.string "treinadores em Lilycove, tava uma\l"
 	.string "loucura.$"
 

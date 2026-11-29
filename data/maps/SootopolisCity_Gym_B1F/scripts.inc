@@ -60,7 +60,7 @@ SootopolisCity_Gym_B1F_Text_AndreaDefeat:
 
 SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
 	.string "Veja oque acontece quando você\n"
-	.string "racha todos os blocos do chao.$"
+	.string "racha todos os blocos do chão.$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
 	.string "Veio até aqui, mas não vai\n"
@@ -100,7 +100,7 @@ SootopolisCity_Gym_B1F_Text_ConniePostBattle:
 	.string "Vou dar uma dica.\p"
 	.string "Pra chegar até Juan, você precisa\n"
 	.string "pisar uma vez em cada bloco do\l"
-	.string "chao.$"
+	.string "chão.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
 	.string "O ginásio de nível mais alto em\n"
@@ -119,7 +119,7 @@ SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
 	.string "Treino meus Pokémon junto com\n"
 	.string "Juan.\p"
-	.string "Nao ache que vai ser fácil.$"
+	.string "Não ache que vai ser fácil.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaDefeat:
 	.string "Fui derrotada...$"

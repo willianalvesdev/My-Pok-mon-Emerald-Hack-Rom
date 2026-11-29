@@ -422,9 +422,9 @@ MtPyre_Summit_EventScript_Grunt4::
 	end
 
 MtPyre_Summit_Text_Grunt1Intro:
-	.string "Nao! Os capangas da Team Magma\n"
+	.string "Não! Os capangas da Team Magma\n"
 	.string "chegaram primeiro!\p"
-	.string "Nao podemos ficar pra trás!$"
+	.string "Não podemos ficar pra trás!$"
 
 MtPyre_Summit_Text_Grunt1Defeat:
 	.string "Achei que você era alguém da Team\n"
@@ -452,8 +452,8 @@ MtPyre_Summit_Text_Grunt2PostBattle:
 MtPyre_Summit_Text_Grunt3Intro:
 	.string "Você... A gente viu você no Mt.\n"
 	.string "Chimney.\p"
-	.string "Nao faz parte de nenhuma equipe,\n"
-	.string "entao oque veio fazer aqui?$"
+	.string "Não faz parte de nenhuma equipe,\n"
+	.string "então oque veio fazer aqui?$"
 
 MtPyre_Summit_Text_Grunt3Defeat:
 	.string "Se vai atrapalhar alguém,\n"
@@ -491,7 +491,7 @@ MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
 	.string "Muito bem, equipe! Vamos embora!$"
 
 MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
-	.string "Ah, nao... Isso não pode\n"
+	.string "Ah, não... Isso não pode\n"
 	.string "acontecer...\p"
 	.string "Levaram a Blue Orb e também a Red\n"
 	.string "Orb...\p"
@@ -503,7 +503,7 @@ MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 	.string "...\p"
 	.string "Foi a Team Magma que veio buscar a\n"
 	.string "Blue Orb primeiro, não foi?\p"
-	.string "Na pressa, deixaram isto aqui. Nao\n"
+	.string "Na pressa, deixaram isto aqui. Não\n"
 	.string "sei bem oque é.\p"
 	.string "Quero que você fique com isso.\n"
 	.string "Talvez seja útil.$"
@@ -532,7 +532,7 @@ MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs:
 	.string "Os dois homens que levaram as Orbs\n"
 	.string "voltaram pra devolver elas por\l"
 	.string "vontade própria.\p"
-	.string "Talvez não sejam tao maus assim...$"
+	.string "Talvez não sejam tão maus assim...$"
 
 MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
 	.string "A terra, o mar e o céu...\p"
@@ -575,7 +575,7 @@ MtPyre_Summit_Text_GroudonKyogreTale:
 	.string "desapareceram...$"
 
 MtPyre_Summit_Text_WellThatTooIsFine:
-	.string "Entendo... Tudo bem, entao...$"
+	.string "Entendo... Tudo bem, então...$"
 
 MtPyre_Summit_Text_MaxieSilence:
 	.string "MAXIE: {PLAYER}...\p"
@@ -583,7 +583,7 @@ MtPyre_Summit_Text_MaxieSilence:
 
 MtPyre_Summit_Text_HearTheNewLegendOfHoenn:
 	.string "Meu papel é passar as lendas de\n"
-	.string "Hoenn pras próximas geraçoes.\p"
+	.string "Hoenn pras próximas gerações.\p"
 	.string "A crise que acabou em Sootopolis\n"
 	.string "mudou uma dessas lendas...\p"
 	.string "Tem tempo pra ouvir a nova\n"
@@ -601,7 +601,7 @@ MtPyre_Summit_Text_HoennTrioTale:
 	.string "A luta parecia não ter fim.\n"
 	.string "Grandes incêndios e tempestades\l"
 	.string "tomaram o mundo.\p"
-	.string "Foi entao que o Pokémon do céu\n"
+	.string "Foi então que o Pokémon do céu\n"
 	.string "desceu da tempestade.\p"
 	.string "Brilhando num verde intenso, ele\n"
 	.string "acalmou os dois Pokémon furiosos.\p"

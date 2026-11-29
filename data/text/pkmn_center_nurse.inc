@@ -10,7 +10,7 @@ gText_IllTakeYourPkmn::
 
 gText_RestoredPkmnToFullHealth::
 	.string "Obrigada por esperar. Seus Pokémon\n"
-	.string "estao com a saúde toda\l"
+	.string "estão com a saúde toda\l"
 	.string "recuperada.$"
 
 gText_WeHopeToSeeYouAgain::
@@ -23,10 +23,10 @@ gText_WelcomeCutShort::
 	.string "Você quer...$"
 
 gText_NoticesGoldCard::
-	.string "E-esse cartao... É o cartao\n"
+	.string "E-esse cartão... É o cartão\n"
 	.string "dourado?! Que brilho! As quatro\l"
 	.string "estrelas parecem piscar! Já vi\l"
-	.string "vários treinadores com cartao\l"
+	.string "vários treinadores com cartão\l"
 	.string "prateado, mas você é a primeira\l"
 	.string "pessoa que vejo com o dourado,\l"
 	.string "{PLAYER}! Por favor, {PLAYER}, deixa\l"

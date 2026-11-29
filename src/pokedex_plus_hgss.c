@@ -3719,7 +3719,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                 case IF_TIME:
                     switch (evolutions[i].params[j].arg1)
                     {
-                    case TIME_MORNING: StringAppend(gStringVar4, COMPOUND_STRING("MANHA")); break;
+                    case TIME_MORNING: StringAppend(gStringVar4, COMPOUND_STRING("MANHÃ")); break;
                     case TIME_DAY:     StringAppend(gStringVar4, COMPOUND_STRING("DIA"));     break;
                     case TIME_EVENING: StringAppend(gStringVar4, COMPOUND_STRING("Entardec")); break;
                     case TIME_NIGHT:   StringAppend(gStringVar4, COMPOUND_STRING("NOITE"));   break;

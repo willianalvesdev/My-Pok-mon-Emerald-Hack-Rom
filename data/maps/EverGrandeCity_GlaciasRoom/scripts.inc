@@ -73,8 +73,8 @@ EverGrandeCity_GlaciasRoom_Text_Defeat:
 	.string "Você e seus POKÉMONS... Que\n"
 	.string "vontade de lutar!\p"
 	.string "Esse calor tomou conta de tudo.\p"
-	.string "Nao me surpreende que meu gelo\n"
-	.string "nao tenha conseguido parar vocês.$"
+	.string "Não me surpreende que meu gelo\n"
+	.string "não tenha conseguido parar vocês.$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
 	.string "Siga para a próxima sala.\p"

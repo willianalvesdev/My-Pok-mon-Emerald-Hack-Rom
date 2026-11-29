@@ -14,6 +14,6 @@ RustboroCity_Flat1_1F_Text_EveryPokemonHasAbility:
 	.string "especial.$"
 
 RustboroCity_Flat1_1F_Text_PokemonStrange:
-	.string "Os Pokémon sao criaturas tao\n"
+	.string "Os Pokémon são criaturas tão\n"
 	.string "estranhas.$"
 

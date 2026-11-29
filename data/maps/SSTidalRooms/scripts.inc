@@ -78,14 +78,14 @@ SSTidalRooms_Text_ColtonPostBattle:
 	.string "animado. Mal posso esperar!$"
 
 SSTidalRooms_Text_MicahIntro:
-	.string "Seus amigos sao fortes?$"
+	.string "Seus amigos são fortes?$"
 
 SSTidalRooms_Text_MicahDefeat:
-	.string "Seus amigos sao fortes mesmo.$"
+	.string "Seus amigos são fortes mesmo.$"
 
 SSTidalRooms_Text_MicahPostBattle:
 	.string "Um amigo não precisa ser humano.\n"
-	.string "Pra mim, os Pokémon sao grandes\l"
+	.string "Pra mim, os Pokémon são grandes\l"
 	.string "amigos!$"
 
 SSTidalRooms_Text_ThomasIntro:
@@ -97,7 +97,7 @@ SSTidalRooms_Text_ThomasDefeat:
 
 SSTidalRooms_Text_ThomasPostBattle:
 	.string "Manter a calma em qualquer\n"
-	.string "situaçao é parte de ser um\l"
+	.string "situação é parte de ser um\l"
 	.string "cavalheiro.$"
 
 SSTidalRooms_Text_JedIntro:
@@ -122,7 +122,7 @@ SSTidalRooms_Text_LeaIntro:
 	.string "mostrar a força do nosso amor!$"
 
 SSTidalRooms_Text_LeaDefeat:
-	.string "LEA: Ah, nao!$"
+	.string "LEA: Ah, não!$"
 
 SSTidalRooms_Text_LeaPostBattle:
 	.string "LEA: Não acredito! A força do\n"
@@ -152,7 +152,7 @@ SSTidalRooms_Text_NaomiIntro:
 
 SSTidalRooms_Text_NaomiDefeat:
 	.string "Entendo. Você é do tipo que gosta\n"
-	.string "de açao.$"
+	.string "de ação.$"
 
 SSTidalRooms_Text_NaomiPostBattle:
 	.string "Viajar pelo mundo num navio de\n"

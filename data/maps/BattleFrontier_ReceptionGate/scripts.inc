@@ -306,14 +306,14 @@ BattleFrontier_ReceptionGate_Text_IssueFrontierPass:
 	.string "Quem vem pela primeira vez recebe\n"
 	.string "o FRONTIER PASS.\p"
 	.string "Ele serve para todas as\n"
-	.string "instalaçoes da BATTLE FRONTIER.\p"
+	.string "instalações da BATTLE FRONTIER.\p"
 	.string "Aqui está!$"
 
 BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass:
 	.string "{PLAYER} recebeu o FRONTIER PASS.$"
 
 BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass:
-	.string "{PLAYER} guardou o Cartao de\n"
+	.string "{PLAYER} guardou o Cartão de\n"
 	.string "Treinador no FRONTIER PASS.$"
 
 BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier:
@@ -332,13 +332,13 @@ BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere:
 	.string "mesmo!\p"
 	.string "Espero que tenha tempo de\n"
 	.string "conhecer cada canto.\p"
-	.string "E, claro, de sentir toda a emoçao\n"
+	.string "E, claro, de sentir toda a emoção\n"
 	.string "das batalhas.\p"
-	.string "Também tenho uma casa aqui, entao\n"
+	.string "Também tenho uma casa aqui, então\n"
 	.string "passe lá quando puder.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToFacilities:
-	.string "Vou te apresentar as instalaçoes\n"
+	.string "Vou te apresentar as instalações\n"
 	.string "da BATTLE FRONTIER.$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhich2:
@@ -363,7 +363,7 @@ BattleFrontier_ReceptionGate_Text_BattlePalaceInfo:
 	.string "O BATTLE PALACE é o prédio\n"
 	.string "vermelho do lado direito da BATTLE\l"
 	.string "FRONTIER.\p"
-	.string "Tem dois tipos de Salao de\n"
+	.string "Tem dois tipos de Salão de\n"
 	.string "Batalha: Individual e em Dupla.$"
 
 BattleFrontier_ReceptionGate_Text_BattleArenaInfo:
@@ -422,8 +422,8 @@ BattleFrontier_ReceptionGate_Text_LevelModeInfo:
 BattleFrontier_ReceptionGate_Text_Level50Info:
 	.string "O desafio de Nível 50 aceita\n"
 	.string "Pokémon até o nível 50.\p"
-	.string "Mas lembre que os adversários nao\n"
-	.string "terao nenhum Pokémon abaixo do\l"
+	.string "Mas lembre que os adversários não\n"
+	.string "terão nenhum Pokémon abaixo do\l"
 	.string "nível 50.\p"
 	.string "É a modalidade de entrada da\n"
 	.string "BATTLE FRONTIER.\p"
@@ -432,7 +432,7 @@ BattleFrontier_ReceptionGate_Text_Level50Info:
 BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
 	.string "O Nível Livre não limita o nível\n"
 	.string "dos Pokémon que entram no desafio.\p"
-	.string "Os níveis dos adversários sao\n"
+	.string "Os níveis dos adversários são\n"
 	.string "ajustados para acompanhar os dos\l"
 	.string "seus Pokémon.\p"
 	.string "Mas nenhum adversário terá Pokémon\n"
@@ -442,10 +442,10 @@ BattleFrontier_ReceptionGate_Text_MonEntryInfo:
 	.string "Quase todas as espécies de\n"
 	.string "Pokémon podem participar dos\l"
 	.string "desafios.\p"
-	.string "Mas Ovos e algumas espécies nao\n"
-	.string "sao permitidos.\p"
+	.string "Mas Ovos e algumas espécies não\n"
+	.string "são permitidos.\p"
 	.string "A quantidade de Pokémon exigida\n"
-	.string "depende da instalaçao.\p"
+	.string "depende da instalação.\p"
 	.string "Em todas elas, sua equipe não pode\n"
 	.string "ter dois Pokémon da mesma espécie.$"
 
@@ -453,7 +453,7 @@ BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
 	.string "Ao entrar num desafio da BATTLE\n"
 	.string "FRONTIER, seus Pokémon não podem\l"
 	.string "estar segurando itens iguais.\p"
-	.string "Confira se todos estao segurando\n"
+	.string "Confira se todos estão segurando\n"
 	.string "itens diferentes.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass:
@@ -464,7 +464,7 @@ BattleFrontier_ReceptionGate_Text_LearnAboutWhich1:
 
 BattleFrontier_ReceptionGate_Text_SymbolsInfo:
 	.string "A BATTLE FRONTIER tem sete\n"
-	.string "instalaçoes.\p"
+	.string "instalações.\p"
 	.string "Treinadores que mostram seu\n"
 	.string "talento podem ganhar um Símbolo\l"
 	.string "de cada uma.\p"
@@ -472,7 +472,7 @@ BattleFrontier_ReceptionGate_Text_SymbolsInfo:
 	.string "ser preciso vencer vários\l"
 	.string "treinadores seguidos ou ganhar o\l"
 	.string "mesmo desafio várias vezes.\p"
-	.string "Nao é fácil juntar os Símbolos.\n"
+	.string "Não é fácil juntar os Símbolos.\n"
 	.string "Boa sorte!$"
 
 BattleFrontier_ReceptionGate_Text_RecordedBattleInfo:
@@ -483,11 +483,11 @@ BattleFrontier_ReceptionGate_Text_RecordedBattleInfo:
 	.string "Também pode gravar batalhas da\n"
 	.string "BATTLE FRONTIER, exceto as do\l"
 	.string "BATTLE PIKE e da BATTLE PYRAMID.\p"
-	.string "A opçao de gravar aparece no fim\n"
+	.string "A opção de gravar aparece no fim\n"
 	.string "da batalha.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePointsInfo:
-	.string "Os Pontos de Batalha sao prêmios\n"
+	.string "Os Pontos de Batalha são prêmios\n"
 	.string "por bons resultados na BATTLE\l"
 	.string "FRONTIER.\p"
 	.string "Você pode trocá-los por prêmios no\n"

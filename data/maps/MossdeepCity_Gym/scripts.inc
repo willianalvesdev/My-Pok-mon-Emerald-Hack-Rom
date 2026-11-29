@@ -370,11 +370,11 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 	end
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
-	.string "E aí, {PLAYER}, futuro campeao!\p"
+	.string "E aí, {PLAYER}, futuro campeão!\p"
 	.string "Os líderes daqui usam Pokémon do\n"
 	.string "tipo Psychic.\p"
 	.string "Pokémon dos tipos Fighting ou\n"
-	.string "Poison vao sofrer bastante contra\l"
+	.string "Poison vão sofrer bastante contra\l"
 	.string "eles.\p"
 	.string "Eles também combinam muito bem os\n"
 	.string "ataques.\p"
@@ -407,7 +407,7 @@ MossdeepCity_Gym_Text_VirgilDefeat:
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
 	.string "Se existem gênios no mundo, nossos\n"
-	.string "líderes sao dois deles!\p"
+	.string "líderes são dois deles!\p"
 	.string "Mas talvez você tenha ainda mais\n"
 	.string "talento...$"
 
@@ -427,7 +427,7 @@ MossdeepCity_Gym_Text_BlakePostBattle:
 	.string "este pedacinho de poeira...\p"
 	.string "Fuuuuuuuh!\p"
 	.string "...\p"
-	.string "Nao tô trapaceando! Eu não soprei,\n"
+	.string "Não tô trapaceando! Eu não soprei,\n"
 	.string "juro!$"
 
 MossdeepCity_Gym_Text_HannahIntro:
@@ -440,7 +440,7 @@ MossdeepCity_Gym_Text_HannahDefeat:
 	.string "Você é forte demais!$"
 
 MossdeepCity_Gym_Text_HannahPostBattle:
-	.string "Nao vou ficar triste por perder. Só\n"
+	.string "Não vou ficar triste por perder. Só\n"
 	.string "preciso treinar mais.\p"
 	.string "Pensar positivo é meu ponto forte!$"
 
@@ -524,13 +524,13 @@ MossdeepCity_Gym_Text_CliffordPostBattle:
 
 MossdeepCity_Gym_Text_MaceyIntro:
 	.string "Você não vai chegar até o final!\n"
-	.string "Nao se depender de mim!$"
+	.string "Não se depender de mim!$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
-	.string "Como você consegue ser tao forte?$"
+	.string "Como você consegue ser tão forte?$"
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
-	.string "Hum! Você pode ser forte, mas nao\n"
+	.string "Hum! Você pode ser forte, mas não\n"
 	.string "combina com o tipo Psychic!\p"
 	.string "Seu jeito de batalhar é bruto\n"
 	.string "demais!$"
@@ -566,7 +566,7 @@ MossdeepCity_Gym_Text_TateAndLizaDefeat:
 	.string "TATE: Oque?! Nossa parceria...\n"
 	.string "LIZA: Foi vencida!\p"
 	.string "TATE: Não tem jeito. Você\n"
-	.string "ganhou... LIZA: Entao aceite isto\l"
+	.string "ganhou... LIZA: Então aceite isto\l"
 	.string "pelo seu esforço.$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
@@ -596,10 +596,10 @@ MossdeepCity_Gym_Text_RegisteredTateAndLiza:
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
 	.string "TATE: A parceria entre você e seus\n"
 	.string "Pokémon parece ainda mais forte\l"
-	.string "que a nossa uniao de gêmeos.\p"
+	.string "que a nossa união de gêmeos.\p"
 	.string "LIZA: Você ainda vai ficar muito\n"
 	.string "mais forte! Batalhamos com você,\l"
-	.string "entao sabemos.$"
+	.string "então sabemos.$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
 	.string "TATE: Hehehe... Se surpreendeu?\p"
@@ -633,7 +633,7 @@ MossdeepCity_Gym_Text_TateAndLizaPreRematch:
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
 	.string "TATE: Você e seus Pokémon... LIZA:\n"
-	.string "Parecem até irmaos!$"
+	.string "Parecem até irmãos!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
 	.string "TATE: Pode derrubar a gente, mas\n"

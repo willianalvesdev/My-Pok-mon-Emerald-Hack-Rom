@@ -27,7 +27,7 @@ EverGrandeCity_Text_EnteringVictoryRoad:
 	.string "Entrada da VICTORY ROAD$"
 
 EverGrandeCity_Text_EnteringPokemonLeague:
-	.string "Entrada do portao central da\n"
+	.string "Entrada do portão central da\n"
 	.string "POKéMON LEAGUE$"
 
 EverGrandeCity_Text_CitySign:

@@ -105,7 +105,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
             COMPOUND_STRING("Obrigado…")           //Gold
         },
         .wonTexts = {
-            COMPOUND_STRING("Que decepçao…"), //Silver
+            COMPOUND_STRING("Que decepção…"), //Silver
             COMPOUND_STRING("Sinto muito…")       //Gold
         },
         .battledBit = {1 << 0, 1 << 1},
@@ -152,11 +152,11 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Seus Pokémon sao fracos porque\n"
+                "Seus Pokémon são fracos porque\n"
         "você é um treinador fraco!"),           //Silver
             COMPOUND_STRING(
                 "Hahahaha!\n"
-        "Meus irmaos, não temos o que temer!") //Gold
+        "Meus irmãos, não temos o que temer!") //Gold
         },
         .battledBit = {1 << 4, 1 << 5},
         .streakAppearances = {21, 42, 21, 1},
@@ -170,7 +170,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = TRUE,
         .lostTexts = {
             COMPOUND_STRING(
-                "Nao acredito!\n"
+                "Não acredito!\n"
         "Mandou bem!"),        //Silver
             COMPOUND_STRING(
                 "Ha?\n"
@@ -203,7 +203,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .wonTexts = {
             COMPOUND_STRING(
                 "Bom trabalho!\n"
-        "Aprendeu uma boa liçao, né?"), //Silver
+        "Aprendeu uma boa lição, né?"), //Silver
             COMPOUND_STRING(
                 "Ei, ei, ei!\n"
         "Já acabou?")     //Gold

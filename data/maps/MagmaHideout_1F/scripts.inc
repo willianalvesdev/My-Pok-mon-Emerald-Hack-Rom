@@ -32,12 +32,12 @@ MagmaHideout_1F_Text_Grunt1Defeat:
 MagmaHideout_1F_Text_Grunt1PostBattle:
 	.string "Ta bom, vou tentar me esforçar\n"
 	.string "mais...\p"
-	.string "Começo amanha. Hoje já perdi o\n"
+	.string "Começo amanhã. Hoje já perdi o\n"
 	.string "horário.$"
 
 MagmaHideout_1F_Text_Grunt2Intro:
 	.string "Nosso líder mandou cavar o Mt.\n"
-	.string "Chimney, entao a gente cavou sem\l"
+	.string "Chimney, então a gente cavou sem\l"
 	.string "parar.\p"
 	.string "E encontramos uma coisa\n"
 	.string "inacreditável!\p"

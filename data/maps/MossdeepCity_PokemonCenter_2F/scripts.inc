@@ -24,6 +24,6 @@ MossdeepCity_PokemonCenter_2F_EventScript_Woman5::
 
 MossdeepCity_PokemonCenter_2F_Text_Woman5:
 	.string "Se eu ganhar várias batalhas por\n"
-	.string "conexao e mostrar como sou boa,\l"
-	.string "talvez ganhe um fa-clube!$"
+	.string "conexão e mostrar como sou boa,\l"
+	.string "talvez ganhe um fã-clube!$"
 

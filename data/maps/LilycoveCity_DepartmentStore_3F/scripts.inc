@@ -63,7 +63,7 @@ LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
 	.string "Quero deixar meu Pokémon mais\n"
 	.string "resistente.\p"
-	.string "Nao sei se aumento a Defense com\n"
+	.string "Não sei se aumento a Defense com\n"
 	.string "Iron ou a Sp. Def com Zinc.$"
 
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:

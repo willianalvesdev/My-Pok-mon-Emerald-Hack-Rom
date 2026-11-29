@@ -383,7 +383,7 @@ SlateportCity_Harbor_EventScript_TradedScanner::
 SlateportCity_Harbor_Text_FerryServiceUnavailable:
 	.string "Como? Você quer embarcar?\p"
 	.string "Desculpa, as viagens de barco\n"
-	.string "ainda não estao disponíveis...$"
+	.string "ainda não estão disponíveis...$"
 
 SlateportCity_Harbor_Text_MayISeeYourTicket:
 	.string "Oi! Veio pegar o barco? Posso ver\n"
@@ -404,21 +404,21 @@ SlateportCity_Harbor_Text_SailAnotherTime:
 	.string "outra hora!$"
 
 SlateportCity_Harbor_Text_LilycoveItIs:
-	.string "Lilycove City, entao!$"
+	.string "Lilycove City, então!$"
 
 SlateportCity_Harbor_Text_BattleFrontierItIs:
-	.string "Battle Frontier, entao!$"
+	.string "Battle Frontier, então!$"
 
 SlateportCity_Harbor_Text_PleaseBoardFerry:
 	.string "Pode embarcar e esperar a partida.$"
 
 SlateportCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "Entao, pra onde você quer ir?$"
+	.string "Então, pra onde você quer ir?$"
 
 SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday:
 	.string "Uma viagem ao fundo do mar... Como\n"
 	.string "será?\p"
-	.string "Queria mergulhar tao fundo assim\n"
+	.string "Queria mergulhar tão fundo assim\n"
 	.string "um dia.$"
 
 SlateportCity_Harbor_Text_AbnormalWeather:
@@ -430,16 +430,16 @@ SlateportCity_Harbor_Text_AbnormalWeather:
 	.string "Vá até lá e pergunte ao pessoal!$"
 
 SlateportCity_Harbor_Text_SubTooSmallForMe:
-	.string "Queria acompanhar o capitao Stern\n"
-	.string "na exploraçao submarina.\p"
+	.string "Queria acompanhar o capitão Stern\n"
+	.string "na exploração submarina.\p"
 	.string "Mas o submarino é pequeno demais\n"
 	.string "pra mim.\p"
 	.string "Se eu entrasse, não sobrava\n"
-	.string "espaço pro capitao...$"
+	.string "espaço pro capitão...$"
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
 	.string "CAPT. STERN: Aqueles bandidos...\p"
-	.string "Sao os mesmos que tentaram roubar\n"
+	.string "São os mesmos que tentaram roubar\n"
 	.string "os Devon Goods no museu.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
@@ -459,13 +459,13 @@ SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
 	.string "Será que querem o Pokémon\n"
 	.string "adormecido no fundo do mar?\p"
 	.string "Mesmo se eu fosse atrás deles,\n"
-	.string "nao teria chance...$"
+	.string "não teria chance...$"
 
 SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "CAPT. STERN: Ah, {PLAYER}{KUN}...\p"
-	.string "Entao a Team Aqua saiu antes de\n"
+	.string "Então a Team Aqua saiu antes de\n"
 	.string "você conseguir impedir...\p"
-	.string "Nao se culpe. Isso não é\n"
+	.string "Não se culpe. Isso não é\n"
 	.string "responsabilidade sua.\p"
 	.string "Pra acompanhar um submarino,\n"
 	.string "precisaria de um Pokémon que saiba\l"
@@ -492,7 +492,7 @@ SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
 SlateportCity_Harbor_Text_FinishedMakingFerry:
 	.string "CAPT. STERN: {PLAYER}{KUN}!\p"
 	.string "Finalmente terminamos o S.S. Tidal!\p"
-	.string "Nao teríamos conseguido sem seu\n"
+	.string "Não teríamos conseguido sem seu\n"
 	.string "amigo Mr. Briney.\p"
 	.string "Vá fazer um passeio!$"
 
@@ -500,7 +500,7 @@ SlateportCity_Harbor_Text_WouldYouTradeScanner:
 	.string "CAPT. STERN: Ah, {PLAYER}{KUN}, esse\n"
 	.string "item... É um Scanner!\p"
 	.string "Ajudaria muito nas nossas\n"
-	.string "exploraçoes.\p"
+	.string "explorações.\p"
 	.string "Quer trocar ele por alguma coisa,\n"
 	.string "{PLAYER}{KUN}?\p"
 	.string "Tenho DeepSeaTooth e\n"
@@ -526,7 +526,7 @@ SlateportCity_Harbor_Text_WhichOneDoYouWant:
 
 SlateportCity_Harbor_Text_HandedScannerToStern:
 	.string "{PLAYER} entregou o Scanner ao\n"
-	.string "capitao Stern.$"
+	.string "capitão Stern.$"
 
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
 	.string "CAPT. STERN: Obrigado, {PLAYER}{KUN}!\n"

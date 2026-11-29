@@ -53,13 +53,13 @@ FallarborTown_EventScript_MoveTutorSign::
 
 FallarborTown_Text_ShadyCharactersCozmosHome:
 	.string "Tem alguma coisa acontecendo, e eu\n"
-	.string "nao tô gostando!\p"
+	.string "não tô gostando!\p"
 	.string "Vi umas pessoas suspeitas entrando\n"
 	.string "e saindo da casa do Professor\l"
 	.string "COZMO...$"
 
 FallarborTown_Text_RegionKnownForMeteors:
-	.string "Esta regiao é conhecida pelos\n"
+	.string "Esta região é conhecida pelos\n"
 	.string "meteoros desde muito tempo atrás.\p"
 	.string "Dizem que METEOR FALLS surgiu\n"
 	.string "quando um meteorito caiu ali.$"
@@ -78,7 +78,7 @@ FallarborTown_Text_HaveYouChallengedFlannery:
 	.string "O avô dela era famoso. Já foi um\n"
 	.string "dos membros da Elite Four da\l"
 	.string "POKéMON LEAGUE.\p"
-	.string "Nao vou me surpreender se ela\n"
+	.string "Não vou me surpreender se ela\n"
 	.string "também virar uma grande treinadora.$"
 
 FallarborTown_Text_BattleTentSign:

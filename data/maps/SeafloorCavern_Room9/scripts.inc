@@ -219,7 +219,7 @@ SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
 	.string "ARCHIE: Pare aí.$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
-	.string "ARCHIE: Fufufu... Entao era você\n"
+	.string "ARCHIE: Fufufu... Então era você\n"
 	.string "mesmo.$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
@@ -254,7 +254,7 @@ SeafloorCavern_Room9_Text_RedOrbShinesByItself:
 
 SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo:
 	.string "ARCHIE: Oque?!\p"
-	.string "Nao fiz nada. Por que a Red Orb...\p"
+	.string "Não fiz nada. Por que a Red Orb...\p"
 	.string "Pra onde Kyogre foi?$"
 
 SeafloorCavern_Room9_Text_ArchieAMessageFromOutside:
@@ -269,11 +269,11 @@ SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
 	.string "plano da Team Aqua de aumentar os\l"
 	.string "mares.\p"
 	.string "Oque?! Chove muito mais do que\n"
-	.string "esperávamos? Vocês estao em\l"
+	.string "esperávamos? Vocês estão em\l"
 	.string "perigo?\p"
-	.string "Nao pode ser... Isso não é\n"
+	.string "Não pode ser... Isso não é\n"
 	.string "possível...\p"
-	.string "Fiquem aí e acompanhem a situaçao!$"
+	.string "Fiquem aí e acompanhem a situação!$"
 
 SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
 	.string "ARCHIE: Tem alguma coisa errada...\p"
@@ -288,13 +288,13 @@ SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
 	.string "Finalmente acordou Kyogre, não é?\p"
 	.string "Oque vai acontecer se esta chuva\n"
 	.string "nunca parar?\p"
-	.string "Os continentes vao afundar no\n"
+	.string "Os continentes vão afundar no\n"
 	.string "mar...$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
 	.string "ARCHIE: O-oque?! Não venha agir\n"
 	.string "como se fosse melhor que eu!\p"
-	.string "Nao foi a Team Magma que provocou\n"
+	.string "Não foi a Team Magma que provocou\n"
 	.string "a fúria de Groudon?\p"
 	.string "Enquanto eu tiver esta Red Orb,\n"
 	.string "devo conseguir controlar Kyogre...\p"

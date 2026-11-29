@@ -84,7 +84,7 @@ VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou:
 	.string "Parece confiar em você.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou:
-	.string "Ainda não se acostumou muito. Nao\n"
+	.string "Ainda não se acostumou muito. Não\n"
 	.string "gosta nem desgosta de você.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
@@ -95,7 +95,7 @@ VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
 VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
 	.string "É um pouco difícil dizer isso...\p"
 	.string "Seu Pokémon detesta você. Isso\n"
-	.string "nao incomoda?$"
+	.string "não incomoda?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
 	.string "PIKACHU: Pika, pika!$"

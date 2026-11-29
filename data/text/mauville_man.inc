@@ -15,7 +15,7 @@ GiddyText_SoDesirable::
 	.string " que vontade!$"
 
 GiddyText_SoExciting::
-	.string " que emoçao!$"
+	.string " que emoção!$"
 
 GiddyText_SoAmusing::
 	.string " que divertido!$"
@@ -27,7 +27,7 @@ GiddyText_Is::
 	.string " é$"
 
 GiddyText_DontYouAgree::
-	.string "Nao acha?$"
+	.string "Não acha?$"
 
 GiddyText_ISoWantToGoOnAVacation::
 	.string "Tô com tanta vontade de tirar\n"
@@ -59,5 +59,5 @@ GiddyText_LyingBackInTheGreenGrass::
 	.string "bom demais!$"
 
 GiddyText_SecretBasesAreSoWonderful::
-	.string "Secret Bases sao incríveis! Não dá\n"
-	.string "uma empolgaçao?$"
+	.string "Secret Bases são incríveis! Não dá\n"
+	.string "uma empolgação?$"

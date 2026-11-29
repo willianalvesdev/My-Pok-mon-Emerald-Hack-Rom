@@ -986,7 +986,7 @@ BattleFrontier_BattleTowerLobby_Text_AboutToFace50thTrainer:
 	.string "Boa sorte!$"
 
 BattleFrontier_BattleTowerLobby_Text_HereAreSomeRibbons:
-	.string "Estas Fitas sao pelas sete\n"
+	.string "Estas Fitas são pelas sete\n"
 	.string "vitórias seguidas contra\l"
 	.string "treinadores fortes.\p"
 	.string "{PLAYER} recebeu Fitas!$"
@@ -1019,10 +1019,10 @@ BattleFrontier_BattleTowerLobby_Text_DontThinkMuchAboutIt:
 
 BattleFrontier_BattleTowerLobby_Text_ChangedYourMind:
 	.string "Ué? Mudou de ideia? Você muda de\n"
-	.string "opiniao rápido, hein.$"
+	.string "opinião rápido, hein.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThatsHowYouFeel:
-	.string "Entao é assim que você se sente?\n"
+	.string "Então é assim que você se sente?\n"
 	.string "Que diferente.\p"
 	.string "Valeu!$"
 
@@ -1044,7 +1044,7 @@ BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction:
 	.string "Boas-vindas ao setor de Batalhas\n"
 	.string "em Dupla da BATTLE TOWER!\p"
 	.string "Infelizmente, as Salas de Batalha\n"
-	.string "ainda estao em construçao.\p"
+	.string "ainda estão em construção.\p"
 	.string "Volte quando as obras terminarem.$"
 
 @ Unused
@@ -1052,7 +1052,7 @@ BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction:
 	.string "Boas-vindas ao setor de Batalhas\n"
 	.string "em Parceria da BATTLE TOWER!\p"
 	.string "Infelizmente, as Salas de Batalha\n"
-	.string "ainda estao em construçao.\p"
+	.string "ainda estão em construção.\p"
 	.string "Volte quando as obras terminarem.$"
 
 BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge:
@@ -1065,7 +1065,7 @@ BattleFrontier_BattleTowerLobby_Text_WhichLevelMode:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons:
-	.string "Escolha os Pokémon que vao\n"
+	.string "Escolha os Pokémon que vão\n"
 	.string "participar.$"
 
 BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering:
@@ -1199,7 +1199,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_SelectThreeMons:
 	.string "Agora escolha os três Pokémon que\n"
-	.string "vao participar.$"
+	.string "vão participar.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle:
 	.string "Aqui o talento dos treinadores é\n"
@@ -1230,7 +1230,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectFourMons:
 	.string "Agora escolha os quatro Pokémon\n"
-	.string "que vao participar.$"
+	.string "que vão participar.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle:
 	.string "Aqui o talento dos treinadores é\n"
@@ -1249,7 +1249,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
 	.string "lado de outro treinador.\p"
 	.string "Vocês entram com dois Pokémon\n"
 	.string "cada.\p"
-	.string "Dentro da torre, há o Salao de\n"
+	.string "Dentro da torre, há o Salão de\n"
 	.string "Batalha, onde você encontra outros\l"
 	.string "treinadores.\p"
 	.string "Escolha alguém para formar sua\n"
@@ -1267,7 +1267,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons:
 	.string "Agora escolha os dois Pokémon que\n"
-	.string "vao participar.$"
+	.string "vão participar.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle:
 	.string "Aqui o talento dos treinadores é\n"
@@ -1296,14 +1296,14 @@ BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
 	.string "treinadores esperam por vocês.\p"
 	.string "Se vencerem as sete equipes,\n"
 	.string "ganham Pontos de Batalha.\p"
-	.string "Atençao: neste modo, vocês nao\n"
+	.string "Atenção: neste modo, vocês não\n"
 	.string "podem parar o desafio no meio.\p"
 	.string "Depois de começar, precisam fazer\n"
 	.string "as sete batalhas seguidas.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2:
 	.string "Agora escolha os dois Pokémon que\n"
-	.string "vao participar.$"
+	.string "vão participar.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
@@ -1312,7 +1312,7 @@ BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
 	.string "Escolha dois Pokémon de espécies\n"
 	.string "diferentes dos dele, combinem o\l"
 	.string "nível do desafio e façam a\l"
-	.string "inscriçao de novo.$"
+	.string "inscrição de novo.$"
 
 BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
 	.string "O desafio da Sala de Batalhas em\n"
@@ -1349,7 +1349,7 @@ BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode:
 	.string "Escolha dois Pokémon de espécies\n"
 	.string "diferentes dos do seu amigo,\l"
 	.string "combinem o nível do desafio e\l"
-	.string "façam a inscriçao de novo.$"
+	.string "façam a inscrição de novo.$"
 
 BattleFrontier_BattleTowerLobby_Text_SaveGameBeforeShowingIn:
 	.string "Vou salvar o jogo antes de levar\n"
@@ -1370,7 +1370,7 @@ BattleFrontier_Text_ObtainedXBattlePoints:
 	.string "Pontos de Batalha.$"
 
 BattleFrontier_BattleTowerLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras da BATTLE\n"
+	.string "Aqui estão as regras da BATTLE\n"
 	.string "TOWER.$"
 
 BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading:
@@ -1395,7 +1395,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMonRules:
 	.string "Parceria, precisa de dois.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSalonRules:
-	.string "No Salao de Batalha, você escolhe\n"
+	.string "No Salão de Batalha, você escolhe\n"
 	.string "alguém para formar uma parceria e\l"
 	.string "desafiar a torre.\p"
 	.string "Confira os Pokémon e os golpes dos\n"
@@ -1412,7 +1412,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules:
 	.string "Adaptadores Sem Fio ou um cabo\l"
 	.string "Game Link de GBA.\p"
 	.string "Cada um escolhe dois Pokémon no\n"
-	.string "balcao de inscriçao.\p"
+	.string "balcão de inscrição.\p"
 	.string "Eles precisam ser de espécies\n"
 	.string "diferentes dos da outra pessoa.\p"
 	.string "Neste modo, não dá para parar o\n"

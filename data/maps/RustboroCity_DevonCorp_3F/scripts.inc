@@ -201,7 +201,7 @@ RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
 	.string "Acabei de ouvir falar de você!\n"
 	.string "Salvou nossos funcionários duas\l"
 	.string "vezes!\p"
-	.string "Quero pedir um favor a alguém tao\n"
+	.string "Quero pedir um favor a alguém tão\n"
 	.string "incrível.\p"
 	.string "Sei que vai entregar um pacote no\n"
 	.string "estaleiro de Slateport. Pode\l"
@@ -213,7 +213,7 @@ RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
 RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis:
 	.string "MR. STONE: Precisa saber que sou\n"
 	.string "um bom presidente.\p"
-	.string "Nao ia pedir um favor sem dar nada\n"
+	.string "Não ia pedir um favor sem dar nada\n"
 	.string "em troca.\p"
 	.string "Por isso quero que fique com isto!$"
 
@@ -234,7 +234,7 @@ RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
 	.string "viagem.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare:
-	.string "MR. STONE: Entao, {PLAYER}{KUN}, siga\n"
+	.string "MR. STONE: Então, {PLAYER}{KUN}, siga\n"
 	.string "com cuidado!$"
 
 RustboroCity_DevonCorp_3F_Text_CountingOnYou:
@@ -287,7 +287,7 @@ RustboroCity_DevonCorp_3F_Text_PleaseGoAhead:
 
 RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard:
 	.string "No estaleiro de Slateport, procure\n"
-	.string "o capitao Stern.$"
+	.string "o capitão Stern.$"
 
 RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:
 	.string "As novas Repeat Ball e Timer Ball\n"
@@ -295,6 +295,6 @@ RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:
 	.string "os treinadores.$"
 
 RustboroCity_DevonCorp_3F_Text_RareRocksDisplay:
-	.string "É uma coleçao de pedras raras\n"
+	.string "É uma coleção de pedras raras\n"
 	.string "reunida pelo presidente.$"
 

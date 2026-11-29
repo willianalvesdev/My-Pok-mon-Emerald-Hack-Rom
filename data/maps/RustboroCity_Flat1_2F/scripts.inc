@@ -76,7 +76,7 @@ RustboroCity_Flat1_2F_EventScript_PokeDoll::
 	end
 
 RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
-	.string "É tao difícil todo dia...\p"
+	.string "É tão difícil todo dia...\p"
 	.string "Oque é difícil? Ainda pergunta?\p"
 	.string "Escolher oque fazer de comida! Ter\n"
 	.string "uma ideia diferente todo dia não é\l"
@@ -113,7 +113,7 @@ RustboroCity_Flat1_2F_Text_LetsGiveItATry2:
 
 RustboroCity_Flat1_2F_Text_OhShesLaughing:
 	.string "{STR_VAR_1}. {STR_VAR_1}.\p"
-	.string "Ah, sim! Ela ta rindo! Tô tao feliz\n"
+	.string "Ah, sim! Ela ta rindo! Tô tão feliz\n"
 	.string "quanto ela!$"
 
 RustboroCity_Flat1_2F_Text_LetsGiveItATry:

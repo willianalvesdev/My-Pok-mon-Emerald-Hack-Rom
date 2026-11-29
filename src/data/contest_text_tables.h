@@ -33,12 +33,12 @@ static const u8 *const sAppealResultTexts[] =
     [CONTEST_STRING_HUSTLE_STANDOUT]           = COMPOUND_STRING("{STR_VAR_1} se destacou ainda\n"
         "mais.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_WORK_HARD_UNNOTICED]       = COMPOUND_STRING("{STR_VAR_1} se esforçou sem\n"
-        "chamar atençao.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
-    [CONTEST_STRING_WORK_BEFORE]               = COMPOUND_STRING("Foi tao bem quanto os Pokémon\n"
+        "chamar atenção.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
+    [CONTEST_STRING_WORK_BEFORE]               = COMPOUND_STRING("Foi tão bem quanto os Pokémon\n"
         "anteriores.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_NOT_WELL]           = COMPOUND_STRING("{STR_VAR_1} não se apresentou\n"
         "bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
-    [CONTEST_STRING_WORK_PRECEDING]            = COMPOUND_STRING("Foi tao bem quanto o Pokémon\n"
+    [CONTEST_STRING_WORK_PRECEDING]            = COMPOUND_STRING("Foi tão bem quanto o Pokémon\n"
         "anterior.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_NOT_WELL2]          = COMPOUND_STRING("{STR_VAR_1} não se apresentou\n"
         "bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
@@ -47,7 +47,7 @@ static const u8 *const sAppealResultTexts[] =
     [CONTEST_STRING_APPEAL_SLIGHTLY_WELL]      = COMPOUND_STRING("{STR_VAR_1} até que foi bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_PRETTY_WELL]        = COMPOUND_STRING("{STR_VAR_1} se apresentou bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_EXCELLENTLY]        = COMPOUND_STRING("{STR_VAR_1} arrasou na\n"
-        "apresentaçao!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
+        "apresentação!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_DUD]                = COMPOUND_STRING("{STR_VAR_1} foi um desastre.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_NOT_VERY_WELL]      = COMPOUND_STRING("{STR_VAR_1} não foi muito bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_SLIGHTLY_WELL2]     = COMPOUND_STRING("{STR_VAR_1} até que foi bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
@@ -55,12 +55,12 @@ static const u8 *const sAppealResultTexts[] =
     [CONTEST_STRING_APPEAL_VERY_WELL]          = COMPOUND_STRING("{STR_VAR_1} se apresentou muito\n"
         "bem.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_APPEAL_EXCELLENTLY2]       = COMPOUND_STRING("{STR_VAR_1} arrasou na\n"
-        "apresentaçao!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
+        "apresentação!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_SAME_TYPE_GOOD]            = COMPOUND_STRING("Mesmo tipo do Pokémon anterior! Boa!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_DIFF_TYPE_GOOD]            = COMPOUND_STRING("Tipo diferente do anterior! Boa!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_STOOD_OUT_AS_MUCH]         = COMPOUND_STRING("Se destacou mais que o Pokémon\n"
         "anterior.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
-    [CONTEST_STRING_NOT_AS_WELL]               = COMPOUND_STRING("Nao foi tao bem quanto o anterior.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
+    [CONTEST_STRING_NOT_AS_WELL]               = COMPOUND_STRING("Não foi tão bem quanto o anterior.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_CONDITION_ROSE]            = COMPOUND_STRING("{STR_VAR_1} ficou melhor que o\n"
         "normal.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}"),
     [CONTEST_STRING_HOT_STATUS]                = COMPOUND_STRING("{STR_VAR_1} estava em ótima\n"
@@ -95,7 +95,7 @@ static const u8 *const sAppealResultTexts[] =
     [CONTEST_STRING_FAILED_ANYONE_NERVOUS]     = COMPOUND_STRING("Mas não deixou ninguém nervoso.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}"),
     [CONTEST_STRING_IGNORED]                   = COMPOUND_STRING("Mas ninguém ligou…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}"),
     [CONTEST_STRING_NO_CONDITION_IMPROVE]      = COMPOUND_STRING("Mas não conseguiu melhorar…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}"),
-    [CONTEST_STRING_BAD_CONDITION_WEAK_APPEAL] = COMPOUND_STRING("Nao estava bem e se apresentou mal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}"),
+    [CONTEST_STRING_BAD_CONDITION_WEAK_APPEAL] = COMPOUND_STRING("Não estava bem e se apresentou mal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}"),
     [CONTEST_STRING_UNAFFECTED]                = COMPOUND_STRING("{STR_VAR_1} não foi afetado.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}"),
-    [CONTEST_STRING_ATTRACTED_ATTENTION]       = COMPOUND_STRING("Chamou a atençao do público.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}")
+    [CONTEST_STRING_ATTRACTED_ATTENTION]       = COMPOUND_STRING("Chamou a atenção do público.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}")
 };

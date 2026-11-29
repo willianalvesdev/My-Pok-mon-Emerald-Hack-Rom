@@ -38,8 +38,8 @@ gText_PlayerObtainedTheMon::
 	.string "{PLAYER} recebeu {STR_VAR_1}!$"
 
 gText_NoMoreRoomForPokemon::
-	.string "Nao há mais espaço para Pokémon!\n"
-	.string "Todas as Boxes estao cheias!$"
+	.string "Não há mais espaço para Pokémon!\n"
+	.string "Todas as Boxes estão cheias!$"
 
 gText_NicknameThisPokemon::
 	.string "Quer dar um apelido a esse\n"

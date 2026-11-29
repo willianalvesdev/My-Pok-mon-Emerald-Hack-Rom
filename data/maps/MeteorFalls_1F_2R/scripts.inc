@@ -63,13 +63,13 @@ MeteorFalls_1F_2R_EventScript_RematchJay::
 MeteorFalls_1F_2R_Text_NicolasIntro:
 	.string "É aqui que nós, treinadores de\n"
 	.string "Pokémon do tipo Dragon, treinamos.\p"
-	.string "Até o campeao vem visitar. Agora\n"
+	.string "Até o campeão vem visitar. Agora\n"
 	.string "entende como este lugar é\l"
 	.string "especial?$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
 	.string "Urgh! Não esperava que você fosse\n"
-	.string "tao forte!$"
+	.string "tão forte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
 	.string "O caminho pela frente ainda é\n"
@@ -89,7 +89,7 @@ MeteorFalls_1F_2R_Text_NicolasRematchIntro:
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
 	.string "Urgh! Não esperava que você fosse\n"
-	.string "tao forte!$"
+	.string "tão forte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
 	.string "Dá pra ver que você continuou\n"
@@ -114,7 +114,7 @@ MeteorFalls_1F_2R_Text_JohnPostBattle:
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
 	.string "JOHN: Olha só, um jovem treinador!\p"
-	.string "Quer batalhar com a gente? Entao\n"
+	.string "Quer batalhar com a gente? Então\n"
 	.string "volte com mais Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
@@ -125,7 +125,7 @@ MeteorFalls_1F_2R_Text_JohnRegister:
 MeteorFalls_1F_2R_Text_JayIntro:
 	.string "JAY: Estamos casados faz\n"
 	.string "cinquenta anos.\p"
-	.string "Nada pode quebrar nossa uniao.$"
+	.string "Nada pode quebrar nossa união.$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
 	.string "JAY: Ah, meu querido. Nós\n"
@@ -160,7 +160,7 @@ MeteorFalls_1F_2R_Text_JohnPostRematch:
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
 	.string "JOHN: Olha só, um jovem treinador!\p"
-	.string "Quer batalhar com a gente? Entao\n"
+	.string "Quer batalhar com a gente? Então\n"
 	.string "volte com mais Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:

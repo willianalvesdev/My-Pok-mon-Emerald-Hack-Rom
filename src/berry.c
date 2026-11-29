@@ -113,7 +113,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 80,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("A casca e a polpa sao\n"
+            .description1 = COMPOUND_STRING("A casca e a polpa são\n"
         "grossas"),
             .description2 = COMPOUND_STRING("e resistentes. Tem sabor\n"
         "seco."),
@@ -735,7 +735,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 80,
             .maxYield = YIELD_RATE(6, 10, 15, 20),
             .minYield = YIELD_RATE(3, 2, 3, 4),
-            .description1 = COMPOUND_STRING("Nao resiste bem ao vento e\n"
+            .description1 = COMPOUND_STRING("Não resiste bem ao vento e\n"
         "ao frio."),
             .description2 = COMPOUND_STRING("A polpa é picante e a casca,\n"
         "azeda."),
@@ -939,7 +939,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 200,
             .maxYield = YIELD_RATE(4, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("É tao picante que entorta a\n"
+            .description1 = COMPOUND_STRING("É tão picante que entorta a\n"
         "boca."),
             .description2 = COMPOUND_STRING("Demora para crescer."),
             .growthDuration = GROWTH_DURATION(24, 32, 48, 48, 32, 48),
@@ -1456,7 +1456,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
             .description1 = COMPOUND_STRING("Contém algo que gera calor."),
-            .description2 = COMPOUND_STRING("Pode aquecer até um coraçao\n"
+            .description2 = COMPOUND_STRING("Pode aquecer até um coração\n"
         "frio."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 15,
@@ -1591,7 +1591,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 252,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Sente emoçoes humanas e\n"
+            .description1 = COMPOUND_STRING("Sente emoções humanas e\n"
         "incha"),
             .description2 = COMPOUND_STRING("quando alguém se aproxima."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
@@ -2003,7 +2003,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
             .description1 = COMPOUND_STRING("Uma fruta muito misteriosa."),
-            .description2 = COMPOUND_STRING("Seu uso e seus efeitos sao\n"
+            .description2 = COMPOUND_STRING("Seu uso e seus efeitos são\n"
         "incertos."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 0,
@@ -2070,7 +2070,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 153,
             .maxYield = YIELD_RATE(2, 5, 5, 7),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("É tao forte que foi\n"
+            .description1 = COMPOUND_STRING("É tão forte que foi\n"
         "abandonada"),
             .description2 = COMPOUND_STRING("no fim do mundo. Parece\n"
         "miragem."),
@@ -2246,7 +2246,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .minYield = YIELD_RATE(1, 1, 1, 1),
             .description1 = COMPOUND_STRING("Antigamente, pedaços em\n"
         "forma"),
-            .description2 = COMPOUND_STRING("de piao eram usados de\n"
+            .description2 = COMPOUND_STRING("de pião eram usados de\n"
         "brinquedo."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 10,
@@ -2281,7 +2281,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .minYield = YIELD_RATE(2, 1, 3, 2),
             .description1 = COMPOUND_STRING("Na natureza, cresce em\n"
         "círculos"),
-            .description2 = COMPOUND_STRING("largos por razoes\n"
+            .description2 = COMPOUND_STRING("largos por razões\n"
         "desconhecidas."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,

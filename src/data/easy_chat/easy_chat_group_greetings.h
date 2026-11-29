@@ -115,7 +115,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Greetings[] = {
     },
     [EC_INDEX(EC_WORD_PARDON)] =
     {
-        .text = COMPOUND_STRING("PERDAO"),
+        .text = COMPOUND_STRING("PERDÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HI),
         .enabled = TRUE,
     },
@@ -139,7 +139,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Greetings[] = {
     },
     [EC_INDEX(EC_WORD_WELL_THEN)] =
     {
-        .text = COMPOUND_STRING("BOM, ENTAO"),
+        .text = COMPOUND_STRING("BOM, ENTÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_I_VE_ARRIVED),
         .enabled = TRUE,
     },
@@ -175,7 +175,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Greetings[] = {
     },
     [EC_INDEX(EC_WORD_NO)] =
     {
-        .text = COMPOUND_STRING("NAO"),
+        .text = COMPOUND_STRING("NÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SEE_YA),
         .enabled = TRUE,
     },

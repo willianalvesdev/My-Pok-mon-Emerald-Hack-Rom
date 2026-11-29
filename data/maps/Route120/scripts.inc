@@ -362,22 +362,22 @@ Route120_EventScript_Callie::
 Route120_Text_StevenGreeting:
 	.string "STEVEN: Hum? Oi, {PLAYER}{KUN}. Faz\n"
 	.string "tempo.\p"
-	.string "Tem alguma coisa aqui que você nao\n"
+	.string "Tem alguma coisa aqui que você não\n"
 	.string "consegue ver, certo?\p"
 	.string "Se eu usar este aparelho nesse\n"
 	.string "obstáculo invisível...\p"
 	.string "Melhor mostrar do que explicar. Vai\n"
 	.string "ser mais divertido.\p"
-	.string "{PLAYER}{KUN}, seus Pokémon tao prontos\n"
+	.string "{PLAYER}{KUN}, seus Pokémon tão prontos\n"
 	.string "pra batalhar?$"
 
 Route120_Text_StevenIllWaitHere:
-	.string "STEVEN: Nao?\p"
+	.string "STEVEN: Não?\p"
 	.string "Vou esperar aqui enquanto você se\n"
 	.string "prepara.$"
 
 Route120_Text_StevenReadyForBattle:
-	.string "STEVEN: {PLAYER}{KUN}, seus Pokémon tao\n"
+	.string "STEVEN: {PLAYER}{KUN}, seus Pokémon tão\n"
 	.string "prontos pra batalhar?$"
 
 Route120_Text_StevenShowMeYourPower:

@@ -8,7 +8,7 @@ const u8 gEasyChatWord_Judge[] = _("JUIZ");
 const u8 gEasyChatWord_Super[] = _("Super");
 const u8 gEasyChatWord_Stage[] = _("PALCO");
 const u8 gEasyChatWord_HallOfFame[] = _("Hall da fama");
-const u8 gEasyChatWord_Evolution[] = _("EVOLUÇAO");
+const u8 gEasyChatWord_Evolution[] = _("EVOLUÇÃO");
 const u8 gEasyChatWord_Hyper[] = _("Hyper");
 const u8 gEasyChatWord_BattleTower[] = _("TORRE DE");
 const u8 gEasyChatWord_Leaders[] = _("LÍDERES");
@@ -23,7 +23,7 @@ const u8 gEasyChatWord_Ribbon[] = _("FITA");
 const u8 gEasyChatWord_Crush[] = _("TRITURAR");
 const u8 gEasyChatWord_Direct[] = _("DIRETO");
 const u8 gEasyChatWord_Tower[] = _("TORRE");
-const u8 gEasyChatWord_Union[] = _("UNIAO");
+const u8 gEasyChatWord_Union[] = _("UNIÃO");
 const u8 gEasyChatWord_Room[] = _("SALA");
 const u8 gEasyChatWord_Wireless[] = _("SEM FIO");
 const u8 gEasyChatWord_Frontier[] = _("FRONTEIR");
@@ -91,7 +91,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Events[] = {
     },
     [EC_INDEX(EC_WORD_EVOLUTION)] =
     {
-        .text = COMPOUND_STRING("EVOLUÇAO"),
+        .text = COMPOUND_STRING("EVOLUÇÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FRONTIER),
         .enabled = TRUE,
     },
@@ -181,7 +181,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Events[] = {
     },
     [EC_INDEX(EC_WORD_UNION)] =
     {
-        .text = COMPOUND_STRING("UNIAO"),
+        .text = COMPOUND_STRING("UNIÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SUPER),
         .enabled = TRUE,
     },

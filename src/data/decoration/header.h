@@ -344,7 +344,7 @@ const struct Decoration gDecorations[] =
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING("Tijolo vermelho para colocar\n"
-        "decoraçoes."),
+        "decorações."),
         .tiles = DecorGfx_RED_BRICK,
         .icon = {gDecorIcon_RedBrick, gDecorIconPalette_RedBrick},
     },
@@ -358,7 +358,7 @@ const struct Decoration gDecorations[] =
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING("Tijolo amarelo para colocar\n"
-        "decoraçoes."),
+        "decorações."),
         .tiles = DecorGfx_YELLOW_BRICK,
         .icon = {gDecorIcon_YellowBrick, gDecorIconPalette_YellowBrick},
     },
@@ -372,7 +372,7 @@ const struct Decoration gDecorations[] =
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING("Tijolo azul para colocar\n"
-        "decoraçoes."),
+        "decorações."),
         .tiles = DecorGfx_BLUE_BRICK,
         .icon = {gDecorIcon_BlueBrick, gDecorIconPalette_BlueBrick},
     },
@@ -385,7 +385,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING("Balao vermelho com água.\n"
+        .description = COMPOUND_STRING("Balão vermelho com água.\n"
         "Estoura ao pisar."),
         .tiles = DecorGfx_RED_BALLOON,
         .icon = {NULL, NULL},
@@ -399,7 +399,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING("Balao azul com água. Estoura\n"
+        .description = COMPOUND_STRING("Balão azul com água. Estoura\n"
         "ao pisar."),
         .tiles = DecorGfx_BLUE_BALLOON,
         .icon = {NULL, NULL},
@@ -413,7 +413,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING("Balao amarelo com água.\n"
+        .description = COMPOUND_STRING("Balão amarelo com água.\n"
         "Estoura ao pisar."),
         .tiles = DecorGfx_YELLOW_BALLOON,
         .icon = {NULL, NULL},
@@ -512,7 +512,7 @@ const struct Decoration gDecorations[] =
         .category = DECORCAT_ORNAMENT,
         .price = 800,
         .description = COMPOUND_STRING("Pneu velho e grande. Aceita\n"
-        "decoraçoes."),
+        "decorações."),
         .tiles = DecorGfx_TIRE,
         .icon = {gDecorIcon_Tire, gDecorIconPalette_Tire},
     },
@@ -623,7 +623,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
-        .description = COMPOUND_STRING("Televisao de brinquedo\n"
+        .description = COMPOUND_STRING("Televisão de brinquedo\n"
         "pequena e cinza."),
         .tiles = DecorGfx_TV,
         .icon = {NULL, NULL},
@@ -637,7 +637,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 4000,
-        .description = COMPOUND_STRING("Televisao de brinquedo em\n"
+        .description = COMPOUND_STRING("Televisão de brinquedo em\n"
         "forma de SEEDOT."),
         .tiles = DecorGfx_ROUND_TV,
         .icon = {NULL, NULL},
@@ -651,7 +651,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 4000,
-        .description = COMPOUND_STRING("Televisao de brinquedo em\n"
+        .description = COMPOUND_STRING("Televisão de brinquedo em\n"
         "forma de SKITTY."),
         .tiles = DecorGfx_CUTE_TV,
         .icon = {NULL, NULL},

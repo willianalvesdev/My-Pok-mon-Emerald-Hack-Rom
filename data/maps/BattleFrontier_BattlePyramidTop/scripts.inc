@@ -282,15 +282,15 @@ BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned:
 	.string "BRANDON: ...Você finalmente\n"
 	.string "voltou, jovem...\p"
 	.string "Seu amor pela aventura parece vir\n"
-	.string "do fundo do coraçao...\p"
+	.string "do fundo do coração...\p"
 	.string "Sim... Você é como eu era quando\n"
 	.string "tinha sua idade...\p"
 	.string "... ... ... Ah...\p"
-	.string "A emoçao!\p"
+	.string "A emoção!\p"
 	.string "O perigo!\p"
 	.string "Os momentos de aperto!\p"
 	.string "Aqueles dias de encarar a morte e\n"
-	.string "sentir a vida estao de volta...$"
+	.string "sentir a vida estão de volta...$"
 
 BattleFrontier_BattlePyramidTop_Text_MyCourageIsOffMeter:
 	.string "Pois bem!\p"

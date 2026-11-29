@@ -73,7 +73,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_VERSION)] =
     {
-        .text = COMPOUND_STRING("VERSAO"),
+        .text = COMPOUND_STRING("VERSÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LEAF),
         .enabled = TRUE,
     },

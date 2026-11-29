@@ -85,6 +85,6 @@ BattleFrontier_BattleArenaCorridor_Movement_AttendantMoveOutOfWay:
 	step_end
 
 BattleFrontier_BattleArenaCorridor_Text_PleaseStepIn:
-	.string "Suas batalhas vao acontecer na\n"
+	.string "Suas batalhas vão acontecer na\n"
 	.string "próxima sala. Pode entrar!$"
 

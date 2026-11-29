@@ -254,13 +254,13 @@ SSTidalCorridor_Text_ScottBattleFrontierInvite:
 	.string "Surgiu uma coisa e preciso\n"
 	.string "desembarcar, mas que bom encontrar\l"
 	.string "você!\p"
-	.string "Parabéns pelo título de campeao\n"
+	.string "Parabéns pelo título de campeão\n"
 	.string "da Liga!\p"
 	.string "Quero convidar alguém como você\n"
 	.string "pra Battle Frontier!\p"
 	.string "Como é lá? Você vai entender\n"
 	.string "quando conhecer!\p"
-	.string "Já falei com o capitao. Na próxima\n"
+	.string "Já falei com o capitão. Na próxima\n"
 	.string "viagem, pode pegar um barco pra\l"
 	.string "lá.\p"
 	.string "Vou esperar você na Battle\n"
@@ -296,7 +296,7 @@ SSTidalCorridor_Text_WeveArrived:
 
 SSTidalCorridor_Text_VisitOtherCabins:
 	.string "Visite as outras cabines. Os\n"
-	.string "treinadores cansados da viagem vao\l"
+	.string "treinadores cansados da viagem vão\l"
 	.string "querer batalhar.$"
 
 SSTidalCorridor_Text_EnjoyYourCruise:
@@ -309,9 +309,9 @@ SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole:
 SSTidalCorridor_Text_BrineyWelcomeAboard:
 	.string "MR. BRINEY: Bem-vindo a bordo,\n"
 	.string "{PLAYER}{KUN}!\p"
-	.string "Me deram o título de capitao\n"
+	.string "Me deram o título de capitão\n"
 	.string "honorário do S.S. Tidal!\p"
-	.string "Agora pode me chamar de capitao\n"
+	.string "Agora pode me chamar de capitão\n"
 	.string "Briney!\p"
 	.string "Eu já tinha me aposentado, mas,\n"
 	.string "quando vi este navio maravilhoso...\p"

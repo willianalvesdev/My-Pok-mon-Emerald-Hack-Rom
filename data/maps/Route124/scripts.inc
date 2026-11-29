@@ -109,7 +109,7 @@ Route124_Text_FeebasFisherman_Confirm:
 
 Route124_Text_FeebasFisherman_Reward:
 	.string "Valeu! Toma, cinco Pamtre Berries.\n"
-	.string "Sao raras! Dizem que, se usar pra\l"
+	.string "São raras! Dizem que, se usar pra\l"
 	.string "fazer Pokéblocks, ajudam Feebas a\l"
 	.string "evoluir.$"
 

@@ -285,7 +285,7 @@ BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals:
 	.string "pronto?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons:
-	.string "Escolha os dois Pokémon que vao\n"
+	.string "Escolha os dois Pokémon que vão\n"
 	.string "lutar.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay:
@@ -298,18 +298,18 @@ BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth:
 BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete:
 	.string "Todas as partidas da primeira\n"
 	.string "rodada terminaram.\p"
-	.string "Estas sao as equipes que\n"
+	.string "Estas são as equipes que\n"
 	.string "passaram!$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete:
 	.string "Todas as partidas da segunda\n"
 	.string "rodada terminaram.\p"
-	.string "Estas sao as equipes que\n"
+	.string "Estas são as equipes que\n"
 	.string "passaram!$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete:
 	.string "Todas as semifinais terminaram.\p"
-	.string "Estas sao as equipes que\n"
+	.string "Estas são as equipes que\n"
 	.string "passaram!$"
 
 @ Unused

@@ -12,12 +12,12 @@ SecretBase_Text_Trainer0DeclineBattle:
 
 SecretBase_Text_Trainer0Defeated::
 	.string "Waaargh! Você é forte demais! Mas\n"
-	.string "nao conta pra ninguém que eu\l"
+	.string "não conta pra ninguém que eu\l"
 	.string "perdi!$"
 
 SecretBase_Text_Trainer0PostBattle:
 	.string "Oque achou da minha Secret Base?\n"
-	.string "Volta amanha pra visitar.$"
+	.string "Volta amanhã pra visitar.$"
 
 SecretBase_Text_Trainer0PreChampion:
 	.string "Já fez uma Secret Base? Rodei pra\n"
@@ -37,7 +37,7 @@ SecretBase_Text_Trainer5DeclineBattle:
 	.string "Ah... Agora não dá, tudo bem.$"
 
 SecretBase_Text_Trainer5Defeated::
-	.string "Hmm... A gente perdeu... Mas nao\n"
+	.string "Hmm... A gente perdeu... Mas não\n"
 	.string "conta pra ninguém! É segredo!$"
 
 SecretBase_Text_Trainer5PostBattle:
@@ -52,7 +52,7 @@ SecretBase_Text_Trainer5PreChampion:
 SecretBase_Text_Trainer1Intro:
 	.string "Esse lugar é disputado. Sempre tem\n"
 	.string "alguém aqui. Ah! Você também\l"
-	.string "queria ficar aqui? Entao vamos\l"
+	.string "queria ficar aqui? Então vamos\l"
 	.string "combinar: se me vencer, o lugar é\l"
 	.string "seu.$"
 
@@ -65,7 +65,7 @@ SecretBase_Text_Trainer1DeclineBattle:
 	.string "aqui?$"
 
 SecretBase_Text_Trainer1Defeated::
-	.string "Nao dá pra continuar! Eu me rendo!$"
+	.string "Não dá pra continuar! Eu me rendo!$"
 
 SecretBase_Text_Trainer1PostBattle:
 	.string "Certo, quando eu me mudar, esse\n"
@@ -86,14 +86,14 @@ SecretBase_Text_Trainer6AcceptBattle:
 	.string "Vou com tudo!$"
 
 SecretBase_Text_Trainer6DeclineBattle:
-	.string "Ah. Fica pra outra hora entao!$"
+	.string "Ah. Fica pra outra hora então!$"
 
 SecretBase_Text_Trainer6Defeated::
 	.string "Hmm... Ainda tenho muito pra\n"
 	.string "aprender. Preciso estudar mais.$"
 
 SecretBase_Text_Trainer6PostBattle:
-	.string "Valeu pela batalha. Volta amanha!$"
+	.string "Valeu pela batalha. Volta amanhã!$"
 
 SecretBase_Text_Trainer6PreChampion:
 	.string "Bem-vindo ao meu laboratório\n"
@@ -101,7 +101,7 @@ SecretBase_Text_Trainer6PreChampion:
 	.string "segredo.$"
 
 SecretBase_Text_Trainer2Intro:
-	.string "Mansao é legal, mas prefiro um\n"
+	.string "Mansão é legal, mas prefiro um\n"
 	.string "cantinho assim. Todo tipo de gente\l"
 	.string "vem me visitar. E aí, que tal uma\l"
 	.string "batalha?$"
@@ -123,7 +123,7 @@ SecretBase_Text_Trainer2PostBattle:
 	.string "Base.$"
 
 SecretBase_Text_Trainer2PreChampion:
-	.string "Mansao é legal, mas prefiro um\n"
+	.string "Mansão é legal, mas prefiro um\n"
 	.string "cantinho assim. Todo tipo de gente\l"
 	.string "vem me visitar.$"
 
@@ -158,7 +158,7 @@ SecretBase_Text_Trainer3Intro:
 	.string "que você me achou, bora batalhar?$"
 
 SecretBase_Text_Trainer3AcceptBattle:
-	.string "Nao vou perder fácil!$"
+	.string "Não vou perder fácil!$"
 
 SecretBase_Text_Trainer3DeclineBattle:
 	.string "Ah... Cansou procurando esse\n"
@@ -184,7 +184,7 @@ SecretBase_Text_Trainer8Intro:
 	.string "batalhar?$"
 
 SecretBase_Text_Trainer8AcceptBattle:
-	.string "Essa é a minha Secret Base. Nao\n"
+	.string "Essa é a minha Secret Base. Não\n"
 	.string "posso perder!$"
 
 SecretBase_Text_Trainer8DeclineBattle:
@@ -195,7 +195,7 @@ SecretBase_Text_Trainer8Defeated::
 	.string "Ha? Eu acabei de perder?$"
 
 SecretBase_Text_Trainer8PostBattle:
-	.string "Na coleçao de enfeites eu nao\n"
+	.string "Na coleção de enfeites eu não\n"
 	.string "perco. Volta pra visitar!$"
 
 SecretBase_Text_Trainer8PreChampion:

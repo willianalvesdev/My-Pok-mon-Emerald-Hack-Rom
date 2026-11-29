@@ -980,9 +980,9 @@ SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
 
 SlateportCity_Text_SeaweedFullOfLife:
 	.string "Olha só!\p"
-	.string "As algas daqui sao fresquinhas,\n"
+	.string "As algas daqui são fresquinhas,\n"
 	.string "cheias de vida.\p"
-	.string "Parece até que vao levantar e\n"
+	.string "Parece até que vão levantar e\n"
 	.string "atacar!$"
 
 SlateportCity_Text_HowTownIsBornAndGrows:
@@ -1000,7 +1000,7 @@ SlateportCity_Text_SlateportWonderfulPlace:
 
 SlateportCity_Text_BuyBricksSoDecorWontGetDirty:
 	.string "Se deixar bonecos e almofadas no\n"
-	.string "chao, eles vao sujar.\p"
+	.string "chão, eles vão sujar.\p"
 	.string "Vou comprar uns blocos pra colocar\n"
 	.string "embaixo e manter tudo limpo.$"
 
@@ -1020,9 +1020,9 @@ SlateportCity_Text_BushedHikingFromMauville:
 SlateportCity_Text_EveryoneCallsHimCaptStern:
 	.string "Stern, que construiu o museu,\n"
 	.string "também lidera uma equipe de\l"
-	.string "exploraçao submarina.\p"
+	.string "exploração submarina.\p"
 	.string "Por isso todo mundo chama ele de\n"
-	.string "capitao Stern.$"
+	.string "capitão Stern.$"
 
 SlateportCity_Text_WhatsLongLineOverThere:
 	.string "Oque é aquilo? Aquela fila\n"
@@ -1041,7 +1041,7 @@ SlateportCity_Text_QuitPushing:
 SlateportCity_Text_AquaHasPolicy:
 	.string "Na Team Aqua, a regra é reunir e\n"
 	.string "dispensar o pessoal no lugar da\l"
-	.string "missao.$"
+	.string "missão.$"
 
 SlateportCity_Text_BossIsBrilliant:
 	.string "Nosso chefe é um gênio.\p"
@@ -1092,13 +1092,13 @@ SlateportCity_Text_ShouldveBroughtMyGameBoy:
 	.string "Resmungo...$"
 
 SlateportCity_Text_HotSpringsAfterOperation:
-	.string "“Quando a missao acabar, vou levar\n"
+	.string "“Quando a missão acabar, vou levar\n"
 	.string "vocês às fontes termais!”\p"
 	.string "Foi oque nosso líder disse. Mal\n"
 	.string "posso esperar!$"
 
 SlateportCity_Text_SeaIsSoWet:
-	.string "O mar é tao grande...\p"
+	.string "O mar é tão grande...\p"
 	.string "Será que foi feito das lágrimas\n"
 	.string "dos Pokémon?$"
 
@@ -1118,7 +1118,7 @@ SlateportCity_Text_GetNameRaterToHelpYou:
 	.string "Pokémon, procure o Name Rater.$"
 
 SlateportCity_Text_CantChangeTradeMonName:
-	.string "Nao dá pra mudar o apelido de um\n"
+	.string "Não dá pra mudar o apelido de um\n"
 	.string "Pokémon recebido numa troca.\p"
 	.string "O carinho do treinador original ta\n"
 	.string "naquele nome.$"
@@ -1126,7 +1126,7 @@ SlateportCity_Text_CantChangeTradeMonName:
 SlateportCity_Text_BattleTentBuiltRecently:
 	.string "Construíram uma Battle Tent em\n"
 	.string "Slateport faz pouco tempo.\p"
-	.string "Ginásios sao legais, mas ela tem\n"
+	.string "Ginásios são legais, mas ela tem\n"
 	.string "sua própria graça.\p"
 	.string "Vá encontrar Pokémon fortes pra\n"
 	.string "participar!$"
@@ -1134,36 +1134,36 @@ SlateportCity_Text_BattleTentBuiltRecently:
 SlateportCity_Text_CaptSternBeingInterviewed:
 	.string "Achei que era algum artista famoso\n"
 	.string "e vim pedir autógrafo.\p"
-	.string "Mas quem ta dando entrevista? Nao\n"
-	.string "é o capitao Stern?$"
+	.string "Mas quem ta dando entrevista? Não\n"
+	.string "é o capitão Stern?$"
 
 SlateportCity_Text_InterviewerSoCool:
-	.string "Aquela repórter é tao bonita e\n"
+	.string "Aquela repórter é tão bonita e\n"
 	.string "legal!\p"
 	.string "Quando crescer, quero ser\n"
 	.string "jornalista e viajar pelo mundo!$"
 
 SlateportCity_Text_SternSaysDiscoveredSomething:
-	.string "O capitao Stern disse que\n"
+	.string "O capitão Stern disse que\n"
 	.string "descobriram alguma coisa no fundo\l"
 	.string "do mar.\p"
 	.string "Oque será que é?$"
 
 SlateportCity_Text_CaptainComeBackWithBigFish:
 	.string "Oque ta acontecendo?\p"
-	.string "O capitao voltou com algum peixao\n"
+	.string "O capitão voltou com algum peixão\n"
 	.string "do fundo do mar?$"
 
 SlateportCity_Text_AmIOnTV:
-	.string "Ei! Tao vendo? Tô aparecendo na\n"
-	.string "televisao?$"
+	.string "Ei! Tão vendo? Tô aparecendo na\n"
+	.string "televisão?$"
 
 SlateportCity_Text_CaptainsACelebrity:
-	.string "Uma entrevista na televisao! Aqui!\n"
-	.string "O capitao ficou famoso!$"
+	.string "Uma entrevista na televisão! Aqui!\n"
+	.string "O capitão ficou famoso!$"
 
 SlateportCity_Text_BigSmileForCamera:
-	.string "TY: Certo, capitao Stern, um\n"
+	.string "TY: Certo, capitão Stern, um\n"
 	.string "sorriso pra câmera!$"
 
 SlateportCity_Text_MostInvaluableExperience:
@@ -1172,10 +1172,10 @@ SlateportCity_Text_MostInvaluableExperience:
 
 SlateportCity_Text_SternMoveAheadWithExploration:
 	.string "CAPT. STERN: Sim. Pretendemos\n"
-	.string "continuar a exploraçao.$"
+	.string "continuar a exploração.$"
 
 SlateportCity_Text_GabbyWonderfulThanksForInterview:
-	.string "GABBY: Que ótimo, capitao Stern!\n"
+	.string "GABBY: Que ótimo, capitão Stern!\n"
 	.string "Obrigada por separar um tempo pra\l"
 	.string "conversar com a gente.\p"
 	.string "Esperamos entrevistar você de novo\n"
@@ -1184,12 +1184,12 @@ SlateportCity_Text_GabbyWonderfulThanksForInterview:
 SlateportCity_Text_SternWhewFirstInterview:
 	.string "CAPT. STERN: Ufa...\p"
 	.string "Foi minha primeira vez na\n"
-	.string "televisao. Fiquei nervoso demais.$"
+	.string "televisão. Fiquei nervoso demais.$"
 
 SlateportCity_Text_OhPlayerWeMadeDiscovery:
 	.string "Ah, {PLAYER}{KUN}! Você parece ótimo!\p"
 	.string "Fizemos uma grande descoberta na\n"
-	.string "última exploraçao submarina.\p"
+	.string "última exploração submarina.\p"
 	.string "Encontramos uma caverna submersa\n"
 	.string "na Route 128.\p"
 	.string "Achamos que é o lar de um Pokémon\n"
@@ -1197,11 +1197,11 @@ SlateportCity_Text_OhPlayerWeMadeDiscovery:
 	.string "desaparecido há muito tempo.$"
 
 SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
-	.string "Fufufu... Capitao Stern, imagino.\p"
+	.string "Fufufu... Capitão Stern, imagino.\p"
 	.string "Nós, da Team Aqua, vamos assumir o\n"
 	.string "controle do seu submarino!\p"
-	.string "Nao adianta reclamar. Esperamos\n"
-	.string "sua colaboraçao!\p"
+	.string "Não adianta reclamar. Esperamos\n"
+	.string "sua colaboração!\p"
 	.string "Fufufu... Veja oque a Team Aqua\n"
 	.string "planejou!$"
 
@@ -1213,7 +1213,7 @@ SlateportCity_Text_SternWhatWasAllThat:
 
 SlateportCity_Text_FromHarborTryingToTakeSub:
 	.string "Veio do porto!\p"
-	.string "O submarino! Tao tentando levar\n"
+	.string "O submarino! Tão tentando levar\n"
 	.string "ele!$"
 
 SlateportCity_Text_PleaseComeWithMe:
@@ -1241,8 +1241,8 @@ SlateportCity_Text_SternsShipyardFerryComplete:
 	.string "porto.”$"
 
 SlateportCity_Text_PokemonFanClubSign:
-	.string "Fa-clube Pokémon\p"
-	.string "“Chamando todos os fas de\n"
+	.string "Fã-clube Pokémon\p"
+	.string "“Chamando todos os fãs de\n"
 	.string "Pokémon!”$"
 
 SlateportCity_Text_OceanicMuseumSign:
@@ -1264,7 +1264,7 @@ SlateportCity_Text_HarborFerryUnderConstruction:
 	.string "Porto de Slateport\p"
 	.string "“O S.S. Tidal está sendo\n"
 	.string "construído no estaleiro.\p"
-	.string "As viagens vao começar em breve.”$"
+	.string "As viagens vão começar em breve.”$"
 
 SlateportCity_Text_HarborSign:
 	.string "Porto de Slateport\p"

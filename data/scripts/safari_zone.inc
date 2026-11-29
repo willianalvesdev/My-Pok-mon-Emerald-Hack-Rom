@@ -148,10 +148,10 @@ Route121_SafariZoneEntrance_Text_NotEnoughMoney:
 	.string "suficiente.$"
 
 Route121_SafariZoneEntrance_Text_ThatWillBe500Please:
-	.string "Sao ¥500, por favor.$"
+	.string "São ¥500, por favor.$"
 
 Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls:
-	.string "Aqui estao suas Safari Balls.$"
+	.string "Aqui estão suas Safari Balls.$"
 
 Route121_SafariZoneEntrance_Text_Received30SafariBalls:
 	.string "{PLAYER} recebeu 30 Safari Balls.$"
@@ -173,7 +173,7 @@ Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
 	.string "{POKEBLOCK}S.\p"
 	.string "Volte com uma caixa de {POKEBLOCK}.\n"
 	.string "Você consegue uma caixa de\l"
-	.string "{POKEBLOCK} no salao de concursos\l"
+	.string "{POKEBLOCK} no salão de concursos\l"
 	.string "de Lilycove.$"
 
 SafariZone_South_Text_StillHaveTimeExit:
@@ -202,7 +202,7 @@ SafariZone_South_Text_Boy:
 SafariZone_South_Text_Man:
 	.string "Quero explorar mais, mas esqueci\n"
 	.string "de trazer bicicleta.\p"
-	.string "Tenho a impressao de que os\n"
+	.string "Tenho a impressão de que os\n"
 	.string "Pokémon raros vivem nos cantos\l"
 	.string "mais afastados.$"
 
@@ -220,7 +220,7 @@ SafariZone_Northwest_Text_Man:
 
 SafariZone_North_Text_Fisherman:
 	.string "Quero encontrar Pokémon Water que\n"
-	.string "nao aparecem em Hoenn.\p"
+	.string "não aparecem em Hoenn.\p"
 	.string "Sabe onde fica o lago?$"
 
 SafariZone_North_Text_Man:
@@ -243,7 +243,7 @@ SafariZone_Southwest_Text_RestHouseSign:
 	.string "Casa de descanso$"
 
 SafariZone_RestHouse_Text_Youngster:
-	.string "Nao tenho {POKEBLOCK}S, mas capturei\n"
+	.string "Não tenho {POKEBLOCK}S, mas capturei\n"
 	.string "vários Pokémon.\p"
 	.string "Você aumenta suas chances\n"
 	.string "chegando mais perto antes de jogar\l"
@@ -252,42 +252,42 @@ SafariZone_RestHouse_Text_Youngster:
 SafariZone_RestHouse_Text_PsychicM:
 	.string "Com {POKEBLOCK}S, os Pokémon\n"
 	.string "selvagens demoram mais pra fugir.\p"
-	.string "Nao adianta muito dar {POKEBLOCK}S\n"
+	.string "Não adianta muito dar {POKEBLOCK}S\n"
 	.string "pros que já não fogem fácil.$"
 
 SafariZone_RestHouse_Text_FatMan:
 	.string "Se colocar um {POKEBLOCK} no\n"
-	.string "comedouro, os Pokémon vao até ele.\p"
+	.string "comedouro, os Pokémon vão até ele.\p"
 	.string "Acho que cada {POKEBLOCK} atrai\n"
 	.string "Pokémon de certas naturezas.$"
 
 SafariZone_South_Text_AreaOffLimits1:
-	.string "Esta área ainda ta em construçao.\n"
-	.string "Nao pode entrar, desculpa!$"
+	.string "Esta área ainda ta em construção.\n"
+	.string "Não pode entrar, desculpa!$"
 
 SafariZone_Southeast_Text_ExpansionIsFinished:
-	.string "A ampliaçao da Safari Zone\n"
+	.string "A ampliação da Safari Zone\n"
 	.string "terminou.\p"
 	.string "Esperamos que aproveite a área\n"
 	.string "nova.$"
 
 SafariZone_South_Text_AreaOffLimits2:
-	.string "Esta área ainda ta em construçao.\n"
-	.string "Nao pode entrar, desculpa!$"
+	.string "Esta área ainda ta em construção.\n"
+	.string "Não pode entrar, desculpa!$"
 
 SafariZone_Southeast_Text_LittleGirl:
 	.string "Nossa! Nunca vi nenhum desses\n"
 	.string "Pokémon antes!$"
 
 SafariZone_Southeast_Text_FatMan:
-	.string "Nao conheço os Pokémon desta\n"
+	.string "Não conheço os Pokémon desta\n"
 	.string "área.\p"
 	.string "E ainda posso capturar eles! Bom\n"
 	.string "demais!$"
 
 SafariZone_Southeast_Text_RichBoy:
 	.string "Os Pokémon daqui parecem vir de\n"
-	.string "outras regioes.$"
+	.string "outras regiões.$"
 
 SafariZone_Northeast_Text_Boy:
 	.string "Só tenho algumas Safari Balls.\p"

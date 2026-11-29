@@ -309,7 +309,7 @@ BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData:
 	.string "um pouco...$"
 
 BattleFrontier_BattlePike_Text_PathBlockedNoTurningBack:
-	.string "O caminho está bloqueado! E nao\n"
+	.string "O caminho está bloqueado! E não\n"
 	.string "dá para voltar...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_FindingItDifficultToChoose:

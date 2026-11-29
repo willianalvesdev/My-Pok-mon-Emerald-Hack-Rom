@@ -134,7 +134,7 @@ Route115_Text_NeverKnowWhenCavePokemonWillAppear:
 	.string "de andar pela estrada.\p"
 	.string "Você nunca sabe quando um Pokémon\n"
 	.string "selvagem vai aparecer. Dá uma\l"
-	.string "tensao!$"
+	.string "tensão!$"
 
 Route115_Text_RouteSignRustboro:
 	.string "Route 115 {DOWN_ARROW} Rustboro City$"

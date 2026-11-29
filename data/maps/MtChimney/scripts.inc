@@ -556,12 +556,12 @@ MtChimney_Text_MaxieIntro:
 	.string "que andava atrapalhando a Team\l"
 	.string "Aqua.\p"
 	.string "Deve ser você.\p"
-	.string "Hum! Entao agora pretende\n"
+	.string "Hum! Então agora pretende\n"
 	.string "interferir na Team Magma?\p"
 	.string "Escute. Desde muito tempo, os\n"
 	.string "seres vivos usam a terra pra viver\l"
 	.string "e crescer.\p"
-	.string "Por isso ela é tao importante. É\n"
+	.string "Por isso ela é tão importante. É\n"
 	.string "onde tudo começa!\p"
 	.string "A Team Magma quer aumentar os\n"
 	.string "continentes pra ajudar humanos e\l"
@@ -589,7 +589,7 @@ MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
 
 MtChimney_Text_TabithaIntro:
 	.string "Hehehe!\p"
-	.string "Entao você veio até aqui!\p"
+	.string "Então você veio até aqui!\p"
 	.string "Mas chegou tarde! Já entreguei o\n"
 	.string "Meteorite de Meteor Falls pro\l"
 	.string "chefe!$"
@@ -617,7 +617,7 @@ MtChimney_Text_Grunt2Defeat:
 MtChimney_Text_Grunt2PostBattle:
 	.string "Nosso chefe diz que isso vai\n"
 	.string "deixar todo mundo feliz.\p"
-	.string "Entao por que todo mundo tenta\n"
+	.string "Então por que todo mundo tenta\n"
 	.string "impedir a gente?$"
 
 MtChimney_Text_Grunt1Intro:
@@ -651,7 +651,7 @@ MtChimney_Text_YouBetterNotMessWithUs:
 
 MtChimney_Text_AquasNameSimilar:
 	.string "Nós somos a Team Magma!\p"
-	.string "Eles sao a Team Aqua!\p"
+	.string "Eles são a Team Aqua!\p"
 	.string "Que raiva de terem um nome\n"
 	.string "parecido com o nosso!$"
 
@@ -669,14 +669,14 @@ MtChimney_Text_ArchieGoStopTeamMagma:
 	.string "ARCHIE: Grr, {PLAYER}! Eu devia\n"
 	.string "imaginar que você apareceria!\p"
 	.string "Veja oque esses malucos da Team\n"
-	.string "Magma estao fazendo!\p"
+	.string "Magma estão fazendo!\p"
 	.string "Querem jogar a energia do\n"
-	.string "Meteorite roubado no vulcao!\p"
-	.string "Isso vai provocar uma erupçao!$"
+	.string "Meteorite roubado no vulcão!\p"
+	.string "Isso vai provocar uma erupção!$"
 
 MtChimney_Text_ArchieIHaveMyHandsFull:
 	.string "ARCHIE: Grrr...\p"
-	.string "Quero impedir Maxie, mas nao\n"
+	.string "Quero impedir Maxie, mas não\n"
 	.string "consigo!\p"
 	.string "Já tô ocupado enfrentando três de\n"
 	.string "uma vez!$"
@@ -684,7 +684,7 @@ MtChimney_Text_ArchieIHaveMyHandsFull:
 MtChimney_Text_ArchieThankYou:
 	.string "ARCHIE: Obrigado, {PLAYER}!\p"
 	.string "Com sua ajuda, impedimos o plano\n"
-	.string "de destruiçao da Team Magma!\p"
+	.string "de destruição da Team Magma!\p"
 	.string "Mas... De que lado você está?\p"
 	.string "Ah, não importa.\p"
 	.string "Vamos continuar de olho e seguir\n"
@@ -697,12 +697,12 @@ MtChimney_Text_MagmaOutnumbersUs:
 
 MtChimney_Text_LessHabitatForWaterPokemon:
 	.string "Se aumentarem os continentes, os\n"
-	.string "Pokémon aquáticos vao perder\l"
+	.string "Pokémon aquáticos vão perder\l"
 	.string "espaço pra viver!$"
 
 MtChimney_Text_MagmasNameSimilar:
 	.string "Nós somos a Team Aqua!\p"
-	.string "Eles sao a Team Magma!\p"
+	.string "Eles são a Team Magma!\p"
 	.string "Por que escolheram um nome que\n"
 	.string "confunde tanto?$"
 
@@ -710,7 +710,7 @@ MtChimney_Text_Bushaa:
 	.string "Bushaa!$"
 
 MtChimney_Text_LavaCookiesJust200:
-	.string "Lava Cookies sao a especialidade\n"
+	.string "Lava Cookies são a especialidade\n"
 	.string "do Mt. Chimney.\p"
 	.string "Quer experimentar? Só ¥200.$"
 
@@ -722,7 +722,7 @@ MtChimney_Text_YouveNotGotTheMoney:
 	.string "pra comprar.$"
 
 MtChimney_Text_OhFineThen:
-	.string "Ah, tudo bem, entao.$"
+	.string "Ah, tudo bem, então.$"
 
 MtChimney_Text_MeteoriteFittedOnMachine:
 	.string "Tem um Meteorite encaixado numa\n"
@@ -779,7 +779,7 @@ MtChimney_Text_ShelbyRematchDefeat:
 	.string "Nossa, você é bom mesmo!$"
 
 MtChimney_Text_ShelbyPostRematch:
-	.string "Parece que seu coraçao e o dos\n"
+	.string "Parece que seu coração e o dos\n"
 	.string "seus Pokémon se tornaram um só.$"
 
 MtChimney_Text_MelissaIntro:
@@ -800,7 +800,7 @@ MtChimney_Text_SheilaIntro:
 
 MtChimney_Text_SheilaDefeat:
 	.string "Seu jeito de batalhar parece uma\n"
-	.string "erupçao do Mt. Chimney!$"
+	.string "erupção do Mt. Chimney!$"
 
 MtChimney_Text_SheilaPostBattle:
 	.string "Finalmente cheguei ao Mt. Chimney.\n"

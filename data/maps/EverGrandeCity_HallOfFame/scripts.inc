@@ -85,7 +85,7 @@ EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
 	.string "POKÉMONS que venceram batalhas\l"
 	.string "difíceis.\p"
 	.string "É aqui que homenageamos os\n"
-	.string "campeoes da Liga.$"
+	.string "campeões da Liga.$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
 	.string "WALLACE: Vamos registrar seu nome\n"

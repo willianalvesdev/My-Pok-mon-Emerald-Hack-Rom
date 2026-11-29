@@ -151,7 +151,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Conditions[] = {
     },
     [EC_INDEX(EC_WORD_PERFECTION)] =
     {
-        .text = COMPOUND_STRING("PERFEIÇAO"),
+        .text = COMPOUND_STRING("PERFEIÇÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FULL),
         .enabled = TRUE,
     },

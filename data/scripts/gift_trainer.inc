@@ -29,7 +29,7 @@ sText_MysteryGiftVisitingTrainerInstructions:
 	.string "Vou contar uma senha secreta:\n"
 	.string "“GIVE ME AWESOME TRAINER”.\p"
 	.string "Escreva isso na pesquisa e envie\n"
-	.string "pelo sistema de comunicaçao sem\l"
+	.string "pelo sistema de comunicação sem\l"
 	.string "fio.$"
 
 sText_MysteryGiftVisitingTrainerArrived:
@@ -40,4 +40,4 @@ sText_MysteryGiftVisitingTrainerArrived:
 	.string "que aproveite a batalha!\p"
 	.string "Você pode convidar outros\n"
 	.string "treinadores usando outras senhas.\l"
-	.string "Procure mais combinaçoes.$"
+	.string "Procure mais combinações.$"

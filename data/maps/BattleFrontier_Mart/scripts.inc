@@ -52,14 +52,14 @@ BattleFrontier_Mart_Text_ChaperonGrandson:
 	.string "em levar umas lembranças.$"
 
 BattleFrontier_Mart_Text_ProteinMakeNiceGift:
-	.string "Querido, o que acha disto? Nao\n"
+	.string "Querido, o que acha disto? Não\n"
 	.string "seria um bom presente?\p"
 	.string "É... PRO... TE... IN? Parece\n"
 	.string "gostoso, né?$"
 
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems:
 	.string "Muitos desafios da BATTLE FRONTIER\n"
-	.string "nao deixam usar itens durante as\l"
+	.string "não deixam usar itens durante as\l"
 	.string "batalhas.\p"
 	.string "Essa regra deixa tudo ainda mais\n"
 	.string "difícil!$"

@@ -523,7 +523,7 @@ MauvilleCity_Text_WallyIllGoBackToVerdanturf:
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
 	.string "Obrigado, {PLAYER}. Ser treinador é\n"
 	.string "difícil, né?\p"
-	.string "Nao basta ter Pokémon e colocar\n"
+	.string "Não basta ter Pokémon e colocar\n"
 	.string "eles pra lutar. Ser um treinador de\l"
 	.string "verdade vai além disso.$"
 
@@ -609,7 +609,7 @@ MauvilleCity_Text_NurseHurtMonBackToHealth:
 	.string "bem.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
-	.string "As estradas daqui vao pro norte,\n"
+	.string "As estradas daqui vão pro norte,\n"
 	.string "sul, leste e oeste.\p"
 	.string "Por isso passa gente de todo tipo\n"
 	.string "pela cidade.$"
@@ -626,7 +626,7 @@ MauvilleCity_Text_PokemonCanJumpYouOnBike:
 
 MauvilleCity_Text_CitySign:
 	.string "Mauville City\p"
-	.string "“A cidade brilhante da diversao!”$"
+	.string "“A cidade brilhante da diversão!”$"
 
 MauvilleCity_Text_GymSign:
 	.string "Ginásio Pokémon de Mauville City\p"
@@ -635,23 +635,23 @@ MauvilleCity_Text_GymSign:
 
 MauvilleCity_Text_BikeShopSign:
 	.string "“Pedale pelo cascalho e sinta a\n"
-	.string "emoçao!”\p"
+	.string "emoção!”\p"
 	.string "Rydel's Cycles$"
 
 MauvilleCity_Text_GameCornerSign:
-	.string "“Diversao pra todo mundo!”\p"
+	.string "“Diversão pra todo mundo!”\p"
 	.string "Mauville Game Corner$"
 
 MauvilleCity_Text_ExplainTV:
 	.string "Oi, você costuma assistir\n"
-	.string "televisao?\p"
+	.string "televisão?\p"
 	.string "Colocaram uns programas bem\n"
 	.string "legais.\p"
 	.string "Já vi meus amigos aparecendo do\n"
 	.string "nada! Às vezes colocam a gente na\l"
-	.string "televisao sem avisar.\p"
+	.string "televisão sem avisar.\p"
 	.string "Queria aparecer também...\p"
 	.string "Dá uma olhada quando puder!$"
 
 MauvilleCity_Text_BeenCheckingOutTV:
-	.string "Oi, anda assistindo televisao?$"
+	.string "Oi, anda assistindo televisão?$"

@@ -20,7 +20,7 @@ PacifidlogTown_House5_EventScript_Gentleman::
 	end
 
 PacifidlogTown_House5_Text_CantSeeMirageIslandToday:
-	.string "Nao consigo ver Mirage Island\n"
+	.string "Não consigo ver Mirage Island\n"
 	.string "hoje...$"
 
 PacifidlogTown_House5_Text_CanSeeMirageIslandToday:

@@ -84,7 +84,7 @@ LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
 
 LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 	.string "Existem vários golpes de TM.\p"
-	.string "Li num catálogo que sao cinquenta\n"
+	.string "Li num catálogo que são cinquenta\n"
 	.string "tipos diferentes.$"
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:

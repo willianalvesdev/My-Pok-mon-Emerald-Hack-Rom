@@ -135,7 +135,7 @@ FortreeCity_Gym_EventScript_GymStatue::
 	end
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "Ei, tudo certo, futuro campeao\n"
+	.string "Ei, tudo certo, futuro campeão\n"
 	.string "{PLAYER}?\p"
 	.string "WINONA, a líder de FORTREE, é\n"
 	.string "especialista em POKÉMONS do tipo\l"
@@ -180,7 +180,7 @@ FortreeCity_Gym_Text_EdwardoPostBattle:
 	.string "ainda mais forte.$"
 
 FortreeCity_Gym_Text_FlintIntro:
-	.string "Nao precisa incomodar nossa líder\n"
+	.string "Não precisa incomodar nossa líder\n"
 	.string "WINONA com isso!\p"
 	.string "Eu já sou suficiente pra você!$"
 
@@ -194,7 +194,7 @@ FortreeCity_Gym_Text_FlintPostBattle:
 
 FortreeCity_Gym_Text_AshleyIntro:
 	.string "Aprendi pessoalmente com a WINONA!\n"
-	.string "Nao vai ser fácil me vencer!$"
+	.string "Não vai ser fácil me vencer!$"
 
 FortreeCity_Gym_Text_AshleyDefeat:
 	.string "Fui derrotada...$"
@@ -205,9 +205,9 @@ FortreeCity_Gym_Text_AshleyPostBattle:
 
 FortreeCity_Gym_Text_HumbertoIntro:
 	.string "Quando WINONA batalha, o rosto\n"
-	.string "dela brilha de determinaçao...\p"
-	.string "Nao vou deixar você ver uma cena\n"
-	.string "tao linda!$"
+	.string "dela brilha de determinação...\p"
+	.string "Não vou deixar você ver uma cena\n"
+	.string "tão linda!$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
 	.string "Urgh! Não consegui te parar.$"
@@ -229,7 +229,7 @@ FortreeCity_Gym_Text_DariusDefeat:
 
 FortreeCity_Gym_Text_DariusPostBattle:
 	.string "Você me venceu, mas tome cuidado!\n"
-	.string "Os POKÉMONS da WINONA não estao\l"
+	.string "Os POKÉMONS da WINONA não estão\l"
 	.string "de brincadeira.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
@@ -263,7 +263,7 @@ FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
 
 FortreeCity_Gym_Text_ExplainAerialAce:
 	.string "A TM40 ensina AERIAL ACE.\p"
-	.string "É tao rápido que nenhum POKÉMON\n"
+	.string "É tão rápido que nenhum POKÉMON\n"
 	.string "deveria conseguir escapar.\p"
 	.string "... ... ... ... ... ...$"
 
@@ -285,12 +285,12 @@ FortreeCity_Gym_Text_GymStatueCertified:
 	.string "WINONA: {PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
-	.string "WINONA: Nós, humanos, nao\n"
+	.string "WINONA: Nós, humanos, não\n"
 	.string "conseguimos escapar da força que\l"
-	.string "nos prende ao chao.\p"
+	.string "nos prende ao chão.\p"
 	.string "Mas, buscando melhorar,\n"
 	.string "encontramos nossa forma de voar!\p"
-	.string "Você chegou ao topo como campeao.\p"
+	.string "Você chegou ao topo como campeão.\p"
 	.string "Quero ver até onde seu poder pode\n"
 	.string "ir!$"
 
@@ -300,18 +300,18 @@ FortreeCity_Gym_Text_WinonaRematchDefeat:
 
 FortreeCity_Gym_Text_WinonaPostRematch:
 	.string "WINONA: Mesmo derrotada, as asas\n"
-	.string "do meu coraçao continuam inteiras.\p"
+	.string "do meu coração continuam inteiras.\p"
 	.string "Posso levantar e voar de novo,\n"
 	.string "quantas vezes precisar.\p"
 	.string "Tenho certeza disso!$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
-	.string "WINONA: Nós, humanos, nao\n"
+	.string "WINONA: Nós, humanos, não\n"
 	.string "conseguimos escapar da força que\l"
-	.string "nos prende ao chao.\p"
+	.string "nos prende ao chão.\p"
 	.string "Mas, buscando melhorar,\n"
 	.string "encontramos nossa forma de voar!\p"
-	.string "Você chegou ao topo como campeao.\p"
+	.string "Você chegou ao topo como campeão.\p"
 	.string "Quero ver até onde seu poder pode\n"
 	.string "ir!\p"
 	.string "Ah... Você só tem um POKÉMON com\n"

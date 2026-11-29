@@ -590,14 +590,14 @@ Route111_Text_VictoriaIntro:
 
 Route111_Text_VictoriaDefeat:
 	.string "Meu Deus! Não acredito que você é\n"
-	.string "tao forte!$"
+	.string "tão forte!$"
 
 Route111_Text_VictoriaPostBattle:
 	.string "Tem um treinador forte aqui! Forte\n"
 	.string "mesmo!$"
 
 Route111_Text_ViviIntro:
-	.string "Você é mais forte que a mamae?\n"
+	.string "Você é mais forte que a mamãe?\n"
 	.string "Nossa!\p"
 	.string "Mas eu também sou forte! De\n"
 	.string "verdade!$"
@@ -612,7 +612,7 @@ Route111_Text_ViviPostBattle:
 Route111_Text_VickyIntro:
 	.string "Como ousa fazer minha neta\n"
 	.string "chorar?!\p"
-	.string "Agora vou dar uma liçao em você!\n"
+	.string "Agora vou dar uma lição em você!\n"
 	.string "Prepare-se pra perder!$"
 
 Route111_Text_VickyDefeat:
@@ -639,7 +639,7 @@ Route111_Text_RouteSignMauville:
 	.string "Route 111 {DOWN_ARROW} Mauville City$"
 
 Route111_Text_WinstrateHouseSign:
-	.string "“Os coraçoes da nossa família\n"
+	.string "“Os corações da nossa família\n"
 	.string "batem juntos!”\p"
 	.string "Casa da família Winstrate$"
 
@@ -665,7 +665,7 @@ Route111_Text_ShouldBeMirageTowerAroundHere:
 	.string "Deve ter uma torre de areia por\n"
 	.string "aqui.\p"
 	.string "Às vezes dá pra ver ela, às vezes\n"
-	.string "nao.\p"
+	.string "não.\p"
 	.string "Por isso chamo ela de Mirage\n"
 	.string "Tower.$"
 
@@ -673,7 +673,7 @@ Route111_Text_MirageTowerClearlyVisible:
 	.string "Tô vendo! A torre de areia!\p"
 	.string "A torre que chamavam de miragem ta\n"
 	.string "bem ali!\p"
-	.string "Mas parece tao frágil... Pode\n"
+	.string "Mas parece tão frágil... Pode\n"
 	.string "desabar a qualquer momento.\p"
 	.string "Quero entrar, mas não consigo criar\n"
 	.string "coragem...$"
@@ -699,7 +699,7 @@ Route111_Text_RootFossilDisappeared:
 	.string "areia...$"
 
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
-	.string "Ah, nao!\p"
+	.string "Ah, não!\p"
 	.string "Meu tio de Mauville falou pra eu\n"
 	.string "levar Rock Smash se viesse pra\l"
 	.string "Route 111!\p"

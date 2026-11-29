@@ -749,7 +749,7 @@ PetalburgCity_Text_AreYouATrainer:
 
 PetalburgCity_Text_WellMaybeNot:
 	.string "...\p"
-	.string "Talvez nao. Sua roupa nem ta tao\n"
+	.string "Talvez não. Sua roupa nem ta tão\n"
 	.string "suja.\p"
 	.string "Ou você começou agora, ou é só\n"
 	.string "uma criança comum.$"

@@ -68,9 +68,9 @@ MtPyre_3F_Text_GabrielleDefeat:
 
 MtPyre_3F_Text_GabriellePostBattle:
 	.string "Os Pokémon que já se foram. Os\n"
-	.string "que estao com você agora.\p"
+	.string "que estão com você agora.\p"
 	.string "E os que ainda vai encontrar...\p"
-	.string "Todos merecem o mesmo carinho. Nao\n"
+	.string "Todos merecem o mesmo carinho. Não\n"
 	.string "esqueça disso.$"
 
 MtPyre_3F_Text_GabrielleRegister:
@@ -90,7 +90,7 @@ MtPyre_3F_Text_GabrielleRematchDefeat:
 
 MtPyre_3F_Text_GabriellePostRematch:
 	.string "Os Pokémon que já se foram. Os\n"
-	.string "que estao com você agora.\p"
+	.string "que estão com você agora.\p"
 	.string "E os que ainda vai encontrar...\p"
 	.string "Todos merecem o mesmo carinho.\n"
 	.string "Vejo que você não esqueceu disso.$"

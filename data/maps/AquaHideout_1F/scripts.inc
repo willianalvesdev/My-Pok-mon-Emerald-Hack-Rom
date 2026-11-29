@@ -54,7 +54,7 @@ AquaHideout_1F_Text_OurBossIsSnatchingSomething:
 	.string "O que você veio fazer aqui? não ta\n"
 	.string "vendo que aqui é a base do Team\l"
 	.string "Aqua?\p"
-	.string "Se veio atrás do chefe ele nao\n"
+	.string "Se veio atrás do chefe ele não\n"
 	.string "está aqui, ele foi buscar algo\l"
 	.string "importante.\p"
 	.string "... onde?\p"
@@ -83,7 +83,7 @@ AquaHideout_1F_Text_BossIsOnRoute122:
 	.string "O nosso chefe não está aqui, ele\n"
 	.string "foi ao MT. PYRE na ROUTE 122.\p"
 	.string "... porque ele foi pra lá?\p"
-	.string "Nao sei, sou novo aqui, não me\n"
+	.string "Não sei, sou novo aqui, não me\n"
 	.string "falaram nada.$"
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney:
@@ -100,11 +100,11 @@ AquaHideout_1F_Text_BossIsInSlateportCity:
 	.string "O nosso chefe não está aqui, ele\n"
 	.string "foi pra SLATEPORT CITY!\p"
 	.string "... porque ele foi pra lá?\p"
-	.string "Nao sei, não quero saber, e tenho\n"
+	.string "Não sei, não quero saber, e tenho\n"
 	.string "raiva de quem sabe.$"
 
 AquaHideout_1F_Text_Grunt1Intro:
-	.string "Ayiyiyi! Um esquisitao avistado!$"
+	.string "Ayiyiyi! Um esquisitão avistado!$"
 
 AquaHideout_1F_Text_Grunt1Defeat:
 	.string "Droga, eu perdi....$"

@@ -50,20 +50,20 @@ FortreeCity_House2_Text_HiddenPowersArousedByNature:
 FortreeCity_House2_Text_CoinInWhichHand:
 	.string "Deixe esta velha ver se seu poder\n"
 	.string "escondido já despertou...\p"
-	.string "Tenho uma moeda na mao.\p"
-	.string "Agora me diga, ela ta na mao\n"
+	.string "Tenho uma moeda na mão.\p"
+	.string "Agora me diga, ela ta na mão\n"
 	.string "direita ou na esquerda?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
 	.string "Ah! Acertou!\p"
 	.string "Vamos tentar de novo.\p"
-	.string "Em qual mao está a moeda? Direita\n"
+	.string "Em qual mão está a moeda? Direita\n"
 	.string "ou esquerda?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
 	.string "Ah! Acertou!\p"
 	.string "Vamos tentar de novo.\p"
-	.string "Em qual mao está a moeda? Direita\n"
+	.string "Em qual mão está a moeda? Direita\n"
 	.string "ou esquerda?$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
@@ -78,5 +78,5 @@ FortreeCity_House2_Text_ExplainHiddenPower:
 	.string "de acordo com o POKÉMON.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "Nao, que pena. Você errou.$"
+	.string "Não, que pena. Você errou.$"
 

@@ -365,43 +365,43 @@ COMMON_DATA rng_value_t gContestRngValue = {0};
 //Text
 const u8 gText_LinkStandby4[] = _("Aguardando");
 
-const u8 gText_AppealNumWhichMoveWillBePlayed[] = _("Apresentaçao {STR_VAR_1}!\n"
+const u8 gText_AppealNumWhichMoveWillBePlayed[] = _("Apresentação {STR_VAR_1}!\n"
         "Qual golpe vai usar?");
-const u8 gText_AppealNumButItCantParticipate[] = _("Apresentaçao {STR_VAR_1}!\n"
+const u8 gText_AppealNumButItCantParticipate[] = _("Apresentação {STR_VAR_1}!\n"
         "Mas não pode participar!");
 const u8 gText_MonAppealedWithMove[] = _("{STR_VAR_1} se apresentou com\n"
         "{STR_VAR_2}!");
 const u8 gText_MonWasWatchingOthers[] = _("{STR_VAR_1} ficou olhando\n"
         "os outros.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_AllOutOfAppealTime[] = _("Acabou o tempo\n"
-        "de apresentaçao!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
+        "de apresentação!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_JudgeLookedAtMonExpectantly[] = _("O juiz olhou pra\n"
         "{STR_VAR_1} com expectativa.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_AppealComboWentOverWell[] = _("A combinaçao\n"
+const u8 gText_AppealComboWentOverWell[] = _("A combinação\n"
         "funcionou bem.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_AppealComboWentOverVeryWell[] = _("A combinaçao\n"
+const u8 gText_AppealComboWentOverVeryWell[] = _("A combinação\n"
         "funcionou muito bem.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_AppealComboWentOverExcellently[] = _("A combinaçao\n"
+const u8 gText_AppealComboWentOverExcellently[] = _("A combinação\n"
         "foi perfeita!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonWasTooNervousToMove[] = _("{STR_VAR_1} ficou nervoso\n"
         "demais pra agir.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_CouldntImproveItsCondition[] = _("Mas não conseguiu\n"
         "melhorar…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_BadConditionResultedInWeakAppeal[] = _("Nao estava bem e\n"
+const u8 gText_BadConditionResultedInWeakAppeal[] = _("Não estava bem e\n"
         "se apresentou mal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_MonWasUnaffected[] = _("{STR_VAR_1} nao\n"
+const u8 gText_MonWasUnaffected[] = _("{STR_VAR_1} não\n"
         "foi afetado.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_RepeatedAppeal[] = _("{STR_VAR_1} decepcionou\n"
-        "ao repetir a apresentaçao.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
+        "ao repetir a apresentação.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonsXWentOverGreat[] = _("{STR_VAR_3} de {STR_VAR_1}\n"
         "fez sucesso.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonsXDidntGoOverWell[] = _("{STR_VAR_3} de {STR_VAR_1}\n"
-        "nao agradou muito aqui…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
+        "não agradou muito aqui…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonsXGotTheCrowdGoing[] = _("{STR_VAR_3} de {STR_VAR_1}\n"
         "animou o público.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonCantAppealNextTurn[] = _("{STR_VAR_1} não poderá se\n"
         "apresentar na próxima rodada…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_AttractedCrowdsAttention[] = _("Chamou a atençao\n"
+const u8 gText_AttractedCrowdsAttention[] = _("Chamou a atenção\n"
         "do público.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_CrowdContinuesToWatchMon[] = _("O público continua\n"
         "olhando {STR_VAR_3}.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
@@ -771,7 +771,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
         .name = COMPOUND_STRING("SMART"),
         .condition = COMPOUND_STRING("INTELIGÊN"),
         .generic = COMPOUND_STRING("Golpe"),
-        .negativeTrait = COMPOUND_STRING("hesitaçao"),
+        .negativeTrait = COMPOUND_STRING("hesitação"),
         .ribbon = MON_DATA_SMART_RIBBON,
         .imageEffect = IMAGE_EFFECT_CHARCOAL,
         .paintingTiles = sPictureFrameTiles_Smart,
@@ -814,16 +814,16 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 static const u8 *const sRoundResultTexts[] =
 {
     COMPOUND_STRING("{STR_VAR_1} não chamou\n"
-        "atençao nenhuma…{PAUSE_UNTIL_PRESS}"),
+        "atenção nenhuma…{PAUSE_UNTIL_PRESS}"),
     COMPOUND_STRING("{STR_VAR_1} não chamou\n"
-        "muita atençao…{PAUSE_UNTIL_PRESS}"),
+        "muita atenção…{PAUSE_UNTIL_PRESS}"),
     COMPOUND_STRING("{STR_VAR_1} chamou\n"
-        "um pouco de atençao.{PAUSE_UNTIL_PRESS}"),
+        "um pouco de atenção.{PAUSE_UNTIL_PRESS}"),
     COMPOUND_STRING("{STR_VAR_1} chamou\n"
-        "bastante atençao.{PAUSE_UNTIL_PRESS}"),
+        "bastante atenção.{PAUSE_UNTIL_PRESS}"),
     COMPOUND_STRING("{STR_VAR_1} chamou\n"
-        "toda a atençao.{PAUSE_UNTIL_PRESS}"),
-    COMPOUND_STRING("{STR_VAR_1} ainda nao\n"
+        "toda a atenção.{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1} ainda não\n"
         "se apresentou.{PAUSE_UNTIL_PRESS}"),
 };
 

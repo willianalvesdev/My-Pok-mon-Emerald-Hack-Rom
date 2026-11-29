@@ -382,25 +382,25 @@ BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
 	.string "Batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Ah, sao tao lindos! Queria ter\n"
+	.string "Ah, são tão lindos! Queria ter\n"
 	.string "todos! Almofadas fofinhas!\l"
 	.string "Pelúcias grandes! Pelúcias\l"
 	.string "pequenas! Quero tudo!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Deixa com a mamae!\p"
+	.string "Deixa com a mamãe!\p"
 	.string "Se é o que você quer, eu faço de\n"
 	.string "tudo pra conseguir, meu bem!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
 	.string "Se eu conseguir os itens daqui,\n"
-	.string "meus Pokémon vao ficar mais\l"
+	.string "meus Pokémon vão ficar mais\l"
 	.string "fortes.\p"
 	.string "Pode apostar! Tenho certeza!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
 	.string "Hein? Está olhando o quê?\p"
-	.string "Nao gosto que fique encarando\n"
+	.string "Não gosto que fique encarando\n"
 	.string "minha pelúcia assim.\p"
 	.string "Se quer uma, vá buscar a sua! Né,\n"
 	.string "SMOOCHUM?$"
@@ -491,11 +491,11 @@ BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
 	.string "Um item para segurar que tira o\n"
-	.string "Pokémon do efeito de paixao.$"
+	.string "Pokémon do efeito de paixão.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
 	.string "Um item para segurar cujo brilho\n"
-	.string "atrapalha a precisao do adversário.$"
+	.string "atrapalha a precisão do adversário.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
 	.string "Aumenta a força de um golpe, mas\n"

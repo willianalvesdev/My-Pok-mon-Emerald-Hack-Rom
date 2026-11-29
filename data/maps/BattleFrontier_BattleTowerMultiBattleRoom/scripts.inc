@@ -492,7 +492,7 @@ BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext:
 	.string "seu melhor!$"
 
 gText_LinkStandby3::
-	.string "Aguardando a conexao...$"
+	.string "Aguardando a conexão...$"
 
 gText_YourPartnerHasRetired::
 	.string "Sua parceria desistiu.\p"

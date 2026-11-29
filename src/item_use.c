@@ -83,14 +83,14 @@ static void CB2_OpenPokeblockFromBag(void);
 static void ItemUseOnFieldCB_Honey(u8 taskId);
 static bool32 IsValidLocationForVsSeeker(void);
 
-static const u8 sText_CantDismountBike[] = _("Nao pode desmontar da BIKE aqui.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CantDismountBike[] = _("Não pode desmontar da BIKE aqui.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderNearby[] = _("Hein?\n"
         "O ITEMFINDER está respondendo!\p"
         "Há um item enterrado por aqui!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderOnTop[] = _("Opa!\n"
         "O Itemfinder está tremendo muito!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderNothing[] = _("… … … …Nada!\n"
-        "Nao há resposta.{PAUSE_UNTIL_PRESS}");
+        "Não há resposta.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_CoinCase[] = _("Suas fichas:\n"
         "{STR_VAR_1}{PAUSE_UNTIL_PRESS}");
 static const u8 sText_PowderQty[] = _("PÓ BERRY: {STR_VAR_1}{PAUSE_UNTIL_PRESS}");
@@ -1154,11 +1154,11 @@ bool32 CanThrowBall(void)
     return (GetBallThrowableState() == BALL_THROW_ABLE);
 }
 
-static const u8 sText_CantThrowPokeBall_TwoMons[] = _("Nao dá pra jogar uma Pokébola!\n"
+static const u8 sText_CantThrowPokeBall_TwoMons[] = _("Não dá pra jogar uma Pokébola!\n"
         "Tem dois Pokémon em campo!\p");
-static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("Nao dá pra jogar uma Pokébola!\n"
-        "Nao há Pokémon à vista!\p");
-static const u8 sText_CantThrowPokeBall_Disabled[] = _("Nao dá pra usar Pokébolas\n"
+static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("Não dá pra jogar uma Pokébola!\n"
+        "Não há Pokémon à vista!\p");
+static const u8 sText_CantThrowPokeBall_Disabled[] = _("Não dá pra usar Pokébolas\n"
         "agora!\p");
 
 static void ItemUseInBattle_ShowPartyMenu(u8 taskId)

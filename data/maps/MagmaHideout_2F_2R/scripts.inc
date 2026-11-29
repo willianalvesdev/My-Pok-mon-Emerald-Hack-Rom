@@ -22,7 +22,7 @@ MagmaHideout_2F_2R_EventScript_Grunt8::
 	end
 
 MagmaHideout_2F_2R_Text_Grunt15Intro:
-	.string "Nao tenho nada contra você. Só tô\n"
+	.string "Não tenho nada contra você. Só tô\n"
 	.string "seguindo ordens!$"
 
 MagmaHideout_2F_2R_Text_Grunt15Defeat:
@@ -36,7 +36,7 @@ MagmaHideout_2F_2R_Text_Grunt15PostBattle:
 	.string "Fufufu... Fwahahaha!$"
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
-	.string "Nao suporto calor. Devia ter\n"
+	.string "Não suporto calor. Devia ter\n"
 	.string "entrado pra Team Aqua...$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
@@ -51,13 +51,13 @@ MagmaHideout_2F_2R_Text_Grunt6PostBattle:
 MagmaHideout_2F_2R_Text_Grunt7Intro:
 	.string "Às vezes dá pra sentir uns\n"
 	.string "tremores aqui.\p"
-	.string "Será que é o vulcao? Ou é o\n"
+	.string "Será que é o vulcão? Ou é o\n"
 	.string "Grou...\p"
-	.string "Opa! Nao, esquece!$"
+	.string "Opa! Não, esquece!$"
 
 MagmaHideout_2F_2R_Text_Grunt7Defeat:
 	.string "Você batalha com tudo! Parece um\n"
-	.string "vulcao!$"
+	.string "vulcão!$"
 
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
 	.string "Você só deu sorte desta vez. Isso\n"
@@ -71,7 +71,7 @@ MagmaHideout_2F_2R_Text_Grunt8Intro:
 	.string "Espera aí! Foi você que achou?!$"
 
 MagmaHideout_2F_2R_Text_Grunt8Defeat:
-	.string "Nao tô conseguindo acreditar\n"
+	.string "Não tô conseguindo acreditar\n"
 	.string "nisso...$"
 
 MagmaHideout_2F_2R_Text_Grunt8PostBattle:

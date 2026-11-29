@@ -47,7 +47,7 @@ Route110_TrickHousePuzzle1_Text_SallyIntro:
 	.string "o Cut que acabamos de aprender!$"
 
 Route110_TrickHousePuzzle1_Text_SallyDefeat:
-	.string "Por que leva isso tao a sério?$"
+	.string "Por que leva isso tão a sério?$"
 
 Route110_TrickHousePuzzle1_Text_SallyPostBattle:
 	.string "Nunca me canso de cortar tudo\n"
@@ -62,7 +62,7 @@ Route110_TrickHousePuzzle1_Text_EddieDefeat:
 
 Route110_TrickHousePuzzle1_Text_EddiePostBattle:
 	.string "Perdi o caminho, perdi a batalha e\n"
-	.string "agora tô mais perdido ainda... Nao\l"
+	.string "agora tô mais perdido ainda... Não\l"
 	.string "consigo sair...$"
 
 Route110_TrickHousePuzzle1_Text_RobinIntro:

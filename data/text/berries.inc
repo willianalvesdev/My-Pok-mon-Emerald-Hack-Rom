@@ -7,7 +7,7 @@ Route104_Text_PlantBerriesInSoilTakeThis:
 	.string "Se encontrar Berries crescendo na\n"
 	.string "terra macia, pode colher.\p"
 	.string "Mas plante uma no mesmo lugar\n"
-	.string "depois. É uma questao de cuidado\l"
+	.string "depois. É uma questão de cuidado\l"
 	.string "com os outros.\p"
 	.string "Toma, vou dividir esta com você.$"
 
@@ -35,7 +35,7 @@ Route111_Text_WhatColorBerriesToLookForToday:
 	.string "procurar hoje?$"
 
 Route114_Text_LoveUsingBerryCrushShareBerry:
-	.string "Adoro usar Berry Crush, entao\n"
+	.string "Adoro usar Berry Crush, então\n"
 	.string "junto bastante Berry.\p"
 	.string "Posso dividir uma com você.$"
 
@@ -101,7 +101,7 @@ Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother:
 	.string "Pra que economizar? Leve outra!$"
 
 Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop:
-	.string "Nao deixe de visitar a Pretty\n"
+	.string "Não deixe de visitar a Pretty\n"
 	.string "Petal Flower Shop, perto de\l"
 	.string "Rustboro.\p"
 	.string "Vamos encher o mundo de flores!$"
@@ -127,7 +127,7 @@ Route123_BerryMastersHouse_Text_GoodSayingTakeThis:
 	.string "Quero dar isto a você.$"
 
 Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife:
-	.string "Nossos quatro netos ainda vao\n"
+	.string "Nossos quatro netos ainda vão\n"
 	.string "superar meu marido.\p"
 	.string "Minha vida nunca fica sem alegria!$"
 
@@ -162,12 +162,12 @@ Route104_PrettyPetalFlowerShop_Text_BerriesExplanation:
 	.string "traga mais flores pro mundo.$"
 
 Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness:
-	.string "As flores deixam as pessoas tao\n"
+	.string "As flores deixam as pessoas tão\n"
 	.string "felizes, né?$"
 
 Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis:
 	.string "Oi!\p"
-	.string "Quanto mais atençao você dá às\n"
+	.string "Quanto mais atenção você dá às\n"
 	.string "flores, mais bonitas elas ficam.\p"
 	.string "Tenho certeza que vai gostar de\n"
 	.string "cuidar delas. Tome isto.$"
@@ -176,13 +176,13 @@ Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
 	.string "Enquanto suas plantas de Berry\n"
 	.string "crescem, regue com o Wailmer Pail.\p"
 	.string "Ah, se não colher por um tempo, as\n"
-	.string "Berries caem no chao. Mas depois\l"
+	.string "Berries caem no chão. Mas depois\l"
 	.string "brotam de novo!\p"
 	.string "Legal, né? Parece que elas querem\n"
 	.string "continuar vivendo.$"
 
 Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers:
-	.string "Quero ser igual às minhas irmas.\n"
+	.string "Quero ser igual às minhas irmãs.\n"
 	.string "Também tô cultivando flores!\p"
 	.string "Toma, é pra você!$"
 
@@ -212,16 +212,16 @@ SootopolisCity_Text_WhatKindOfWishInYourName:
 	.string "nome?$"
 
 SootopolisCity_Text_LikeSeasonBornIn:
-	.string "Primavera, verao, outono e\n"
+	.string "Primavera, verão, outono e\n"
 	.string "inverno...\p"
 	.string "Quem nasce na primavera gosta da\n"
-	.string "primavera? E quem nasce no verao\l"
-	.string "gosta do verao?$"
+	.string "primavera? E quem nasce no verão\l"
+	.string "gosta do verão?$"
 
 SootopolisCity_Text_ThenILoveAutumn:
-	.string "Entao, como Kiri nasceu no outono,\n"
+	.string "Então, como Kiri nasceu no outono,\n"
 	.string "eu adoro o outono!\p"
-	.string "De qual estaçao você gosta?$"
+	.string "De qual estação você gosta?$"
 
 SootopolisCity_Text_OhDoesntMatter:
 	.string "Ah... Não importa...\p"

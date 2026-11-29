@@ -382,14 +382,14 @@ Route116_Text_ThankYouTokenOfAppreciation:
 	.string "Você me ajudou em Petalburg\n"
 	.string "Woods, recuperou o pacote roubado\l"
 	.string "e ainda entregou ele em Slateport!\p"
-	.string "O capitao Stern já avisou que\n"
+	.string "O capitão Stern já avisou que\n"
 	.string "recebeu. Muito obrigado mesmo!\p"
 	.string "Se eu fosse uma nuvem, ia chover\n"
 	.string "agradecimentos em você!\p"
 	.string "Tenho uma novidade: nossa empresa\n"
 	.string "criou uma Poké Ball nova.\p"
 	.string "Este é nosso presente pra um\n"
-	.string "treinador tao incrível!$"
+	.string "treinador tão incrível!$"
 
 Route116_Text_NewBallAvailableAtMart:
 	.string "Nossa Poké Ball nova vai estar à\n"
@@ -415,7 +415,7 @@ Route116_Text_MayISeeThoseGlasses:
 	.string "instante?$"
 
 Route116_Text_NotWhatImLookingForMaybeTheyArentHere:
-	.string "Hum... Sao BlackGlasses. Não sao\n"
+	.string "Hum... São BlackGlasses. Não são\n"
 	.string "os que procuro...\p"
 	.string "Talvez meus óculos nem estejam\n"
 	.string "por aqui...$"
@@ -426,7 +426,7 @@ Route116_Text_CantFindGlassesNotHere:
 	.string "por aqui...$"
 
 Route116_Text_NotWhatImLookingFor:
-	.string "Hum... Sao BlackGlasses. Não sao\n"
+	.string "Hum... São BlackGlasses. Não são\n"
 	.string "os que procuro...$"
 
 Route116_Text_RouteSignRustboro:
@@ -435,7 +435,7 @@ Route116_Text_RouteSignRustboro:
 Route116_Text_RusturfTunnelSign:
 	.string "Rusturf Tunnel\p"
 	.string "“Ligando Rustboro e Verdanturf.\p"
-	.string "A construçao do túnel foi\n"
+	.string "A construção do túnel foi\n"
 	.string "cancelada.”$"
 
 Route116_Text_TunnelersRestHouse:
@@ -443,16 +443,16 @@ Route116_Text_TunnelersRestHouse:
 
 Route116_Text_TrainerTipsBToStopEvolution:
 	.string "DICAS DE TREINADOR\p"
-	.string "Pra impedir uma evoluçao, aperte B\n"
+	.string "Pra impedir uma evolução, aperte B\n"
 	.string "enquanto ela acontece. O Pokémon\l"
 	.string "se assusta e para de evoluir.\p"
 	.string "Isso se chama cancelar uma\n"
-	.string "evoluçao.$"
+	.string "evolução.$"
 
 Route116_Text_TrainerTipsBagHasPockets:
 	.string "DICAS DE TREINADOR\p"
 	.string "Sua bolsa tem vários bolsos.\p"
-	.string "Os itens vao automaticamente pro\n"
+	.string "Os itens vão automaticamente pro\n"
 	.string "bolso certo.\p"
 	.string "Todo treinador precisa de uma\n"
 	.string "bolsa.$"

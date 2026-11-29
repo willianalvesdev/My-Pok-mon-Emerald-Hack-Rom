@@ -125,18 +125,18 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "Também queria ver Groudon, mas nao\n"
+	.string "Também queria ver Groudon, mas não\n"
 	.string "deixam eu ver nem a cauda dele...\p"
-	.string "Isso me deixa tao irritado!\p"
-	.string "Ah, nao! Falei do Groudon!$"
+	.string "Isso me deixa tão irritado!\p"
+	.string "Ah, não! Falei do Groudon!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "Nao dá pra vencer com a cabeça\n"
-	.string "tao cheia...$"
+	.string "Não dá pra vencer com a cabeça\n"
+	.string "tão cheia...$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
 	.string "Será que Groudon tem cauda mesmo?\p"
-	.string "Nao me mostram nem a foto da vaga\n"
+	.string "Não me mostram nem a foto da vaga\n"
 	.string "que eu aceitei.$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
@@ -144,18 +144,18 @@ MagmaHideout_4F_Text_Grunt12Intro:
 	.string "objetivo vai se realizar!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
-	.string "Grrr... Cheguei tao longe pra isso?$"
+	.string "Grrr... Cheguei tão longe pra isso?$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
 	.string "Senhor Maxie! Um invasor ta indo\n"
-	.string "na sua direçao!$"
+	.string "na sua direção!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
 	.string "Ainda não acabou! Não vai passar\n"
-	.string "por mim tao fácil!$"
+	.string "por mim tão fácil!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Eu caí tao fácil assim?$"
+	.string "Eu caí tão fácil assim?$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
 	.string "V-vamos mais uma...\p"
@@ -196,14 +196,14 @@ MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
 	.string "Groudon! Pra onde você foi...?$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Ah, entao foi você?\p"
+	.string "MAXIE: Ah, então foi você?\p"
 	.string "Tenho visto você se metendo onde\n"
-	.string "nao foi chamado...\p"
+	.string "não foi chamado...\p"
 	.string "Agora entendi! Você deve ter feito\n"
 	.string "algum truque!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "Como você consegue lidar tao bem\n"
+	.string "Como você consegue lidar tão bem\n"
 	.string "com os Pokémon?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
@@ -213,6 +213,6 @@ MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
 	.string "...\p"
 	.string "Hum... Acha que eu não sei disso?\p"
 	.string "Sem Groudon, não tenho mais motivo\n"
-	.string "pra ficar neste vulcao.\p"
+	.string "pra ficar neste vulcão.\p"
 	.string "Vou atrás dele. Nos despedimos\n"
 	.string "aqui!$"

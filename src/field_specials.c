@@ -172,7 +172,7 @@ static u16 SampleResortGorgeousReward(void);
 static void Task_ShakeScreen(u8 taskId);
 static void Task_EndScreenShake(u8 taskId);
 
-static const u8 sText_BigGuy[] = _("Grandao");
+static const u8 sText_BigGuy[] = _("Grandão");
 static const u8 sText_BigGirl[] = _("Grandona");
 static const u8 sText_Son[] = _("um filho");
 static const u8 sText_Daughter[] = _("uma filha");

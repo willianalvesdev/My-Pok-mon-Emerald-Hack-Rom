@@ -151,7 +151,7 @@ JaggedPass_Text_EricIntro:
 	.string "JAGGED PASS, no MT. CHIMNEY...\p"
 	.string "Isso sim é oque eu queria numa\n"
 	.string "montanha!\p"
-	.string "Esse chao cheio de pedras... Mexe\n"
+	.string "Esse chão cheio de pedras... Mexe\n"
 	.string "com minha alma!$"
 
 JaggedPass_Text_EricDefeat:
@@ -170,7 +170,7 @@ JaggedPass_Text_DianaIntro:
 	.string "piquenique.$"
 
 JaggedPass_Text_DianaDefeat:
-	.string "Ah, nao! O chao é irregular\n"
+	.string "Ah, não! O chão é irregular\n"
 	.string "demais...$"
 
 JaggedPass_Text_DianaPostBattle:
@@ -187,9 +187,9 @@ JaggedPass_Text_DianaRematchIntro:
 	.string "lugar. Igual aos POKÉMONS!$"
 
 JaggedPass_Text_DianaRematchDefeat:
-	.string "Só perdi porque o chao é irregular\n"
+	.string "Só perdi porque o chão é irregular\n"
 	.string "demais!\p"
-	.string "Nao foi falta de treino, foi\n"
+	.string "Não foi falta de treino, foi\n"
 	.string "excesso de pedra!$"
 
 JaggedPass_Text_DianaPostRematch:
@@ -210,16 +210,16 @@ JaggedPass_Text_EthanPostBattle:
 
 JaggedPass_Text_EthanRegister:
 	.string "Quando me acostumar com esse\n"
-	.string "chao, vou ganhar com certeza!\p"
+	.string "chão, vou ganhar com certeza!\p"
 	.string "Pode me registrar no seu POKéNAV?$"
 
 JaggedPass_Text_EthanRematchIntro:
-	.string "Já me acostumei com esse chao.\n"
+	.string "Já me acostumei com esse chão.\n"
 	.string "Agora até canto enquanto subo.$"
 
 JaggedPass_Text_EthanRematchDefeat:
 	.string "Ainda não é fácil batalhar nesse\n"
-	.string "chao cheio de pedras...$"
+	.string "chão cheio de pedras...$"
 
 JaggedPass_Text_EthanPostRematch:
 	.string "Preciso buscar uma ACRO BIKE com\n"
@@ -230,7 +230,7 @@ JaggedPass_Text_GruntIntro:
 	.string "Oque eu tô fazendo num lugar\n"
 	.string "desses?\p"
 	.string "Desde quando eu preciso te dar\n"
-	.string "satisfaçao?$"
+	.string "satisfação?$"
 
 JaggedPass_Text_GruntDefeat:
 	.string "Urgh...\p"

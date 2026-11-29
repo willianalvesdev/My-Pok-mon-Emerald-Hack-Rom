@@ -138,35 +138,35 @@ gText_BattlePyramidConfirmRetire::
 
 BattlePyramid_Text_ExitHintUp1::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {UP_ARROW}$"
+	.string "direção: {UP_ARROW}$"
 
 BattlePyramid_Text_ExitHintLeft1::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {LEFT_ARROW}$"
+	.string "direção: {LEFT_ARROW}$"
 
 BattlePyramid_Text_ExitHintRight1::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {RIGHT_ARROW}$"
+	.string "direção: {RIGHT_ARROW}$"
 
 BattlePyramid_Text_ExitHintDown1::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {DOWN_ARROW}$"
+	.string "direção: {DOWN_ARROW}$"
 
 BattlePyramid_Text_ExitHintUp2::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {UP_ARROW}.$"
+	.string "direção: {UP_ARROW}.$"
 
 BattlePyramid_Text_ExitHintLeft2::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {LEFT_ARROW}.$"
+	.string "direção: {LEFT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintRight2::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {RIGHT_ARROW}.$"
+	.string "direção: {RIGHT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintDown2::
 	.string "A saída deste andar fica nesta\n"
-	.string "direçao: {DOWN_ARROW}.$"
+	.string "direção: {DOWN_ARROW}.$"
 
 BattlePyramid_Text_ExitHintUp3::
 	.string "A saída é por ali: {UP_ARROW}.$"
@@ -182,19 +182,19 @@ BattlePyramid_Text_ExitHintDown3::
 
 BattlePyramid_Text_ExitHintUp4::
 	.string "Neste andar, a saída fica em algum\n"
-	.string "lugar nessa direçao: {UP_ARROW}.$"
+	.string "lugar nessa direção: {UP_ARROW}.$"
 
 BattlePyramid_Text_ExitHintLeft4::
 	.string "Neste andar, a saída fica em algum\n"
-	.string "lugar nessa direçao: {LEFT_ARROW}.$"
+	.string "lugar nessa direção: {LEFT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintRight4::
 	.string "Neste andar, a saída fica em algum\n"
-	.string "lugar nessa direçao: {RIGHT_ARROW}.$"
+	.string "lugar nessa direção: {RIGHT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintDown4::
 	.string "Neste andar, a saída fica em algum\n"
-	.string "lugar nessa direçao: {DOWN_ARROW}.$"
+	.string "lugar nessa direção: {DOWN_ARROW}.$"
 
 BattlePyramid_Text_ExitHintUp5::
 	.string "A saída? É por ali: {UP_ARROW}.$"
@@ -209,16 +209,16 @@ BattlePyramid_Text_ExitHintDown5::
 	.string "A saída? É por ali: {DOWN_ARROW}.$"
 
 BattlePyramid_Text_ExitHintUp6::
-	.string "A saída fica nesta direçao: {UP_ARROW}.$"
+	.string "A saída fica nesta direção: {UP_ARROW}.$"
 
 BattlePyramid_Text_ExitHintLeft6::
-	.string "A saída fica nesta direçao: {LEFT_ARROW}.$"
+	.string "A saída fica nesta direção: {LEFT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintRight6::
-	.string "A saída fica nesta direçao: {RIGHT_ARROW}.$"
+	.string "A saída fica nesta direção: {RIGHT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintDown6::
-	.string "A saída fica nesta direçao: {DOWN_ARROW}.$"
+	.string "A saída fica nesta direção: {DOWN_ARROW}.$"
 
 BattlePyramid_Text_EightItemsRemaining1::
 	.string "Está procurando itens?\p"
@@ -254,7 +254,7 @@ BattlePyramid_Text_OneItemRemaining1::
 
 BattlePyramid_Text_ZeroItemsRemaining1::
 	.string "Está procurando itens?\p"
-	.string "Nao sobrou mais nenhum!$"
+	.string "Não sobrou mais nenhum!$"
 
 BattlePyramid_Text_EightItemsRemaining2::
 	.string "Já que você ganhou, vou contar um\n"
@@ -306,7 +306,7 @@ BattlePyramid_Text_OneItemRemaining2::
 BattlePyramid_Text_ZeroItemsRemaining2::
 	.string "Já que você ganhou, vou contar um\n"
 	.string "segredinho!\p"
-	.string "Nao sobrou nenhum item por aqui.$"
+	.string "Não sobrou nenhum item por aqui.$"
 
 BattlePyramid_Text_EightItemsRemaining3::
 	.string "Como está seu estoque de itens?\p"
@@ -354,58 +354,58 @@ BattlePyramid_Text_ZeroItemsRemaining3::
 	.string "neste andar. Se cuida!$"
 
 BattlePyramid_Text_EightItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem oito itens no\n"
-	.string "chao.$"
+	.string "chão.$"
 
 BattlePyramid_Text_SevenItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem sete itens no\n"
-	.string "chao.$"
+	.string "chão.$"
 
 BattlePyramid_Text_SixItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem seis itens no\n"
-	.string "chao.$"
+	.string "chão.$"
 
 BattlePyramid_Text_FiveItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem cinco itens\n"
-	.string "no chao.$"
+	.string "no chão.$"
 
 BattlePyramid_Text_FourItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem quatro itens\n"
-	.string "no chao.$"
+	.string "no chão.$"
 
 BattlePyramid_Text_ThreeItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem três itens no\n"
-	.string "chao.$"
+	.string "chão.$"
 
 BattlePyramid_Text_TwoItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que ainda tem dois itens no\n"
-	.string "chao.$"
+	.string "chão.$"
 
 BattlePyramid_Text_OneItemRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que só sobrou um item no\n"
-	.string "chao.$"
+	.string "chão.$"
 
 BattlePyramid_Text_ZeroItemsRemaining4::
-	.string "Você é forte, entao merece uma\n"
+	.string "Você é forte, então merece uma\n"
 	.string "dica!\p"
 	.string "Parece que não sobrou nenhum item\n"
-	.string "no chao.$"
+	.string "no chão.$"
 
 BattlePyramid_Text_EightItemsRemaining5::
 	.string "Ouvi dizer que tem oito itens\n"
@@ -525,44 +525,44 @@ BattlePyramid_Text_OneTrainersRemaining1::
 
 BattlePyramid_Text_ZeroTrainersRemaining1::
 	.string "Você mandou muito bem!\p"
-	.string "Nao sobrou ninguém que possa te\n"
+	.string "Não sobrou ninguém que possa te\n"
 	.string "vencer!$"
 
 BattlePyramid_Text_SevenTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem sete treinadores!\n"
-	.string "Alguém vai te dar uma liçao!$"
+	.string "Alguém vai te dar uma lição!$"
 
 BattlePyramid_Text_SixTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem seis treinadores!\n"
-	.string "Alguém vai te dar uma liçao!$"
+	.string "Alguém vai te dar uma lição!$"
 
 BattlePyramid_Text_FiveTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem cinco treinadores!\n"
-	.string "Alguém vai te dar uma liçao!$"
+	.string "Alguém vai te dar uma lição!$"
 
 BattlePyramid_Text_FourTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem quatro treinadores!\n"
-	.string "Alguém vai te dar uma liçao!$"
+	.string "Alguém vai te dar uma lição!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem três treinadores!\n"
-	.string "Alguém vai te dar uma liçao!$"
+	.string "Alguém vai te dar uma lição!$"
 
 BattlePyramid_Text_TwoTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem dois treinadores!\n"
-	.string "Alguém vai te dar uma liçao!$"
+	.string "Alguém vai te dar uma lição!$"
 
 BattlePyramid_Text_OneTrainersRemaining2::
 	.string "Que raiva!\p"
 	.string "Mas ainda tem um treinador! Tenho\n"
 	.string "certeza de que ele vai te dar uma\l"
-	.string "liçao!$"
+	.string "lição!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining2::
 	.string "Que raiva!\p"
@@ -690,7 +690,7 @@ BattlePyramid_Text_OneTrainersRemaining5::
 
 BattlePyramid_Text_ZeroTrainersRemaining5::
 	.string "Você luta muito bem.\p"
-	.string "Nao sobrou nenhum treinador aqui\n"
+	.string "Não sobrou nenhum treinador aqui\n"
 	.string "com chance de te vencer.$"
 
 BattlePyramid_Text_SevenTrainersRemaining6::

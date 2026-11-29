@@ -249,7 +249,7 @@ Route118_Text_StevenQuestions:
 	.string "encontramos na caverna perto de\l"
 	.string "Dewford.\p"
 	.string "Conheceu muitos Pokémon diferentes\n"
-	.string "desde entao? Existem tantos neste\l"
+	.string "desde então? Existem tantos neste\l"
 	.string "mundo...\p"
 	.string "Você pode cuidar só dos seus\n"
 	.string "favoritos. Ou talvez ache mais\l"
@@ -262,7 +262,7 @@ Route118_Text_StevenQuestions:
 
 Route118_Text_YouAgreeGoodRodIsGood:
 	.string "Hum! A Good Rod é boa mesmo!\p"
-	.string "Nao acha?$"
+	.string "Não acha?$"
 
 Route118_Text_IdenticalMindsTakeThis:
 	.string "Hum! A gente pensa igual!\p"

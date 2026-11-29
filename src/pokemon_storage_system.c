@@ -872,7 +872,7 @@ struct {
         "para o grupo")},
     [OPTION_DEPOSIT]    = {COMPOUND_STRING("GUARDAR POKéMON"),  COMPOUND_STRING("Guarda Pokémon do seu grupo\n"
         "em BOXES.")},
-    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("MOVER"),     COMPOUND_STRING("Organizar os Pokémon em BOXES\n"
+    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("MOVER POKéMON"), COMPOUND_STRING("Organizar os Pokémon em BOXES\n"
         "e no seu grupo.")},
     [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("MOVER ITENS"),       COMPOUND_STRING("Pega itens de qualquer Pokémon\n"
         "em BOXES ou no grupo.")},
@@ -1070,8 +1070,8 @@ static const struct StorageMessage sMessages[] =
     [MSG_PARTY_FULL]             = {gText_YourPartysFull,                          MSG_VAR_NONE},
     [MSG_HOLDING_POKE]           = {COMPOUND_STRING("Você está segurando um"),  MSG_VAR_NONE},
     [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Qual você vai levar?"),   MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("Nao dá pra soltar um ovo."),  MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Nao dá pra soltar um"), MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("Não dá pra soltar um ovo."),  MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Não dá pra soltar um"), MSG_VAR_NONE},
     [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continua operando a BOX?"),   MSG_VAR_NONE},
     [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} came back!"),     MSG_VAR_MON_NAME_1},
     [MSG_WORRIED]                = {COMPOUND_STRING("Estava preocupado com"),  MSG_VAR_NONE},
@@ -1084,7 +1084,7 @@ static const struct StorageMessage sMessages[] =
     [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Colocar o item na BOLSA?"),  MSG_VAR_NONE},
     [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} is now held."),   MSG_VAR_ITEM_NAME},
     [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Changed to {DYNAMIC 0}."),    MSG_VAR_ITEM_NAME},
-    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("Nao dá pra guardar"),      MSG_VAR_NONE},
+    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("Não dá pra guardar"),      MSG_VAR_NONE},
 };
 
 static const struct WindowTemplate sYesNoWindowTemplate =
@@ -8110,7 +8110,7 @@ static const u8 *const sMenuTexts[] =
     [MENU_DESERT]     = COMPOUND_STRING("DESERTO"),
     [MENU_SAVANNA]    = COMPOUND_STRING("SAVANA"),
     [MENU_CRAG]       = COMPOUND_STRING("ROCHEDO"),
-    [MENU_VOLCANO]    = COMPOUND_STRING("VULCAO"),
+    [MENU_VOLCANO]    = COMPOUND_STRING("VULCÃO"),
     [MENU_SNOW]       = COMPOUND_STRING("NEVE"),
     [MENU_CAVE]       = COMPOUND_STRING("CAVERNA"),
     [MENU_BEACH]      = COMPOUND_STRING("PRAIA"),

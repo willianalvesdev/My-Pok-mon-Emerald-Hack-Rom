@@ -112,7 +112,7 @@ Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
 	.string "pra Dewford.$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "MR. BRINEY: Dewford, entao!\p"
+	.string "MR. BRINEY: Dewford, então!\p"
 	.string "Levantem a âncora! Peeko, vamos\n"
 	.string "navegar, minha querida!$"
 
@@ -134,7 +134,7 @@ Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
 	.string "MR. BRINEY: Opa! Já sei oque veio\n"
 	.string "pedir!\p"
 	.string "Você precisa entregar um pacote\n"
-	.string "pro capitao Stern, em Slateport.\p"
+	.string "pro capitão Stern, em Slateport.\p"
 	.string "Sem problema! Sou o homem certo\n"
 	.string "pra isso!\p"
 	.string "Primeiro vamos pra Dewford.$"
@@ -142,7 +142,7 @@ Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
 	.string "MR. BRINEY: Opa! Por você, saio\n"
 	.string "pro mar a qualquer hora!\p"
-	.string "Entao, pra onde vamos?$"
+	.string "Então, pra onde vamos?$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
 	.string "MR. BRINEY: Ah, é? Bom, Peeko deve\n"

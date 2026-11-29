@@ -289,18 +289,18 @@ RustboroCity_PokemonSchool_Text_PokemonHealItselfWithBerry:
 
 RustboroCity_PokemonSchool_Text_StudentsNotes:
 	.string "É o caderno de um aluno...\p"
-	.string "Os Pokémon sao capturados com\n"
+	.string "Os Pokémon são capturados com\n"
 	.string "Poké Balls.\p"
 	.string "Um treinador pode carregar até\n"
 	.string "seis Pokémon.\p"
 	.string "Treinadores capturam, cuidam dos\n"
 	.string "Pokémon e batalham com eles.\p"
-	.string "A missao de um treinador é vencer\n"
+	.string "A missão de um treinador é vencer\n"
 	.string "os treinadores fortes que esperam\l"
 	.string "nos ginásios.$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut:
-	.string "Oi, a gente já se encontrou, nao?\n"
+	.string "Oi, a gente já se encontrou, não?\n"
 	.string "Acho que foi em Petalburg City.\p"
 	.string "Vou me apresentar. Sou Scott.\p"
 	.string "Viajo procurando treinadores\n"
@@ -326,7 +326,7 @@ RustboroCity_PokemonSchool_Text_ScottStoneBadge:
 	.string "como você é como treinador.$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyStoneBadge:
-	.string "Oi, a gente já se encontrou, nao?\n"
+	.string "Oi, a gente já se encontrou, não?\n"
 	.string "Acho que foi em Petalburg City.\p"
 	.string "Sou Scott. Viajo procurando\n"
 	.string "treinadores incríveis,\l"

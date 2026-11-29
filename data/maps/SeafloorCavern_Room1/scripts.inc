@@ -12,7 +12,7 @@ SeafloorCavern_Room1_EventScript_Grunt2::
 	end
 
 SeafloorCavern_Room1_Text_Grunt1Intro:
-	.string "Nao precisamos de criança aqui! Vai\n"
+	.string "Não precisamos de criança aqui! Vai\n"
 	.string "pra casa!$"
 
 SeafloorCavern_Room1_Text_Grunt1Defeat:

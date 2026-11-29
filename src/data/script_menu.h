@@ -33,7 +33,7 @@ static const struct MenuAction MultichoiceList_ContestType[] =
     {gText_Exit},
 };
 
-const u8 gText_Decoration2[] = _("DECORAÇAO");
+const u8 gText_Decoration2[] = _("DECORAÇÃO");
 const u8 gText_PackUp[] = _("GUARDAR");
 const u8 gText_Registry[] = _("REGISTRO");
 
@@ -167,8 +167,8 @@ static const struct MenuAction MultichoiceList_Mechadoll3_Q2[] =
 
 static const struct MenuAction MultichoiceList_Mechadoll3_Q3[] =
 {
-    {COMPOUND_STRING("Vao custar mais.")},
-    {COMPOUND_STRING("Vao custar menos.")},
+    {COMPOUND_STRING("Vão custar mais.")},
+    {COMPOUND_STRING("Vão custar menos.")},
     {COMPOUND_STRING("Mesmo")},
 };
 
@@ -651,9 +651,9 @@ static const struct MenuAction MultichoiceList_FrontierPassInfo[] =
 };
 
 const u8 gText_BattleRules[] = _("Regras de");
-const u8 gText_JudgeMind[] = _("Avaliaçao:");
-const u8 gText_JudgeSkill[] = _("Avaliaçao:");
-const u8 gText_JudgeBody[] = _("Avaliaçao:");
+const u8 gText_JudgeMind[] = _("Avaliação:");
+const u8 gText_JudgeSkill[] = _("Avaliação:");
+const u8 gText_JudgeBody[] = _("Avaliação:");
 
 static const struct MenuAction MultichoiceList_BattleArenaRules[] =
 {
@@ -668,7 +668,7 @@ static const struct MenuAction MultichoiceList_BattleTowerRules[] =
 {
     {COMPOUND_STRING("Sobre a")},
     {COMPOUND_STRING("{PKMN} de")},
-    {COMPOUND_STRING("Salao de")},
+    {COMPOUND_STRING("Salão de")},
     {COMPOUND_STRING("Multi-Link")},
     {gText_Exit},
 };

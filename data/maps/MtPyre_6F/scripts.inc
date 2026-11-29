@@ -36,7 +36,7 @@ MtPyre_6F_Text_ValerieDefeat:
 
 MtPyre_6F_Text_ValeriePostBattle:
 	.string "Talvez esse poder venha dos\n"
-	.string "espíritos dos Pokémon que nao\l"
+	.string "espíritos dos Pokémon que não\l"
 	.string "conseguem descansar aqui...$"
 
 MtPyre_6F_Text_ValerieRegister:

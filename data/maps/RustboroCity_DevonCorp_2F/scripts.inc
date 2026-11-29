@@ -240,14 +240,14 @@ RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
 RustboroCity_DevonCorp_2F_Text_IMadePokenav:
 	.string "Eu criei o PokéNav!\p"
 	.string "Como engenheiro, fico feliz demais\n"
-	.string "de ter feito uma coisa tao boa!$"
+	.string "de ter feito uma coisa tão boa!$"
 
 RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 	.string "Nossa! Um PokéNav!\p"
 	.string "Ele surgiu porque nosso presidente\n"
 	.string "queria entender os sentimentos dos\l"
 	.string "Pokémon.\p"
-	.string "Quer uma explicaçao das funçoes?\p"
+	.string "Quer uma explicação das funções?\p"
 	.string "Pensando bem, acho que você\n"
 	.string "descobre experimentando.$"
 
@@ -310,7 +310,7 @@ RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
 	.string "demais. Não tem espaço pra este.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
-	.string "Tô tentando criar uma funçao nova\n"
+	.string "Tô tentando criar uma função nova\n"
 	.string "pro PokéNav...\p"
 	.string "Mas não ta indo bem.$"
 

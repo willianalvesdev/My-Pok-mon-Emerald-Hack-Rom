@@ -406,7 +406,7 @@ const struct TypeInfo gTypesInfo[NUMBER_OF_MON_TYPES] =
     },
     [TYPE_DRAGON] =
     {
-        .name = _("Dragao"),
+        .name = _("Dragão"),
         .generic = _("um golpe"),
         .palette = 15,
         .zMove = MOVE_DEVASTATING_DRAKE,

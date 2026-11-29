@@ -21,6 +21,6 @@ SootopolisCity_MysteryEventsHouse_B1F_Text_GustavoIntro:
 	.string "máximo!$"
 
 SootopolisCity_MysteryEventsHouse_B1F_Text_GustavoDefeat:
-	.string "Uuh, nunca me senti tao humilhado\n"
+	.string "Uuh, nunca me senti tão humilhado\n"
 	.string "desde que fui molestado pelo\l"
 	.string "suicune...$"

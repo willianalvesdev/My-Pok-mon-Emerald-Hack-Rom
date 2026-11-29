@@ -35,7 +35,7 @@ MagmaHideout_2F_1R_Text_Grunt14PostBattle:
 	.string "Se você sente muito frio, entra\n"
 	.string "pra Team Magma.\p"
 	.string "O calor daqui vem incluso. O\n"
-	.string "desodorante, nao.$"
+	.string "desodorante, não.$"
 
 MagmaHideout_2F_1R_Text_Grunt3Intro:
 	.string "Parou aí!\p"

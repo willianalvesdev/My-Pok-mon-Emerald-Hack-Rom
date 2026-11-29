@@ -22,7 +22,7 @@ MagmaHideout_3F_1R_Text_Grunt9Defeat:
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
 	.string "Você não acha estranho a gente\n"
-	.string "usar capuz dentro de um vulcao\l"
+	.string "usar capuz dentro de um vulcão\l"
 	.string "cheio de magma?\p"
 	.string "O uniforme foi aprovado no inverno,\n"
 	.string "só pode.$"
@@ -30,19 +30,19 @@ MagmaHideout_3F_1R_Text_Grunt9PostBattle:
 MagmaHideout_3F_1R_Text_Grunt16Intro:
 	.string "Entramos pra ajudar nosso líder a\n"
 	.string "realizar seu grande plano.\p"
-	.string "Nao importa se você é da Team\n"
+	.string "Não importa se você é da Team\n"
 	.string "Aqua ou só uma criança de\l"
 	.string "passagem.\p"
 	.string "Ninguém atrapalha a gente e sai\n"
 	.string "sem pagar!$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "Ah, nao! Não dá pra confiar em\n"
+	.string "Ah, não! Não dá pra confiar em\n"
 	.string "você!$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
 	.string "Escuta aqui. A Team Magma ta\n"
 	.string "certa!\p"
-	.string "Nao acredita nas mentiras da Team\n"
+	.string "Não acredita nas mentiras da Team\n"
 	.string "Aqua!$"
 

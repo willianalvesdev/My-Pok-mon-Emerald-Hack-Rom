@@ -720,7 +720,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops:
 BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled:
 	.string "Quando alguém o assusta, ele\n"
 	.string "ataca sem avisar...\p"
-	.string "Você e seus Pokémon estao bem?$"
+	.string "Você e seus Pokémon estão bem?$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine:
 	.string "Desculpe pelo que aconteceu...\n"
@@ -750,7 +750,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen:
 	.string "PIKE QUEEN...\p"
 	.string "Você já sabe: para passar, precisa\n"
 	.string "me vencer...\p"
-	.string "...Nao gosto de conversa à toa.\n"
+	.string "...Não gosto de conversa à toa.\n"
 	.string "Vamos. Venha...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck:
@@ -774,7 +774,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain:
 	.string "...Passei por cima de flores e\n"
 	.string "enfrentei tempestades pra chegar\l"
 	.string "até aqui...\p"
-	.string "Nao pretendo continuar perdendo\n"
+	.string "Não pretendo continuar perdendo\n"
 	.string "para a mesma pessoa...\p"
 	.string "... ... ... ... ... ... Certo...\n"
 	.string "Vamos batalhar...$"
@@ -818,7 +818,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
 	.string "Hehe... Pode agradecer à sua\n"
 	.string "sorte...\p"
 	.string "Como escolheu esta sala, todos os\n"
-	.string "seus Pokémon serao recuperados...$"
+	.string "seus Pokémon serão recuperados...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster:
 	.string "Vou chamar nossa mestra...$"

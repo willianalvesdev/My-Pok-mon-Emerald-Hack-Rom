@@ -634,7 +634,7 @@ static void DoAreaGlow(void)
 
 static const u8 *GetTimeOfDayTextWithButton(enum TimeOfDay timeOfDay)
 {
-    static const u8 gText_Morning[] = _("{DPAD_UPDOWN} MANHA");
+    static const u8 gText_Morning[] = _("{DPAD_UPDOWN} MANHÃ");
     static const u8 gText_Day[] = _("{DPAD_UPDOWN} DIA");
     static const u8 gText_Evening[] = _("{DPAD_UPDOWN}");
     static const u8 gText_Night[] = _("{DPAD_UPDOWN} NOITE");

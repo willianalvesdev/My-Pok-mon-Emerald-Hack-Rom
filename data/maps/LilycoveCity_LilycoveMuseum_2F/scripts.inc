@@ -219,15 +219,15 @@ LilycoveCity_LilycoveMuseum_2F_EventScript_ShowToughPainting::
 	end
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThisIsExhibitHall:
-	.string "Este é o nosso salao de\n"
-	.string "exposiçoes especiais.$"
+	.string "Este é o nosso salão de\n"
+	.string "exposições especiais.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ExplainExhibitHall:
 	.string "Como você pode ver, ainda não tem\n"
 	.string "nenhuma pintura aqui.\p"
 	.string "As obras clássicas já ficam no\n"
 	.string "térreo. Quero algo diferente pra\l"
-	.string "este salao.\p"
+	.string "este salão.\p"
 	.string "A arte não é feita só de obras\n"
 	.string "antigas e famosas!\p"
 	.string "Quero pinturas modernas e cheias\n"
@@ -242,16 +242,16 @@ LilycoveCity_LilycoveMuseum_2F_Text_PleaseObtainPaintingsForExhibit:
 	.string "vida e pinturas sobre eles.\p"
 	.string "Se encontrar uma pintura assim,\n"
 	.string "pode pedir ao artista uma\l"
-	.string "autorizaçao pra expor aqui?$"
+	.string "autorização pra expor aqui?$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit:
-	.string "Quero encher este salao de\n"
+	.string "Quero encher este salão de\n"
 	.string "pinturas modernas de Pokémon,\l"
 	.string "cheias de vida.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThanksAddedNewPainting:
 	.string "Graças a você, temos uma pintura\n"
-	.string "nova na coleçao!\p"
+	.string "nova na coleção!\p"
 	.string "Ouvi dizer que ela mostra o seu\n"
 	.string "Pokémon. Ficou maravilhosa!\p"
 	.string "Muito obrigado mesmo!$"
@@ -260,7 +260,7 @@ LilycoveCity_LilycoveMuseum_2F_Text_ItsYouPlayer:
 	.string "Ah! É você, {PLAYER}!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_PaintingsAttractedMoreGuests:
-	.string "Olha que coleçao maravilhosa!\p"
+	.string "Olha que coleção maravilhosa!\p"
 	.string "Cada pintura é especial do seu\n"
 	.string "jeito.\p"
 	.string "Elas trouxeram mais visitantes pro\n"
@@ -309,12 +309,12 @@ LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsSurprisedMe:
 	.string "Pokémon assim.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsRatherAmusing:
-	.string "Entao é aqui que ficam as pinturas\n"
+	.string "Então é aqui que ficam as pinturas\n"
 	.string "novas de Pokémon...\p"
-	.string "Sao bem interessantes mesmo.$"
+	.string "São bem interessantes mesmo.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThesePaintingsOfYourPokemon:
-	.string "Nossa, essas pinturas sao dos seus\n"
+	.string "Nossa, essas pinturas são dos seus\n"
 	.string "Pokémon?\p"
 	.string "Deve ser uma felicidade enorme pra\n"
 	.string "um treinador!$"

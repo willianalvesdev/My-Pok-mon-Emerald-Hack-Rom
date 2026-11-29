@@ -42,7 +42,7 @@ RS_MysteryEventsHouse_Text_OldManGreeting:
 	.string "Quando eu era jovem, viajei pelo\n"
 	.string "mundo como treinador Pokémon.\p"
 	.string "Agora que fiquei velho, minha\n"
-	.string "diversao é ver os jovens\l"
+	.string "diversão é ver os jovens\l"
 	.string "batalhando.$"
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
@@ -55,12 +55,12 @@ RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer:
 	.string "Quer desafiar {STR_VAR_1}?$"
 
 RS_MysteryEventsHouse_Text_YouWontBattle:
-	.string "Nao vai batalhar? Que pena, queria\n"
+	.string "Não vai batalhar? Que pena, queria\n"
 	.string "ver essa batalha...$"
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
 	.string "Muito bem!\p"
-	.string "Mas minha casa não é tao\n"
+	.string "Mas minha casa não é tão\n"
 	.string "resistente.\p"
 	.string "Podem usar só três Pokémon de\n"
 	.string "cada lado?$"
@@ -73,14 +73,14 @@ RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch:
 	.string "Espero ver uma boa batalha!$"
 
 RS_MysteryEventsHouse_Text_BattleTie:
-	.string "Entao terminou empatado.\p"
+	.string "Então terminou empatado.\p"
 	.string "Foi uma ótima batalha! Nenhum dos\n"
 	.string "dois quis ceder!$"
 
 RS_MysteryEventsHouse_Text_BattleWon:
 	.string "Foi incrível!\p"
 	.string "Parecia que eu tava vendo minha\n"
-	.string "versao mais jovem!$"
+	.string "versão mais jovem!$"
 
 RS_MysteryEventsHouse_Text_BattleLost:
 	.string "Ah, que pena!\p"

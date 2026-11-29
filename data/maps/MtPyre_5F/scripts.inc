@@ -9,7 +9,7 @@ MtPyre_4F_EventScript_Tasha::
 	end
 
 MtPyre_4F_Text_TashaIntro:
-	.string "Adoro tudo oque assusta... Nao\n"
+	.string "Adoro tudo oque assusta... Não\n"
 	.string "consigo evitar...\p"
 	.string "Quando tô aqui, tremo de medo...$"
 
@@ -18,6 +18,6 @@ MtPyre_4F_Text_TashaDefeat:
 
 MtPyre_4F_Text_TashaPostBattle:
 	.string "Quero ver coisas assustadoras...\n"
-	.string "Nao consigo ir embora...\p"
+	.string "Não consigo ir embora...\p"
 	.string "Fica... Você não quer ficar comigo?$"
 

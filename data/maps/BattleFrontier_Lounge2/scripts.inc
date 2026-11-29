@@ -129,7 +129,7 @@ BattleFrontier_Lounge2_Text_SwingByForTheLatestWord::
 @ Unused
 BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight::
 	.string "E aí? E aí?\p"
-	.string "Minhas informaçoes têm ajudado\n"
+	.string "Minhas informações têm ajudado\n"
 	.string "bastante, né?$"
 
 BattleFrontier_Lounge2_Text_FacilityIsHottest::
@@ -155,7 +155,7 @@ BattleFrontier_Lounge2_Text_SalonMaidenSilverMons::
 	.string "Dizem que, quando está avaliando o\n"
 	.string "adversário, ela usa estes Pokémon:\p"
 	.string "Um Pokémon PSI do tipo Psíquico,\n"
-	.string "um Pokémon Vulcao do tipo Fogo e\l"
+	.string "um Pokémon Vulcão do tipo Fogo e\l"
 	.string "um Pokémon Dorminhoco do tipo\l"
 	.string "Normal.$"
 
@@ -164,8 +164,8 @@ BattleFrontier_Lounge2_Text_SalonMaidenGoldMons::
 	.string "quando ela luta a sério?\p"
 	.string "Dizem que, quando vai com tudo,\n"
 	.string "ela usa estes Pokémon:\p"
-	.string "Um Pokémon Eon dos tipos Dragao e\n"
-	.string "Psíquico, um Pokémon Trovao do\l"
+	.string "Um Pokémon Eon dos tipos Dragão e\n"
+	.string "Psíquico, um Pokémon Trovão do\l"
 	.string "tipo Elétrico e um Pokémon\l"
 	.string "Dorminhoco do tipo Normal.$"
 
@@ -175,13 +175,13 @@ BattleFrontier_Lounge2_Text_DomeAceIsThere::
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
 	.string "Quem cuida do lugar é o DOME ACE,\n"
-	.string "que adora chamar atençao.$"
+	.string "que adora chamar atenção.$"
 
 BattleFrontier_Lounge2_Text_DomeAceSilverMons::
 	.string "Já enfrentou o DOME ACE?\p"
 	.string "Quando pega leve, ele usa estes\n"
 	.string "três Pokémon:\p"
-	.string "Um Pokémon Dragao dos tipos Dragao\n"
+	.string "Um Pokémon Dragão dos tipos Dragão\n"
 	.string "e Voador, um Pokémon Peixe de Lama\l"
 	.string "dos tipos Água e Terra e um\l"
 	.string "Pokémon Chama dos tipos Fogo e\l"
@@ -192,7 +192,7 @@ BattleFrontier_Lounge2_Text_DomeAceGoldMons::
 	.string "ele luta a sério?\p"
 	.string "Quando mostra sua estratégia, ele\n"
 	.string "usa estes três Pokémon:\p"
-	.string "Um Pokémon Eon dos tipos Dragao e\n"
+	.string "Um Pokémon Eon dos tipos Dragão e\n"
 	.string "Voador, um Pokémon Peixe de Lama\l"
 	.string "dos tipos Água e Terra e um\l"
 	.string "Pokémon Perna de Ferro dos tipos\l"
@@ -211,7 +211,7 @@ BattleFrontier_Lounge2_Text_FactoryHeadSilverMons::
 	.string "Deixe eu pensar... Ele escolhe\n"
 	.string "três Pokémon de aluguel para\l"
 	.string "batalhar.\p"
-	.string "As condiçoes sao praticamente as\n"
+	.string "As condições são praticamente as\n"
 	.string "mesmas que as suas.$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadGoldMons::
@@ -219,7 +219,7 @@ BattleFrontier_Lounge2_Text_FactoryHeadGoldMons::
 	.string "quando ele luta a sério?\p"
 	.string "Mesmo assim, ele escolhe três\n"
 	.string "Pokémon de aluguel.\p"
-	.string "As condiçoes sao praticamente as\n"
+	.string "As condições são praticamente as\n"
 	.string "mesmas que as suas.$"
 
 BattleFrontier_Lounge2_Text_PikeQueenIsThere::
@@ -343,7 +343,7 @@ BattleFrontier_Lounge2_Text_DoubleBattleAdvice1::
 	.string "Tem vários lugares para disputar\n"
 	.string "batalhas em dupla.\p"
 	.string "Mas as Salas de Batalhas em Dupla\n"
-	.string "da BATTLE TOWER sao o básico!\p"
+	.string "da BATTLE TOWER são o básico!\p"
 	.string "É lá que você deve aprender como\n"
 	.string "essas batalhas funcionam na\l"
 	.string "BATTLE FRONTIER.$"
@@ -362,10 +362,10 @@ BattleFrontier_Lounge2_Text_DoubleBattleAdvice3::
 
 BattleFrontier_Lounge2_Text_MultiBattleAdvice::
 	.string "Todo tipo de treinador aparece no\n"
-	.string "Salao de Batalha.\p"
+	.string "Salão de Batalha.\p"
 	.string "Você pode até encontrar amigos ou\n"
 	.string "aprendizes! Vale a pena olhar com\l"
-	.string "atençao!$"
+	.string "atenção!$"
 
 BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice::
 	.string "Se estiver com um amigo, vá para a\n"

@@ -589,11 +589,11 @@ MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
 	.string "Quer comprar moedas?\p"
-	.string "Sao ¥1.000 por 50 moedas. Vai\n"
+	.string "São ¥1.000 por 50 moedas. Vai\n"
 	.string "querer?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
-	.string "Muito obrigado! Aqui estao suas\n"
+	.string "Muito obrigado! Aqui estão suas\n"
 	.string "moedas!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
@@ -604,7 +604,7 @@ MauvilleCity_GameCorner_Text_CoinCaseIsFull:
 	.string "Opa, sua Coin Case ta cheia.$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-	.string "Ah, entao não precisa de moedas?\n"
+	.string "Ah, então não precisa de moedas?\n"
 	.string "Boa sorte na aventura!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
@@ -640,7 +640,7 @@ MauvilleCity_GameCorner_Text_MenuTMEarthquake:
 	.string "TM26{CLEAR_TO 72}7,000 COINS$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
-	.string "Entao você escolheu\n"
+	.string "Então você escolheu\n"
 	.string "{STR_VAR_1} {STR_VAR_2}?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
@@ -652,7 +652,7 @@ MauvilleCity_GameCorner_Text_NotEnoughCoins:
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
-	.string "Nao tem espaço pra colocar\n"
+	.string "Não tem espaço pra colocar\n"
 	.string "{STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
@@ -660,7 +660,7 @@ MauvilleCity_GameCorner_Text_OhIsThatSo:
 	.string "volte depois.$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX:
-	.string "Entao você escolheu\n"
+	.string "Então você escolheu\n"
 	.string "{STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo:
@@ -672,7 +672,7 @@ MauvilleCity_GameCorner_Text_CantCarryAnyMore:
 	.string "mais que isso.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
-	.string "Fiz confusao e peguei dois bonecos\n"
+	.string "Fiz confusão e peguei dois bonecos\n"
 	.string "iguais.\p"
 	.string "Quer ficar com um?$"
 
@@ -688,7 +688,7 @@ MauvilleCity_GameCorner_Text_DontBeNegative:
 
 MauvilleCity_GameCorner_Text_CantWinJackpot:
 	.string "Tem um prêmio que eu quero, mas\n"
-	.string "nao consigo ganhar a bolada.$"
+	.string "não consigo ganhar a bolada.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor:
 	.string "Ei, pra jogar aqui você precisa de\n"
@@ -702,7 +702,7 @@ MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:
 	.string "Toma umas moedas!$"
 
 MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone:
-	.string "Mauville tem diversao pra todo\n"
+	.string "Mauville tem diversão pra todo\n"
 	.string "mundo.\p"
 	.string "Pra mim, é o cassino.$"
 
@@ -713,7 +713,7 @@ MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates:
 	.string "escolher uma mesa.$"
 
 MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime:
-	.string "É fácil perder a noçao do tempo\n"
+	.string "É fácil perder a noção do tempo\n"
 	.string "aqui. Preciso voltar pro trabalho.\p"
 	.string "Meu chefe já deve estar jogando\n"
 	.string "com outra equipe.$"
@@ -743,7 +743,7 @@ MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
 	.string "Com o máximo de cinco chances, dá\n"
 	.string "pra ganhar quatro bônus comuns e\l"
 	.string "depois um grande.\p"
-	.string "No total, sao 660 moedas. Mas é\n"
+	.string "No total, são 660 moedas. Mas é\n"
 	.string "bem difícil conseguir.$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:

@@ -2,12 +2,12 @@ ALIGNED(4) static const u8 sText_EmptyString[] = _("");
 ALIGNED(4) static const u8 sText_Colon[] = _(":");
 ALIGNED(4) static const u8 sText_ID[] = _("{ID}");
 ALIGNED(4) static const u8 sText_PleaseStartOver[] = _("Comece de novo do início.");
-ALIGNED(4) static const u8 sText_WirelessSearchCanceled[] = _("A busca por uma conexao\n"
+ALIGNED(4) static const u8 sText_WirelessSearchCanceled[] = _("A busca por uma conexão\n"
         "sem fio foi cancelada.");
 ALIGNED(4) static const u8 sText_AwaitingCommunucation2[] = _("Awaiting communication\nfrom another player."); // Unused
 ALIGNED(4) static const u8 sText_AwaitingCommunication[] = _("{STR_VAR_1}! Esperando\n"
-        "conexao de outro jogador.");
-ALIGNED(4) static const u8 sText_AwaitingLinkPressStart[] = _("{STR_VAR_1}! Esperando conexao!\n"
+        "conexão de outro jogador.");
+ALIGNED(4) static const u8 sText_AwaitingLinkPressStart[] = _("{STR_VAR_1}! Esperando conexão!\n"
         "Aperte START quando estiverem pronto");
 ALIGNED(4) static const u8 sJPText_SingleBattle[] = _("シングルバトルを かいさいする");
 ALIGNED(4) static const u8 sJPText_DoubleBattle[] = _("ダブルバトルを かいさいする");
@@ -111,10 +111,10 @@ ALIGNED(4) static const u8 sText_AnOKWasSentToPlayer[] = _("Enviou um “OK”\n
         "para {STR_VAR_1}.");
 ALIGNED(4) static const u8 sText_OtherTrainerUnavailableNow[] = _("O outro treinador parece\n"
         "estar ocupado agora…\p");
-ALIGNED(4) static const u8 sText_CantTransmitTrainerTooFar[] = _("Nao dá pra conectar com um treinador\n"
+ALIGNED(4) static const u8 sText_CantTransmitTrainerTooFar[] = _("Não dá pra conectar com um treinador\n"
         "que está muito longe.\p");
 ALIGNED(4) static const u8 sText_TrainersNotReadyYet[] = _("Os outros treinadores ainda\n"
-        "nao estao prontos.\p");
+        "não estão prontos.\p");
 
 static const u8 *const sCantTransmitToTrainerTexts[] = {
     [UR_TRADE_PLAYER_NOT_READY - 1]  = sText_CantTransmitTrainerTooFar,
@@ -123,7 +123,7 @@ static const u8 *const sCantTransmitToTrainerTexts[] = {
 
 ALIGNED(4) static const u8 sText_ModeWithTheseMembersWillBeCanceled[] = _("O modo {STR_VAR_1} com\n"
         "este grupo será cancelado.{PAUSE 60}");
-ALIGNED(4) static const u8 sText_MemberNoLongerAvailable[] = _("Alguém do grupo nao\n"
+ALIGNED(4) static const u8 sText_MemberNoLongerAvailable[] = _("Alguém do grupo não\n"
         "pode mais participar.\p");
 
 static const u8 *const sPlayerUnavailableTexts[] = {
@@ -136,7 +136,7 @@ ALIGNED(4) static const u8 sText_TrainerAppearsUnavailable[] = _("O outro treina
 ALIGNED(4) static const u8 sText_PlayerSentBackOK[] = _("{STR_VAR_1} respondeu “OK”!");
 ALIGNED(4) static const u8 sText_PlayerOKdRegistration[] = _("{STR_VAR_1} aceitou seu\n"
         "registro no grupo.");
-ALIGNED(4) static const u8 sText_PlayerRepliedNo[] = _("{STR_VAR_1} respondeu: “Nao…”\p");
+ALIGNED(4) static const u8 sText_PlayerRepliedNo[] = _("{STR_VAR_1} respondeu: “Não…”\p");
 ALIGNED(4) static const u8 sText_AwaitingOtherMembers[] = _("{STR_VAR_1}!\n"
         "Esperando os outros!");
 ALIGNED(4) static const u8 sText_QuitBeingMember[] = _("Sair do grupo?");
@@ -155,11 +155,11 @@ static const u8 *const sPlayerDisconnectedTexts[] = {
     [RFU_STATUS_LEAVE_GROUP]         = sText_StoppedBeingMember
 };
 
-ALIGNED(4) static const u8 sText_WirelessLinkEstablished[] = _("A conexao sem fio\n"
+ALIGNED(4) static const u8 sText_WirelessLinkEstablished[] = _("A conexão sem fio\n"
         "foi estabelecida.");
-ALIGNED(4) static const u8 sText_WirelessLinkDropped[] = _("A conexao sem fio\n"
+ALIGNED(4) static const u8 sText_WirelessLinkDropped[] = _("A conexão sem fio\n"
         "foi perdida…");
-ALIGNED(4) static const u8 sText_LinkWithFriendDropped[] = _("A conexao com seu amigo\n"
+ALIGNED(4) static const u8 sText_LinkWithFriendDropped[] = _("A conexão com seu amigo\n"
         "foi perdida…");
 ALIGNED(4) static const u8 sText_PlayerRepliedNo2[] = _("{STR_VAR_1} respondeu: “N\p");
 
@@ -252,9 +252,9 @@ static const u8 *const sAwaitingResponseTexts[] = {
 };
 
 ALIGNED(4) static const u8 sText_ShowTrainerCard[] = _("O outro treinador mostrou\n"
-        "o cartao dele.\p"
+        "o cartão dele.\p"
         "Quer mostrar o\n"
-        "seu cartao?");
+        "seu cartão?");
 ALIGNED(4) static const u8 sText_BattleChallenge[] = _("O outro treinador te desafiou\n"
         "pra uma batalha.\p"
         "Aceitar o desafio?");
@@ -306,13 +306,13 @@ ALIGNED(4) static const u8 sText_WaitForBattleMale[] = _("Uma batalha, é?\n"
 ALIGNED(4) static const u8 sText_WaitForChatMale[] = _("Quer conversar, é?\n"
         "Claro, só espera um pouquinho.");
 ALIGNED(4) static const u8 sText_ShowTrainerCardMale[] = _("Claro! Pra me apresentar,\n"
-        "aqui está meu cartao.");
+        "aqui está meu cartão.");
 ALIGNED(4) static const u8 sText_WaitForBattleFemale[] = _("Uma batalha? Claro, só preciso\n"
         "de um tempo pra me preparar.");
 ALIGNED(4) static const u8 sText_WaitForChatFemale[] = _("Quer conversar?\n"
         "Tá, só espera um instante.");
 ALIGNED(4) static const u8 sText_ShowTrainerCardFemale[] = _("Pra me apresentar, vou\n"
-        "mostrar meu cartao.");
+        "mostrar meu cartão.");
 
 static const u8 *const sText_WaitOrShowCardTexts[GENDER_COUNT][4] = {
     {
@@ -366,11 +366,11 @@ static const u8 *const sStartActivityTexts[][GENDER_COUNT][3] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_BattleDeclinedMale[] = _("Foi mal! Meus Pokémon nao\n"
-        "estao muito bem agora.\l"
+ALIGNED(4) static const u8 sText_BattleDeclinedMale[] = _("Foi mal! Meus Pokémon não\n"
+        "estão muito bem agora.\l"
         "A gente luta outra hora.\p");
 ALIGNED(4) static const u8 sText_BattleDeclinedFemale[] = _("Sinto muito, mas meus Pokémon\n"
-        "nao estao bem…\p"
+        "não estão bem…\p"
         "Vamos lutar outra hora.\p");
 
 static const u8 *const sBattleDeclinedTexts[GENDER_COUNT] = {
@@ -378,11 +378,11 @@ static const u8 *const sBattleDeclinedTexts[GENDER_COUNT] = {
     sText_BattleDeclinedFemale
 };
 
-ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedMale[] = _("Ué? Meu cartao…\n"
+ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedMale[] = _("Ué? Meu cartão…\n"
         "Onde foi parar?\l"
         "Foi mal! Mostro outra hora!\p");
 ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedFemale[] = _("Ué? Onde eu pus\n"
-        "meu cartao?…\l"
+        "meu cartão?…\l"
         "Foi mal! Mostro depois!\p");
 
 static const u8 *const sShowTrainerCardDeclinedTexts[GENDER_COUNT] = {
@@ -497,11 +497,11 @@ static const u8 *const sChatReactionTexts[GENDER_COUNT][4] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_ShowedTrainerCardMale1[] = _("Só mostro meu cartao\n"
+ALIGNED(4) static const u8 sText_ShowedTrainerCardMale1[] = _("Só mostro meu cartão\n"
         "pra me apresentar.\p");
 ALIGNED(4) static const u8 sText_ShowedTrainerCardMale2[] = _("Espero te conhecer melhor!\p");
 ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale1[] = _("Estamos mostrando nossos\n"
-        "cartoes pra nos conhecer melhor.\p");
+        "cartões pra nos conhecer melhor.\p");
 ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale2[] = _("Bom te conhecer.\n"
         "Apareça mais vezes!\p");
 
@@ -580,7 +580,7 @@ ALIGNED(4) static const u8 sText_DontHaveEggTrainerWants[] = _("Você não tem o
         "que {STR_VAR_1} quer.\p");
 ALIGNED(4) static const u8 sText_PlayerCantTradeForYourMon[] = _("{STR_VAR_1} não pode trocar\n"
         "pelo seu Pokémon agora.\p");
-ALIGNED(4) static const u8 sText_CantTradeForPartnersMon[] = _("Nao dá pra trocar pelo\n"
+ALIGNED(4) static const u8 sText_CantTradeForPartnersMon[] = _("Não dá pra trocar pelo\n"
         "Pokémon de {STR_VAR_1} agora.\p");
 
 // Unused
@@ -602,7 +602,7 @@ ALIGNED(4) static const u8 sText_ChooseLeaderMultiBattle[] = _("Escolha o líder
 ALIGNED(4) static const u8 sText_ChooseTrainerToTradeWith[] = _("Escolha o treinador\n"
         "com quem vai trocar.");
 ALIGNED(4) static const u8 sText_ChooseTrainerToShareWonderCards[] = _("Escolha o treinador que\n"
-        "compartilha cartoes especiais.");
+        "compartilha cartões especiais.");
 ALIGNED(4) static const u8 sText_ChooseTrainerToShareWonderNews[] = _("Escolha o treinador que\n"
         "compartilha notícias especiais.");
 ALIGNED(4) static const u8 sText_ChooseLeaderPokemonJump[] = _("Pule com Pokémon pequenos!\n"
@@ -656,17 +656,17 @@ static const u8 *const sChooseTrainerTexts[NUM_LINK_GROUP_TYPES] =
     [LINK_GROUP_BATTLE_TOWER_OPEN] = sText_ChooseLeaderBattleTowerOpenLv
 };
 
-ALIGNED(4) static const u8 sText_SearchingForWirelessSystemWait[] = _("Buscando uma conexao\n"
+ALIGNED(4) static const u8 sText_SearchingForWirelessSystemWait[] = _("Buscando uma conexão\n"
         "sem fio. Espere...");
 ALIGNED(4) static const u8 sText_MustHaveTwoMonsForDoubleBattle[] = _("For a DOUBLE BATTLE, you must have\nat least two POKéMON.\p"); // Unused
 ALIGNED(4) static const u8 sText_AwaitingPlayersResponse[] = _("Resposta de {STR_VAR_1}…");
 ALIGNED(4) static const u8 sText_PlayerHasBeenAskedToRegisterYouPleaseWait[] = _("Pediu a {STR_VAR_1} para te\n"
         "registrar no grupo. Espere.");
 ALIGNED(4) static const u8 sText_AwaitingResponseFromWirelessSystem[] = _("Esperando resposta da\n"
-        "conexao sem fio.");
+        "conexão sem fio.");
 ALIGNED(4) static const u8 sText_PleaseWaitForOtherTrainersToGather[] = _("Please wait for other TRAINERS to\ngather and get ready."); // Unused
 ALIGNED(4) static const u8 sText_NoCardsSharedRightNow[] = _("Ninguém parece compartilhar\n"
-        "cartoes agora.");
+        "cartões agora.");
 ALIGNED(4) static const u8 sText_NoNewsSharedRightNow[] = _("Ninguém parece compartilhar\n"
         "notícias agora.");
 
@@ -688,7 +688,7 @@ ALIGNED(4) static const u8 sText_MultiBattle[] = _("BATALHA");
 ALIGNED(4) static const u8 sText_PokemonTrades[] = _("TROCAS POKÉMON");
 ALIGNED(4) static const u8 sText_Chat[] = _("CONVERSA");
 ALIGNED(4) static const u8 sText_Cards[] = _("CARTAS");
-ALIGNED(4) static const u8 sText_WonderCards[] = _("CARTOES");
+ALIGNED(4) static const u8 sText_WonderCards[] = _("CARTÕES");
 ALIGNED(4) static const u8 sText_WonderNews[] = _("NOTÍCIAS");
 ALIGNED(4) static const u8 sText_PokemonJump[] = _("Pokémon Jump");
 ALIGNED(4) static const u8 sText_BerryCrush[] = _("Berry Crush");
@@ -703,11 +703,11 @@ ALIGNED(4) static const u8 sText_SmartContest[] = _("CONCURSO DE");
 ALIGNED(4) static const u8 sText_ToughContest[] = _("CONCURSO DE");
 ALIGNED(4) static const u8 sText_BattleTowerLv50[] = _("BATTLE TOWER NÍV.");
 ALIGNED(4) static const u8 sText_BattleTowerOpenLv[] = _("BATTLE TOWER NÍVEL LIVRE");
-ALIGNED(4) static const u8 sText_ItsNormalCard[] = _("É um cartao normal.");
-ALIGNED(4) static const u8 sText_ItsBronzeCard[] = _("É um cartao de");
-ALIGNED(4) static const u8 sText_ItsCopperCard[] = _("É um cartao de");
-ALIGNED(4) static const u8 sText_ItsSilverCard[] = _("É um cartao de");
-ALIGNED(4) static const u8 sText_ItsGoldCard[] = _("É um cartao de");
+ALIGNED(4) static const u8 sText_ItsNormalCard[] = _("É um cartão normal.");
+ALIGNED(4) static const u8 sText_ItsBronzeCard[] = _("É um cartão de");
+ALIGNED(4) static const u8 sText_ItsCopperCard[] = _("É um cartão de");
+ALIGNED(4) static const u8 sText_ItsSilverCard[] = _("É um cartão de");
+ALIGNED(4) static const u8 sText_ItsGoldCard[] = _("É um cartão de");
 
 static const u8 *const sCardColorTexts[] = {
     sText_ItsNormalCard,
@@ -717,7 +717,7 @@ static const u8 *const sCardColorTexts[] = {
     sText_ItsGoldCard
 };
 
-ALIGNED(4) static const u8 sText_TrainerCardInfoPage1[] = _("Este é o cartao de\n"
+ALIGNED(4) static const u8 sText_TrainerCardInfoPage1[] = _("Este é o cartão de\n"
         "{DYNAMIC 0} {DYNAMIC 1}…\l"
         "{DYNAMIC 2}\p"
         "POKÉDEX: {DYNAMIC 3}\n"
@@ -732,7 +732,7 @@ static const u8 *const sGladToMeetYouTexts[GENDER_COUNT] = {
 };
 
 ALIGNED(4) static const u8 sText_FinishedCheckingPlayersTrainerCard[] = _("Terminou de ver o\n"
-        "cartao de {DYNAMIC 1}.{PAUSE 60}");
+        "cartão de {DYNAMIC 1}.{PAUSE 60}");
 
 static const u8 *const sLinkGroupActivityNameTexts[] = {
     [ACTIVITY_NONE]              = sText_EmptyString,

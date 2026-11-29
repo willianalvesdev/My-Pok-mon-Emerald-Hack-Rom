@@ -494,7 +494,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge:
 	.string "Trocas?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent:
-	.string "Procurei algumas informaçoes sobre\n"
+	.string "Procurei algumas informações sobre\n"
 	.string "seu próximo adversário.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType:
@@ -555,7 +555,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType:
 	.string "Parece que esse treinador sabe\n"
-	.string "usar bem Pokémon do tipo Dragao.$"
+	.string "usar bem Pokémon do tipo Dragão.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType:
 	.string "Parece que esse treinador sabe\n"
@@ -599,7 +599,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible:
 	.string "Parece que adapta sua estratégia a\n"
-	.string "cada situaçao.$"
+	.string "cada situação.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict:
 	.string "Parece impossível prever seu jeito\n"
@@ -649,4 +649,4 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
 	.string "Desculpe, mas não posso dar\n"
-	.string "informaçoes sobre o FACTORY HEAD.$"
+	.string "informações sobre o FACTORY HEAD.$"

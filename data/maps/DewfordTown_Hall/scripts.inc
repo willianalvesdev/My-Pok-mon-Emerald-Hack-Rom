@@ -276,24 +276,24 @@ DewfordTown_Hall_Text_TeachingMonAboutTrend:
 DewfordTown_Hall_Text_DeepLinkBetweenXAndY:
 	.string "Tô estudando essa moda de\n"
 	.string "“{STR_VAR_1}“.\p"
-	.string "É verdade que tem uma ligaçao\n"
+	.string "É verdade que tem uma ligação\n"
 	.string "forte entre “{STR_VAR_1}“ e\l"
 	.string "“{STR_VAR_2}“?$"
 
 DewfordTown_Hall_Text_MyHunchWasRight:
-	.string "Ah! Entao eu estava certo!\p"
+	.string "Ah! Então eu estava certo!\p"
 	.string "Mais um passo pra ficar por dentro\n"
 	.string "de tudo!$"
 
 DewfordTown_Hall_Text_NotEasyToKeepUp:
 	.string "O quê?! É mesmo?!\p"
-	.string "Nao é fácil pra um velho como eu\n"
+	.string "Não é fácil pra um velho como eu\n"
 	.string "acompanhar essas modas!$"
 
 DewfordTown_Hall_Text_TVShowAboutTrend:
 	.string "Essa história toda de\n"
 	.string "“{STR_VAR_1}“... Não tem um\l"
-	.string "programa na televisao sobre isso?$"
+	.string "programa na televisão sobre isso?$"
 
 DewfordTown_Hall_Text_IsTrendMorePopularAcrossSea:
 	.string "Do outro lado do mar...\p"
@@ -316,7 +316,7 @@ DewfordTown_Hall_Text_BooksAboutTrend:
 	.string "“Como distinguir um bom\n"
 	.string "{STR_VAR_1} de um\l"
 	.string "{STR_VAR_1} ruim”...\p"
-	.string "“A ligaçao entre {STR_VAR_1} e\n"
+	.string "“A ligação entre {STR_VAR_1} e\n"
 	.string "os POKÉMONS”...\p"
 	.string "“{STR_VAR_1} no dia a dia”...\p"
 	.string "A estante ta cheia de livros sobre\n"
@@ -344,7 +344,7 @@ DewfordTown_Hall_Text_SawTrendCoolestThing:
 	.string "Foi incrível! Eu vi de verdade!$"
 
 DewfordTown_Hall_Text_AllegedTrendNotAuthentic:
-	.string "Ah, nao, nao.\p"
+	.string "Ah, não, não.\p"
 	.string "Esse “{STR_VAR_1}“ que você\n"
 	.string "diz ter visto não era o verdadeiro.\p"
 	.string "O de verdade é muito mais... Como\n"
@@ -383,7 +383,7 @@ DewfordTown_Hall_Text_BrilliantIndeed:
 
 DewfordTown_Hall_Text_TrendHasBecomePartOfLife:
 	.string "Mas eu estava pensando...\p"
-	.string "Nao acha que “{STR_VAR_1}“\n"
+	.string "Não acha que “{STR_VAR_1}“\n"
 	.string "deixou de ser só uma moda e virou\l"
 	.string "parte da nossa vida?$"
 
@@ -411,12 +411,12 @@ DewfordTown_Hall_Text_GiveYouSludgeBomb:
 	.string "moda. É o melhor.\p"
 	.string "Hein? Você não conhece SLUDGE\n"
 	.string "BOMB?\p"
-	.string "Que situaçao triste. Vou te dar\n"
+	.string "Que situação triste. Vou te dar\n"
 	.string "um.$"
 
 DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
 	.string "Adoro SLUDGE BOMB.\p"
 	.string "Mas POKÉMONS com o golpe\n"
-	.string "“{STR_VAR_1}“ também estao na\l"
+	.string "“{STR_VAR_1}“ também estão na\l"
 	.string "moda.$"
 

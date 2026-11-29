@@ -63,7 +63,7 @@ FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
 FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
 	.string "Vou comprar uma mesa bonita pra\n"
 	.string "colocar minhas pelúcias.\p"
-	.string "Se deixar elas no chao da Base\n"
-	.string "Secreta, vao ficar sujas ou cheias\l"
+	.string "Se deixar elas no chão da Base\n"
+	.string "Secreta, vão ficar sujas ou cheias\l"
 	.string "de farpas.$"
 

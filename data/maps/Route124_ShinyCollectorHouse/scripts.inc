@@ -59,7 +59,7 @@ Route124_ShinyCollectorHouse_Text_Offer:
 
 Route124_ShinyCollectorHouse_Text_Confirm:
 	.string "Quer me entregar {STR_VAR_1}\n"
-	.string "em troca da Shiny Charm? Você nao\l"
+	.string "em troca da Shiny Charm? Você não\l"
 	.string "vai poder pegar ele de volta. Tem\l"
 	.string "certeza?$"
 
@@ -69,7 +69,7 @@ Route124_ShinyCollectorHouse_Text_Reward:
 	.string "base de encontrar shiny dobra!$"
 
 Route124_ShinyCollectorHouse_Text_Invalid:
-	.string "Só aceito Pokémon shiny. Ovo nao\n"
+	.string "Só aceito Pokémon shiny. Ovo não\n"
 	.string "vale.$"
 
 Route124_ShinyCollectorHouse_Text_NeedsPartner:

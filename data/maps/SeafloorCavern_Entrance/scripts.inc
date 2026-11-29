@@ -60,7 +60,7 @@ SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep:
 	.string "Ei! Lembro do seu rosto!\p"
 	.string "Veio atrapalhar a gente de novo?\p"
 	.string "Acha mesmo que consegue enfrentar\n"
-	.string "a Team Aqua? Faltam uns trilhoes\l"
+	.string "a Team Aqua? Faltam uns trilhões\l"
 	.string "de anos pra isso!\p"
 	.string "Você combina com a Team Magma.\p"
 	.string "Falando neles, ouviram dizer que\n"
@@ -70,7 +70,7 @@ SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep:
 
 SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort:
 	.string "Acha mesmo que consegue enfrentar\n"
-	.string "a Team Aqua? Faltam uns trilhoes\l"
+	.string "a Team Aqua? Faltam uns trilhões\l"
 	.string "de anos pra isso!\p"
 	.string "Você combina com a Team Magma.\p"
 	.string "Falando neles, ouviram dizer que\n"

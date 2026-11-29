@@ -31,7 +31,7 @@ Route114_FossilManiacsHouse_EventScript_Bookshelf::
 	end
 
 Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother:
-	.string "Meu irmao é o Fossil Maniac... Ele\n"
+	.string "Meu irmão é o Fossil Maniac... Ele\n"
 	.string "é legal e adora fósseis...\p"
 	.string "Também gosta de cavar. Fez esse\n"
 	.string "buraco sozinho...\p"

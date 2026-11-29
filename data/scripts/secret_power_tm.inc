@@ -9,7 +9,7 @@ Route111_Text_ExplainSecretPower:
 	.string "Procure uma árvore grande com\n"
 	.string "cipós e use Secret Power na frente\l"
 	.string "dela.\p"
-	.string "Os cipós vao cair e você vai\n"
+	.string "Os cipós vão cair e você vai\n"
 	.string "conseguir subir.\p"
 	.string "Lá dentro tem espaço pra colocar\n"
 	.string "suas coisas favoritas. Vai ser seu\l"

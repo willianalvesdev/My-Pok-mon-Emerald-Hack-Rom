@@ -6,5 +6,5 @@ gText_PlayerUsedSurf::
 	.string "{STR_VAR_1} usou Surf!$"
 
 Text_CurrentTooFast::
-	.string "A correnteza é forte demais! Nao\n"
+	.string "A correnteza é forte demais! Não\n"
 	.string "dá pra usar Surf aqui...$"

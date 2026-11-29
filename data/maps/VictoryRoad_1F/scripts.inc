@@ -166,12 +166,12 @@ VictoryRoad_1F_Text_EdgarDefeat:
 
 VictoryRoad_1F_Text_EdgarPostBattle:
 	.string "Você chegou até aqui. Continue\n"
-	.string "nesse ritmo e vire o campeao! Sei\l"
+	.string "nesse ritmo e vire o campeão! Sei\l"
 	.string "que consegue!$"
 
 VictoryRoad_1F_Text_AlbertIntro:
-	.string "Nao vim tao longe pra perder\n"
-	.string "agora. Isso nem é uma opçao!$"
+	.string "Não vim tão longe pra perder\n"
+	.string "agora. Isso nem é uma opção!$"
 
 VictoryRoad_1F_Text_AlbertDefeat:
 	.string "Impossível... Eu perdi?$"
@@ -179,7 +179,7 @@ VictoryRoad_1F_Text_AlbertDefeat:
 VictoryRoad_1F_Text_AlbertPostBattle:
 	.string "Perdi aqui...\p"
 	.string "Isso quer dizer que ainda não tô\n"
-	.string "pronto pra ser campeao...$"
+	.string "pronto pra ser campeão...$"
 
 VictoryRoad_1F_Text_HopeIntro:
 	.string "Essa estrada longa e difícil faz\n"
@@ -191,7 +191,7 @@ VictoryRoad_1F_Text_HopeDefeat:
 
 VictoryRoad_1F_Text_HopePostBattle:
 	.string "Você tem tudo pra chegar ao posto\n"
-	.string "de campeao.$"
+	.string "de campeão.$"
 
 VictoryRoad_1F_Text_QuincyIntro:
 	.string "Oque é a Victory Road? Conto se\n"
@@ -203,12 +203,12 @@ VictoryRoad_1F_Text_QuincyDefeat:
 VictoryRoad_1F_Text_QuincyPostBattle:
 	.string "Passar por aqui em segurança é o\n"
 	.string "teste final de quem quer ser\l"
-	.string "campeao.\p"
+	.string "campeão.\p"
 	.string "Por isso o nome é Victory Road.$"
 
 VictoryRoad_1F_Text_KatelynnIntro:
-	.string "Nao tenho nada pra dizer a quem\n"
-	.string "chegou tao longe. Vamos!$"
+	.string "Não tenho nada pra dizer a quem\n"
+	.string "chegou tão longe. Vamos!$"
 
 VictoryRoad_1F_Text_KatelynnDefeat:
 	.string "Que vergonha...$"

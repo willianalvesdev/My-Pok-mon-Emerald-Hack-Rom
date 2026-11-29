@@ -273,14 +273,14 @@ SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts:
 	.string "Ah! Essas devem ser as peças que\n"
 	.string "pedi ao Mr. Stone, da Devon.\p"
 	.string "Obrigado! Agora podemos preparar\n"
-	.string "nossa expediçao.$"
+	.string "nossa expedição.$"
 
 SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts:
 	.string "Hehehe, parou aí! Vamos levar\n"
 	.string "essas peças!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou:
-	.string "CAPT. STERN: O-oque? Quem sao\n"
+	.string "CAPT. STERN: O-oque? Quem são\n"
 	.string "vocês?$"
 
 SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua:
@@ -296,7 +296,7 @@ SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious:
 	.string "furioso...$"
 
 SlateportCity_OceanicMuseum_2F_Text_LetMeTakeCareOfThis:
-	.string "Hum, seu chorao! Deixa que eu\n"
+	.string "Hum, seu chorão! Deixa que eu\n"
 	.string "resolvo!$"
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat:
@@ -318,8 +318,8 @@ SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "Somos a Team Aqua e amamos o mar!\p"
 	.string "Eu sou Archie, o líder!\p"
 	.string "Por que você está interferindo?\p"
-	.string "Nao! Você é da Team Magma?\p"
-	.string "Nao, sua roupa não combina com\n"
+	.string "Não! Você é da Team Magma?\p"
+	.string "Não, sua roupa não combina com\n"
 	.string "eles...\p"
 	.string "...\p"
 	.string "Pessoas, Pokémon... Toda vida\n"
@@ -331,13 +331,13 @@ SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "entender.\p"
 	.string "Mas aviso: não interfira nos\n"
 	.string "nossos planos de novo.\p"
-	.string "As consequências vao custar caro!\n"
-	.string "Nao esqueça disso!$"
+	.string "As consequências vão custar caro!\n"
+	.string "Não esqueça disso!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
 	.string "CAPT. STERN: Você é... Ah,\n"
 	.string "{PLAYER}{KUN}...\p"
-	.string "Que situaçao difícil! Obrigado por\n"
+	.string "Que situação difícil! Obrigado por\n"
 	.string "salvar a gente!\p"
 	.string "Ah, quase esqueci que você também\n"
 	.string "trouxe as peças da Devon!$"
@@ -345,7 +345,7 @@ SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
 SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
 	.string "CAPT. STERN: Opa! Não temos tempo\n"
 	.string "a perder!\p"
-	.string "Precisamos sair logo pra exploraçao\n"
+	.string "Precisamos sair logo pra exploração\n"
 	.string "submarina.\p"
 	.string "Obrigado de novo, mas tenho que\n"
 	.string "ir.\p"
@@ -358,7 +358,7 @@ SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:
 	.string "perto de Dewford Town...$"
 
 SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum:
-	.string "Nao corra dentro do museu!$"
+	.string "Não corra dentro do museu!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
 	.string "Nossa, que submarino incrível!\n"
@@ -367,20 +367,20 @@ SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample1:
 	.string "A placa diz “AMOSTRA DE ÁGUA 1”.\p"
 	.string "O mar é todo conectado, mas a\n"
-	.string "água parece mudar de uma regiao\l"
+	.string "água parece mudar de uma região\l"
 	.string "pra outra.$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample2:
 	.string "A placa diz “AMOSTRA DE ÁGUA 2”.\p"
 	.string "Será que a quantidade de sal\n"
-	.string "também muda conforme a regiao?$"
+	.string "também muda conforme a região?$"
 
 SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
 	.string "Uma bola de borracha aumenta e\n"
 	.string "diminui de tamanho.\p"
 	.string "“No mar, o peso da água faz\n"
-	.string "pressao sobre tudo.\p"
-	.string "Perto da superfície, essa pressao\n"
+	.string "pressão sobre tudo.\p"
+	.string "Perto da superfície, essa pressão\n"
 	.string "é pequena. Mas, em grandes\l"
 	.string "profundidades, ela pode chegar a\l"
 	.string "milhares de toneladas numa área\l"
@@ -388,20 +388,20 @@ SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
 
 SlateportCity_OceanicMuseum_2F_Text_HoennModel:
 	.string "“MAQUETE DE HOENN”\p"
-	.string "É uma miniatura da regiao de\n"
+	.string "É uma miniatura da região de\n"
 	.string "Hoenn.\p"
 	.string "Onde será que fica Littleroot\n"
 	.string "Town?$"
 
 SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay:
-	.string "É uma exposiçao sobre o movimento\n"
+	.string "É uma exposição sobre o movimento\n"
 	.string "da água do mar.\p"
 	.string "“Perto do fundo, a água se move\n"
 	.string "por diferenças de temperatura e de\l"
 	.string "quantidade de sal.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay:
-	.string "É uma exposiçao sobre o movimento\n"
+	.string "É uma exposição sobre o movimento\n"
 	.string "da água do mar.\p"
 	.string "“Perto da superfície, os ventos\n"
 	.string "empurram a água e formam\l"
@@ -409,18 +409,18 @@ SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay:
 
 SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
 	.string "“S.S. Tidal\p"
-	.string "Miniatura do barco em construçao\n"
+	.string "Miniatura do barco em construção\n"
 	.string "no Stern's Shipyard.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
 	.string "“Submarine Explorer 1\p"
 	.string "Miniatura do submarino de\n"
-	.string "exploraçao do fundo do mar.”$"
+	.string "exploração do fundo do mar.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SumbersibleReplica:
 	.string "“Cápsula submarina\p"
 	.string "Miniatura de uma cápsula pequena,\n"
-	.string "sem tripulaçao, usada pra explorar\l"
+	.string "sem tripulação, usada pra explorar\l"
 	.string "o fundo do mar.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica:

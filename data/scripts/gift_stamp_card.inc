@@ -18,4 +18,4 @@ sText_MysteryGiftStampCard:
 	.string "Obrigado por usar o sistema Stamp\n"
 	.string "Card.\p"
 	.string "Falta juntar {STR_VAR_1} pra\n"
-	.string "completar seu cartao.$"
+	.string "completar seu cartão.$"

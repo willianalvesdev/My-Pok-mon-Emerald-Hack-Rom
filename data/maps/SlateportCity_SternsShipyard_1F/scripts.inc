@@ -71,23 +71,23 @@ SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails:
 
 SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern:
 	.string "Hum? Oi, sou Dock.\p"
-	.string "O capitao Stern me pediu pra\n"
+	.string "O capitão Stern me pediu pra\n"
 	.string "projetar um barco.\p"
-	.string "Ah! Isso sao Devon Goods?\p"
-	.string "Hum... O capitao saiu pra resolver\n"
+	.string "Ah! Isso são Devon Goods?\p"
+	.string "Hum... O capitão saiu pra resolver\n"
 	.string "umas coisas.\p"
 	.string "Pode procurar ele e entregar o\n"
 	.string "pacote?$"
 
 SlateportCity_SternsShipyard_1F_Text_CouldYouFindStern:
-	.string "DOCK: Onde será que o capitao\n"
+	.string "DOCK: Onde será que o capitão\n"
 	.string "Stern foi?\p"
 	.string "Pode procurar ele e entregar esse\n"
 	.string "pacote?$"
 
 SlateportCity_SternsShipyard_1F_Text_CouldUseAdviceFromVeteran:
 	.string "DOCK: Construir navios é uma arte.\p"
-	.string "Tem muita coisa que uma conta nao\n"
+	.string "Tem muita coisa que uma conta não\n"
 	.string "resolve.\p"
 	.string "Queria o conselho de alguém com\n"
 	.string "experiência no mar...$"
@@ -120,7 +120,7 @@ SlateportCity_SternsShipyard_1F_Text_DecidedToHelpDock:
 	.string "um navio e tanto!$"
 
 SlateportCity_SternsShipyard_1F_Text_SeaIsLikeLivingThing:
-	.string "As estaçoes, o clima e a posiçao\n"
+	.string "As estações, o clima e a posição\n"
 	.string "da Lua...\p"
 	.string "Tudo isso muda o jeito do mar.\p"
 	.string "É quase como se ele tivesse vida!$"

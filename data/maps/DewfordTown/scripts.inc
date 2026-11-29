@@ -644,7 +644,7 @@ DewfordTown_Text_GymSign:
 DewfordTown_Text_HallSign:
 	.string "DEWFORD HALL\p"
 	.string "“O lugar onde todo mundo troca\n"
-	.string "informaçoes!”$"
+	.string "informações!”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
 	.string "MR. BRINEY: Terra à vista!\n"
@@ -659,12 +659,12 @@ DewfordTown_Text_SetSailBackToPetalburg:
 	.string "Ou quer voltar para PETALBURG?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "MR. BRINEY: PETALBURG, entao!\p"
+	.string "MR. BRINEY: PETALBURG, então!\p"
 	.string "Levantem a âncora! PEEKO, vamos\n"
 	.string "partir, minha querida!$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "MR. BRINEY: Entao vá entregar a\n"
+	.string "MR. BRINEY: Então vá entregar a\n"
 	.string "LETTER. Vou esperar aqui.$"
 
 DewfordTown_Text_BrineyLandedInDewford:
@@ -675,7 +675,7 @@ DewfordTown_Text_BrineyLandedInDewford:
 DewfordTown_Text_WhereAreWeBound:
 	.string "MR. BRINEY: Por você, eu saio pro\n"
 	.string "mar a qualquer hora!\p"
-	.string "Entao, meu amigo, pra onde vamos?$"
+	.string "Então, meu amigo, pra onde vamos?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
 	.string "MR. BRINEY: PETALBURG, é?\p"
@@ -705,28 +705,28 @@ DewfordTown_Text_ThrowInFishingAdvice:
 	.string "pescar!\p"
 	.string "Primeiro, fique de frente pra água\n"
 	.string "e use a vara.\p"
-	.string "Preste atençao... Quando um\n"
+	.string "Preste atenção... Quando um\n"
 	.string "POKÉMON morder a isca, puxe.\p"
 	.string "Às vezes você pega de primeira.\n"
 	.string "Mas os maiores precisam de mais\l"
 	.string "puxadas, sempre no momento certo.$"
 
 DewfordTown_Text_ThatsTooBadThen:
-	.string "Ah, é? Entao ta bom. Que pena.$"
+	.string "Ah, é? Então ta bom. Que pena.$"
 
 DewfordTown_Text_HowsYourFishing:
 	.string "Ei! Como vai a pesca?$"
 
 DewfordTown_Text_GreatHaulInSomeBigOnes:
 	.string "Sério? Que bom! Vai lá pegar uns\n"
-	.string "grandoes!$"
+	.string "grandões!$"
 
 DewfordTown_Text_FishingAdvice:
 	.string "Ei, não desanima! Vou te dar umas\n"
 	.string "dicas.\p"
 	.string "Fique de frente pra água e use a\n"
 	.string "vara.\p"
-	.string "Preste atençao... Quando um\n"
+	.string "Preste atenção... Quando um\n"
 	.string "POKÉMON morder a isca, puxe.\p"
 	.string "Às vezes você pega de primeira.\n"
 	.string "Mas os maiores precisam de mais\l"
@@ -746,7 +746,7 @@ DewfordTown_Text_XIsTheBiggestHappeningThingRight:
 
 DewfordTown_Text_TellMeWhatsNewAndIn:
 	.string "Ué? Isso não ta na moda?\p"
-	.string "Entao me conta, oque ta fazendo\n"
+	.string "Então me conta, oque ta fazendo\n"
 	.string "sucesso agora?$"
 
 DewfordTown_Text_OfCourseIKnowAboutThat:

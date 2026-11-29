@@ -283,7 +283,7 @@ BattleFrontier_BattlePikeLobby_Text_TakeChallenge:
 
 BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike:
 	.string "Aqui temos o Desafio dos Caminhos.\p"
-	.string "As regras sao bem simples...\p"
+	.string "As regras são bem simples...\p"
 	.string "Escolha um dos três caminhos e\n"
 	.string "chegue à última sala do BATTLE\l"
 	.string "PIKE. É só isso.\p"
@@ -333,7 +333,7 @@ BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "OVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons:
-	.string "Escolha os três Pokémon que vao\n"
+	.string "Escolha os três Pokémon que vão\n"
 	.string "participar do desafio...$"
 
 BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge:
@@ -414,7 +414,7 @@ BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose:
 	.string "for o caminho.$"
 
 BattleFrontier_BattlePikeLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras do Desafio\n"
+	.string "Aqui estão as regras do Desafio\n"
 	.string "dos Caminhos.$"
 
 BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading:

@@ -351,10 +351,10 @@ BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo:
 	.string "Para onde quer ir?$"
 
 BattleFrontier_OutsideWest_Text_SlateportItIs:
-	.string "SLATEPORT CITY, entao!$"
+	.string "SLATEPORT CITY, então!$"
 
 BattleFrontier_OutsideWest_Text_LilycoveItIs:
-	.string "LILYCOVE CITY, entao!$"
+	.string "LILYCOVE CITY, então!$"
 
 BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime:
 	.string "Viaje com a gente outra hora!$"
@@ -363,7 +363,7 @@ BattleFrontier_OutsideWest_Text_PleaseBoardFerry:
 	.string "Pode embarcar e esperar a partida.$"
 
 BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo:
-	.string "Entao, para onde quer ir?$"
+	.string "Então, para onde quer ir?$"
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
 	.string "Sou o melhor entre meus amigos.\n"
@@ -371,7 +371,7 @@ BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
 	.string "nada!$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower:
-	.string "Quero ir à BATTLE TOWER, mas nao\n"
+	.string "Quero ir à BATTLE TOWER, mas não\n"
 	.string "acho o lugar nem com o mapa da\l"
 	.string "BATTLE FRONTIER.\p"
 	.string "Aqui é grande demais!$"
@@ -383,7 +383,7 @@ BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere:
 	.string "barco... Urgh...$"
 
 BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere:
-	.string "Nao é qualquer pessoa que pode vir\n"
+	.string "Não é qualquer pessoa que pode vir\n"
 	.string "aqui, sabia?\p"
 	.string "Só trazem treinadores que\n"
 	.string "mostraram ser fortes.\p"
@@ -412,7 +412,7 @@ BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper:
 	.string "Tenho medo de entrar no BATTLE\n"
 	.string "PIKE por causa do SEVIPER...\p"
-	.string "M-mas vim até aqui, entao vou\n"
+	.string "M-mas vim até aqui, então vou\n"
 	.string "tentar vencer todos os desafios!\l"
 	.string "...Treme...$"
 
@@ -426,10 +426,10 @@ BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge:
 	.string "do BATTLE PIKE!$"
 
 BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge:
-	.string "Ah, nao... Perdi.\p"
+	.string "Ah, não... Perdi.\p"
 	.string "Acho que hoje estou sem sorte.\n"
 	.string "Vou deixar o desafio do BATTLE\l"
-	.string "PIKE para amanha.$"
+	.string "PIKE para amanhã.$"
 
 BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling:
 	.string "Acho que sou a única pessoa aqui\n"
@@ -453,8 +453,8 @@ BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa:
 	.string "Vai com tudo, vovô!$"
 
 BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe:
-	.string "Ah, entao este é o BATTLE DOME?\n"
-	.string "Nao vou perder para esses\l"
+	.string "Ah, então este é o BATTLE DOME?\n"
+	.string "Não vou perder para esses\l"
 	.string "cavalheiros!\p"
 	.string "Mas onde fica a entrada?$"
 
@@ -462,12 +462,12 @@ BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
 	.string "Até pouco tempo atrás, não tinha\n"
 	.string "nada aqui.\p"
 	.string "Agora olha só! Incrível! Vou\n"
-	.string "trazer minha mae para conhecer.$"
+	.string "trazer minha mãe para conhecer.$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier:
 	.string "Finalmente cheguei à BATTLE\n"
 	.string "FRONTIER!\p"
-	.string "Vou chamar atençao pela beleza e\n"
+	.string "Vou chamar atenção pela beleza e\n"
 	.string "pelo talento!$"
 
 BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople:
@@ -491,7 +491,7 @@ BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike:
 
 BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet:
 	.string "Hein? Você está se ouvindo? Isso\n"
-	.string "nao é nada!\p"
+	.string "não é nada!\p"
 	.string "Da última vez que torci por ele,\n"
 	.string "nossos olhares se cruzaram e até\l"
 	.string "saíram faíscas!$"
@@ -506,7 +506,7 @@ BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering:
 BattleFrontier_OutsideWest_Text_DomeAceIsMine:
 	.string "Ah, quietas! Parem com esse\n"
 	.string "barulho!\p"
-	.string "Vocês, fas de ocasiao, deviam\n"
+	.string "Vocês, fãs de ocasião, deviam\n"
 	.string "torcer por algum líder de ginásio!\p"
 	.string "O DOME ACE é meu! Ele é meu único\n"
 	.string "ídolo!$"
@@ -518,9 +518,9 @@ BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
 	.string "Eram muito fortes e famosos.\p"
 	.string "Mas um certo treinador acabou com\n"
 	.string "eles num torneio.\p"
-	.string "A derrota foi tao grande que\n"
+	.string "A derrota foi tão grande que\n"
 	.string "ficaram encantados por ele.\p"
-	.string "Agora sao fas. Vao torcer pelo\n"
+	.string "Agora são fãs. Vão torcer pelo\n"
 	.string "ídolo no BATTLE DOME todos os\l"
 	.string "dias.$"
 

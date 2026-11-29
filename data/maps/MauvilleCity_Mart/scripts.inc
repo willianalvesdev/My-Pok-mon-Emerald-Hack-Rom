@@ -46,6 +46,6 @@ MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
 
 MauvilleCity_Mart_Text_DecisionsDetermineBattle:
 	.string "Usar um golpe ou um item...\p"
-	.string "Acho que sao as escolhas do\n"
+	.string "Acho que são as escolhas do\n"
 	.string "treinador que decidem uma batalha.$"
 

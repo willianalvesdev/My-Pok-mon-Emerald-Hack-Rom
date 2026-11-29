@@ -35,25 +35,25 @@ static int BerryFix_TrySetScene(int);
 static void BerryFix_SetScene(int);
 static void BerryFix_HideScene(void);
 
-static const u8 sText_BerryProgramUpdate[] = _("Atualizaçao das");
+static const u8 sText_BerryProgramUpdate[] = _("Atualização das");
 static const u8 sText_RubySapphire[] = _("Ruby/Sapphire");
 static const u8 sText_Emerald[] = _("Emerald");
 static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("O programa das Berries de Pokémon\n"
         "Ruby/Sapphire será atualizado.\n"
-        "{COLOR RED}{SHADOW LIGHT_RED}Aperte o botao A.");
-static const u8 sText_EnsureGBAConnectionMatches[] = _("Confira se a conexao do\n"
+        "{COLOR RED}{SHADOW LIGHT_RED}Aperte o botão A.");
+static const u8 sText_EnsureGBAConnectionMatches[] = _("Confira se a conexão do\n"
         "Game Boy Advance está assim.\n"
-        "{COLOR RED}{SHADOW LIGHT_RED}SIM: Aperte o botao A.\n"
-        "NAO: Desligue e tente de novo.");
+        "{COLOR RED}{SHADOW LIGHT_RED}SIM: Aperte o botão A.\n"
+        "NÃO: Desligue e tente de novo.");
 static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("Ligue Pokémon Ruby/Sapphire\n"
         "segurando START e SELECT\n"
         "ao mesmo tempo. Confira se\n"
         "a imagem acima aparece.");
 static const u8 sText_TransmittingPleaseWait[] = _("Enviando. Espere.\n"
-        "{COLOR RED}{SHADOW LIGHT_RED}Nao desligue nem\n"
+        "{COLOR RED}{SHADOW LIGHT_RED}Não desligue nem\n"
         "desconecte o cabo Game Link\n"
         "do Game Boy Advance.");
-static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("Siga as instruçoes na tela\n"
+static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("Siga as instruções na tela\n"
         "de Pokémon Ruby/Sapphire.");
 static const u8 sText_TransmissionFailureTryAgain[] = _("Falha no envio.\n"
         "{COLOR RED}{SHADOW LIGHT_RED}Tente de novo.");

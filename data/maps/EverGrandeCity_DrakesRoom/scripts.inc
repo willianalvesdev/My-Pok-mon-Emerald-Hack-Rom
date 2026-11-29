@@ -62,9 +62,9 @@ EverGrandeCity_DrakesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_DrakesRoom_Text_IntroSpeech:
-	.string "Sou DRAKE, o mestre dos dragoes e\n"
+	.string "Sou DRAKE, o mestre dos dragões e\n"
 	.string "último membro da Elite Four!\p"
-	.string "Na natureza, os POKÉMONS sao\n"
+	.string "Na natureza, os POKÉMONS são\n"
 	.string "seres livres.\p"
 	.string "Às vezes atrapalham a gente. Às\n"
 	.string "vezes ajudam.\p"
@@ -82,11 +82,11 @@ EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
 	.string "Parece que sabe mesmo do que\n"
 	.string "precisamos.\p"
 	.string "Sim, um treinador precisa ter um\n"
-	.string "bom coraçao.\p"
+	.string "bom coração.\p"
 	.string "É com bons treinadores que os\n"
 	.string "POKÉMONS aprendem a diferença\l"
 	.string "entre o certo e o errado.\p"
 	.string "E é com eles que ficam fortes.\p"
-	.string "Vá em frente! O campeao espera\n"
+	.string "Vá em frente! O campeão espera\n"
 	.string "por você!$"
 

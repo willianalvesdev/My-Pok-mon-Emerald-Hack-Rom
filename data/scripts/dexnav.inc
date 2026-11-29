@@ -29,7 +29,7 @@ EventScript_TooDark::
 	end
 
 sText_NotFoundNearby:
-	.string "Nao foi encontrado por perto.\n"
+	.string "Não foi encontrado por perto.\n"
 	.string "Procure em outra área!$"
 
 sText_TryMovingSlower:
@@ -40,7 +40,7 @@ sText_PokemonGotAway:
 	.string "O Pokémon fugiu!$"
 
 sText_LostSignal:
-	.string "Nenhuma reaçao. O sinal foi\n"
+	.string "Nenhuma reação. O sinal foi\n"
 	.string "perdido!$"
 
 sText_TooDark:

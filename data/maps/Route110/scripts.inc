@@ -752,7 +752,7 @@ Route110_Text_MyFirstJobInAqua:
 	.string "Aqua. Tô com um pouco de medo.$"
 
 Route110_Text_AquaActionsBringSmiles:
-	.string "As açoes da Team Aqua deviam\n"
+	.string "As ações da Team Aqua deviam\n"
 	.string "fazer as pessoas sorrirem!$"
 
 Route110_Text_MayLetsBattle:
@@ -760,7 +760,7 @@ Route110_Text_MayLetsBattle:
 	.string "Enquanto eu procurava Pokémon\n"
 	.string "novos, os meus ficaram mais\l"
 	.string "fortes.\p"
-	.string "Entao... Que tal uma batalha?$"
+	.string "Então... Que tal uma batalha?$"
 
 Route110_Text_MayDefeated:
 	.string "Eita! Você é melhor do que eu\n"
@@ -784,7 +784,7 @@ Route110_Text_MayExplainItemfinder:
 	.string "encontro!$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "BRENDAN: Opa, {PLAYER}. Entao você\n"
+	.string "BRENDAN: Opa, {PLAYER}. Então você\n"
 	.string "tava aqui. Tudo bem?\p"
 	.string "Anda treinando seus Pokémon? Vou\n"
 	.string "conferir.$"
@@ -805,7 +805,7 @@ Route110_Text_BrendanExplainItemfinder:
 	.string "Bom, vou procurar Pokémon novos.$"
 
 Route110_Text_RideBikeAtFullSpeed:
-	.string "Nao seria bom pedalar a toda\n"
+	.string "Não seria bom pedalar a toda\n"
 	.string "velocidade na Cycling Road?$"
 
 Route110_Text_HairStreamsBehindMe:
@@ -832,7 +832,7 @@ Route110_Text_TwoRoads:
 	.string "Pokémon. Talvez seja justo assim.$"
 
 Route110_Text_WalkOnTheLowRoad:
-	.string "Nao tenho bicicleta, entao vou\n"
+	.string "Não tenho bicicleta, então vou\n"
 	.string "caminhar com calma pela estrada de\l"
 	.string "baixo.$"
 
@@ -849,14 +849,14 @@ Route110_Text_WhichShouldIChoose:
 	.string "procurando Pokémon?$"
 
 Route110_Text_CyclingChallengeResultSummary:
-	.string "Número de colisoes:\n"
+	.string "Número de colisões:\n"
 	.string "{STR_VAR_1}!\p"
 	.string "Tempo total: {STR_VAR_2}!$"
 
 Route110_Text_ChallengeReactionBest:
-	.string "Bravo! Uma ótima apresentaçao!\p"
+	.string "Bravo! Uma ótima apresentação!\p"
 	.string "Seu amor pelo ciclismo vem do\n"
-	.string "coraçao. Fiquei emocionado!$"
+	.string "coração. Fiquei emocionado!$"
 
 Route110_Text_ChallengeReactionGood:
 	.string "Sua técnica é muito boa.\p"
@@ -885,8 +885,8 @@ Route110_Text_RatedForNumberOfCollisions:
 	.string "Esta é a Cycling Road.\p"
 	.string "Se vier de Mauville até Slateport\n"
 	.string "com uma Mach Bike, vai receber uma\l"
-	.string "avaliaçao pelo tempo e pelo número\l"
-	.string "de colisoes.$"
+	.string "avaliação pelo tempo e pelo número\l"
+	.string "de colisões.$"
 
 Route110_Text_AlwaysAimHigher:
 	.string "Seja qual for o resultado, quero\n"
@@ -895,9 +895,9 @@ Route110_Text_AlwaysAimHigher:
 
 Route110_Text_AcroBikesDoNotQualify:
 	.string "Na Cycling Road, quem usa Mach\n"
-	.string "Bike recebe uma avaliaçao pelo\l"
-	.string "tempo e pelas colisoes.\p"
-	.string "Acro Bike não entra na avaliaçao.\n"
+	.string "Bike recebe uma avaliação pelo\l"
+	.string "tempo e pelas colisões.\p"
+	.string "Acro Bike não entra na avaliação.\n"
 	.string "Como ela faz curvas com\l"
 	.string "facilidade, não seria justo.$"
 
@@ -940,7 +940,7 @@ Route110_Text_TrickHouseSign:
 
 Route110_Text_BestRecord:
 	.string "MELHOR RECORDE ATÉ AGORA\p"
-	.string "Colisoes: {STR_VAR_1}\p"
+	.string "Colisões: {STR_VAR_1}\p"
 	.string "Tempo: {STR_VAR_2}$"
 
 Route110_Text_ThereIsNoRecord:
@@ -949,12 +949,12 @@ Route110_Text_ThereIsNoRecord:
 	.string "desafio. Não tem nenhum recorde...$"
 
 Route110_Text_ImagineSeeingYouHere:
-	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}! Nao\n"
+	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}! Não\n"
 	.string "esperava encontrar você aqui!\p"
 	.string "E onde será que ta {RIVAL}?$"
 
 Route110_Text_HeardYouInstallMatchCall:
-	.string "Ah, entendi! Vocês estao viajando\n"
+	.string "Ah, entendi! Vocês estão viajando\n"
 	.string "separados. Tudo bem.\p"
 	.string "Ouvi dizer que colocaram Match\n"
 	.string "Call no seu PokéNav. Vou registrar\l"

@@ -231,7 +231,7 @@ SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself:
 
 SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
 	.string "Ah, desculpa, mas parece que você\n"
-	.string "nao tem dinheiro suficiente.$"
+	.string "não tem dinheiro suficiente.$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
 	.string "Ah, você ta com o grupo que\n"
@@ -245,7 +245,7 @@ SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
 	.string "Mandaram a gente se reunir aqui,\n"
-	.string "entao viemos...\p"
+	.string "então viemos...\p"
 	.string "Mas o chefe, que era o mais\n"
 	.string "importante, não chegou.$"
 
@@ -259,11 +259,11 @@ SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
 	.string "Se nossos capangas não tivessem\n"
-	.string "feito besteira em Rustboro, nao\l"
+	.string "feito besteira em Rustboro, não\l"
 	.string "precisaríamos estar aqui!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "Eu não tinha ¥50, entao demorei\n"
+	.string "Eu não tinha ¥50, então demorei\n"
 	.string "pra passar pela recepcionista.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
@@ -273,7 +273,7 @@ SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
 	.string "Fico todo animado quando vejo o\n"
 	.string "mar!\p"
-	.string "Pra mim, o capitao Stern é o maior\n"
+	.string "Pra mim, o capitão Stern é o maior\n"
 	.string "exemplo!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
@@ -313,7 +313,7 @@ SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
 SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment:
 	.string "Uma bola vermelha sobe e desce\n"
 	.string "dentro de um recipiente de vidro.\p"
-	.string "“Este experimento usa a flutuaçao\n"
+	.string "“Este experimento usa a flutuação\n"
 	.string "da bola pra simular uma cachoeira.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
@@ -327,10 +327,10 @@ SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
 
 SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
 	.string "É uma amostra de areia da praia.\p"
-	.string "“Pedras das montanhas sao levadas\n"
-	.string "pelos rios e vao se quebrando em\l"
+	.string "“Pedras das montanhas são levadas\n"
+	.string "pelos rios e vão se quebrando em\l"
 	.string "pedaços menores.\p"
-	.string "Com o tempo, viram os graos de\n"
+	.string "Com o tempo, viram os grãos de\n"
 	.string "areia das praias.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:

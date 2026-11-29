@@ -21,14 +21,14 @@ FortreeCity_House5_EventScript_Zigzagoon::
 
 FortreeCity_House5_Text_TreeHousesAreGreat:
 	.string "As casas nas árvores de FORTREE\n"
-	.string "sao ótimas!\p"
+	.string "são ótimas!\p"
 	.string "Acho que é a melhor cidade pra\n"
 	.string "viver junto dos POKÉMONS.$"
 
 FortreeCity_House5_Text_AdaptedToNature:
 	.string "Pessoas e POKÉMONS aprenderam a\n"
 	.string "viver junto da natureza.\p"
-	.string "Nao precisamos mudar tudo nela só\n"
+	.string "Não precisamos mudar tudo nela só\n"
 	.string "pra ficar do nosso jeito.$"
 
 FortreeCity_House5_Text_Zigzagoon:

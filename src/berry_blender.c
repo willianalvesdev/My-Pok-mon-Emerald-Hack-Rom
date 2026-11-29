@@ -268,7 +268,7 @@ static const u8 *const sBlenderOpponentsNames[] =
     [BLENDER_MISS]   = COMPOUND_STRING("ERRAR"),
 };
 
-static const u8 sText_CommunicationStandby[] = _("Aguardando conexao…");
+static const u8 sText_CommunicationStandby[] = _("Aguardando conexão…");
 static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("Quer misturar outra Berry?");
 static const u8 sText_RunOutOfBerriesForBlending[] = _("Suas Berries acabaram.\p");
 static const u8 sText_YourPokeblockCaseIsFull[] = _("Seu {POKEBLOCK} Case está cheio.\p");
@@ -289,7 +289,7 @@ static const u8 sText_TheLevelIs[] = _("O nível é ");
 static const u8 sText_TheFeelIs[] = _("e a textura é ");
 static const u8 sText_Dot2[] = _(".");
 
-static const u8 sText_SavingDontTurnOff2[] = _("SALVANDO... NAO DESLIGUE O JOGO.");
+static const u8 sText_SavingDontTurnOff2[] = _("SALVANDO... NÃO DESLIGUE O JOGO.");
 static const u8 sText_BlenderMaxSpeedRecord[] = _("MISTURADOR DE BERRIES\n"
         "RECORDE DE VELOCIDADE!");
 static const u8 sText_234Players[] = _("2 JOGADORES\n"

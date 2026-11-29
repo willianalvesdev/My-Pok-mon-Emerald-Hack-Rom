@@ -119,7 +119,7 @@ Route112_Text_OhThatsWhyCrewWentToFallarbor:
 	.string "pessoal foi pra Fallarbor.$"
 
 Route112_Text_CantLetAnyonePassUntilTheyreBack:
-	.string "Isso. Até eles voltarem, nao\n"
+	.string "Isso. Até eles voltarem, não\n"
 	.string "podemos deixar ninguém passar.$"
 
 Route112_Text_NotEasyToGetBackToLavaridge:

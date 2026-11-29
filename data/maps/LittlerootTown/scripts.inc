@@ -905,9 +905,9 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "MAE: Aleluia, achei que o caminhao\n"
+	.string "MÃE: Aleluia, achei que o caminhão\n"
 	.string "tinha se perdido. viajar nesse\l"
-	.string "caminhao deve ter sido horrivel,\l"
+	.string "caminhão deve ter sido horrivel,\l"
 	.string "fazer oque, nóis é pobre\p"
 	.string "Bom, aqui é Littleroot. E aí, oque\n"
 	.string "achou? Essa é a nossa nova\l"
@@ -917,10 +917,10 @@ LittlerootTown_Text_OurNewHomeLetsGoInside:
 	.string "vamos entrar pra conhecer a casa!$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "MAE: Espera, {PLAYER}!$"
+	.string "MÃE: Espera, {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
-	.string "MAE: {PLAYER}! {PLAYER}! Já foi\n"
+	.string "MÃE: {PLAYER}! {PLAYER}! Já foi\n"
 	.string "falar com o professor Birch?\p"
 	.string "Ah, que Pokémon mais bonitinho!\n"
 	.string "Ele te deu? Que bom!\p"
@@ -935,9 +935,9 @@ LittlerootTown_Text_SwitchShoesWithRunningShoes:
 	.string "Running Shoes.$"
 
 LittlerootTown_Text_ExplainRunningShoes:
-	.string "MAE: {PLAYER}, os sapatos vieram\n"
-	.string "com instruçoes.\p"
-	.string "“Segure o botao B usando os\n"
+	.string "MÃE: {PLAYER}, os sapatos vieram\n"
+	.string "com instruções.\p"
+	.string "“Segure o botão B usando os\n"
 	.string "Running Shoes pra correr mais\l"
 	.string "rápido.\p"
 	.string "Calce seus Running Shoes e\n"
@@ -946,7 +946,7 @@ LittlerootTown_Text_ExplainRunningShoes:
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "...\p"
 	.string "Você já tem seu próprio Pokémon...\n"
-	.string "Seu pai vai ficar tao feliz.\p"
+	.string "Seu pai vai ficar tão feliz.\p"
 	.string "Mas toma cuidado, ta? Se acontecer\n"
 	.string "alguma coisa, pode voltar pra\l"
 	.string "casa.\p"

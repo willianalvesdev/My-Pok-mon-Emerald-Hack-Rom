@@ -255,7 +255,7 @@ NewMauville_Inside_Text_GeneratorQuietedDown:
 	.string "O gerador ficou em silêncio.$"
 
 NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
-	.string "{PLAYER} pisou no botao.\p"
+	.string "{PLAYER} pisou no botão.\p"
 	.string "Clic...\p"
 	.string "...\p"
 	.string "Parece que o gerador parou...$"

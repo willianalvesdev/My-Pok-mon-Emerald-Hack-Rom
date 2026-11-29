@@ -12,7 +12,7 @@ VerdanturfTown_House_EventScript_Woman2::
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:
 	.string "Longe daqui, em Ever Grande City,\n"
 	.string "fica a Liga Pokémon.\p"
-	.string "Os treinadores que vao pra lá sao\n"
+	.string "Os treinadores que vão pra lá são\n"
 	.string "fortes de dar medo.$"
 
 VerdanturfTown_House_Text_DefeatEliteFourInARow:

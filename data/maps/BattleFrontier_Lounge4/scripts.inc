@@ -14,7 +14,7 @@ BattleFrontier_Lounge4_EventScript_Man::
 	end
 
 BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring:
-	.string "Será que vao mostrar entrevistas\n"
+	.string "Será que vão mostrar entrevistas\n"
 	.string "com treinadores fortes hoje?$"
 
 BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere:
@@ -27,5 +27,5 @@ BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles:
 	.string "dessas batalhas intensas...\p"
 	.string "Mas, mesmo agora, não paro de\n"
 	.string "pensar em estratégias e\l"
-	.string "combinaçoes.$"
+	.string "combinações.$"
 

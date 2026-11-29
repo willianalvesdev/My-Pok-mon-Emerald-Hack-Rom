@@ -1,4 +1,4 @@
-const u8 gRibbonDescriptionPart1_Champion[] = _("Venceu o Campeao e");
+const u8 gRibbonDescriptionPart1_Champion[] = _("Venceu o Campeão e");
 const u8 gRibbonDescriptionPart2_Champion[] = _("pro Hall da fama.");
 const u8 gRibbonDescriptionPart1_CoolContest[] = _("CONCURSO DE");
 const u8 gRibbonDescriptionPart1_BeautyContest[] = _("CONCURSO DE");

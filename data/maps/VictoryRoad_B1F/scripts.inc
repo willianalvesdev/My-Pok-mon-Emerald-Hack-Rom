@@ -27,16 +27,16 @@ VictoryRoad_B1F_EventScript_Halle::
 	end
 
 VictoryRoad_B1F_Text_SamuelIntro:
-	.string "Pensar que tô tao perto da Liga\n"
+	.string "Pensar que tô tão perto da Liga\n"
 	.string "Pokémon...\p"
 	.string "Me dá um nervoso...$"
 
 VictoryRoad_B1F_Text_SamuelDefeat:
-	.string "Nao consegui fazer nada...$"
+	.string "Não consegui fazer nada...$"
 
 VictoryRoad_B1F_Text_SamuelPostBattle:
 	.string "A Liga Pokémon ficou longe de\n"
-	.string "novo... Que decepçao...$"
+	.string "novo... Que decepção...$"
 
 VictoryRoad_B1F_Text_ShannonIntro:
 	.string "Pra vencer na Liga Pokémon, você\n"
@@ -60,10 +60,10 @@ VictoryRoad_B1F_Text_MichelleDefeat:
 
 VictoryRoad_B1F_Text_MichellePostBattle:
 	.string "Você vai se sair bem! Seus Pokémon\n"
-	.string "tao todos animados!$"
+	.string "tão todos animados!$"
 
 VictoryRoad_B1F_Text_MitchellIntro:
-	.string "Meus Pokémon sao incríveis de\n"
+	.string "Meus Pokémon são incríveis de\n"
 	.string "outro mundo!$"
 
 VictoryRoad_B1F_Text_MitchellDefeat:
@@ -83,7 +83,7 @@ VictoryRoad_B1F_Text_HalleDefeat:
 
 VictoryRoad_B1F_Text_HallePostBattle:
 	.string "É, esta é a Victory Road.\p"
-	.string "Mas não é tao diferente dos\n"
+	.string "Mas não é tão diferente dos\n"
 	.string "caminhos que você já passou.\p"
 	.string "Tente aproveitar o resto da\n"
 	.string "viagem!$"

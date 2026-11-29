@@ -108,7 +108,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
 	.string "em Sootopolis.\p"
 	.string "Adoro Seedot grandes. Quanto\n"
 	.string "maior, melhor!\p"
-	.string "Mas meu irmao diz que Lotad é\n"
+	.string "Mas meu irmão diz que Lotad é\n"
 	.string "maior. Que bobagem! Seedot tem que\l"
 	.string "ser maior!\p"
 	.string "Hein? Você tem um Seedot? P-por\n"
@@ -118,7 +118,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
 	.string "{STR_VAR_2}! Nossa, esse é\n"
 	.string "grande!\p"
 	.string "Talvez seja maior que o Lotad\n"
-	.string "enorme que meu irmao viu!\p"
+	.string "enorme que meu irmão viu!\p"
 	.string "Obrigado por mostrar. Aceite isto!$"
 
 @ Unused
@@ -134,11 +134,11 @@ SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
 	.string "esse.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
-	.string "Ah, esse é interessante... Mas nao\n"
+	.string "Ah, esse é interessante... Mas não\n"
 	.string "é um Seedot!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "Nao tem um Seedot grande? Que\n"
+	.string "Não tem um Seedot grande? Que\n"
 	.string "pena...\p"
 	.string "Se encontrar um, venha me mostrar.$"
 
@@ -153,7 +153,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
 	.string "Conhece Lotad? Ele é raro em\n"
 	.string "Sootopolis.\p"
 	.string "Adoro, adoro mesmo, Lotad grandes!\p"
-	.string "Meu irmao diz que Seedot é maior.\n"
+	.string "Meu irmão diz que Seedot é maior.\n"
 	.string "Mas ta errado! Todo mundo sabe\l"
 	.string "que Lotad é bem maior.\p"
 	.string "Hein? Você tem um Lotad? P-por\n"
@@ -163,7 +163,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
 	.string "{STR_VAR_2}! Nossa, como é\n"
 	.string "grande!\p"
 	.string "Talvez seja maior que o Seedot\n"
-	.string "enorme que meu irmao viu.\p"
+	.string "enorme que meu irmão viu.\p"
 	.string "Obrigado por mostrar! Aceite isto!$"
 
 @ Unused
@@ -182,7 +182,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
 	.string "um Lotad!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Nao tem um Lotad grande? Que\n"
+	.string "Não tem um Lotad grande? Que\n"
 	.string "pena...\p"
 	.string "Se encontrar um, venha me mostrar!$"
 

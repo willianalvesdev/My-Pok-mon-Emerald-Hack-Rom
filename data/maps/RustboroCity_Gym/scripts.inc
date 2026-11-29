@@ -106,16 +106,16 @@ RustboroCity_Gym_EventScript_RegisterRoxanne::
 RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "E aí, tudo bem?\p"
 	.string "Me diga: quer chegar ao posto de\n"
-	.string "campeao?\p"
-	.string "Nao sou treinador, mas posso dar\n"
+	.string "campeão?\p"
+	.string "Não sou treinador, mas posso dar\n"
 	.string "umas dicas pra você ganhar.\p"
 	.string "Fechado! Vamos buscar esse título\n"
 	.string "juntos!\p"
 	.string "Você precisa juntar insígnias, mas\n"
-	.string "os líderes não vao pegar leve. É\l"
+	.string "os líderes não vão pegar leve. É\l"
 	.string "aí que entram minhas dicas!\p"
 	.string "Roxanne usa Pokémon Rock. Eles\n"
-	.string "sao resistentes, mas sofrem contra\l"
+	.string "são resistentes, mas sofrem contra\l"
 	.string "golpes Water e Grass.\p"
 	.string "Se vencer a líder, venha falar\n"
 	.string "comigo. Vai com tudo!$"
@@ -123,15 +123,15 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 RustboroCity_Gym_Text_GymGuidePostVictory:
 	.string "Nossa! Que vitória incrível! Minha\n"
 	.string "torcida deve ter ajudado!\p"
-	.string "Olha seu cartao de treinador. A\n"
+	.string "Olha seu cartão de treinador. A\n"
 	.string "Stone Badge já deve estar\l"
 	.string "registrada nele.\p"
 	.string "Você subiu o primeiro degrau rumo\n"
-	.string "ao título de campeao! Deve ser\l"
+	.string "ao título de campeão! Deve ser\l"
 	.string "bom demais!$"
 
 RustboroCity_Gym_Text_JoshIntro:
-	.string "Nao subestime os treinadores deste\n"
+	.string "Não subestime os treinadores deste\n"
 	.string "ginásio! Vou mostrar nossa força!$"
 
 RustboroCity_Gym_Text_JoshDefeat:
@@ -142,7 +142,7 @@ RustboroCity_Gym_Text_JoshPostBattle:
 	.string "assustador do tipo Rock!$"
 
 RustboroCity_Gym_Text_TommyIntro:
-	.string "Se não consegue me vencer, nao\n"
+	.string "Se não consegue me vencer, não\n"
 	.string "tem chance contra Roxanne!$"
 
 RustboroCity_Gym_Text_TommyDefeat:
@@ -165,7 +165,7 @@ RustboroCity_Gym_Text_MarcDefeat:
 
 RustboroCity_Gym_Text_MarcPostBattle:
 	.string "Admiro nossa líder.\p"
-	.string "Escolher o tipo Rock tao jovem\n"
+	.string "Escolher o tipo Rock tão jovem\n"
 	.string "mostrou como ela é inteligente.$"
 
 RustboroCity_Gym_Text_RoxanneIntro:
@@ -178,7 +178,7 @@ RustboroCity_Gym_Text_RoxanneIntro:
 	.string "e quais Pokémon usa?$"
 
 RustboroCity_Gym_Text_RoxanneDefeat:
-	.string "Entao... Eu perdi...\p"
+	.string "Então... Eu perdi...\p"
 	.string "Parece que ainda tenho muito a\n"
 	.string "aprender.\p"
 	.string "Entendo. Pelas regras da Liga\n"
@@ -205,7 +205,7 @@ RustboroCity_Gym_Text_ExplainRockTomb:
 	.string "Speed.\p"
 	.string "Uma TM ensina o golpe na hora.\p"
 	.string "Mas só pode ser usada uma vez,\n"
-	.string "entao pense antes de usar.$"
+	.string "então pense antes de usar.$"
 
 RustboroCity_Gym_Text_RoxannePostBattle:
 	.string "Com essa força, você deveria\n"
@@ -228,7 +228,7 @@ RustboroCity_Gym_Text_RoxanneRegisterCall:
 	.string "Brawly contou que você ta\n"
 	.string "avançando muito rápido entre os\l"
 	.string "treinadores.\p"
-	.string "Nao quero pensar que não consigo\n"
+	.string "Não quero pensar que não consigo\n"
 	.string "vencer você.\p"
 	.string "Vou preparar meu ginásio pra\n"
 	.string "receber outro desafio seu.\p"

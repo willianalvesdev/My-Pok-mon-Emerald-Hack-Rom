@@ -18,10 +18,10 @@ AbandonedShip_Corridors_1F_Text_CharlieDefeat:
 	.string "Eita, você me moggou$"
 
 AbandonedShip_Corridors_1F_Text_CharliePostBattle:
-	.string "Nao é nem um pouco facil jogar\n"
+	.string "Não é nem um pouco facil jogar\n"
 	.string "POKé BALLS enquanto se está\l"
 	.string "segurando em uma boia!$"
 
 AbandonedShip_Corridors_1F_Text_IsntItFunHere:
-	.string "É muito divertido aqui nao é? Adoro\n"
+	.string "É muito divertido aqui não é? Adoro\n"
 	.string "esse lugar$"

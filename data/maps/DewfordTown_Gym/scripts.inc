@@ -283,14 +283,14 @@ DewfordTown_Gym_EventScript_GymStatue::
 	end
 
 DewfordTown_Gym_Text_GymGuideAdvice:
-	.string "Ei, tudo certo, futuro campeao\n"
+	.string "Ei, tudo certo, futuro campeão\n"
 	.string "{PLAYER}?\p"
 	.string "BRAWLY, o líder de DEWFORD, usa\n"
 	.string "POKÉMONS do tipo Lutador.\p"
 	.string "Enfrentar ele com POKÉMONS do tipo\n"
 	.string "Normal é pedir pra apanhar.\p"
-	.string "Os golpes de luta dao muito dano\n"
-	.string "neles, entao cuidado!\p"
+	.string "Os golpes de luta dão muito dano\n"
+	.string "neles, então cuidado!\p"
 	.string "Além disso, aqui é escuro como o\n"
 	.string "fundo do mar.\p"
 	.string "Mas vai ficando mais claro quando\n"
@@ -318,26 +318,26 @@ DewfordTown_Gym_Text_JocelynIntro:
 	.string "Eu mesma vou acabar com você!$"
 
 DewfordTown_Gym_Text_JocelynDefeat:
-	.string "Mas... Como? Como eu perdi tao\n"
+	.string "Mas... Como? Como eu perdi tão\n"
 	.string "fácil?$"
 
 DewfordTown_Gym_Text_JocelynPostBattle:
 	.string "Vou usar essa derrota como motivo\n"
 	.string "pra treinar mais!\p"
 	.string "Um dia vou ser líder de ginásio...\p"
-	.string "Nao, vou ser campea da POKéMON\n"
+	.string "Não, vou ser campeã da POKéMON\n"
 	.string "LEAGUE!$"
 
 DewfordTown_Gym_Text_LauraIntro:
-	.string "Nao pense em me ignorar! Depois\n"
-	.string "nao venha chorar!$"
+	.string "Não pense em me ignorar! Depois\n"
+	.string "não venha chorar!$"
 
 DewfordTown_Gym_Text_LauraDefeat:
 	.string "Buaaaa! Eu perdi!$"
 
 DewfordTown_Gym_Text_LauraPostBattle:
 	.string "Batalho no escuro pra fortalecer\n"
-	.string "meu coraçao.\p"
+	.string "meu coração.\p"
 	.string "Mas desse jeito eu nunca consigo\n"
 	.string "ver o rosto do BRAWLY...$"
 
@@ -357,7 +357,7 @@ DewfordTown_Gym_Text_BrendenIntro:
 	.string "homem do mar!$"
 
 DewfordTown_Gym_Text_BrendenDefeat:
-	.string "Como isso aconteceu? Eu nao\n"
+	.string "Como isso aconteceu? Eu não\n"
 	.string "costumo perder desse jeito!$"
 
 DewfordTown_Gym_Text_BrendenPostBattle:
@@ -365,7 +365,7 @@ DewfordTown_Gym_Text_BrendenPostBattle:
 	.string "sim!$"
 
 DewfordTown_Gym_Text_CristianIntro:
-	.string "Quer passar? Entao vai ter que me\n"
+	.string "Quer passar? Então vai ter que me\n"
 	.string "vencer!$"
 
 DewfordTown_Gym_Text_CristianDefeat:
@@ -446,5 +446,5 @@ DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons:
 	.string "Eu sabia que um talento como você\n"
 	.string "ia voltar!\p"
 	.string "Opa, você só tem um POKÉMON em\n"
-	.string "condiçoes de lutar.\p"
+	.string "condições de lutar.\p"
 	.string "Volte com pelo menos dois, ta?$"

@@ -858,7 +858,7 @@ static const u8 sTournamentIdToPairedTrainerIds[DOME_TOURNAMENT_TRAINERS_COUNT] 
 // Dome Ace Tucker has their own separate potential text.
 static const u8 *const sBattleDomePotentialTexts[DOME_TOURNAMENT_TRAINERS_COUNT + 1] =
 {
-    COMPOUND_STRING("O favorito para ser campeao!"), // Highest potential
+    COMPOUND_STRING("O favorito para ser campeão!"), // Highest potential
     COMPOUND_STRING("Equipe com presença"),
     COMPOUND_STRING("Deve ficar entre os três"),
     COMPOUND_STRING("Candidato ao primeiro"),
@@ -883,7 +883,7 @@ static const u8 *const sBattleDomeOpponentStyleTexts[NUM_BATTLE_STYLES] =
     [DOME_BATTLE_STYLE_RISKY]           = COMPOUND_STRING("Às vezes arrisca perder tudo."),
     [DOME_BATTLE_STYLE_STALL]           = COMPOUND_STRING("Resiste bem a batalhas longas."),
     [DOME_BATTLE_STYLE_VARIED]          = COMPOUND_STRING("Adapta a estratégia ao rival."),
-    [DOME_BATTLE_STYLE_COMBO_HIGH]      = COMPOUND_STRING("Tem uma combinaçao difícil"),
+    [DOME_BATTLE_STYLE_COMBO_HIGH]      = COMPOUND_STRING("Tem uma combinação difícil"),
     [DOME_BATTLE_STYLE_RARE_MOVES]      = COMPOUND_STRING("Às vezes usa um golpe muito raro."),  // Seems like the text for these two was swapped
     [DOME_BATTLE_STYLE_RARE_MOVE]       = COMPOUND_STRING("Usa golpes que surpreendem e"), //
     [DOME_BATTLE_STYLE_HP]              = COMPOUND_STRING("Sempre cuida do HP na batalha."),
@@ -900,8 +900,8 @@ static const u8 *const sBattleDomeOpponentStyleTexts[NUM_BATTLE_STYLES] =
     [DOME_BATTLE_STYLE_DEF]             = COMPOUND_STRING("Luta desviando dos ataques."),
     [DOME_BATTLE_STYLE_ENFEEBLE_HIGH]   = COMPOUND_STRING("Usa golpes que perturbam o rival."),
     [DOME_BATTLE_STYLE_POPULAR_POWER]   = COMPOUND_STRING("Usa muitos golpes"),
-    [DOME_BATTLE_STYLE_COMBO_LOW]       = COMPOUND_STRING("Tem golpes para boas combinaçoes."),
-    [DOME_BATTLE_STYLE_ACCURATE]        = COMPOUND_STRING("Usa ataques de alta precisao."),
+    [DOME_BATTLE_STYLE_COMBO_LOW]       = COMPOUND_STRING("Tem golpes para boas combinações."),
+    [DOME_BATTLE_STYLE_ACCURATE]        = COMPOUND_STRING("Usa ataques de alta precisão."),
     [DOME_BATTLE_STYLE_POWERFUL]        = COMPOUND_STRING("Usa golpes impressionantes com força."),
     [DOME_BATTLE_STYLE_ATK_OVER_DEF]    = COMPOUND_STRING("Prioriza o ataque, não a defesa."),
     [DOME_BATTLE_STYLE_DEF_OVER_ATK]    = COMPOUND_STRING("Prioriza a defesa, não o ataque."),
@@ -1002,9 +1002,9 @@ static const u8 *const sBattleDomeWinTexts[] =
     [DOME_TEXT_WON_USING_MOVE]   = COMPOUND_STRING("{STR_VAR_1}: {STR_VAR_2}!"),
     [DOME_TEXT_CHAMP_USING_MOVE] = COMPOUND_STRING("{STR_VAR_1} se tornou"),
     [DOME_TEXT_WON_ON_FORFEIT]   = COMPOUND_STRING("{STR_VAR_1} venceu por"),
-    [DOME_TEXT_CHAMP_ON_FORFEIT] = COMPOUND_STRING("{STR_VAR_1} foi campeao por"),
+    [DOME_TEXT_CHAMP_ON_FORFEIT] = COMPOUND_STRING("{STR_VAR_1} foi campeão por"),
     [DOME_TEXT_WON_NO_MOVES]     = COMPOUND_STRING("{STR_VAR_1} venceu sem usar"),
-    [DOME_TEXT_CHAMP_NO_MOVES]   = COMPOUND_STRING("{STR_VAR_1} foi campeao sem usar"),
+    [DOME_TEXT_CHAMP_NO_MOVES]   = COMPOUND_STRING("{STR_VAR_1} foi campeão sem usar"),
 };
 
 static const u8 sLeftTrainerMonX[FRONTIER_PARTY_SIZE]  = { 96,  96,  96};

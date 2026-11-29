@@ -84,25 +84,25 @@ LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis:
 LilycoveCity_CoveLilyMotel_2F_Text_ImTheProgrammer:
 	.string "Eu? Ta falando comigo? Sou o\n"
 	.string "programador.\p"
-	.string "Queria saber como sao as máquinas\n"
+	.string "Queria saber como são as máquinas\n"
 	.string "do cassino daqui.$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ImTheGraphicArtist:
 	.string "Sou o artista que faz os gráficos!\p"
-	.string "Os Pokémon de Hoenn sao\n"
+	.string "Os Pokémon de Hoenn são\n"
 	.string "interessantes, né?$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute:
-	.string "As treinadoras com boia sao uma\n"
+	.string "As treinadoras com boia são uma\n"
 	.string "graça. Batalhar com elas é muito\l"
 	.string "divertido!\p"
-	.string "E as gêmeas? Sao adoráveis! Uma\n"
+	.string "E as gêmeas? São adoráveis! Uma\n"
 	.string "batalha em dupla com elas é\l"
-	.string "diversao garantida!$"
+	.string "diversão garantida!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart:
 	.string "Essa brisa do mar deixa meu\n"
-	.string "coraçao leve. É bom demais ficar\l"
+	.string "coração leve. É bom demais ficar\l"
 	.string "aqui!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy:

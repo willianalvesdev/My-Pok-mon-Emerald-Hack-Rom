@@ -566,7 +566,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_HeardAboutYouImYourFan:
 	.string "Aqui a gente vive discutindo quem\n"
 	.string "é o melhor treinador.\p"
 	.string "Quando ouvi falar de você, virei\n"
-	.string "seu fa!\p"
+	.string "seu fã!\p"
 	.string "Continua enfrentando gente forte.\n"
 	.string "Quero ver mais dessas batalhas!\p"
 	.string "Assim o pessoal daqui vai entender\n"
@@ -605,19 +605,19 @@ LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou:
 
 LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan:
 	.string "Ai... Brawly...\p"
-	.string "Ah, nao! Espera! Não foi isso que\n"
+	.string "Ah, não! Espera! Não foi isso que\n"
 	.string "eu quis dizer!\p"
-	.string "Sou seu fa, claro!\p"
+	.string "Sou seu fã, claro!\p"
 	.string "Vai lá e me dá orgulho!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ICantHelpLikingBrawly:
-	.string "Nao consigo evitar... Eu só gosto\n"
+	.string "Não consigo evitar... Eu só gosto\n"
 	.string "do Brawly mesmo.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly:
 	.string "Ninguém entende o charme do\n"
 	.string "Brawly...\p"
-	.string "Nao importa! Mesmo que só eu torça\n"
+	.string "Não importa! Mesmo que só eu torça\n"
 	.string "por ele, vou continuar!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly:
@@ -647,7 +647,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_YouAndNormanAreDifferent:
 	.string "mesma confiança que Norman.\p"
 	.string "Mas ainda existe uma diferença\n"
 	.string "entre vocês.\p"
-	.string "Nao vou dizer qual. Você vai ter\n"
+	.string "Não vou dizer qual. Você vai ter\n"
 	.string "que descobrir.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers:
@@ -656,16 +656,16 @@ LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers:
 	.string "A gente discute quem é o treinador\n"
 	.string "mais forte.\p"
 	.string "Se você ficar famoso, talvez a\n"
-	.string "gente vire seu fa também!$"
+	.string "gente vire seu fã também!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_OhWoweeItsPlayer:
 	.string "Nossa! É {PLAYER} de verdade!\p"
-	.string "Aperta minha mao! Por favor!$"
+	.string "Aperta minha mão! Por favor!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_AlwaysCheerForYou:
 	.string "Vou sempre torcer por você,\n"
 	.string "{PLAYER}! Sempre!\p"
-	.string "Nao quero ver você perder nunca,\n"
+	.string "Não quero ver você perder nunca,\n"
 	.string "{PLAYER}.\p"
 	.string "Sei que você é forte demais,\n"
 	.string "{PLAYER}!$"
@@ -676,7 +676,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_EveryoneThinksTrainerIsCool:
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsReallyCoolItsJustMe:
 	.string "{STR_VAR_1} é muito legal, vai\n"
-	.string "dizer que nao?\p"
+	.string "dizer que não?\p"
 	.string "Mesmo que só eu torça, vou\n"
 	.string "continuar apoiando meu treinador\l"
 	.string "favorito.$"
@@ -701,11 +701,11 @@ LilycoveCity_PokemonTrainerFanClub_Text_OnlyOneWhoCheersForYou:
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsWickedlyCool:
 	.string "{STR_VAR_1} é legal demais...\n"
-	.string "Queria apertar a mao do meu ídolo.$"
+	.string "Queria apertar a mão do meu ídolo.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_NeverGoingToStopBeingTrainersFan:
 	.string "Mesmo que só eu torça...\p"
-	.string "Nunca vou deixar de ser fa de\n"
+	.string "Nunca vou deixar de ser fã de\n"
 	.string "{STR_VAR_1}!\p"
 	.string "Ouvi dizer que {STR_VAR_1}\n"
 	.string "nunca perde!$"
@@ -719,14 +719,14 @@ LilycoveCity_PokemonTrainerFanClub_Text_YoureAmazingAfterAll:
 LilycoveCity_PokemonTrainerFanClub_Text_ImInYourCorner:
 	.string "Deixa os outros pra lá. Eu tô do\n"
 	.string "seu lado!\p"
-	.string "Nao esquenta. Vai lá e batalha\n"
+	.string "Não esquenta. Vai lá e batalha\n"
 	.string "como sempre!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThinkTrainerIsNumberOne:
 	.string "Você é um bom treinador.\p"
 	.string "Mas, pra mim, {STR_VAR_1} ainda\n"
 	.string "é o melhor.\p"
-	.string "É só minha opiniao, não precisa\n"
+	.string "É só minha opinião, não precisa\n"
 	.string "esquentar com isso.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YoureMaybeStrongerThanTrainer:
@@ -743,16 +743,16 @@ LilycoveCity_PokemonTrainerFanClub_Text_YouChangedMyMind:
 	.string "assim!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouBattleAttractivelyInToughSituation:
-	.string "Quanto mais difícil a situaçao,\n"
+	.string "Quanto mais difícil a situação,\n"
 	.string "mais bonita fica sua batalha.\p"
 	.string "Já quero ver a próxima!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsStandout:
-	.string "Entre os treinadores que tao\n"
+	.string "Entre os treinadores que tão\n"
 	.string "fazendo sucesso, {STR_VAR_1} é\l"
 	.string "o maior destaque.\p"
 	.string "A força dele é fora do normal.\p"
-	.string "Você ta indo bem, mas ainda nao\n"
+	.string "Você ta indo bem, mas ainda não\n"
 	.string "chegou no nível de\l"
 	.string "{STR_VAR_1}.$"
 

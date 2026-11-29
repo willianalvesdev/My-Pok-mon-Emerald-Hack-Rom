@@ -268,11 +268,11 @@ static const u8 gText_BatteryRunDry[] = _("A bateria não está disponivel.\n"
 
 static const u8 gText_MainMenuNewGame[] = _("NOVO");
 static const u8 gText_MainMenuContinue[] = _("CONTINUA");
-static const u8 gText_MainMenuOption[] = _("OPÇOES");
+static const u8 gText_MainMenuOption[] = _("OPÇÕES");
 static const u8 gText_MainMenuMysteryGift[] = _("PRESENTE");
 static const u8 gText_MainMenuMysteryGift2[] = _("PRESENTE");
 static const u8 gText_MainMenuMysteryEvents[] = _("EVENTOS");
-static const u8 gText_WirelessNotConnected[] = _("O adaptador sem fio nao\n"
+static const u8 gText_WirelessNotConnected[] = _("O adaptador sem fio não\n"
         "está conectado.");
 static const u8 gText_MysteryGiftCantUse[] = _("Remova o adaptador sem fio\n"
         "para usar o PRESENTE MISTERIOSO.");

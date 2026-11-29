@@ -49,7 +49,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_DAMP] =
     {
         .name = _("Damp"),
-        .description = COMPOUND_STRING("Impede a autodestruiçao."),
+        .description = COMPOUND_STRING("Impede a autodestruição."),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -65,7 +65,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SAND_VEIL] =
     {
         .name = _("Sand Veil"),
-        .description = COMPOUND_STRING("Aumenta a evasao na areia."),
+        .description = COMPOUND_STRING("Aumenta a evasão na areia."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -111,7 +111,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_COMPOUND_EYES] =
     {
         .name = _("Compound Eyes"),
-        .description = COMPOUND_STRING("Aumenta a precisao."),
+        .description = COMPOUND_STRING("Aumenta a precisão."),
         .aiRating = 7,
     },
 
@@ -157,7 +157,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_OWN_TEMPO] =
     {
         .name = _("Own Tempo"),
-        .description = COMPOUND_STRING("Impede a confusao."),
+        .description = COMPOUND_STRING("Impede a confusão."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -226,7 +226,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_CLEAR_BODY] =
     {
         .name = _("Clear Body"),
-        .description = COMPOUND_STRING("Impede a reduçao de atribu"),
+        .description = COMPOUND_STRING("Impede a redução de atribu"),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -270,7 +270,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ILLUMINATE] =
     {
         .name = _("Illuminate"),
-        .description = COMPOUND_STRING("Impede queda de precisao."),
+        .description = COMPOUND_STRING("Impede queda de precisão."),
         .aiRating = 0,
         .breakable = TRUE,
     },
@@ -390,7 +390,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_KEEN_EYE] =
     {
         .name = _("Keen Eye"),
-        .description = COMPOUND_STRING("Impede a perda de precisao"),
+        .description = COMPOUND_STRING("Impede a perda de precisão"),
         .aiRating = 1,
         .breakable = TRUE,
     },
@@ -398,7 +398,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_HYPER_CUTTER] =
     {
         .name = _("Hyper Cutter"),
-        .description = COMPOUND_STRING("Impede a reduçao do Ataqu"),
+        .description = COMPOUND_STRING("Impede a redução do Ataqu"),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -421,7 +421,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_HUSTLE] =
     {
         .name = _("Hustle"),
-        .description = COMPOUND_STRING("Mais força, menos precisao"),
+        .description = COMPOUND_STRING("Mais força, menos precisão"),
         .aiRating = 7,
     },
 
@@ -459,7 +459,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STICKY_HOLD] =
     {
         .name = _("Sticky Hold"),
-        .description = COMPOUND_STRING("Impede a remoçao do item."),
+        .description = COMPOUND_STRING("Impede a remoção do item."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -553,7 +553,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WHITE_SMOKE] =
     {
         .name = _("White Smoke"),
-        .description = COMPOUND_STRING("Impede a reduçao de atribu"),
+        .description = COMPOUND_STRING("Impede a redução de atribu"),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -583,7 +583,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TANGLED_FEET] =
     {
         .name = _("Tangled Feet"),
-        .description = COMPOUND_STRING("Confusao aumenta a evasa"),
+        .description = COMPOUND_STRING("Confusão aumenta a evasa"),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -613,7 +613,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SNOW_CLOAK] =
     {
         .name = _("Snow Cloak"),
-        .description = COMPOUND_STRING("Aumenta a evasao no grani"),
+        .description = COMPOUND_STRING("Aumenta a evasão no grani"),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -772,7 +772,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_KLUTZ] =
     {
         .name = _("Klutz"),
-        .description = COMPOUND_STRING("Nao pode usar o item segur"),
+        .description = COMPOUND_STRING("Não pode usar o item segur"),
         .aiRating = -1,
     },
 

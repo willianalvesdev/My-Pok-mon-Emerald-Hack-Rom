@@ -378,26 +378,26 @@ BattleFrontier_BattlePalaceLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle:
-	.string "Aqui o coraçao dos treinadores é\n"
+	.string "Aqui o coração dos treinadores é\n"
 	.string "posto à prova.\p"
 	.string "Boas-vindas ao BATTLE PALACE.\p"
-	.string "Recebo as inscriçoes para os\n"
-	.string "Saloes de Batalhas Individuais.$"
+	.string "Recebo as inscrições para os\n"
+	.string "Salões de Batalhas Individuais.$"
 
 BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge:
-	.string "Quer participar do desafio do Salao\n"
+	.string "Quer participar do desafio do Salão\n"
 	.string "de Batalhas Individuais?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
 	.string "No BATTLE PALACE, temos vários\n"
-	.string "espaços chamados Saloes de\l"
+	.string "espaços chamados Salões de\l"
 	.string "Batalhas Individuais.\p"
 	.string "As batalhas individuais seguem as\n"
 	.string "regras normais, com uma diferença\l"
 	.string "importante.\p"
 	.string "Você só pode trocar seus Pokémon\n"
 	.string "durante a luta.\p"
-	.string "Nao pode dar nenhuma outra ordem.\p"
+	.string "Não pode dar nenhuma outra ordem.\p"
 	.string "Os Pokémon escolhem como lutar de\n"
 	.string "acordo com sua natureza.\p"
 	.string "Você precisa confiar neles e\n"
@@ -414,7 +414,7 @@ BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified:
 	.string "estiverem prontos.$"
 
 BattleFrontier_BattlePalaceLobby_Text_WhichChallenge:
-	.string "Há dois desafios nos Saloes de\n"
+	.string "Há dois desafios nos Salões de\n"
 	.string "Batalha: Nível 50 e Nível Livre.\l"
 	.string "Qual você escolhe?$"
 
@@ -449,14 +449,14 @@ BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons:
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2:
 	.string "Preciso salvar antes de te levar\n"
-	.string "ao Salao de Batalha. Tudo bem?$"
+	.string "ao Salão de Batalha. Tudo bem?$"
 
 BattleFrontier_BattlePalaceLobby_Text_FollowMe:
 	.string "Certo. Venha comigo.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded:
 	.string "Foi um prazer ver seus Pokémon em\n"
-	.string "açao.\p"
+	.string "ação.\p"
 	.string "Vamos registrar os resultados.\n"
 	.string "Espere um pouco.$"
 
@@ -484,7 +484,7 @@ BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting:
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge:
 	.string "Preciso salvar antes de te levar\n"
-	.string "ao Salao de Batalha. Tudo bem?$"
+	.string "ao Salão de Batalha. Tudo bem?$"
 
 BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge:
 	.string "Ah...\p"
@@ -500,7 +500,7 @@ BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize:
 
 BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
 	.string "Pra alguém firme como eu, os\n"
-	.string "melhores Pokémon sao os de\l"
+	.string "melhores Pokémon são os de\l"
 	.string "natureza Hardy.\p"
 	.string "O ataque é a melhor defesa! Tem\n"
 	.string "que atacar sem parar!\p"
@@ -510,7 +510,7 @@ BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
 	.string "bonita passa aqui.\p"
 	.string "Ela diz que entende o que os\n"
 	.string "Pokémon pensam.\p"
-	.string "Nao sei se isso é verdade, mas\n"
+	.string "Não sei se isso é verdade, mas\n"
 	.string "bonita ela é.\p"
 	.string "Ué? Por que está me olhando assim?$"
 
@@ -518,7 +518,7 @@ BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere:
 	.string "Hum...\p"
 	.string "Parece que a natureza dos Pokémon\n"
 	.string "e os golpes que eles aprenderam\l"
-	.string "sao a chave das batalhas daqui.\p"
+	.string "são a chave das batalhas daqui.\p"
 	.string "Mais exatamente, o quanto os\n"
 	.string "golpes combinam com a natureza\l"
 	.string "deles.\p"
@@ -530,7 +530,7 @@ BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere:
 BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms:
 	.string "Meu Pokémon costuma ser bem\n"
 	.string "calminho.\p"
-	.string "Mas no Salao de Batalha, às vezes\n"
+	.string "Mas no Salão de Batalha, às vezes\n"
 	.string "parece que vira uma fera!\p"
 	.string "Fica assustador. Dá até um choque\n"
 	.string "ver aquilo.$"
@@ -540,29 +540,29 @@ BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway:
 	.string "gosta de enfraquecer o adversário\l"
 	.string "e vencer aos poucos?\p"
 	.string "Eu ficaria surpreso se fosse Lax.\p"
-	.string "Mas nao, não deve ser isso.$"
+	.string "Mas não, não deve ser isso.$"
 
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle:
-	.string "Aqui o coraçao dos treinadores é\n"
+	.string "Aqui o coração dos treinadores é\n"
 	.string "posto à prova.\p"
 	.string "Boas-vindas ao BATTLE PALACE.\p"
-	.string "Recebo as inscriçoes para os\n"
-	.string "Saloes de Batalhas em Dupla.$"
+	.string "Recebo as inscrições para os\n"
+	.string "Salões de Batalhas em Dupla.$"
 
 BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge:
-	.string "Quer participar do desafio do Salao\n"
+	.string "Quer participar do desafio do Salão\n"
 	.string "de Batalhas em Dupla?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge:
 	.string "No BATTLE PALACE, temos vários\n"
-	.string "espaços chamados Saloes de\l"
+	.string "espaços chamados Salões de\l"
 	.string "Batalhas em Dupla.\p"
 	.string "As batalhas em dupla seguem as\n"
 	.string "regras normais, com uma diferença\l"
 	.string "importante.\p"
 	.string "Você só pode trocar seus Pokémon\n"
 	.string "durante a luta.\p"
-	.string "Nao pode dar nenhuma outra ordem.\p"
+	.string "Não pode dar nenhuma outra ordem.\p"
 	.string "Os Pokémon escolhem como lutar de\n"
 	.string "acordo com sua natureza.\p"
 	.string "Você precisa confiar neles e\n"
@@ -579,7 +579,7 @@ BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers:
 	.string "sete vitórias seguidas...$"
 
 BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints:
-	.string "Pela ligaçao que você tem com seus\n"
+	.string "Pela ligação que você tem com seus\n"
 	.string "Pokémon, receba estes Pontos de\l"
 	.string "Batalha.$"
 
@@ -588,7 +588,7 @@ BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch:
 	.string "BATTLE PALACE no FRONTIER PASS?$"
 
 BattleFrontier_BattlePalaceLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras dos Saloes de\n"
+	.string "Aqui estão as regras dos Salões de\n"
 	.string "Batalha.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading:
@@ -633,8 +633,8 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered:
 	.string "Pokémon pode ter dificuldade para\l"
 	.string "usar certos golpes.\p"
 	.string "Ele não usa bem os golpes de que\n"
-	.string "nao gosta.\p"
-	.string "Se só conhecer golpes que nao\n"
+	.string "não gosta.\p"
+	.string "Se só conhecer golpes que não\n"
 	.string "combinam com sua natureza, muitas\l"
 	.string "vezes não vai conseguir mostrar\l"
 	.string "sua força.$"
@@ -645,6 +645,6 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger:
 	.string "golpes fora do seu costume quando\l"
 	.string "está em apuros.\p"
 	.string "Se ele mudar de comportamento\n"
-	.string "numa situaçao difícil, observe com\l"
-	.string "atençao.$"
+	.string "numa situação difícil, observe com\l"
+	.string "atenção.$"
 

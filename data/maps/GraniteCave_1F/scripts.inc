@@ -22,7 +22,7 @@ GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
 	.string "demais. Vai ser difícil explorar.\p"
 	.string "O rapaz que passou aqui antes...\n"
 	.string "Acho que era STEVEN.\p"
-	.string "Ele sabia usar FLASH, entao deve\n"
+	.string "Ele sabia usar FLASH, então deve\n"
 	.string "ficar bem...\p"
 	.string "A gente que gosta de montanha tem\n"
 	.string "o costume de ajudar quem\l"

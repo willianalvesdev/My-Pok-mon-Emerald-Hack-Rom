@@ -56,7 +56,7 @@ Route114_FossilManiacsTunnel_EventScript_PlayerRevivedFossil::
 Route114_FossilManiacsTunnel_Text_LookInDesertForFossils:
 	.string "Sou o Fossil Maniac... Sou um cara\n"
 	.string "legal e adoro fósseis...\p"
-	.string "Quer um? Os daqui sao todos meus.\n"
+	.string "Quer um? Os daqui são todos meus.\n"
 	.string "Nenhum pra você...\p"
 	.string "Se quiser muito um fóssil, procure\n"
 	.string "no deserto. Pode ter algum\l"
@@ -72,7 +72,7 @@ Route114_FossilManiacsTunnel_Text_DevonCorpRevivingFossils:
 	.string "nunca faria isso...$"
 
 Route114_FossilManiacsTunnel_Text_FossilsAreWonderful:
-	.string "Fósseis sao tao... Maravilhosos...$"
+	.string "Fósseis são tão... Maravilhosos...$"
 
 Route114_FossilManiacsTunnel_Text_NotSafeThatWay:
 	.string "Ah... Não é seguro ir por ali...\p"
@@ -80,6 +80,6 @@ Route114_FossilManiacsTunnel_Text_NotSafeThatWay:
 	.string "inteira caiu.\p"
 	.string "Acho que abriu uma caverna enorme\n"
 	.string "lá embaixo...\p"
-	.string "Mas deixei pra lá, porque nao\n"
+	.string "Mas deixei pra lá, porque não\n"
 	.string "parece ter fósseis.$"
 

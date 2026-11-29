@@ -41,7 +41,7 @@ PacifidlogTown_House3_Text_WillingToTradeIt:
 	.string "{STR_VAR_1}.$"
 
 PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
-	.string "Ah, entao este é um\n"
+	.string "Ah, então este é um\n"
 	.string "{STR_VAR_1}?\p"
 	.string "Parece um pouco com\n"
 	.string "{STR_VAR_2}, mas tem suas\l"
@@ -49,7 +49,7 @@ PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
 	.string "Obrigado!$"
 
 PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon:
-	.string "Nao, nao! Só aceito um\n"
+	.string "Não, não! Só aceito um\n"
 	.string "{STR_VAR_1} de verdade!$"
 
 PacifidlogTown_House3_Text_NotDesperateOrAnything:

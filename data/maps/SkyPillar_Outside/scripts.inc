@@ -148,11 +148,11 @@ SkyPillar_Outside_Text_OpenedDoorToSkyPillar:
 
 SkyPillar_Outside_Text_EarthquakeNotMomentToWaste:
 	.string "WALLACE: Um terremoto!\p"
-	.string "Nao podemos perder nem um\n"
+	.string "Não podemos perder nem um\n"
 	.string "instante! Vamos!$"
 
 SkyPillar_Outside_Text_SituationGettingWorse:
-	.string "WALLACE: Hum... A situaçao está\n"
+	.string "WALLACE: Hum... A situação está\n"
 	.string "piorando...$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:

@@ -319,25 +319,25 @@ Route110_TrickHousePuzzle3_Text_JustinPostBattle:
 	.string "escuro! Socorro!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
-	.string "Nao tô entendendo nada. Já tô\n"
+	.string "Não tô entendendo nada. Já tô\n"
 	.string "ficando triste...$"
 
 Route110_TrickHousePuzzle3_Text_MarthaDefeat:
 	.string "Você... Você é terrível!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaPostBattle:
-	.string "Eu sei que sou fraca! E ainda nao\n"
+	.string "Eu sei que sou fraca! E ainda não\n"
 	.string "sei me localizar!$"
 
 Route110_TrickHousePuzzle3_Text_AlanIntro:
-	.string "Nao entendo. Por que alguém ia\n"
-	.string "querer uma casa tao estranha?$"
+	.string "Não entendo. Por que alguém ia\n"
+	.string "querer uma casa tão estranha?$"
 
 Route110_TrickHousePuzzle3_Text_AlanDefeat:
-	.string "Nao entendo. Como eu perdi?$"
+	.string "Não entendo. Como eu perdi?$"
 
 Route110_TrickHousePuzzle3_Text_AlanPostBattle:
-	.string "Nao entendo. Quantas armadilhas\n"
+	.string "Não entendo. Quantas armadilhas\n"
 	.string "tem nesta casa?\p"
 	.string "Talvez você consiga descobrir.$"
 

@@ -26,7 +26,7 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
 	.string "Os líderes desta cidade formam uma\n"
 	.string "dupla e tanto.\p"
-	.string "Os ataques combinados deles sao\n"
+	.string "Os ataques combinados deles são\n"
 	.string "incríveis!$"
 
 MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves:

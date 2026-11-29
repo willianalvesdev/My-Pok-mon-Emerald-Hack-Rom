@@ -84,7 +84,7 @@ static void DrawBgWindowFrames(void);
 EWRAM_DATA static bool8 sArrowPressed = FALSE;
 EWRAM_DATA static u8 sTopOption = 0;
 
-static const u8 gText_Option[]             = _("OPÇOES");
+static const u8 gText_Option[]             = _("OPÇÕES");
 static const u8 gText_TextSpeedSlow[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}LENTO");
 static const u8 gText_TextSpeedMid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}MÉDIO");
 static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}RÁPIDO");
@@ -109,10 +109,10 @@ static const u8 sEqualSignGfx[] = INCGFX_U8("graphics/interface/option_menu_equa
 static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
     [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("VEL. TEXTO"),
-    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("ANIMAÇOES"),
+    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("ANIMAÇÕES"),
     [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("ESTILO"),
     [MENUITEM_SOUND]       = COMPOUND_STRING("SOM"),
-    [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("BOTOES"),
+    [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("BOTÕES"),
     [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("MOLDURA"),
     [MENUITEM_FOLLOWERS]   = COMPOUND_STRING("SEGUIDORE"),
     [MENUITEM_RUNNING]     = COMPOUND_STRING("CORRIDA"),

@@ -169,7 +169,7 @@ MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
 	.string "STEVEN: Parece que existe uma\n"
 	.string "caverna submersa entre Mossdeep e\l"
 	.string "Sootopolis.\p"
-	.string "É aquela que o capitao Stern\n"
+	.string "É aquela que o capitão Stern\n"
 	.string "encontrou com o submarino.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
@@ -182,7 +182,7 @@ MossdeepCity_StevensHouse_Text_ObtainedBeldum:
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "Nao tem espaço pra outro Pokémon.$"
+	.string "Não tem espaço pra outro Pokémon.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
 	.string "{PLAYER} deixou a Poké Ball onde\n"
@@ -193,8 +193,8 @@ MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "...\p"
 	.string "Para {PLAYER}{KUN}...\p"
 	.string "Decidi viajar pra pensar um pouco\n"
-	.string "na vida e treinar pelo caminho. Nao\l"
-	.string "devo voltar pra casa tao cedo.\p"
+	.string "na vida e treinar pelo caminho. Não\l"
+	.string "devo voltar pra casa tão cedo.\p"
 	.string "Tenho um favor a pedir. Pegue a\n"
 	.string "Poké Ball em cima da mesa.\p"
 	.string "Dentro dela tem um Beldum, meu\n"
@@ -204,6 +204,6 @@ MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "Steven Stone$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "É uma coleçao de pedras raras\n"
+	.string "É uma coleção de pedras raras\n"
 	.string "reunida por Steven.$"
 

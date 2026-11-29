@@ -7,13 +7,13 @@ gText_AlreadySavedFile::
 	.string "substituir?$"
 
 gText_SavingDontTurnOff::
-	.string "SALVANDO... NAO DESLIGUE O JOGO.$"
+	.string "SALVANDO... NÃO DESLIGUE O JOGO.$"
 
 gText_PlayerSavedGame::
 	.string "{PLAYER} salvou o jogo.$"
 
 gText_DifferentSaveFile::
-	.string "ATENÇAO! Já existe outro jogo\n"
+	.string "ATENÇÃO! Já existe outro jogo\n"
 	.string "salvo. Se salvar agora, toda a\l"
 	.string "outra aventura será perdida,\l"
 	.string "incluindo os itens e os Pokémon.\l"
@@ -25,4 +25,4 @@ gText_SaveError::
 	.string "de salvamento.$"
 
 gText_SavingDontTurnOffPower::
-	.string "SALVANDO... NAO DESLIGUE O JOGO.$"
+	.string "SALVANDO... NÃO DESLIGUE O JOGO.$"

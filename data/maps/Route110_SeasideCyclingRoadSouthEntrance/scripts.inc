@@ -38,7 +38,7 @@ Route110_SeasideCyclingRoadSouthEntrance_EventScript_ClearCyclingRoad::
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad:
 	.string "Na Cycling Road, você pode pedalar\n"
-	.string "tao rápido quanto quiser.\p"
+	.string "tão rápido quanto quiser.\p"
 	.string "É muito bom sentir a velocidade,\n"
 	.string "mas cuidado pra não bater em\l"
 	.string "ninguém!$"

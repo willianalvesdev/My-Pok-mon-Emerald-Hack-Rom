@@ -1,5 +1,5 @@
 Text_PictureBookShelf:
-	.string "Tem uma coleçao de livros\n"
+	.string "Tem uma coleção de livros\n"
 	.string "ilustrados sobre Pokémon.$"
 
 Text_BookShelf:
@@ -20,7 +20,7 @@ Text_EmptyTrashCan:
 	.string "Está vazio.$"
 
 Text_ShopShelf:
-	.string "As prateleiras estao cheias de\n"
+	.string "As prateleiras estão cheias de\n"
 	.string "produtos de Pokémon.$"
 
 Text_Blueprint:

@@ -26,10 +26,10 @@ RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse:
 	.string "se mover... Seus Pokémon bem\l"
 	.string "treinados...\p"
 	.string "Você é um treinador habilidoso!\p"
-	.string "Nao precisa falar, dá pra ver!\n"
+	.string "Não precisa falar, dá pra ver!\n"
 	.string "Tenho certeza que vai usar bem\l"
 	.string "esta HM.\p"
-	.string "Nao precisa ter vergonha. Pode\n"
+	.string "Não precisa ter vergonha. Pode\n"
 	.string "pegar!$"
 
 RustboroCity_CuttersHouse_Text_ExplainCut:

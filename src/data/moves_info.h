@@ -595,7 +595,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_STOMP] =
     {
         .name = COMPOUND_STRING("Stomp"),
-        .description = COMPOUND_STRING("Pisao forte que pode causar\n"
+        .description = COMPOUND_STRING("Pisão forte que pode causar\n"
         "recuo."),
         .effect = EFFECT_HIT,
         .power = 65,
@@ -725,7 +725,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sand Attack"),
         .description = COMPOUND_STRING("Joga areia para reduzir a\n"
-        "precisao."),
+        "precisão."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_2 ? TYPE_GROUND : TYPE_NORMAL,
@@ -1023,7 +1023,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_POISON_STING] =
     {
         .name = COMPOUND_STRING("Poison Sting"),
-        .description = COMPOUND_STRING("Ataca com ferroes que podem\n"
+        .description = COMPOUND_STRING("Ataca com ferrões que podem\n"
         "envenenar."),
         .effect = EFFECT_HIT,
         .power = 15,
@@ -1047,7 +1047,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_TWINEEDLE] =
     {
         .name = COMPOUND_STRING("Twineedle"),
-        .description = COMPOUND_STRING("Ataca com dois ferroes.\n"
+        .description = COMPOUND_STRING("Ataca com dois ferrões.\n"
         "Pode envenenar."),
         .effect = EFFECT_HIT,
         .power = 25,
@@ -1210,7 +1210,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_SING] =
     {
         .name = COMPOUND_STRING("Sing"),
-        .description = COMPOUND_STRING("Cançao suave que faz o\n"
+        .description = COMPOUND_STRING("Canção suave que faz o\n"
         "inimigo dormir."),
         .effect = EFFECT_NON_VOLATILE_STATUS,
         .power = 0,
@@ -1388,7 +1388,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_MIST] =
     {
         .name = COMPOUND_STRING("Mist"),
-        .description = COMPOUND_STRING("Névoa que impede a reduçao\n"
+        .description = COMPOUND_STRING("Névoa que impede a redução\n"
         "de atributos."),
         .effect = EFFECT_MIST,
         .power = 0,
@@ -1434,7 +1434,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Hydro Pump"),
         .description = COMPOUND_STRING("Dispara água com enorme\n"
-        "pressao."),
+        "pressão."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
         .type = TYPE_WATER,
@@ -2652,7 +2652,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Double Team"),
         .description = COMPOUND_STRING("Cria cópias para aumentar a\n"
-        "evasao."),
+        "evasão."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2742,7 +2742,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Minimize"),
         .description = COMPOUND_STRING("Encolhe o corpo para\n"
-        "aumentar a evasao."),
+        "aumentar a evasão."),
         .effect = EFFECT_MINIMIZE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2771,7 +2771,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Smokescreen"),
         .description = COMPOUND_STRING("Solta fumaça para reduzir a\n"
-        "precisao."),
+        "precisão."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -2798,7 +2798,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Confuse Ray"),
         .description = COMPOUND_STRING("Raio estranho que causa\n"
-        "confusao."),
+        "confusão."),
         .effect = EFFECT_CONFUSE,
         .power = 0,
         .type = TYPE_GHOST,
@@ -3237,7 +3237,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_FIRE_BLAST] =
     {
         .name = COMPOUND_STRING("Fire Blast"),
-        .description = COMPOUND_STRING("Explosao de fogo que pode\n"
+        .description = COMPOUND_STRING("Explosão de fogo que pode\n"
         "queimar."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 110 : 120,
@@ -3321,7 +3321,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_SWIFT] =
     {
         .name = COMPOUND_STRING("Swift"),
-        .description = COMPOUND_STRING("Dispara estrelas que nao\n"
+        .description = COMPOUND_STRING("Dispara estrelas que não\n"
         "erram o alvo."),
         .effect = EFFECT_HIT,
         .power = 60,
@@ -3456,7 +3456,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Kinesis"),
         .description = COMPOUND_STRING("Distrai o inimigo para\n"
-        "reduzir a precisao."),
+        "reduzir a precisão."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_PSYCHIC,
@@ -3844,7 +3844,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_FLASH] =
     {
         .name = COMPOUND_STRING("Flash"),
-        .description = COMPOUND_STRING("Clarao que reduz a precisao\n"
+        .description = COMPOUND_STRING("Clarão que reduz a precisão\n"
         "do inimigo."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
@@ -4643,7 +4643,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_COTTON_SPORE] =
     {
         .name = COMPOUND_STRING("Cotton Spore"),
-        .description = COMPOUND_STRING("Esporos de algodao reduzem\n"
+        .description = COMPOUND_STRING("Esporos de algodão reduzem\n"
         "muito a Veloc."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
@@ -4848,7 +4848,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sweet Kiss"),
         .description = COMPOUND_STRING("Beijo fofo que causa\n"
-        "confusao."),
+        "confusão."),
         .effect = EFFECT_CONFUSE,
         .power = 0,
         .type = B_UPDATED_MOVE_TYPES >= GEN_6 ? TYPE_FAIRY : TYPE_NORMAL,
@@ -4925,7 +4925,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_MUD_SLAP] =
     {
         .name = COMPOUND_STRING("Mud-Slap"),
-        .description = COMPOUND_STRING("Joga lama e reduz a precisao\n"
+        .description = COMPOUND_STRING("Joga lama e reduz a precisão\n"
         "do inimigo."),
         .effect = EFFECT_HIT,
         .power = 20,
@@ -4952,7 +4952,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Octazooka"),
         .description = COMPOUND_STRING("Jato de tinta que pode\n"
-        "reduzir a precisao."),
+        "reduzir a precisão."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_WATER,
@@ -5031,7 +5031,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_FORESIGHT] =
     {
         .name = COMPOUND_STRING("Foresight"),
-        .description = COMPOUND_STRING("Anula a evasao e permite\n"
+        .description = COMPOUND_STRING("Anula a evasão e permite\n"
         "atingir Fantasmas."),
         .effect = EFFECT_FORESIGHT,
         .power = 0,
@@ -5853,7 +5853,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_DRAGON_BREATH] =
     {
         .name = COMPOUND_STRING("Dragon Breath"),
-        .description = COMPOUND_STRING("Sopro de dragao que pode\n"
+        .description = COMPOUND_STRING("Sopro de dragão que pode\n"
         "paralisar."),
         .effect = EFFECT_HIT,
         .power = 60,
@@ -5903,7 +5903,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_ENCORE] =
     {
         .name = COMPOUND_STRING("Encore"),
-        .description = COMPOUND_STRING("Força a repetiçao do último\n"
+        .description = COMPOUND_STRING("Força a repetição do último\n"
         "golpe usado."),
         .effect = EFFECT_ENCORE,
         .power = 0,
@@ -5986,7 +5986,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Sweet Scent"),
         .description = COMPOUND_STRING("Aroma doce que reduz a\n"
-        "evasao."),
+        "evasão."),
         .effect = EFFECT_STAT_CHANGE,
         .power = 0,
         .type = TYPE_NORMAL,
@@ -7694,7 +7694,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_LUSTER_PURGE] =
     {
         .name = COMPOUND_STRING("Luster Purge"),
-        .description = COMPOUND_STRING("Explosao de luz que pode\n"
+        .description = COMPOUND_STRING("Explosão de luz que pode\n"
         "reduzir Def.Esp."),
         .effect = EFFECT_HIT,
         .power = (B_UPDATED_MOVE_DATA >= GEN_9) ? 95 : 70,
@@ -8238,7 +8238,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_ODOR_SLEUTH] =
     {
         .name = COMPOUND_STRING("Odor Sleuth"),
-        .description = COMPOUND_STRING("Anula a evasao e permite\n"
+        .description = COMPOUND_STRING("Anula a evasão e permite\n"
         "atingir Fantasmas."),
         .effect = EFFECT_FORESIGHT,
         .power = 0,
@@ -8602,7 +8602,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Muddy Water"),
         .description = COMPOUND_STRING("Água suja que pode reduzir a\n"
-        "precisao."),
+        "precisão."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 90 : 95,
         .type = TYPE_WATER,
@@ -8998,7 +8998,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_MAGICAL_LEAF] =
     {
         .name = COMPOUND_STRING("Magical Leaf"),
-        .description = COMPOUND_STRING("Folhas mágicas que nao\n"
+        .description = COMPOUND_STRING("Folhas mágicas que não\n"
         "erram o alvo."),
         .effect = EFFECT_HIT,
         .power = 60,
@@ -9458,7 +9458,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Feint"),
         .description = COMPOUND_STRING("Ataca mesmo através de\n"
-        "certas proteçoes."),
+        "certas proteções."),
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_5 ? 30 : 50,
         .type = TYPE_NORMAL,
@@ -9768,7 +9768,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_HEAL_BLOCK] =
     {
         .name = COMPOUND_STRING("Heal Block"),
-        .description = COMPOUND_STRING("Impede a recuperaçao de HP\n"
+        .description = COMPOUND_STRING("Impede a recuperação de HP\n"
         "por um tempo."),
         .effect = EFFECT_HEAL_BLOCK,
         .power = 0,
@@ -10648,7 +10648,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_EARTH_POWER] =
     {
         .name = COMPOUND_STRING("Earth Power"),
-        .description = COMPOUND_STRING("Erupçao do chao que pode\n"
+        .description = COMPOUND_STRING("Erupção do chão que pode\n"
         "reduzir Def.Esp."),
         .effect = EFFECT_HIT,
         .power = 90,
@@ -10949,7 +10949,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mud Bomb"),
         .description = COMPOUND_STRING("Bomba de lama que pode\n"
-        "reduzir a precisao."),
+        "reduzir a precisão."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_GROUND,
@@ -11022,7 +11022,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Mirror Shot"),
         .description = COMPOUND_STRING("Disparo de luz que pode\n"
-        "reduzir a precisao."),
+        "reduzir a precisão."),
         .effect = EFFECT_HIT,
         .power = 65,
         .type = TYPE_STEEL,
@@ -11891,7 +11891,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     [MOVE_SEED_FLARE] =
     {
         .name = COMPOUND_STRING("Seed Flare"),
-        .description = COMPOUND_STRING("Explosao de sementes que\n"
+        .description = COMPOUND_STRING("Explosão de sementes que\n"
         "reduz Def.Esp."),
         .effect = EFFECT_HIT,
         .power = 120,

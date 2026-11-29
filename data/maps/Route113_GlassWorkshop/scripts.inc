@@ -292,7 +292,7 @@ Route113_GlassWorkshop_EventScript_NinjaBoy::
 	end
 
 Route113_GlassWorkshop_Text_GoCollectAshWithThis:
-	.string "Esta regiao é coberta de cinzas,\n"
+	.string "Esta região é coberta de cinzas,\n"
 	.string "ufa!\p"
 	.string "Tenho um talento especial, ufa.\n"
 	.string "Transformo essas cinzas em vidro e\l"
@@ -303,7 +303,7 @@ Route113_GlassWorkshop_Text_ExplainSootSack:
 	.string "Leve essa Soot Sack e ande pelas\n"
 	.string "pilhas de cinza, ufa.\p"
 	.string "Ela vai juntar as cinzas do\n"
-	.string "vulcao, ufa.\p"
+	.string "vulcão, ufa.\p"
 	.string "Quando tiver bastante, volte aqui,\n"
 	.string "ufa.$"
 
@@ -332,7 +332,7 @@ Route113_GlassWorkshop_Text_WhichWouldYouLike:
 	.string "Qual você quer, ufa?$"
 
 Route113_GlassWorkshop_Text_IllMakeItemForYou:
-	.string "Entao vai ser {STR_VAR_1}, ufa!\p"
+	.string "Então vai ser {STR_VAR_1}, ufa!\p"
 	.string "Vou preparar pra você. Espere um\n"
 	.string "pouco, ufa.$"
 
@@ -346,7 +346,7 @@ Route113_GlassWorkshop_Text_NotEnoughAshToMakeItem:
 	.string "Quer escolher outro objeto, ufa?$"
 
 Route113_GlassWorkshop_Text_AllThatAshButDontWantAnything:
-	.string "Juntou tudo isso de cinza e nao\n"
+	.string "Juntou tudo isso de cinza e não\n"
 	.string "quer nada, ufa?$"
 
 Route113_GlassWorkshop_Text_IveFinishedGlassItem:

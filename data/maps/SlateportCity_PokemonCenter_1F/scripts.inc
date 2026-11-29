@@ -28,7 +28,7 @@ SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon:
 	.string "Quer uma dica pra batalhar?\p"
 	.string "Treine Pokémon de tipos diferentes\n"
 	.string "e mantenha a equipe equilibrada.\p"
-	.string "Nao adianta deixar só um forte. Se\n"
+	.string "Não adianta deixar só um forte. Se\n"
 	.string "ele tiver desvantagem de tipo,\l"
 	.string "pode acabar sem chance.$"
 

@@ -74,9 +74,9 @@ LilycoveCity_CoveLilyMotel_1F_Movement_OwnerReturn:
 	step_end
 
 LilycoveCity_CoveLilyMotel_1F_Text_GuestsDoubledByMascot:
-	.string "Hum, entao conseguiram dobrar o\n"
+	.string "Hum, então conseguiram dobrar o\n"
 	.string "número de hóspedes usando Pokémon\l"
-	.string "como atraçao?\p"
+	.string "como atração?\p"
 	.string "Talvez eu devesse arrumar um\n"
 	.string "Pokémon fofo pra ser o mascote da\l"
 	.string "pousada.\p"
@@ -84,13 +84,13 @@ LilycoveCity_CoveLilyMotel_1F_Text_GuestsDoubledByMascot:
 
 LilycoveCity_CoveLilyMotel_1F_Text_NoGuestsWithTeamAqua:
 	.string "Ah, desculpa! Me distraí vendo\n"
-	.string "televisao!\p"
+	.string "televisão!\p"
 	.string "Desde que a Team Aqua chegou, os\n"
 	.string "turistas sumiram.$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_CantSeeTheTV:
 	.string "Ei, sai da frente! Não tô\n"
-	.string "enxergando a televisao!$"
+	.string "enxergando a televisão!$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem:
 	.string "Incrível! Um Pokémon encontrou um\n"
@@ -101,7 +101,7 @@ LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem:
 
 LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted:
 	.string "Ah, desculpa! Me distraí vendo\n"
-	.string "televisao!\p"
+	.string "televisão!\p"
 	.string "Ouvi dizer que alguém acabou com o\n"
 	.string "esconderijo da Team Aqua.\p"
 	.string "Já recebemos uma reserva de um\n"
@@ -111,14 +111,14 @@ LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted:
 
 LilycoveCity_CoveLilyMotel_1F_Text_HouseSittingMonCaughtBurglar:
 	.string "Incrível! Um Pokémon que cuidava\n"
-	.string "da casa pegou um ladrao?\p"
+	.string "da casa pegou um ladrão?\p"
 	.string "Se a gente tivesse um Pokémon\n"
 	.string "forte de segurança, os hóspedes\l"
 	.string "iam ficar bem mais tranquilos.$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_BetterGetWorkingOnGuestsDinner:
 	.string "Ah, desculpa! Me distraí vendo\n"
-	.string "televisao.\p"
+	.string "televisão.\p"
 	.string "Um grupo grande acabou de chegar.\n"
 	.string "A reserva ta no nome de GAME\l"
 	.string "FREAK. Acho que fazem jogos.\p"

@@ -58,7 +58,7 @@ Route111_WinstrateFamilysHouse_EventScript_FaceOriginalDirection::
 
 Route111_WinstrateFamilysHouse_Text_MySonIsStrongerThanYou:
 	.string "Nunca vi um treinador usar os\n"
-	.string "Pokémon tao bem.\p"
+	.string "Pokémon tão bem.\p"
 	.string "Mas preciso avisar: meu filho é\n"
 	.string "mais forte que você.\p"
 	.string "Ele foi até desafiar a Liga\n"
@@ -77,10 +77,10 @@ Route111_WinstrateFamilysHouse_Text_PassionateAboutBattles:
 	.string "bem a sério.$"
 
 Route111_WinstrateFamilysHouse_Text_StrongerFamilyMembers:
-	.string "Mamae é mais forte que papai.\p"
-	.string "Eu sou mais forte que mamae.\p"
+	.string "Mamãe é mais forte que papai.\p"
+	.string "Eu sou mais forte que mamãe.\p"
 	.string "Vovó é mais forte que eu!\p"
-	.string "Mas meu irmao é mais forte até que\n"
+	.string "Mas meu irmão é mais forte até que\n"
 	.string "a vovó.$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrong:
@@ -90,13 +90,13 @@ Route111_WinstrateFamilysHouse_Text_GrandsonStrong:
 	.string "Ele é mais forte que qualquer\n"
 	.string "treinador que a família conhece!\p"
 	.string "Já deve estar desafiando o\n"
-	.string "campeao da Liga. Do jeito que\l"
+	.string "campeão da Liga. Do jeito que\l"
 	.string "conheço ele, talvez já seja o\l"
-	.string "campeao!$"
+	.string "campeão!$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrongShort:
 	.string "Meu neto já deve estar desafiando\n"
-	.string "o campeao da Liga.\p"
+	.string "o campeão da Liga.\p"
 	.string "Do jeito que conheço ele, talvez\n"
-	.string "já seja o campeao!$"
+	.string "já seja o campeão!$"
 

@@ -377,7 +377,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainChallenge:
 	.string "Cada participante entra com três\n"
 	.string "Pokémon.\p"
 	.string "Você deve escolher a ordem em que\n"
-	.string "eles vao lutar antes de começar.\p"
+	.string "eles vão lutar antes de começar.\p"
 	.string "Durante as batalhas, eles entram\n"
 	.string "um por vez, na ordem escolhida.\p"
 	.string "Quando um Pokémon entra, ele fica\n"
@@ -433,7 +433,7 @@ BattleFrontier_BattleArenaLobby_Text_GuideYouToArena:
 
 BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown:
 	.string "Você desligou sem salvar o jogo,\n"
-	.string "nao foi?\p"
+	.string "não foi?\p"
 	.string "Por isso, seu desafio foi\n"
 	.string "encerrado.\p"
 	.string "Mas você pode começar um novo\n"
@@ -482,13 +482,13 @@ BattleFrontier_BattleArenaLobby_Text_RecordLastMatch:
 	.string "BATTLE ARENA no FRONTIER PASS?$"
 
 BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack:
-	.string "Perdi na decisao do JUIZ...\p"
+	.string "Perdi na decisão do JUIZ...\p"
 	.string "Acho que só usar golpes de defesa\n"
 	.string "e não atacar não foi uma boa\l"
 	.string "ideia...$"
 
 BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked:
-	.string "Ganhei na decisao do juiz!\p"
+	.string "Ganhei na decisão do juiz!\p"
 	.string "Acertar os golpes no Pokémon\n"
 	.string "adversário deu certo!$"
 
@@ -510,7 +510,7 @@ BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant:
 	.string "boa equipe.$"
 
 BattleFrontier_BattleArenaLobby_Text_RulesAreListed:
-	.string "Aqui estao as regras do Torneio de\n"
+	.string "Aqui estão as regras do Torneio de\n"
 	.string "Nocautes.$"
 
 BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading:
@@ -548,7 +548,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 	.string "No caso de ataques, a nota sobe\n"
 	.string "se o golpe for supereficaz e cai\l"
 	.string "se for pouco eficaz.\p"
-	.string "Golpes como PROTECT e DETECT nao\n"
+	.string "Golpes como PROTECT e DETECT não\n"
 	.string "aumentam a nota.\p"
 	.string "Se o adversário usar PROTECT ou\n"
 	.string "DETECT e impedir seu ataque, sua\l"

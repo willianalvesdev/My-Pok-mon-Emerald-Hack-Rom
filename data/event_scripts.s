@@ -1398,7 +1398,7 @@ gText_SandstormIsVicious::
 
 gText_SelectWithoutRegisteredItem::
 	.string "Você pode registrar um item da\n"
-	.string "bolsa no botao SELECT pra usar\l"
+	.string "bolsa no botão SELECT pra usar\l"
 	.string "com facilidade.$"
 
 gText_PokemonTrainerSchoolEmail::
@@ -1407,7 +1407,7 @@ gText_PokemonTrainerSchoolEmail::
 	.string "...\p"
 	.string "Um Pokémon pode aprender até\n"
 	.string "quatro golpes.\p"
-	.string "Escolher uma boa combinaçao mostra\n"
+	.string "Escolher uma boa combinação mostra\n"
 	.string "a habilidade do treinador.\p"
 	.string "...$"
 
@@ -1415,7 +1415,7 @@ gText_PlayerHouseBootPC::
 	.string "{PLAYER} ligou o PC.$"
 
 gText_PokeblockLinkCanceled::
-	.string "A conexao foi cancelada.$"
+	.string "A conexão foi cancelada.$"
 
 gText_UnusedNicknameReceivedPokemon::
 	.string "Quer dar um apelido pra\n"
@@ -1431,7 +1431,7 @@ gText_FirstShouldRestoreMonsHealth::
 	.string "saúde dos seus Pokémon.$"
 
 gText_MonsHealedShouldBuyPotions::
-	.string "Seus Pokémon estao totalmente\n"
+	.string "Seus Pokémon estão totalmente\n"
 	.string "recuperados.\p"
 	.string "Se o HP deles baixar, venha falar\n"
 	.string "com a gente.\p"
@@ -1440,18 +1440,18 @@ gText_MonsHealedShouldBuyPotions::
 	.string "Esperamos que você se saia bem!$"
 
 gText_MonsHealed::
-	.string "Seus Pokémon estao totalmente\n"
+	.string "Seus Pokémon estão totalmente\n"
 	.string "recuperados.\p"
 	.string "Esperamos que você se saia bem!$"
 
 gText_HadQuiteAnExperienceTakeRest::
-	.string "MAE: {PLAYER}! Que bom que voltou.\p"
+	.string "MÃE: {PLAYER}! Que bom que voltou.\p"
 	.string "Parece que passou por bastante\n"
 	.string "coisa.\p"
 	.string "Melhor descansar um pouco.$"
 
 gText_MomExplainHPGetPotions::
-	.string "MAE: Que bom! Você e seus Pokémon\n"
+	.string "MÃE: Que bom! Você e seus Pokémon\n"
 	.string "parecem ótimos.\p"
 	.string "Acabei de falar com\n"
 	.string "{STR_VAR_1}. Ele disse que a\l"
@@ -1479,7 +1479,7 @@ gText_ComeBackWithSecretPower::
 gText_PokerusExplanation::
 	.string "Seus Pokémon podem estar com\n"
 	.string "Pokérus.\p"
-	.string "Ainda sabemos pouco sobre ele. Sao\n"
+	.string "Ainda sabemos pouco sobre ele. São\n"
 	.string "seres minúsculos que se prendem\l"
 	.string "aos Pokémon.\p"
 	.string "Dizem que os Pokémon com Pokérus\n"
@@ -1499,13 +1499,13 @@ gText_SorryWirelessClubAdjustments::
 	.string "está passando por ajustes.$"
 
 gText_UndergoingAdjustments::
-	.string "Parece que estao fazendo\n"
+	.string "Parece que estão fazendo\n"
 	.string "ajustes...$"
 
 @ Unused
 gText_SorryTradeCenterInspections::
 	.string "Desculpa, o Trade Center está\n"
-	.string "passando por uma inspeçao.$"
+	.string "passando por uma inspeção.$"
 
 @ Unused
 gText_SorryRecordCornerPreparation::

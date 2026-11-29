@@ -199,7 +199,7 @@ BattleFrontier_Lounge3_EventScript_FaceOriginalDirection::
 
 BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere::
 	.string "...O que você quer?\p"
-	.string "Nao está vendo que estamos\n"
+	.string "Não está vendo que estamos\n"
 	.string "ocupados? Não pode deixar isso pra\l"
 	.string "depois?$"
 
@@ -211,16 +211,16 @@ BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
 	.string "A gente se reúne aqui e faz um\n"
 	.string "joguinho com os desafios da BATTLE\l"
 	.string "FRONTIER.\p"
-	.string "As regras sao bem simples.\p"
+	.string "As regras são bem simples.\p"
 	.string "Primeiro, escolhemos uma das\n"
-	.string "instalaçoes.\p"
+	.string "instalações.\p"
 	.string "Depois, cada um escolhe um\n"
 	.string "treinador que vai participar e\l"
 	.string "aposta seus Pontos de Batalha.\p"
 	.string "Quem apostar no treinador com o\n"
 	.string "melhor resultado fica com todos os\l"
 	.string "pontos.\p"
-	.string "Simples, né? Entao...$"
+	.string "Simples, né? Então...$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle::
 	.string "Estou procurando alguém que vá\n"
@@ -273,14 +273,14 @@ BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle::
 	.string "Estou procurando alguém que vá\n"
-	.string "desafiar os Saloes de Batalhas\l"
+	.string "desafiar os Salões de Batalhas\l"
 	.string "Individuais do BATTLE PALACE.\p"
 	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble::
 	.string "Estou procurando alguém que vá\n"
-	.string "desafiar os Saloes de Batalhas em\l"
+	.string "desafiar os Salões de Batalhas em\l"
 	.string "Dupla do BATTLE PALACE.\p"
 	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
@@ -312,7 +312,7 @@ BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe::
 	.string "desse desafio por mim?$"
 
 BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints::
-	.string "Beleza, perfeito. Entao... Que tal\n"
+	.string "Beleza, perfeito. Então... Que tal\n"
 	.string "me emprestar alguns Pontos de\l"
 	.string "Batalha?\p"
 	.string "Confia em mim, depois eu agradeço\n"
@@ -323,9 +323,9 @@ BattleFrontier_Lounge3_Text_HowMuchCanYouSpot::
 	.string "emprestar?$"
 
 BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints::
-	.string "Ah, nao! Você não tem Pontos de\n"
+	.string "Ah, não! Você não tem Pontos de\n"
 	.string "Batalha suficientes!\p"
-	.string "Nao fique de brincadeira e fazendo\n"
+	.string "Não fique de brincadeira e fazendo\n"
 	.string "a gente perder tempo!$"
 
 BattleFrontier_Lounge3_Text_ThanksOffYouGo::
@@ -334,84 +334,84 @@ BattleFrontier_Lounge3_Text_ThanksOffYouGo::
 BattleFrontier_Lounge3_Text_GetToBattleTowerSingle::
 	.string "Vá logo para as Salas de Batalhas\n"
 	.string "Individuais da BATTLE TOWER!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerDouble::
 	.string "Vá logo para as Salas de Batalhas\n"
 	.string "em Dupla da BATTLE TOWER!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerMulti::
 	.string "Vá logo para as Salas de Batalhas\n"
 	.string "em Parceria da BATTLE TOWER!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeSingle::
 	.string "Vá logo para o Torneio de Batalhas\n"
 	.string "Individuais do BATTLE DOME!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeDouble::
 	.string "Vá logo para o Torneio de Batalhas\n"
 	.string "em Dupla do BATTLE DOME!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleFactorySingle::
 	.string "Vá logo para o Desafio de Trocas\n"
 	.string "Individual da BATTLE FACTORY!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble::
 	.string "Vá logo para o Desafio de Trocas\n"
 	.string "em Dupla da BATTLE FACTORY!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle::
-	.string "Vá logo para os Saloes de Batalhas\n"
+	.string "Vá logo para os Salões de Batalhas\n"
 	.string "Individuais do BATTLE PALACE!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble::
-	.string "Vá logo para os Saloes de Batalhas\n"
+	.string "Vá logo para os Salões de Batalhas\n"
 	.string "em Dupla do BATTLE PALACE!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleArena::
 	.string "Vá logo para o Torneio de Nocautes\n"
 	.string "da BATTLE ARENA!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePike::
 	.string "Vá logo para o Desafio dos\n"
 	.string "Caminhos do BATTLE PIKE!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePyramid::
 	.string "Vá logo para a Jornada de Batalha\n"
 	.string "da BATTLE PYRAMID!\p"
-	.string "Você precisa ganhar! Nao\n"
+	.string "Você precisa ganhar! Não\n"
 	.string "desperdice essa chance! Nosso\l"
 	.string "futuro depende de você!$"
 
@@ -423,7 +423,7 @@ BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints::
 	.string "tentar com mais força na próxima!$"
 
 BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints::
-	.string "Ah, sim! Oi, campeao! Eu sabia que\n"
+	.string "Ah, sim! Oi, campeão! Eu sabia que\n"
 	.string "você conseguia! Sabia mesmo! Nós\l"
 	.string "dois ganhamos! Vou devolver seus\l"
 	.string "Battle Points e ainda dar um\l"
@@ -438,7 +438,7 @@ BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge::
 	.string "lembra de mim!$"
 
 BattleFrontier_Lounge3_Text_NotInterested::
-	.string "Nao quer?! Não precisa ter tanto\n"
+	.string "Não quer?! Não precisa ter tanto\n"
 	.string "medo de arriscar!$"
 
 BattleFrontier_Lounge3_Text_Oh::
@@ -461,6 +461,6 @@ BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne::
 	.string "só de olhar!$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges::
-	.string "Aqueles treinadores... O que estao\n"
+	.string "Aqueles treinadores... O que estão\n"
 	.string "fazendo? Deviam estar participando\l"
 	.string "dos desafios.$"

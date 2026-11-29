@@ -340,7 +340,7 @@ OldaleTown_Movement_ReturnToOriginalPosition:
 	step_end
 
 OldaleTown_Text_SavingMyProgress:
-	.string "Quero descansar, entao tô salvando\n"
+	.string "Quero descansar, então tô salvando\n"
 	.string "meu progresso.$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
@@ -358,7 +358,7 @@ OldaleTown_Text_ThisIsAPokemonMart:
 OldaleTown_Text_PotionExplanation:
 	.string "Você pode usar Potion a qualquer\n"
 	.string "hora.\p"
-	.string "Em certas situaçoes, ela ajuda até\n"
+	.string "Em certas situações, ela ajuda até\n"
 	.string "mais que um Centro Pokémon.$"
 
 OldaleTown_Text_WaitDontComeInHere:

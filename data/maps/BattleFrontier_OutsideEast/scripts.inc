@@ -272,13 +272,13 @@ BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier:
 
 BattleFrontier_OutsideEast_Text_PyramidTooHarsh:
 	.string "A BATTLE PYRAMID é difícil demais!\n"
-	.string "Nao consigo chegar ao topo!\p"
+	.string "Não consigo chegar ao topo!\p"
 	.string "Já que não tem outro jeito, talvez\n"
 	.string "eu possa subir pelo lado de\l"
 	.string "fora...$"
 
 BattleFrontier_OutsideEast_Text_ThriveInDarkness:
-	.string "Eu me sinto bem na escuridao...\n"
+	.string "Eu me sinto bem na escuridão...\n"
 	.string "Sim... Qual lugar combina comigo? A\l"
 	.string "BATTLE PYRAMID, claro...\p"
 	.string "Que tal vagar no escuro, sem\n"
@@ -287,7 +287,7 @@ BattleFrontier_OutsideEast_Text_ThriveInDarkness:
 BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam:
 	.string "Fiquei uma semana sem dormir, mas\n"
 	.string "montei a equipe perfeita!\p"
-	.string "Nao consigo imaginar a gente\n"
+	.string "Não consigo imaginar a gente\n"
 	.string "perdendo, sério. Vamos arrasar na\l"
 	.string "BATTLE ARENA!$"
 
@@ -310,11 +310,11 @@ BattleFrontier_OutsideEast_Text_ZigzagoonLooksVacant:
 
 BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody:
 	.string "Dizem que eu me meto em tudo, mas\n"
-	.string "nao consigo evitar.\p"
+	.string "não consigo evitar.\p"
 	.string "Seu boné está torto! Olha, lixo no\n"
-	.string "chao! Nossa, já está quase na\l"
+	.string "chão! Nossa, já está quase na\l"
 	.string "hora de jantar!\p"
-	.string "Nao sei se aguento ficar só\n"
+	.string "Não sei se aguento ficar só\n"
 	.string "olhando no BATTLE PALACE...$"
 
 BattleFrontier_OutsideEast_Text_OnceBeatGymLeader:
@@ -336,11 +336,11 @@ BattleFrontier_OutsideEast_Text_BetterThanDaddyAtPokemon:
 BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy:
 	.string "Vai, meu amorzinho! Vai conseguir\n"
 	.string "umas vitórias para o papai!\p"
-	.string "Você puxou sua mae, entao vai\n"
+	.string "Você puxou sua mãe, então vai\n"
 	.string "arrasar!$"
 
 BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena:
-	.string "Nao foi fácil chegar aqui, mas ouvi\n"
+	.string "Não foi fácil chegar aqui, mas ouvi\n"
 	.string "falar de uma garota linda na\l"
 	.string "BATTLE ARENA.\p"
 	.string "E sabe o que encontrei no lugar\n"
@@ -360,7 +360,7 @@ BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid:
 	.string "Quando um treinador cheio de\n"
 	.string "confiança busca o topo dourado,\l"
 	.string "surge um homem sem igual.\p"
-	.string "Nao conhece? Claro que nao! Acabei\n"
+	.string "Não conhece? Claro que não! Acabei\n"
 	.string "de inventar!\p"
 	.string "O que significa? Isso, meu amigo,\n"
 	.string "eu não sei dizer!$"
@@ -390,7 +390,7 @@ BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere:
 	.string "Ah, entendi! Este é o RANKING\n"
 	.string "HALL!\p"
 	.string "Quero entrar para a história como\n"
-	.string "um grande campeao e deixar meu\l"
+	.string "um grande campeão e deixar meu\l"
 	.string "nome registrado aqui.$"
 
 BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou:
@@ -399,14 +399,14 @@ BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou:
 
 BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome:
 	.string "Ah, querido, você é maravilhoso!\p"
-	.string "Nao aguento mais esperar!\p"
+	.string "Não aguento mais esperar!\p"
 	.string "Vamos agora para uma Sala de\n"
 	.string "Batalhas em Parceria!\p"
-	.string "Se nos juntarmos no Salao de\n"
+	.string "Se nos juntarmos no Salão de\n"
 	.string "Batalha, o poder do nosso amor vai\l"
 	.string "vencer qualquer um.\p"
 	.string "Na nossa frente, querido, todos\n"
-	.string "vao cair como peças de dominó!$"
+	.string "vão cair como peças de dominó!$"
 
 BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers:
 	.string "A BATTLE FRONTIER recebe mais\n"
@@ -427,7 +427,7 @@ BattleFrontier_OutsideEast_Text_OddTreeHereSeemsToWiggle:
 BattleFrontier_OutsideEast_Text_OnceAnOddTreePastHere:
 	.string "Com licença, jovem. Você tem boa\n"
 	.string "memória?\p"
-	.string "Tenho a impressao de que havia uma\n"
+	.string "Tenho a impressão de que havia uma\n"
 	.string "árvore estranha mais à frente.$"
 
 BattleFrontier_OutsideEast_Text_StickyMonWithLongTail:

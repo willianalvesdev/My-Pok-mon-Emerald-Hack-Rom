@@ -49,6 +49,6 @@ PacifidlogTown_Text_SkyPillarTooScary:
 
 PacifidlogTown_Text_TownSign:
 	.string "Pacifidlog Town\p"
-	.string "“Onde o sol da manha sorri sobre\n"
+	.string "“Onde o sol da manhã sorri sobre\n"
 	.string "as águas.”$"
 

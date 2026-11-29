@@ -348,10 +348,10 @@ Route110_TrickHousePuzzle7_Text_AlexisIntro:
 	.string "sair daqui primeiro.$"
 
 Route110_TrickHousePuzzle7_Text_AlexisDefeat:
-	.string "Ah! Entao pode ir na frente!$"
+	.string "Ah! Então pode ir na frente!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisPostBattle:
-	.string "Tenho a impressao de que você vai\n"
+	.string "Tenho a impressão de que você vai\n"
 	.string "resolver todos os desafios da\l"
 	.string "Trick House.$"
 
@@ -364,7 +364,7 @@ Route110_TrickHousePuzzle7_Text_MarielaDefeat:
 	.string "nada!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
-	.string "Hum! Não tô chateada! Eu, nao!$"
+	.string "Hum! Não tô chateada! Eu, não!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
 	.string "Fiquei de olho em você desde que\n"

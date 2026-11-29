@@ -52,7 +52,7 @@ MossdeepCity_Mart_Text_MaxRepelLastsLongest:
 	.string "É o repelente que dura mais tempo.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "Net Ball e Dive Ball sao Poké\n"
+	.string "Net Ball e Dive Ball são Poké\n"
 	.string "Balls raras fabricadas em\l"
 	.string "Mossdeep.\p"
 	.string "A Net Ball funciona bem com\n"

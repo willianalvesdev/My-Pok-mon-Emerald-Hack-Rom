@@ -137,11 +137,11 @@ Route113_Text_AshCanBeFashionedIntoGlass:
 	.string "Wahahaha! A tecnologia de hoje é\n"
 	.string "incrível!\p"
 	.string "Dá pra transformar estas cinzas do\n"
-	.string "vulcao em vidro.$"
+	.string "vulcão em vidro.$"
 
 Route113_Text_FunWalkingThroughAsh:
 	.string "É divertido andar nas cinzas que\n"
-	.string "cobrem o chao e a grama.\p"
+	.string "cobrem o chão e a grama.\p"
 	.string "Ficam marcados os lugares onde\n"
 	.string "você passou!$"
 
@@ -154,14 +154,14 @@ Route113_Text_RouteSignFallarbor:
 Route113_Text_TrainerTipsRegisterKeyItems:
 	.string "DICAS DE TREINADOR\p"
 	.string "Você pode registrar um item\n"
-	.string "importante da bolsa no botao\l"
+	.string "importante da bolsa no botão\l"
 	.string "SELECT.\p"
 	.string "Depois é só apertar SELECT pra\n"
 	.string "usar esse item.$"
 
 Route113_Text_GlassWorkshopSign:
 	.string "Oficina de vidro\p"
-	.string "“Transformando cinzas do vulcao em\n"
+	.string "“Transformando cinzas do vulcão em\n"
 	.string "objetos de vidro.”$"
 
 Route113_EventScript_SpeedMeteorite::

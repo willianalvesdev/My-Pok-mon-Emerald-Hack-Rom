@@ -73,7 +73,7 @@ AbandonedShip_Rooms2_1F_Text_KiraIntro:
 	.string "um TREINADOR!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraDefeat:
-	.string "KIRA: Caramba tao forte!$"
+	.string "KIRA: Caramba tão forte!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostBattle:
 	.string "KIRA: Onde podem estar esses\n"
@@ -149,10 +149,10 @@ AbandonedShip_Rooms2_1F_Text_JaniDefeat:
 AbandonedShip_Rooms2_1F_Text_JaniPostBattle:
 	.string "Andar descalço nesse navio é\n"
 	.string "nojento, parece que alguém cagou\l"
-	.string "no chao$"
+	.string "no chão$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonIntro:
-	.string "Força e bondade... sao as\n"
+	.string "Força e bondade... são as\n"
 	.string "caracteristicas de um verdadeiro\l"
 	.string "TREINADOR!$"
 

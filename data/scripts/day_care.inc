@@ -277,7 +277,7 @@ Route117_Text_DoYouWantEgg:
 	.string "Estávamos cuidando dos seus\n"
 	.string "Pokémon e levamos um susto:\l"
 	.string "apareceu um ovo!\p"
-	.string "Nao sabemos como ele chegou aqui,\n"
+	.string "Não sabemos como ele chegou aqui,\n"
 	.string "mas estava com seus Pokémon.\p"
 	.string "Você quer ficar com ele, né?$"
 
@@ -286,7 +286,7 @@ Route117_Text_YourMonIsDoingFine:
 	.string "{STR_VAR_1} ta bem.$"
 
 Route117_Text_IllKeepIt:
-	.string "Entao vou ficar com ele. Obrigado!$"
+	.string "Então vou ficar com ele. Obrigado!$"
 
 Route117_Text_YouHaveNoRoomForIt:
 	.string "Você não tem espaço... Volte\n"
@@ -313,7 +313,7 @@ Route117_Text_SeeWifeIfYouWantToPickUpMon:
 
 Route117_Text_YourMonsAreDoingFine:
 	.string "Ah, é você! Seus {STR_VAR_1} e\n"
-	.string "{STR_VAR_2} tao bem.$"
+	.string "{STR_VAR_2} tão bem.$"
 
 Route117_Text_IWillKeepDoYouWantIt:
 	.string "Vou ficar com ele mesmo, hein.\n"
@@ -353,7 +353,7 @@ Route117_PokemonDayCare_Text_ComeAgain:
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
 	.string "Ah, é você! Que bom ver você.\n"
-	.string "Seus Pokémon tao muito bem!$"
+	.string "Seus Pokémon tão muito bem!$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
 	.string "Seu {STR_VAR_1} subiu\n"

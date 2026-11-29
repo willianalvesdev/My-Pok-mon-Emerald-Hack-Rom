@@ -47,7 +47,7 @@ BattleFrontier_Lounge5_Text_NatureGirlGreeting::
 	.string "Por favor, posso ver seus Pokémon?$"
 
 BattleFrontier_Lounge5_Text_NatureGirlNoneShown::
-	.string "Ah, que pao-duro!$"
+	.string "Ah, que pão-duro!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow::
 	.string "Hum...\p"
@@ -78,7 +78,7 @@ BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow::
 	.string "Hum...\p"
 	.string "Este aqui diz que gosta de se\n"
 	.string "proteger! Ele se preocupa consigo\l"
-	.string "mesmo, esteja machucado ou nao!$"
+	.string "mesmo, esteja machucado ou não!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow::
 	.string "Hum...\p"
@@ -107,7 +107,7 @@ BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow::
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg::
 	.string "Que bobagem! O Ovo está dormindo!\n"
-	.string "Nao consigo conversar com ele!$"
+	.string "Não consigo conversar com ele!$"
 
 BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon::
 	.string "Que gracinha! Aquela menina diz\n"

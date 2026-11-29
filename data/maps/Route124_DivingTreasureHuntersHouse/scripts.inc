@@ -324,7 +324,7 @@ Route124_DivingTreasureHuntersHouse_Text_BagFull:
 	.string "espaço, amigo!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
-	.string "Nao? Que pena. Se mudar de ideia,\n"
+	.string "Não? Que pena. Se mudar de ideia,\n"
 	.string "volte aqui.$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:

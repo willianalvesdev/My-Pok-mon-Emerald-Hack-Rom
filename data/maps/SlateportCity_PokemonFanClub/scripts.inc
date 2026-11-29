@@ -253,14 +253,14 @@ SlateportCity_PokemonFanClub_EventScript_Azumarill::
 	end
 
 SlateportCity_PokemonFanClub_Text_MeetChairman:
-	.string "Aham! Sou o presidente do fa-clube\n"
+	.string "Aham! Sou o presidente do fã-clube\n"
 	.string "Pokémon! Naturalmente, a pessoa\l"
 	.string "mais importante!\p"
 	.string "Ninguém cuida dos Pokémon melhor\n"
 	.string "que eu! Ninguém!\p"
 	.string "Nos concursos, podemos mostrar\n"
 	.string "nossos Pokémon pro mundo.\p"
-	.string "Mas eles acontecem longe e nao\n"
+	.string "Mas eles acontecem longe e não\n"
 	.string "consigo ir sempre.\p"
 	.string "Por isso nos reunimos aqui pra\n"
 	.string "mostrar nossos Pokémon e conhecer\l"
@@ -291,7 +291,7 @@ SlateportCity_PokemonFanClub_Text_HmHmISee:
 	.string "Hum, hum... Entendo...$"
 
 SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
-	.string "Hum... Não ta ruim, mas também nao\n"
+	.string "Hum... Não ta ruim, mas também não\n"
 	.string "ta bom...\p"
 	.string "Você precisa se esforçar mais pra\n"
 	.string "cuidar deste Pokémon!\p"
@@ -318,7 +318,7 @@ SlateportCity_PokemonFanClub_Text_ExplainBlueScarf:
 	.string "Deixe um Pokémon segurar Blue\n"
 	.string "Scarf.\p"
 	.string "A beleza dele vai chamar ainda\n"
-	.string "mais atençao!$"
+	.string "mais atenção!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainPinkScarf:
 	.string "Deixe um Pokémon segurar Pink\n"
@@ -348,20 +348,20 @@ SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou:
 	.string "seus treinadores.\p"
 	.string "Eles percebem muito bem oque a\n"
 	.string "gente sente.\p"
-	.string "Se cuidar deles com carinho, vao\n"
+	.string "Se cuidar deles com carinho, vão\n"
 	.string "gostar de você também.\p"
 	.string "Quando isso acontecer, venha me\n"
 	.string "mostrar.$"
 
 SlateportCity_PokemonFanClub_Text_PokemonAdoresYou:
 	.string "Seu Pokémon adora você.\p"
-	.string "Pra um treinador tao cuidadoso,\n"
-	.string "aqui vai um presente do fa-clube!$"
+	.string "Pra um treinador tão cuidadoso,\n"
+	.string "aqui vai um presente do fã-clube!$"
 
 SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove:
 	.string "Os Pokémon percebem muito bem\n"
 	.string "oque seus treinadores sentem.\p"
-	.string "Se cuidar deles com carinho, vao\n"
+	.string "Se cuidar deles com carinho, vão\n"
 	.string "gostar de você também.$"
 
 SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:

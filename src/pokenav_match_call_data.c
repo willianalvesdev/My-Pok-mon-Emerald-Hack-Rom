@@ -428,7 +428,7 @@ static const struct MatchCallStructTrainer sFlanneryMatchCallHeader =
     .mapSec = MAPSEC_LAVARIDGE_TOWN,
     .flag = FLAG_ENABLE_FLANNERY_MATCH_CALL,
     .rematchTableIdx = REMATCH_FLANNERY,
-    .desc = COMPOUND_STRING("PAIXAO"),
+    .desc = COMPOUND_STRING("PAIXÃO"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Flannery_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -554,7 +554,7 @@ static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
     .flag = FLAG_REGISTERED_WALLACE,
     .rematchTableIdx = REMATCH_WALLACE,
-    .desc = COMPOUND_STRING("CAMPEAO"),
+    .desc = COMPOUND_STRING("CAMPEÃO"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Wallace, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
@@ -650,7 +650,7 @@ static const u8 gText_MatchCallBrendan_Pokemon[] = _("Vou usar vários Pokémon.
 static const u8 gText_MatchCallBrendan_Intro1[] = _("Vou ser um professor");
 static const u8 gText_MatchCallBrendan_Intro2[] = _("melhor que o meu pai!");
 
-static const u8 gText_MatchCallMay_Strategy[] = _("Nao sou tao boa nas");
+static const u8 gText_MatchCallMay_Strategy[] = _("Não sou tão boa nas");
 static const u8 gText_MatchCallMay_Pokemon[] = _("Uso qualquer");
 static const u8 gText_MatchCallMay_Intro1[] = _("Eu e meus Pokémon");
 static const u8 gText_MatchCallMay_Intro2[] = _("na pesquisa do meu");

@@ -547,7 +547,7 @@ Text_CardKeyOpenedDoor::
 	.string "Pronto! A Card Key abriu a porta!$"
 
 Text_ItNeedsCardKey::
-	.string "Nao dá! Precisa de uma Card Key!$"
+	.string "Não dá! Precisa de uma Card Key!$"
 
 Text_TheDoorIsOpen::
 	.string "A porta está aberta...$"

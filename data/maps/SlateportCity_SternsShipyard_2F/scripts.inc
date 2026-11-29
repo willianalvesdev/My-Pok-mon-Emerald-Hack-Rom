@@ -15,7 +15,7 @@ SlateportCity_SternsShipyard_2F_Text_ShipDesignMoreLikeBuilding:
 	.string "que montar um veículo.$"
 
 SlateportCity_SternsShipyard_2F_Text_FloatsBecauseBuoyancy:
-	.string "Nao acha estranho um navio pesado\n"
+	.string "Não acha estranho um navio pesado\n"
 	.string "de ferro flutuar?\p"
 	.string "Ele flutua porque a água empurra o\n"
 	.string "casco pra cima.$"

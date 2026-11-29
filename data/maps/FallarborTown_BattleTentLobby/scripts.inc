@@ -321,7 +321,7 @@ FallarborTown_BattleTentLobby_Text_CameToCampOut:
 	.string "Ouvi falar de uma tenda e vim\n"
 	.string "acampar.\p"
 	.string "Nem sabia que as tendas de hoje\n"
-	.string "eram tao chiques!\p"
+	.string "eram tão chiques!\p"
 	.string "Já que tô aqui, vou tentar umas\n"
 	.string "batalhas!$"
 

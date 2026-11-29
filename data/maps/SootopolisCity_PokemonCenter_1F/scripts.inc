@@ -54,7 +54,7 @@ SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
 	.string "Todo mundo se abrigou em casa e\n"
-	.string "nao quer sair.\p"
+	.string "não quer sair.\p"
 	.string "Eu também prefiro ficar aqui\n"
 	.string "dentro.$"
 
@@ -65,7 +65,7 @@ SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
 	.string "É bom demais ficar com eles!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Os Pokémon não sao nossos amigos?\p"
-	.string "Por que tao fora de controle\n"
+	.string "Os Pokémon não são nossos amigos?\p"
+	.string "Por que tão fora de controle\n"
 	.string "assim?$"
 

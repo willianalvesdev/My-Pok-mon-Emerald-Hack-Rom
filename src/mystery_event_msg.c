@@ -13,10 +13,10 @@ const u8 gText_MysteryEventNationalDex[] = _("A Pokédex foi atualizada\n"
 const u8 gText_MysteryEventRareWord[] = _("Uma palavra rara foi");
 const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1} foi enviado!");
 const u8 gText_MysteryEventFullParty[] = _("Sua equipe está cheia.\n"
-        "Nao deu pra enviar {STR_VAR_1}.");
+        "Não deu pra enviar {STR_VAR_1}.");
 const u8 gText_MysteryEventNewTrainer[] = _("Um novo treinador\n"
         "chegou em HOENN.");
 const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("Um novo adversário chegou\n"
         "à Battle Tower.");
 const u8 gText_MysteryEventCantBeUsed[] = _("Estes dados não funcionam\n"
-        "nesta versao.");
+        "nesta versão.");

@@ -216,16 +216,16 @@ static void ConfirmSell(u8);
 static void CancelSell(u8);
 static void Task_FadeAndCloseBagMenuIfMulch(u8 taskId);
 
-static const u8 sText_Var1CantBeHeldHere[] = _("Nao dá pra segurar\n"
+static const u8 sText_Var1CantBeHeldHere[] = _("Não dá pra segurar\n"
         "{STR_VAR_1} aqui.");
 static const u8 sText_DepositHowManyVar1[] = _("Guardar quantos\n"
         "{STR_VAR_1}?");
 static const u8 sText_DepositedVar2Var1s[] = _("Guardou {STR_VAR_2}\n"
         "{STR_VAR_1}.");
-static const u8 sText_NoRoomForItems[] = _("Nao há espaço\n"
+static const u8 sText_NoRoomForItems[] = _("Não há espaço\n"
         "pra guardar itens.");
 static const u8 sText_CantStoreImportantItems[] = _("Itens importantes\n"
-        "nao podem ficar\n"
+        "não podem ficar\n"
         "no PC!");
 
 static void Task_LoadBagSortOptions(u8 taskId);
@@ -294,7 +294,7 @@ static const struct ListMenuTemplate sItemListMenu =
     .cursorKind = CURSOR_BLACK_ARROW
 };
 
-static const u8 sText_NothingToSort[] = _("Nao há nada pra");
+static const u8 sText_NothingToSort[] = _("Não há nada pra");
 static const struct MenuAction sItemMenuActions[] = {
     [ACTION_USE]               = {gMenuText_Use,                {ItemMenu_UseOutOfBattle}},
     [ACTION_TOSS]              = {gMenuText_Toss,               {ItemMenu_Toss}},
@@ -1305,7 +1305,7 @@ static void Task_BagMenu_HandleInput(u8 taskId)
             {
                 if ((gBagMenu->numItemStacks[gBagPosition.pocket] - 1) <= 1) //can't sort with 0 or 1 item in bag
                 {
-                    static const u8 sText_NothingToSort[] = _("Nao há nada pra");
+                    static const u8 sText_NothingToSort[] = _("Não há nada pra");
                     PlaySE(SE_FAILURE);
                     DisplayItemMessage(taskId, 1, sText_NothingToSort, HandleErrorMessage);
                     break;

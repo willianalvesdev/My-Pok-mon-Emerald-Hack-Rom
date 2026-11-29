@@ -225,10 +225,10 @@ EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
 	.string "SOOTOPOLIS CITY, acabando com\l"
 	.string "aquela crise.\p"
 	.string "Opa!\p"
-	.string "Nao seria justo dizer que fez tudo\n"
+	.string "Não seria justo dizer que fez tudo\n"
 	.string "sozinho.\p"
 	.string "Você e seus POKÉMONS superaram\n"
-	.string "aquela situaçao trabalhando\l"
+	.string "aquela situação trabalhando\l"
 	.string "juntos.\p"
 	.string "A gente treina os POKÉMONS com\n"
 	.string "itens e novas técnicas de batalha.\p"
@@ -243,9 +243,9 @@ EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
 	.string "Me mostre aqui e agora!$"
 
 EverGrandeCity_ChampionsRoom_Text_Defeat:
-	.string "Eu, o campeao, fui derrotado...\p"
+	.string "Eu, o campeão, fui derrotado...\p"
 	.string "Foi uma batalha maravilhosa. Seu\n"
-	.string "jeito de lutar foi elegante, tao\l"
+	.string "jeito de lutar foi elegante, tão\l"
 	.string "elegante que chegou a me irritar!\l"
 	.string "Mas foi um grande espetáculo!\p"
 	.string "Parabéns, {PLAYER}{KUN}!\p"
@@ -261,7 +261,7 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "Você guiou todos com leveza e\n"
 	.string "firmeza.\p"
 	.string "Até eu fiquei encantado com sua\n"
-	.string "apresentaçao!\p"
+	.string "apresentação!\p"
 	.string "Agora você chegou ao topo da\n"
 	.string "POKéMON LEAGUE.\p"
 	.string "Eu declaro que você é o novo...$"
@@ -269,7 +269,7 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
 	.string "MAY: {PLAYER}{KUN}!\p"
 	.string "Tenho umas dicas antes de você\n"
-	.string "enfrentar o campeao...$"
+	.string "enfrentar o campeão...$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
 	.string "MAY: Hein? O quê, o quê?\p"
@@ -279,12 +279,12 @@ EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
 	.string "BRENDAN: {PLAYER}!\p"
 	.string "Quer umas dicas antes de desafiar\n"
-	.string "o campeao...?$"
+	.string "o campeão...?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
 	.string "BRENDAN: {PLAYER}...\p"
 	.string "Você ta querendo dizer que...\n"
-	.string "Venceu o campeao?$"
+	.string "Venceu o campeão?$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "PROF. BIRCH: Viu só, {RIVAL}?\p"
@@ -296,7 +296,7 @@ EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "próprio pai no ginásio de\l"
 	.string "PETALBURG, achei que tinha uma\l"
 	.string "chance...\p"
-	.string "Mas olha só, você virou campeao!\p"
+	.string "Mas olha só, você virou campeão!\p"
 	.string "Ah, é!\p"
 	.string "Como ficou sua POKéDEX? Deixe eu\n"
 	.string "ver.$"
@@ -309,14 +309,14 @@ EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
 	.string "WALLACE: {PLAYER}{KUN}...\p"
-	.string "Nao, deixe eu falar direito.\p"
-	.string "Novo campeao!\p"
+	.string "Não, deixe eu falar direito.\p"
+	.string "Novo campeão!\p"
 	.string "Venha comigo.$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
 	.string "WALLACE: Desculpe, mas...\p"
 	.string "Daqui em diante, só pode entrar\n"
-	.string "quem se tornou campeao.\p"
+	.string "quem se tornou campeão.\p"
 	.string "Você vai precisar esperar lá fora\n"
 	.string "com o Professor BIRCH.$"
 

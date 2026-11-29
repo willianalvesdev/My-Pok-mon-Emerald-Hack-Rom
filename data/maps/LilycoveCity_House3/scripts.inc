@@ -98,7 +98,7 @@ LilycoveCity_House3_EventScript_WereDoingContest::
 	end
 
 LilycoveCity_House3_Text_LearnFromMasterOfPokeblocks:
-	.string "Nossa! Você viaja sozinho? Tao\n"
+	.string "Nossa! Você viaja sozinho? Tão\n"
 	.string "jovem! Muito bem!\p"
 	.string "Meus filhos podiam aprender umas\n"
 	.string "coisas com você.\p"
@@ -115,8 +115,8 @@ LilycoveCity_House3_Text_OhAreYouSure:
 	.string "sozinho, meu bem!$"
 
 LilycoveCity_House3_Text_ExplainPokeblocks:
-	.string "Que bom! Presta atençao, porque a\n"
-	.string "explicaçao é um pouco longa.\p"
+	.string "Que bom! Presta atenção, porque a\n"
+	.string "explicação é um pouco longa.\p"
 	.string "Todo {POKEBLOCK} tem um valor de\n"
 	.string "textura. Quanto menor esse valor,\l"
 	.string "melhor. Guarda isso!\p"
@@ -140,7 +140,7 @@ LilycoveCity_House3_Text_ExplainPokeblocks:
 	.string "{POKEBLOCK}S e uma família\l"
 	.string "carinhosa, o mundo seria mais\l"
 	.string "feliz.\p"
-	.string "Nao desiste, meu bem!$"
+	.string "Não desiste, meu bem!$"
 
 LilycoveCity_House3_Text_HappyToHaveQuadruplets:
 	.string "Quando minha esposa teve\n"

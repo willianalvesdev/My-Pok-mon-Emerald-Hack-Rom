@@ -34,7 +34,7 @@ Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
 	.string "A fechadura abriu com um clique!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-	.string "Poucos treinadores chegaram tao\n"
+	.string "Poucos treinadores chegaram tão\n"
 	.string "longe.$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
@@ -42,7 +42,7 @@ Route110_TrickHousePuzzle8_Text_VincentDefeat:
 	.string "forte...$"
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
-	.string "Você venceu o campeao da Liga\n"
+	.string "Você venceu o campeão da Liga\n"
 	.string "Pokémon? Aí é demais!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:

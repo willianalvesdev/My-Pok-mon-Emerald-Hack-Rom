@@ -12,7 +12,7 @@ MoveTutor_Text_SwaggerTeach:
 	.string "um dos seus Pokémon.$"
 
 MoveTutor_Text_SwaggerDeclined:
-	.string "Oque, não quer? Cadê a animaçao?$"
+	.string "Oque, não quer? Cadê a animação?$"
 
 MoveTutor_Text_SwaggerWhichMon:
 	.string "Certo, qual Pokémon quer aprender\n"
@@ -24,14 +24,14 @@ MoveTutor_Text_SwaggerTaught:
 
 MoveTutor_Text_RolloutTeach:
 	.string "Sabia que dá pra ir bem longe\n"
-	.string "nessa direçao sem precisar virar?\l"
+	.string "nessa direção sem precisar virar?\l"
 	.string "Acho que eu consigo até ir\l"
 	.string "rolando. Será que seu Pokémon\l"
 	.string "também quer rolar? Posso ensinar\l"
 	.string "Rollout pra ele.$"
 
 MoveTutor_Text_RolloutDeclined:
-	.string "Nao precisa ter vergonha. Bora\n"
+	.string "Não precisa ter vergonha. Bora\n"
 	.string "rolar!$"
 
 MoveTutor_Text_RolloutWhichMon:
@@ -57,13 +57,13 @@ MoveTutor_Text_FuryCutterWhichMon:
 	.string "aprender.$"
 
 MoveTutor_Text_FuryCutterTaught:
-	.string "Dá uma emoçao ver se o golpe vai\n"
+	.string "Dá uma emoção ver se o golpe vai\n"
 	.string "continuar acertando!$"
 
 MoveTutor_MimicTeach:
 	.string "Ah, jovem! Eu também sou jovem,\n"
 	.string "mas gosto de imitar o jeito de\l"
-	.string "falar dos velhos daqui. Entao me\l"
+	.string "falar dos velhos daqui. Então me\l"
 	.string "diga, jovem: aceita que eu ensine\l"
 	.string "Mimic a um Pokémon seu?$"
 
@@ -72,12 +72,12 @@ MoveTutor_MimicDeclined:
 	.string "pro seu Pokémon!$"
 
 MoveTutor_Text_MimicWhichMon:
-	.string "Fwofwo! Pois entao! Mostre qual\n"
+	.string "Fwofwo! Pois então! Mostre qual\n"
 	.string "Pokémon vai aprender.$"
 
 MoveTutor_Text_MimicTaught:
 	.string "Mimic tem seus segredos. Será que\n"
-	.string "você consegue imitar tao bem\l"
+	.string "você consegue imitar tão bem\l"
 	.string "quanto eu...?$"
 
 MoveTutor_Text_MetronomeTeach:
@@ -133,7 +133,7 @@ MoveTutor_Text_SubstituteTeach:
 	.string "a um Pokémon?$"
 
 MoveTutor_Text_SubstituteDeclined:
-	.string "Nao quer? Com esse golpe, o\n"
+	.string "Não quer? Com esse golpe, o\n"
 	.string "Pokémon faz uma cópia dele mesmo,\l"
 	.string "sabia?$"
 
@@ -147,13 +147,13 @@ MoveTutor_Text_SubstituteTaught:
 	.string "Espero que você também faça isso!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "Nao aguento mais! Não tem jeito!\n"
-	.string "Sou treinador do tipo Lutador. Nao\l"
+	.string "Não aguento mais! Não tem jeito!\n"
+	.string "Sou treinador do tipo Lutador. Não\l"
 	.string "consigo ganhar no ginásio de\l"
 	.string "Mossdeep de jeito nenhum! Argh!\l"
 	.string "Soco! Soco! Soco! Soco! Soco!\l"
 	.string "Soco! Oque foi? Não me olha assim!\l"
-	.string "Só tô batendo no chao! Quer que\l"
+	.string "Só tô batendo no chão! Quer que\l"
 	.string "eu ensine DynamicPunch pro seu\l"
 	.string "Pokémon?$"
 
@@ -173,7 +173,7 @@ MoveTutor_Text_DoubleEdgeTeach:
 	.string "Ai... O líder do ginásio de\n"
 	.string "Sootopolis é um encanto. O\l"
 	.string "problema é a quantidade de gente\l"
-	.string "querendo atençao dele. Esse charme\l"
+	.string "querendo atenção dele. Esse charme\l"
 	.string "é uma faca de dois gumes. Ele nem\l"
 	.string "me notou... Deixa eu ensinar\l"
 	.string "Double-Edge pro seu Pokémon, vai!$"
@@ -190,7 +190,7 @@ MoveTutor_Text_DoubleEdgeTaught:
 	.string "ficar forte!$"
 
 MoveTutor_Text_ExplosionTeach:
-	.string "Nao vou passar a vida toda parado\n"
+	.string "Não vou passar a vida toda parado\n"
 	.string "nesse fim de mundo. Você vai ver!\l"
 	.string "Vou pra cidade e fazer sucesso!\l"
 	.string "Vou causar uma Explosion de fama!\l"
@@ -202,7 +202,7 @@ MoveTutor_Text_ExplosionDeclined:
 	.string "eu moro no interior?$"
 
 MoveTutor_Text_ExplosionWhichMon:
-	.string "Muito bem! Explosion entao! Qual\n"
+	.string "Muito bem! Explosion então! Qual\n"
 	.string "Pokémon quer explodir?$"
 
 MoveTutor_Text_ExplosionTaught:

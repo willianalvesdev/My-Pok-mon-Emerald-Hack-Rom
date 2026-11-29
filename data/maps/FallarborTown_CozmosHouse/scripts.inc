@@ -75,11 +75,11 @@ FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
 	.string "Ah! Hein?\p"
 	.string "Esse item...\p"
-	.string "Nao pode ser!\p"
+	.string "Não pode ser!\p"
 	.string "É o METEORITE que o Team Magma\n"
 	.string "levou de METEOR FALLS?\p"
 	.string "Por favor, pode me dar ele?\p"
-	.string "Nao quero de graça. Que tal trocar\n"
+	.string "Não quero de graça. Que tal trocar\n"
 	.string "por esta TM?$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
@@ -99,7 +99,7 @@ FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
 	.string "PROF. COZMO: Por favor, pode me\n"
 	.string "dar aquele METEORITE?\p"
-	.string "Nao quero de graça. Que tal trocar\n"
+	.string "Não quero de graça. Que tal trocar\n"
 	.string "por esta TM?$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
@@ -109,9 +109,9 @@ FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
 	.string "Coitado do Professor COZMO... Ta\n"
-	.string "tao triste... Fico com pena dele.$"
+	.string "tão triste... Fico com pena dele.$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
-	.string "Olha o Professor COZMO... Ta tao\n"
+	.string "Olha o Professor COZMO... Ta tão\n"
 	.string "feliz! Acho uma graça.$"
 

@@ -938,12 +938,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner:
 	.string "{STR_VAR_2} venceu! Parabéns!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ:
-	.string "{PLAYER} é o campeao do Torneio de\n"
+	.string "{PLAYER} é o campeão do Torneio de\n"
 	.string "Batalha de Nível 50!\p"
 	.string "Parabéns!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp:
-	.string "{PLAYER} é o campeao do Torneio de\n"
+	.string "{PLAYER} é o campeão do Torneio de\n"
 	.string "Batalha de Nível Livre!\p"
 	.string "Parabéns!$"
 
@@ -951,18 +951,18 @@ BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait:
 	.string "Que final incrível! Os dois\n"
 	.string "Pokémon caíram ao mesmo tempo!\p"
 	.string "Nesse caso, as regras do Torneio\n"
-	.string "de Batalha deixam a decisao com os\l"
+	.string "de Batalha deixam a decisão com os\l"
 	.string "JUÍZES.\p"
 	.string "Esperem um pouco enquanto eles\n"
 	.string "avaliam a luta.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer:
-	.string "Os JUÍZES chegaram a uma decisao!\p"
+	.string "Os JUÍZES chegaram a uma decisão!\p"
 	.string "Quem venceu foi... Nossa! Foi\n"
 	.string "{STR_VAR_1}! Parabéns!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer:
-	.string "Os JUÍZES chegaram a uma decisao!\p"
+	.string "Os JUÍZES chegaram a uma decisão!\p"
 	.string "Quem venceu foi... Nossa! Foi\n"
 	.string "{PLAYER}! Parabéns!$"
 
@@ -971,7 +971,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_BrightNewHope:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RisingStar:
-	.string "Uma estrela em ascensao!\p"
+	.string "Uma estrela em ascensão!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship:
@@ -1000,12 +1000,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillLongHeldDreamComeTrue:
-	.string "Será que o sonho de ser campeao\n"
+	.string "Será que o sonho de ser campeão\n"
 	.string "finalmente vai se realizar?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion:
-	.string "O campeao invencível!\p"
+	.string "O campeão invencível!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer:
@@ -1019,12 +1019,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle:
-	.string "O atual campeao quer manter o\n"
+	.string "O atual campeão quer manter o\n"
 	.string "título!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FormerChampHasReturned:
-	.string "O antigo campeao voltou!\p"
+	.string "O antigo campeão voltou!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned:
@@ -1038,7 +1038,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillFormerChampRegainGlory:
-	.string "Será que o antigo campeao vai\n"
+	.string "Será que o antigo campeão vai\n"
 	.string "recuperar o título?\p"
 	.string "$"
 
@@ -1082,7 +1082,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker:
 	.string "Parabéns, TUCKER!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass:
-	.string "TUCKER: Regras sao regras! Deixa\n"
+	.string "TUCKER: Regras são regras! Deixa\n"
 	.string "eu ver seu FRONTIER PASS.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol:
@@ -1098,7 +1098,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime:
 BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched:
 	.string "Será que a sequência de vitórias\n"
 	.string "vai continuar? Confiança é o que\l"
-	.string "nao falta!$"
+	.string "não falta!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker:
 	.string "Senhoras e senhores! Crianças e\n"
@@ -1110,14 +1110,14 @@ BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker:
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro:
 	.string "TUCKER: Ah... O grito da torcida...\n"
-	.string "Toda essa empolgaçao... Que lugar\l"
+	.string "Toda essa empolgação... Que lugar\l"
 	.string "maravilhoso...\p"
 	.string "Para esse público, eu sou o DOME\n"
 	.string "ACE... Eu carrego os sonhos e as\l"
 	.string "esperanças deles... Não posso\l"
 	.string "sumir de vista...\p"
 	.string "Preciso brilhar! Cada vez mais!\n"
-	.string "Preciso iluminar todos que estao\l"
+	.string "Preciso iluminar todos que estão\l"
 	.string "aqui!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess:
@@ -1146,13 +1146,13 @@ BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter:
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ2:
-	.string "{PLAYER} é o campeao do Torneio de\n"
+	.string "{PLAYER} é o campeão do Torneio de\n"
 	.string "Batalha de Nível 50!\p"
 	.string "Parabéns!$"
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2:
-	.string "{PLAYER} é o campeao do Torneio de\n"
+	.string "{PLAYER} é o campeão do Torneio de\n"
 	.string "Batalha de Nível Livre!\p"
 	.string "Parabéns!$"
 
@@ -1163,7 +1163,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker:
 	.string "Que comece a batalha!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker:
-	.string "Os JUÍZES chegaram a uma decisao!\p"
+	.string "Os JUÍZES chegaram a uma decisão!\p"
 	.string "Quem venceu foi... Nossa! Foi o\n"
 	.string "nosso DOME ACE! Foi TUCKER!\p"
 	.string "Parabéns! Vamos aplaudir o DOME\n"
