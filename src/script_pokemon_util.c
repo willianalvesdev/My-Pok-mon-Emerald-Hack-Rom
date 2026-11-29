@@ -14,6 +14,7 @@
 #include "link_rfu.h"
 #include "main.h"
 #include "menu.h"
+#include "money.h"
 #include "overworld.h"
 #include "ow_abilities.h"
 #include "palette.h"
@@ -495,7 +496,7 @@ bool32 Script_ResetChosenMonEVs(void)
     return TRUE;
 }
 
-static enum MonDonationResult TryDonatePartyMon(u32 slot, bool32 confirm, enum Species requestedSpecies, enum Item reward, u16 quantity)
+static enum MonDonationResult CheckPartyMonRemoval(u32 slot, enum Species requestedSpecies, bool32 shinyOnly)
 {
     u32 partyCount = gPartiesCount[B_TRAINER_PLAYER];
     struct Pokemon *party = gParties[B_TRAINER_PLAYER];
@@ -506,26 +507,36 @@ static enum MonDonationResult TryDonatePartyMon(u32 slot, bool32 confirm, enum S
     enum Species species = GetMonData(mon, MON_DATA_SPECIES_OR_EGG);
     if (species == SPECIES_NONE || species == SPECIES_EGG)
         return MON_DONATION_INVALID;
-    if (requestedSpecies == SPECIES_NONE ? !IsMonShiny(mon) : species != requestedSpecies)
+    if ((requestedSpecies != SPECIES_NONE && species != requestedSpecies) || (shinyOnly && !IsMonShiny(mon)))
         return MON_DONATION_INVALID;
     if (GetMonData(mon, MON_DATA_HELD_ITEM) != ITEM_NONE)
         return MON_DONATION_HAS_ITEM;
 
-    bool32 hasPartner = FALSE;
     for (u32 i = 0; i < partyCount; i++)
     {
         if (i != slot && GetMonData(&party[i], MON_DATA_HP) != 0)
         {
             species = GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG);
             if (species != SPECIES_NONE && species != SPECIES_EGG)
-            {
-                hasPartner = TRUE;
-                break;
-            }
+                return MON_DONATION_OK;
         }
     }
-    if (!hasPartner)
-        return MON_DONATION_NEEDS_PARTNER;
+    return MON_DONATION_NEEDS_PARTNER;
+}
+
+static void RemoveChosenPartyMon(u32 slot)
+{
+    ZeroMonData(&gParties[B_TRAINER_PLAYER][slot]);
+    CompactPartySlots();
+    CalculatePlayerPartyCount();
+    UpdateFollowingPokemon();
+}
+
+static enum MonDonationResult TryDonatePartyMon(u32 slot, bool32 confirm, enum Species requestedSpecies, enum Item reward, u16 quantity)
+{
+    enum MonDonationResult result = CheckPartyMonRemoval(slot, requestedSpecies, requestedSpecies == SPECIES_NONE);
+    if (result != MON_DONATION_OK)
+        return result;
 
     if (reward != ITEM_NONE && !CheckBagHasSpace(reward, quantity))
         return MON_DONATION_BAG_FULL;
@@ -535,11 +546,91 @@ static enum MonDonationResult TryDonatePartyMon(u32 slot, bool32 confirm, enum S
     if (reward != ITEM_NONE && !AddBagItem(reward, quantity))
         return MON_DONATION_BAG_FULL;
 
-    ZeroMonData(mon);
-    CompactPartySlots();
-    CalculatePlayerPartyCount();
-    UpdateFollowingPokemon();
+    RemoveChosenPartyMon(slot);
     return MON_DONATION_OK;
+}
+
+static u32 GetPartyMonSalePrice(struct Pokemon *mon)
+{
+    enum Species species = SanitizeSpeciesId(GetMonData(mon, MON_DATA_SPECIES));
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+    u32 basePrice = GetSpeciesBaseStatTotal(species) * 5;
+    u32 level = GetMonData(mon, MON_DATA_LEVEL);
+    u32 ivSum = 0;
+    for (u32 stat = 0; stat < NUM_STATS; stat++)
+        ivSum += GetMonData(mon, MON_DATA_HP_IV + stat);
+
+    u32 specialMultiplier = 1;
+    if (info->isMythical)
+        specialMultiplier = 8;
+    else if (info->isRestrictedLegendary || info->isSubLegendary)
+        specialMultiplier = 5;
+
+    u32 shinyMultiplier = 1;
+    if (IsMonShiny(mon))
+        shinyMultiplier = (specialMultiplier == 1) ? 4 : 3;
+
+    // Express level, rarity, and IV multipliers as fractions and round only the final price.
+    u32 denominator = 50 * 255 * 465;
+    u64 numerator = (u64)basePrice * (25 + 2 * level) * (255 + 3 * (255 - info->catchRate))
+                  * (372 + ivSum) * specialMultiplier * shinyMultiplier;
+    return (numerator + denominator / 2) / denominator;
+}
+
+void Script_TrySellPartyMon(struct ScriptContext *ctx)
+{
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE);
+
+    u32 slot = gSpecialVar_0x8004;
+    gSpecialVar_Result = CheckPartyMonRemoval(slot, SPECIES_NONE, FALSE);
+    if (gSpecialVar_Result != MON_DONATION_OK)
+        return;
+
+    u32 price = GetPartyMonSalePrice(&gParties[B_TRAINER_PLAYER][slot]);
+    if (!gSpecialVar_0x8005)
+    {
+        ConvertIntToDecimalStringN(gStringVar2, price, STR_CONV_MODE_LEFT_ALIGN, CountDigits(price));
+        return;
+    }
+
+    u32 *money = &gSaveBlock1Ptr->money;
+    u32 cashRoom = MAX_MONEY - min(GetMoney(money), MAX_MONEY);
+    u32 cash = price;
+    u16 bigNuggets = 0;
+    u16 nuggets = 0;
+    if (price > cashRoom)
+    {
+        if (price % NUGGET_EXCHANGE_VALUE > cashRoom)
+        {
+            gSpecialVar_Result = MON_SALE_WALLET_FULL;
+            return;
+        }
+
+        // Round up the gold portion so the remainder fits in the wallet exactly.
+        u32 gold = (price - cashRoom + NUGGET_EXCHANGE_VALUE - 1)
+                 / NUGGET_EXCHANGE_VALUE * NUGGET_EXCHANGE_VALUE;
+        bigNuggets = gold / BIG_NUGGET_EXCHANGE_VALUE;
+        nuggets = gold % BIG_NUGGET_EXCHANGE_VALUE / NUGGET_EXCHANGE_VALUE;
+        cash -= gold;
+
+        // Both items share one pocket. Roll back if the second denomination doesn't fit.
+        struct ItemSlot originalItems[BAG_ITEMS_COUNT];
+        memcpy(originalItems, gSaveBlock1Ptr->bag.items, sizeof(originalItems));
+        if ((bigNuggets && !AddBagItem(ITEM_BIG_NUGGET, bigNuggets))
+         || (nuggets && !AddBagItem(ITEM_NUGGET, nuggets)))
+        {
+            memcpy(gSaveBlock1Ptr->bag.items, originalItems, sizeof(originalItems));
+            gSpecialVar_Result = MON_DONATION_BAG_FULL;
+            return;
+        }
+    }
+
+    AddMoney(money, cash);
+    gSpecialVar_0x8006 = (bigNuggets != 0 || nuggets != 0);
+    ConvertIntToDecimalStringN(gStringVar1, cash, STR_CONV_MODE_LEFT_ALIGN, MAX_MONEY_DIGITS);
+    ConvertIntToDecimalStringN(gStringVar2, bigNuggets, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar3, nuggets, STR_CONV_MODE_LEFT_ALIGN, 1);
+    RemoveChosenPartyMon(slot);
 }
 
 void Script_TryDonateShinyMon(struct ScriptContext *ctx)

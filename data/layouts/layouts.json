@@ -9466,6 +9466,17 @@
       "border_filepath": "data/layouts/Route131_MintShop/border.bin",
       "blockdata_filepath": "data/layouts/Route131_MintShop/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE124_POKEMON_BUYER_HOUSE",
+      "name": "Route124_PokemonBuyerHouse_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Route124_PokemonBuyerHouse/border.bin",
+      "blockdata_filepath": "data/layouts/Route124_PokemonBuyerHouse/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

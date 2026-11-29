@@ -258,6 +258,13 @@
       "elevation": 3,
       "dest_map": "MAP_ROUTE124_FISHERMANS_HOUSE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE124_POKEMON_BUYER_HOUSE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -301,6 +308,14 @@
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route124_EventScript_FishermansHouseSign"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 25,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Route124_PokemonBuyerHouse_EventScript_Sign"
     }
   ],
   "region": "REGION_HOENN"
