@@ -151,6 +151,13 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE131_APRICORN_WORKSHOP",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE131_MINT_SHOP",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

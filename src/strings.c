@@ -408,24 +408,24 @@ const u8 gText_EggWillHatchSoon[] = _("Ele se mexe de vez em quando. Deve\n"
 const u8 gText_EggAboutToHatch[] = _("Está fazendo barulho. Vai chocar a\n"
         "qualquer momento!");
 const u8 gText_HMMovesCantBeForgotten2[] = _("Não pode esquecer golpes de HM agora.");
-const u8 gText_XNatureMetAtYZ[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNatureMetAtYZ[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "Encontrado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n"
         "{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}.");
-const u8 gText_XNatureHatchedAtYZ[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNatureHatchedAtYZ[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "hatched at {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n"
         "{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}.");
-const u8 gText_XNatureObtainedInTrade[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNatureObtainedInTrade[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "obtained in a trade.");
-const u8 gText_XNatureFatefulEncounter[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNatureFatefulEncounter[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "obtained in a fateful\n"
         "encounter at {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
-const u8 gText_XNatureProbablyMetAt[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNatureProbablyMetAt[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "Encontrado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n"
         "{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}.");
-const u8 gText_XNature[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature");
-const u8 gText_XNatureMetSomewhereAt[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNature[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature");
+const u8 gText_XNatureMetSomewhereAt[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "met somewhere at {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
-const u8 gText_XNatureHatchedSomewhereAt[] = _("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
+const u8 gText_XNatureHatchedSomewhereAt[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "hatched somewhere at {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
 const u8 gText_OddEggFoundByCouple[] = _("Um ovo Pokémon estranho encontrado\n"
         "pelo casal do Day Care.");

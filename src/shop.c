@@ -112,6 +112,7 @@ struct ShopData
 #if defined(EMERALD)
 extern const u16 LilycoveCity_DepartmentStore_4F_Pokemart_EvolutionItems[];
 extern const u16 SlateportCity_Pokemart_RareBerries[];
+extern const u16 Route131_MintShop_Pokemart_Mints[];
 #endif
 
 static EWRAM_DATA struct MartInfo sMartInfo = {0};
@@ -397,7 +398,7 @@ static void SetShopItemsForSale(const u16 *items)
 #if defined(EMERALD)
     if (items == LilycoveCity_DepartmentStore_4F_Pokemart_EvolutionItems)
         sMartInfo.fixedBuyPrice = 4000;
-    else if (items == SlateportCity_Pokemart_RareBerries)
+    else if (items == SlateportCity_Pokemart_RareBerries || items == Route131_MintShop_Pokemart_Mints)
         sMartInfo.fixedBuyPrice = 20000;
 #endif
 

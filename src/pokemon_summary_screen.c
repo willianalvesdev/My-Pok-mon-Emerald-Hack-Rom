@@ -611,6 +611,8 @@ static const struct WindowTemplate sSummaryTemplate[] =
     },
     [PSS_LABEL_WINDOW_END] = DUMMY_WIN_TEMPLATE
 };
+#define SUMMARY_YELLOW_TEXT_PALETTE 9
+
 static const struct WindowTemplate sPageInfoTemplate[] =
 {
     [PSS_DATA_WINDOW_INFO_ORIGINAL_TRAINER] = {
@@ -646,12 +648,10 @@ static const struct WindowTemplate sPageInfoTemplate[] =
         .tilemapTop = 14,
         .width = 18,
         .height = 6,
-        .paletteNum = 6,
+        .paletteNum = SUMMARY_YELLOW_TEXT_PALETTE,
         .baseBlock = 575,
     },
 };
-#define SKILLS_STATS_PALETTE 9
-
 static const struct WindowTemplate sPageSkillsTemplate[] =
 {
     [PSS_DATA_WINDOW_SKILLS_HELD_ITEM] = {
@@ -678,7 +678,7 @@ static const struct WindowTemplate sPageSkillsTemplate[] =
         .tilemapTop = 7,
         .width = 6,
         .height = 6,
-        .paletteNum = SKILLS_STATS_PALETTE,
+        .paletteNum = SUMMARY_YELLOW_TEXT_PALETTE,
         .baseBlock = 507,
     },
     [PSS_DATA_WINDOW_SKILLS_STATS_RIGHT] = {
@@ -687,7 +687,7 @@ static const struct WindowTemplate sPageSkillsTemplate[] =
         .tilemapTop = 7,
         .width = 3,
         .height = 6,
-        .paletteNum = SKILLS_STATS_PALETTE,
+        .paletteNum = SUMMARY_YELLOW_TEXT_PALETTE,
         .baseBlock = 543,
     },
     [PSS_DATA_WINDOW_EXP] = {
@@ -770,7 +770,8 @@ static const TaskFunc sTextPrinterTasks[] =
 
 static const u8 sText_Relearn[] = _("{START_BUTTON}"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
 
-static const u8 sMemoNatureTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
+static const u8 sMemoRedTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
+static const u8 sMemoMintNatureTextColor[] = _("{COLOR DYNAMIC_COLOR6}{SHADOW DARK_GRAY}");
 static const u8 sMemoMiscTextColor[] = _("{COLOR WHITE}{SHADOW DARK_GRAY}"); // This is also affected by palettes, apparently
 static const u8 sStatsLeftColumnLayout[] = _("{DYNAMIC 0}/{DYNAMIC 1}\n{DYNAMIC 2}\n{DYNAMIC 3}");
 static const u8 sStatsLeftIVEVColumnLayout[] = _("{DYNAMIC 0}\n{DYNAMIC 1}\n{DYNAMIC 2}");
@@ -1458,9 +1459,9 @@ static bool8 DecompressGraphics(void)
         break;
     case 6:
         LoadPalette(gSummaryScreen_Pal, BG_PLTT_ID(0), 8 * PLTT_SIZE_4BPP);
-        LoadPalette(gSummaryScreen_Pal + BG_PLTT_ID(6), BG_PLTT_ID(SKILLS_STATS_PALETTE), PLTT_SIZE_4BPP);
-        const u16 trainedIvYellow = RGB(24, 18, 0);
-        LoadPalette(&trainedIvYellow, BG_PLTT_ID(SKILLS_STATS_PALETTE) + 15, sizeof(trainedIvYellow));
+        LoadPalette(gSummaryScreen_Pal + BG_PLTT_ID(6), BG_PLTT_ID(SUMMARY_YELLOW_TEXT_PALETTE), PLTT_SIZE_4BPP);
+        const u16 yellowText = RGB(24, 18, 0);
+        LoadPalette(&yellowText, BG_PLTT_ID(SUMMARY_YELLOW_TEXT_PALETTE) + 15, sizeof(yellowText));
         LoadPalette(&gPPTextPalette, BG_PLTT_ID(8) + 1, PLTT_SIZEOF(16 - 1));
         sMonSummaryScreen->switchCounter++;
         break;
@@ -3539,7 +3540,7 @@ static void BufferMonTrainerMemo(void)
     const u8 *text;
 
     DynamicPlaceholderTextUtil_Reset();
-    DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, sMemoNatureTextColor);
+    DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, sMemoRedTextColor);
     DynamicPlaceholderTextUtil_SetPlaceholderPtr(1, sMemoMiscTextColor);
     BufferNatureString();
 
@@ -3592,8 +3593,10 @@ static void PrintMonTrainerMemo(void)
 
 static void BufferNatureString(void)
 {
-    struct PokemonSummaryScreenData *sumStruct = sMonSummaryScreen;
-    DynamicPlaceholderTextUtil_SetPlaceholderPtr(2, gNaturesInfo[sumStruct->summary.nature].name);
+    const struct PokeSummary *sum = &sMonSummaryScreen->summary;
+    bool32 wasMinted = sMonSummaryScreen->currentMon.box.wasMinted || sum->mintNature != sum->nature;
+    DynamicPlaceholderTextUtil_SetPlaceholderPtr(6, wasMinted ? sMemoMintNatureTextColor : sMemoRedTextColor);
+    DynamicPlaceholderTextUtil_SetPlaceholderPtr(2, gNaturesInfo[sum->mintNature].name);
     DynamicPlaceholderTextUtil_SetPlaceholderPtr(5, gText_EmptyString5);
 }
 

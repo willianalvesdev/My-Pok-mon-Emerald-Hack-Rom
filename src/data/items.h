@@ -1436,9 +1436,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Lonely Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Attack and\n"
-        "lowers Defense."),
+        .description = COMPOUND_STRING("Aumenta o Ataque.\n"
+        "Reduz a Defesa."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1453,9 +1452,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Adamant Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Attack and\n"
-        "lowers Sp. Atk."),
+        .description = COMPOUND_STRING("Aumenta o Ataque.\n"
+        "Reduz o SP.ATQ."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1470,9 +1468,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Naughty Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Attack and\n"
-        "lowers Sp. Def."),
+        .description = COMPOUND_STRING("Aumenta o Ataque.\n"
+        "Reduz a SP.DEF."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1487,9 +1484,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Brave Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Attack and\n"
-        "lowers Speed."),
+        .description = COMPOUND_STRING("Aumenta o Ataque.\n"
+        "Reduz a Velocidade."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1504,9 +1500,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Bold Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Defense\n"
-        "and lowers Attack."),
+        .description = COMPOUND_STRING("Aumenta a Defesa.\n"
+        "Reduz o Ataque."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1521,9 +1516,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Impish Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Defense\n"
-        "and lowers Sp. Atk."),
+        .description = COMPOUND_STRING("Aumenta a Defesa.\n"
+        "Reduz o SP.ATQ."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1538,9 +1532,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Lax Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Defense\n"
-        "and lowers Sp. Def."),
+        .description = COMPOUND_STRING("Aumenta a Defesa.\n"
+        "Reduz a SP.DEF."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1555,9 +1548,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Relaxed Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Defense\n"
-        "and lowers Speed."),
+        .description = COMPOUND_STRING("Aumenta a Defesa.\n"
+        "Reduz a Velocidade."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1572,9 +1564,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Modest Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Atk and\n"
-        "lowers Attack."),
+        .description = COMPOUND_STRING("Aumenta o SP.ATQ.\n"
+        "Reduz o Ataque."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1589,9 +1580,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Mild Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Atk and\n"
-        "lowers Defense."),
+        .description = COMPOUND_STRING("Aumenta o SP.ATQ.\n"
+        "Reduz a Defesa."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1606,9 +1596,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Rash Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Atk and\n"
-        "lowers Sp. Def."),
+        .description = COMPOUND_STRING("Aumenta o SP.ATQ.\n"
+        "Reduz a SP.DEF."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1623,9 +1612,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Quiet Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Atk and\n"
-        "lowers Speed."),
+        .description = COMPOUND_STRING("Aumenta o SP.ATQ.\n"
+        "Reduz a Velocidade."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1640,9 +1628,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Calm Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Def and\n"
-        "lowers Attack."),
+        .description = COMPOUND_STRING("Aumenta a SP.DEF.\n"
+        "Reduz o Ataque."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1657,9 +1644,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Gentle Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Def and\n"
-        "lowers Defense."),
+        .description = COMPOUND_STRING("Aumenta a SP.DEF.\n"
+        "Reduz a Defesa."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1674,9 +1660,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Careful Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Def and\n"
-        "lowers Sp. Atk."),
+        .description = COMPOUND_STRING("Aumenta a SP.DEF.\n"
+        "Reduz o SP.ATQ."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1691,9 +1676,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Sassy Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Sp. Def and\n"
-        "lowers Speed."),
+        .description = COMPOUND_STRING("Aumenta a SP.DEF.\n"
+        "Reduz a Velocidade."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1708,9 +1692,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Timid Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Speed and\n"
-        "lowers Attack."),
+        .description = COMPOUND_STRING("Sobe a Velocidade.\n"
+        "Reduz o Ataque."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1725,9 +1708,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Hasty Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Speed and\n"
-        "lowers Defense."),
+        .description = COMPOUND_STRING("Sobe a Velocidade.\n"
+        "Reduz a Defesa."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1742,9 +1724,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Jolly Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Speed and\n"
-        "lowers Sp. Atk."),
+        .description = COMPOUND_STRING("Sobe a Velocidade.\n"
+        "Reduz o SP.ATQ."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1759,9 +1740,8 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Naive Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "raises Speed and\n"
-        "lowers Sp. Def."),
+        .description = COMPOUND_STRING("Sobe a Velocidade.\n"
+        "Reduz a SP.DEF."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1776,9 +1756,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Serious Mint"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
-        .description = COMPOUND_STRING("When smelled, it\n"
-        "makes a Pokémon's\n"
-        "stats grow"),
+        .description = COMPOUND_STRING("Anula os bônus e\n"
+        "as reduções da\n"
+        "Nature."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
