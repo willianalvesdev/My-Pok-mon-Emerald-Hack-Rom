@@ -25,12 +25,12 @@ MossdeepCity_House1_Text_HmmYourPokemon:
 	.string "Hum! Seu {STR_VAR_1}...$"
 
 MossdeepCity_House1_Text_ItLikesXPokeblocks:
-	.string "Gosta de {STR_VAR_1}S, nao é?\p"
+	.string "Gosta de {STR_VAR_1}S, não é?\p"
 	.string "Tenho certeza! Gosta muito de\n"
 	.string "{STR_VAR_1}S!$"
 
 MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks:
-	.string "Parece que nao tem preferência por\n"
+	.string "Parece que não tem preferência por\n"
 	.string "nenhum tipo de {POKEBLOCK}.$"
 
 MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:

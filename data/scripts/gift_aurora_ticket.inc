@@ -43,7 +43,7 @@ sText_AuroraTicketForYou:
 sText_AuroraTicketUseAtPort:
 	.string "Parece que pode ser usado no\n"
 	.string "porto de Lilycove City.\p"
-	.string "Por que nao vai lá descobrir?$"
+	.string "Por que não vai lá descobrir?$"
 
 sText_AuroraTicketThankYou:
 	.string "Obrigado por usar o sistema\n"

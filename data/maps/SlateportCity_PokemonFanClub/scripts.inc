@@ -291,7 +291,7 @@ SlateportCity_PokemonFanClub_Text_HmHmISee:
 	.string "Hum, hum... Entendo...$"
 
 SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
-	.string "Hum... Nao ta ruim, mas também nao\n"
+	.string "Hum... Não ta ruim, mas também nao\n"
 	.string "ta bom...\p"
 	.string "Você precisa se esforçar mais pra\n"
 	.string "cuidar deste Pokémon!\p"
@@ -300,7 +300,7 @@ SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
 SlateportCity_PokemonFanClub_Text_NoSpaceForReward:
 	.string "Ah... Seu Pokémon ta crescendo bem\n"
 	.string "e você merece um presente.\p"
-	.string "Mas sua bolsa nao tem espaço.$"
+	.string "Mas sua bolsa não tem espaço.$"
 
 SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis:
 	.string "Seu {STR_VAR_1} ta crescendo\n"
@@ -337,7 +337,7 @@ SlateportCity_PokemonFanClub_Text_ExplainYellowScarf:
 	.string "dele!$"
 
 SlateportCity_PokemonFanClub_Text_NothingElseToGiveYou:
-	.string "Desculpa, nao tenho mais nada pra\n"
+	.string "Desculpa, não tenho mais nada pra\n"
 	.string "dar! Nada mesmo!\p"
 	.string "Você tem o dom de cuidar dos\n"
 	.string "Pokémon sem precisar de item\l"
@@ -370,7 +370,7 @@ SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
 	.string "chateado.\p"
 	.string "Pode começar a confiar menos em\n"
 	.string "você.\p"
-	.string "Ou seja, nao vai gostar tanto\n"
+	.string "Ou seja, não vai gostar tanto\n"
 	.string "assim de você.$"
 
 SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein:

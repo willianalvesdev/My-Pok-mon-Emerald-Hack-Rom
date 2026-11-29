@@ -84,7 +84,7 @@ Route111_WinstrateFamilysHouse_Text_StrongerFamilyMembers:
 	.string "a vovó.$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrong:
-	.string "Você é forte, nao tem dúvida.\p"
+	.string "Você é forte, não tem dúvida.\p"
 	.string "Mas, se enfrentar meu neto, vai\n"
 	.string "acabar chorando de raiva.\p"
 	.string "Ele é mais forte que qualquer\n"

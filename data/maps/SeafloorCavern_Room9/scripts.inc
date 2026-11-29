@@ -271,7 +271,7 @@ SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
 	.string "Oque?! Chove muito mais do que\n"
 	.string "esperávamos? Vocês estao em\l"
 	.string "perigo?\p"
-	.string "Nao pode ser... Isso nao é\n"
+	.string "Nao pode ser... Isso não é\n"
 	.string "possível...\p"
 	.string "Fiquem aí e acompanhem a situaçao!$"
 
@@ -285,14 +285,14 @@ SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
 
 SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
 	.string "MAXIE: Oque você fez, Archie?\p"
-	.string "Finalmente acordou Kyogre, nao é?\p"
+	.string "Finalmente acordou Kyogre, não é?\p"
 	.string "Oque vai acontecer se esta chuva\n"
 	.string "nunca parar?\p"
 	.string "Os continentes vao afundar no\n"
 	.string "mar...$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
-	.string "ARCHIE: O-oque?! Nao venha agir\n"
+	.string "ARCHIE: O-oque?! Não venha agir\n"
 	.string "como se fosse melhor que eu!\p"
 	.string "Nao foi a Team Magma que provocou\n"
 	.string "a fúria de Groudon?\p"
@@ -301,7 +301,7 @@ SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
 	.string "Eu deveria conseguir...$"
 
 SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
-	.string "MAXIE: Nao temos tempo pra\n"
+	.string "MAXIE: Não temos tempo pra\n"
 	.string "discutir aqui!\p"
 	.string "Saia e veja com seus próprios\n"
 	.string "olhos!\p"

@@ -48,7 +48,7 @@ AbandonedShip_Rooms_1F_Text_ThaliaDefeat:
 AbandonedShip_Rooms_1F_Text_ThaliaPostBattle:
 	.string "O homem na porta ao lado...\p"
 	.string "Ele diz que está só de passagem,\n"
-	.string "mas nao sei se isso é verdade.$"
+	.string "mas não sei se isso é verdade.$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRegister:
 	.string "Você é um treinador muito casca\n"
@@ -60,7 +60,7 @@ AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro:
 	.string "aqui? Você é bem enxerido!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat:
-	.string "Você nao apela demais?$"
+	.string "Você não apela demais?$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostRematch:
 	.string "Tenho certeza que aquele viado\n"
@@ -77,6 +77,6 @@ AbandonedShip_Rooms_1F_Text_DemetriusDefeat:
 
 AbandonedShip_Rooms_1F_Text_DemetriusPostBattle:
 	.string "Acabei com o cartao de crédito\n"
-	.string "dela em robux, por favor nao diga\l"
+	.string "dela em robux, por favor não diga\l"
 	.string "onde eu estou$"
 

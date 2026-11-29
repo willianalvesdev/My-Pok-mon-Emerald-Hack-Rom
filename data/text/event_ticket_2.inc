@@ -53,7 +53,7 @@ EventTicket_Text_OddTicketsWhereTo:
 NavelRock_Harbor_Text_SailorReturn:
 	.string "Ouviu isso? Aquele som baixo vindo\n"
 	.string "lá do fundo.\p"
-	.string "Tem certeza que é seguro? Nao é\n"
+	.string "Tem certeza que é seguro? Não é\n"
 	.string "melhor ir embora?$"
 
 FarawayIsland_Entrance_Text_Sign:

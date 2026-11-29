@@ -239,7 +239,7 @@ BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere:
 
 BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure:
 	.string "Jovem...\p"
-	.string "Explorar nao é uma das melhores\n"
+	.string "Explorar não é uma das melhores\n"
 	.string "aventuras que existem?\p"
 	.string "Seu raciocínio!\p"
 	.string "Sua força!\p"

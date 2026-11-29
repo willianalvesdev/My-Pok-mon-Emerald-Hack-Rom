@@ -170,7 +170,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
 	.string "Já deu uma olhada nas pinturas?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
-	.string "Ah, entao nao vou atrapalhar. Pode\n"
+	.string "Ah, entao não vou atrapalhar. Pode\n"
 	.string "olhar com calma.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
@@ -231,7 +231,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
 	.string "É uma placa enorme de pedra. Tem\n"
 	.string "desenhos de Pokémon e muitos\l"
 	.string "símbolos pequenos de uma língua\l"
-	.string "antiga que você nao consegue ler.$"
+	.string "antiga que você não consegue ler.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
 	.string "Hum... Que obras maravilhosas...$"

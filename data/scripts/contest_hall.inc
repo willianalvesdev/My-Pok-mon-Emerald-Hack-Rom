@@ -1358,7 +1358,7 @@ LilycoveCity_ContestLobby_EventScript_DelayForRSPlayer::
 LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
 	.string "Oi! Aqui é a recepçao dos\n"
 	.string "concursos Pokémon.\p"
-	.string "Parece que você ainda nao tem uma\n"
+	.string "Parece que você ainda não tem uma\n"
 	.string "caixa de {POKEBLOCK}.\p"
 	.string "Entao precisamos dar isto a você!$"
 
@@ -1431,11 +1431,11 @@ LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank:
 	.string "pode participar deste nível...$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart:
-	.string "Desculpa, um ovo nao pode\n"
+	.string "Desculpa, um ovo não pode\n"
 	.string "participar de concursos Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_MonInNoConditionForContest:
-	.string "Seu Pokémon nao está em condiçoes\n"
+	.string "Seu Pokémon não está em condiçoes\n"
 	.string "de participar de um concurso...$"
 
 LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
@@ -1647,11 +1647,11 @@ LilycoveCity_ContestLobby_Text_EnterWhichContest3:
 	.string "Em qual concurso quer participar?$"
 
 LilycoveCity_ContestLobby_Text_MonInNoCondition2:
-	.string "Seu Pokémon nao está em condiçoes\n"
+	.string "Seu Pokémon não está em condiçoes\n"
 	.string "de participar de um concurso...$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart2:
-	.string "Desculpa, um ovo nao pode\n"
+	.string "Desculpa, um ovo não pode\n"
 	.string "participar de concursos Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon3:
@@ -1699,7 +1699,7 @@ LilycoveCity_ContestLobby_Text_ExplainEMode:
 	.string "Se faltarem participantes, os\n"
 	.string "treinadores do salao completam o\l"
 	.string "grupo de quatro.\p"
-	.string "E-MODE nao está disponível em\n"
+	.string "E-MODE não está disponível em\n"
 	.string "Pokémon Ruby ou Sapphire.$"
 
 LilycoveCity_ContestLobby_Text_ExplainGMode:
@@ -1713,7 +1713,7 @@ LilycoveCity_ContestLobby_Text_ExplainGMode:
 	.string "jogadores no Ruby ou Sapphire.$"
 
 LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode:
-	.string "Desculpa, G-MODE nao funciona com\n"
+	.string "Desculpa, G-MODE não funciona com\n"
 	.string "Wireless Adapter.\p"
 	.string "Escolha E-MODE ou tente de novo\n"
 	.string "com um cabo GBA Game Link.$"

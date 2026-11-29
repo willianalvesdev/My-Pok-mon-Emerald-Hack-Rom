@@ -389,7 +389,7 @@ MossdeepCity_Gym_Text_GymGuidePostVictory:
 MossdeepCity_Gym_Text_PrestonIntro:
 	.string "Uma batalha depende da força do\n"
 	.string "espírito! Quem tem o espírito\l"
-	.string "fraco nao vence!$"
+	.string "fraco não vence!$"
 
 MossdeepCity_Gym_Text_PrestonDefeat:
 	.string "Perdi! Preciso fortalecer meu\n"
@@ -427,13 +427,13 @@ MossdeepCity_Gym_Text_BlakePostBattle:
 	.string "este pedacinho de poeira...\p"
 	.string "Fuuuuuuuh!\p"
 	.string "...\p"
-	.string "Nao tô trapaceando! Eu nao soprei,\n"
+	.string "Nao tô trapaceando! Eu não soprei,\n"
 	.string "juro!$"
 
 MossdeepCity_Gym_Text_HannahIntro:
-	.string "Quando perder pra mim, nao fica\n"
+	.string "Quando perder pra mim, não fica\n"
 	.string "triste.\p"
-	.string "Você nao é fraco. Eu que sou\n"
+	.string "Você não é fraco. Eu que sou\n"
 	.string "forte demais!$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
@@ -469,7 +469,7 @@ MossdeepCity_Gym_Text_MauraDefeat:
 MossdeepCity_Gym_Text_MauraPostBattle:
 	.string "Um bom futuro espera quem se\n"
 	.string "esforça.\p"
-	.string "Quem nao faz nada acaba se\n"
+	.string "Quem não faz nada acaba se\n"
 	.string "arrependendo.\p"
 	.string "Cada um colhe oque planta...$"
 
@@ -483,7 +483,7 @@ MossdeepCity_Gym_Text_SylviaDefeat:
 MossdeepCity_Gym_Text_SylviaPostBattle:
 	.string "Como ousou me vencer...?\p"
 	.string "Se alguma coisa ruim acontecer com\n"
-	.string "você, a culpa nao é minha...$"
+	.string "você, a culpa não é minha...$"
 
 MossdeepCity_Gym_Text_NateIntro:
 	.string "Hohoho.\p"
@@ -495,7 +495,7 @@ MossdeepCity_Gym_Text_NateDefeat:
 	.string "fantástico!$"
 
 MossdeepCity_Gym_Text_NatePostBattle:
-	.string "E-eu nao me abalo com uma\n"
+	.string "E-eu não me abalo com uma\n"
 	.string "derrota... P-por pior que seja.$"
 
 MossdeepCity_Gym_Text_KathleenIntro:
@@ -511,7 +511,7 @@ MossdeepCity_Gym_Text_KathleenPostBattle:
 
 MossdeepCity_Gym_Text_CliffordIntro:
 	.string "Posso já ter passado da minha\n"
-	.string "melhor fase, mas é bom nao me\l"
+	.string "melhor fase, mas é bom não me\l"
 	.string "tratar como um coitado.$"
 
 MossdeepCity_Gym_Text_CliffordDefeat:
@@ -519,11 +519,11 @@ MossdeepCity_Gym_Text_CliffordDefeat:
 	.string "jovem!$"
 
 MossdeepCity_Gym_Text_CliffordPostBattle:
-	.string "Parece que nao consegui acompanhar\n"
+	.string "Parece que não consegui acompanhar\n"
 	.string "sua energia.$"
 
 MossdeepCity_Gym_Text_MaceyIntro:
-	.string "Você nao vai chegar até o final!\n"
+	.string "Você não vai chegar até o final!\n"
 	.string "Nao se depender de mim!$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
@@ -554,7 +554,7 @@ MossdeepCity_Gym_Text_TateAndLizaIntro:
 	.string "mesmo ginásio?\p"
 	.string "TATE: Somos gêmeos! LIZA: Somos\n"
 	.string "gêmeos!\p"
-	.string "TATE: Nao precisamos falar\n"
+	.string "TATE: Não precisamos falar\n"
 	.string "porque... LIZA: Cada um consegue\l"
 	.string "saber...\p"
 	.string "TATE: Oque o outro ta pensando...\n"
@@ -565,7 +565,7 @@ MossdeepCity_Gym_Text_TateAndLizaIntro:
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
 	.string "TATE: Oque?! Nossa parceria...\n"
 	.string "LIZA: Foi vencida!\p"
-	.string "TATE: Nao tem jeito. Você\n"
+	.string "TATE: Não tem jeito. Você\n"
 	.string "ganhou... LIZA: Entao aceite isto\l"
 	.string "pelo seu esforço.$"
 
@@ -607,7 +607,7 @@ MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
 	.string "ginásio?\p"
 	.string "TATE: Opa, você só tem um... LIZA:\n"
 	.string "Pokémon pronto pra batalhar.\p"
-	.string "TATE: Assim nao podemos lutar!\p"
+	.string "TATE: Assim não podemos lutar!\p"
 	.string "LIZA: Traga mais Pokémon se quiser\n"
 	.string "desafiar a gente.$"
 

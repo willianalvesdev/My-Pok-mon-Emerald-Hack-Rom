@@ -65,7 +65,7 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
-	.string "PROF. COZMO: Ah... Eu nao devia\n"
+	.string "PROF. COZMO: Ah... Eu não devia\n"
 	.string "ter caído na conversa do Team\l"
 	.string "Magma e contado onde encontrar\l"
 	.string "METEORITES...\p"

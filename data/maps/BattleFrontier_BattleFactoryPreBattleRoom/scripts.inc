@@ -570,7 +570,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType:
 	.string "usar bem Pokémon do tipo Aço.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite:
-	.string "Parece que esse treinador nao tem\n"
+	.string "Parece que esse treinador não tem\n"
 	.string "um tipo favorito.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady:
@@ -648,5 +648,5 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
 	.string "Tudo pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
-	.string "Desculpe, mas nao posso dar\n"
+	.string "Desculpe, mas não posso dar\n"
 	.string "informaçoes sobre o FACTORY HEAD.$"

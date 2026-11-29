@@ -40,11 +40,11 @@ MagmaHideout_2F_2R_Text_Grunt6Intro:
 	.string "entrado pra Team Aqua...$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
-	.string "É, acho que a Team Magma nao é\n"
+	.string "É, acho que a Team Magma não é\n"
 	.string "pra mim...$"
 
 MagmaHideout_2F_2R_Text_Grunt6PostBattle:
-	.string "Você nao sente falta do mar num\n"
+	.string "Você não sente falta do mar num\n"
 	.string "lugar desses?\p"
 	.string "Eu aceito até uma bacia.$"
 

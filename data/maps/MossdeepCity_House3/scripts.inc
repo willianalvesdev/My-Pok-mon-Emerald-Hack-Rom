@@ -41,7 +41,7 @@ MossdeepCity_House3_Text_TryDroppingRodInWater:
 	.string "vê oque aparece!$"
 
 MossdeepCity_House3_Text_DontYouLikeToFish:
-	.string "Hein? Você nao gosta de pescar?$"
+	.string "Hein? Você não gosta de pescar?$"
 
 MossdeepCity_House3_Text_GoAfterSeafloorPokemon:
 	.string "Use sua Super Rod pra pescar\n"

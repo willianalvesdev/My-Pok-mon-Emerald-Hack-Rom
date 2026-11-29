@@ -26,7 +26,7 @@ AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner:
 	.string "To investigando este navio em nome\n"
 	.string "do CAPT STERN.\p"
 	.string "Ele também me pediu para encontrar\n"
-	.string "um tal de SCANNER, mas eu nao\l"
+	.string "um tal de SCANNER, mas eu não\l"
 	.string "consegui achar...$"
 
 AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner:

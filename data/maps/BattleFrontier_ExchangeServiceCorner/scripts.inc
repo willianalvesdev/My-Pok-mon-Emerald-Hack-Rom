@@ -366,14 +366,14 @@ BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
 	.string "Aqui está seu prêmio!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "Que pena... Você nao tem Pontos\n"
+	.string "Que pena... Você não tem Pontos\n"
 	.string "de Batalha suficientes...$"
 
 BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
 	.string "Que pena... Seu PC está cheio...$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "Que pena... Você nao tem espaço\n"
+	.string "Que pena... Você não tem espaço\n"
 	.string "para levar isso...$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:

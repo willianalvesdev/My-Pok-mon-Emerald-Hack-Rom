@@ -53,8 +53,8 @@ PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon:
 	.string "{STR_VAR_1} de verdade!$"
 
 PacifidlogTown_House3_Text_NotDesperateOrAnything:
-	.string "Ah, nao vai querer?\p"
-	.string "Tudo bem. Nao tô desesperado pra\n"
+	.string "Ah, não vai querer?\p"
+	.string "Tudo bem. Não tô desesperado pra\n"
 	.string "trocar nem nada...$"
 
 PacifidlogTown_House3_Text_ReallyWantedToGetBagon:

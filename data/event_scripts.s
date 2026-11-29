@@ -552,6 +552,8 @@ gStdScripts_End::
 	.include "data/maps/FarawayIsland_Entrance/scripts.inc"
 	.include "data/maps/DreamIsland_Shore/scripts.inc"
 	.include "data/maps/DreamIsland_Forest/scripts.inc"
+	.include "data/maps/FlowerParadise/scripts.inc"
+
 	.include "data/maps/FarawayIsland_Interior/scripts.inc"
 	.include "data/maps/BirthIsland_Exterior/scripts.inc"
 	.include "data/maps/BirthIsland_Harbor/scripts.inc"
@@ -1392,7 +1394,7 @@ gText_WhichFloorWouldYouLike::
 
 gText_SandstormIsVicious::
 	.string "A tempestade de areia está forte\n"
-	.string "demais. Nao dá pra continuar.$"
+	.string "demais. Nãodá pra continuar.$"
 
 gText_SelectWithoutRegisteredItem::
 	.string "Você pode registrar um item da\n"
@@ -1420,7 +1422,7 @@ gText_UnusedNicknameReceivedPokemon::
 	.string "{STR_VAR_2}?$"
 
 gText_PlayerWhitedOut::
-	.string "{PLAYER} nao tem mais Pokémon\n"
+	.string "{PLAYER} não tem mais Pokémon\n"
 	.string "prontos pra batalhar!\p"
 	.string "{PLAYER} perdeu a consciência!$"
 
@@ -1526,7 +1528,7 @@ gText_PlayerFoundTMHMs::
 	.string "{STR_VAR_1} {STR_VAR_2}!$"
 
 gText_Sudowoodo_Attacked::
-	.string "A árvore estranha nao gostou do\n"
+	.string "A árvore estranha nãogostou do\n"
 	.string "Wailmer Pail!\p"
 	.string "Ela atacou!$"
 
@@ -1751,3 +1753,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/apricorn_tree.inc"
 	.include "data/scripts/apricorn_shops.inc"
 	.include "data/scripts/wild_encounter.inc"
+
+	.include "data/maps/FullMoon_Shore/scripts.inc"

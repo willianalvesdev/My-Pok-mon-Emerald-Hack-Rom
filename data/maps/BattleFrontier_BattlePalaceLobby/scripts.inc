@@ -420,7 +420,7 @@ BattleFrontier_BattlePalaceLobby_Text_WhichChallenge:
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50:
 	.string "Ah...\p"
-	.string "Você nao tem os três Pokémon\n"
+	.string "Você não tem os três Pokémon\n"
 	.string "necessários para o desafio.\p"
 	.string "Precisa trazer três Pokémon de\n"
 	.string "espécies diferentes.\p"
@@ -435,7 +435,7 @@ BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsEnd:
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Ah...\p"
-	.string "Você nao tem os três Pokémon\n"
+	.string "Você não tem os três Pokémon\n"
 	.string "necessários para o desafio.\p"
 	.string "Precisa trazer três Pokémon de\n"
 	.string "espécies diferentes.\p"
@@ -475,7 +475,7 @@ BattleFrontier_BattlePalaceLobby_Text_BattlePointsFor7WinStreak:
 	.string "recebe estes Pontos de Batalha.$"
 
 BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize:
-	.string "Parece que nao há espaço para o\n"
+	.string "Parece que não há espaço para o\n"
 	.string "prêmio.\p"
 	.string "Organize sua Bolsa e volte depois.$"
 
@@ -504,7 +504,7 @@ BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
 	.string "natureza Hardy.\p"
 	.string "O ataque é a melhor defesa! Tem\n"
 	.string "que atacar sem parar!\p"
-	.string "Mas nao era disso que eu queria\n"
+	.string "Mas não era disso que eu queria\n"
 	.string "falar.\p"
 	.string "De vez em quando, uma moça muito\n"
 	.string "bonita passa aqui.\p"
@@ -522,7 +522,7 @@ BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere:
 	.string "Mais exatamente, o quanto os\n"
 	.string "golpes combinam com a natureza\l"
 	.string "deles.\p"
-	.string "Se seu Pokémon nao consegue\n"
+	.string "Se seu Pokémon não consegue\n"
 	.string "mostrar o que sabe, talvez você\l"
 	.string "deva conferir se os golpes\l"
 	.string "combinam com a natureza dele.$"
@@ -540,7 +540,7 @@ BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway:
 	.string "gosta de enfraquecer o adversário\l"
 	.string "e vencer aos poucos?\p"
 	.string "Eu ficaria surpreso se fosse Lax.\p"
-	.string "Mas nao, nao deve ser isso.$"
+	.string "Mas nao, não deve ser isso.$"
 
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle:
 	.string "Aqui o coraçao dos treinadores é\n"
@@ -614,7 +614,7 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature:
 	.string "Pokémon tem golpes favoritos que\l"
 	.string "usa bem.\p"
 	.string "Também pode ter dificuldade com\n"
-	.string "golpes de que nao gosta.$"
+	.string "golpes de que não gosta.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves:
 	.string "Existem golpes de ataque, que\n"
@@ -632,11 +632,11 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered:
 	.string "Sem as ordens do treinador, um\n"
 	.string "Pokémon pode ter dificuldade para\l"
 	.string "usar certos golpes.\p"
-	.string "Ele nao usa bem os golpes de que\n"
+	.string "Ele não usa bem os golpes de que\n"
 	.string "nao gosta.\p"
 	.string "Se só conhecer golpes que nao\n"
 	.string "combinam com sua natureza, muitas\l"
-	.string "vezes nao vai conseguir mostrar\l"
+	.string "vezes não vai conseguir mostrar\l"
 	.string "sua força.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger:

@@ -165,8 +165,8 @@ JaggedPass_Text_EricPostBattle:
 	.string "ganho de você!$"
 
 JaggedPass_Text_DianaIntro:
-	.string "Aqui nao é lugar de caminhada\n"
-	.string "tranquila. Nao serve pra fazer\l"
+	.string "Aqui não é lugar de caminhada\n"
+	.string "tranquila. Não serve pra fazer\l"
 	.string "piquenique.$"
 
 JaggedPass_Text_DianaDefeat:
@@ -218,7 +218,7 @@ JaggedPass_Text_EthanRematchIntro:
 	.string "Agora até canto enquanto subo.$"
 
 JaggedPass_Text_EthanRematchDefeat:
-	.string "Ainda nao é fácil batalhar nesse\n"
+	.string "Ainda não é fácil batalhar nesse\n"
 	.string "chao cheio de pedras...$"
 
 JaggedPass_Text_EthanPostRematch:

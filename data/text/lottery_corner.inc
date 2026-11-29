@@ -60,7 +60,7 @@ LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched:
 	.string "{STR_VAR_1}!$"
 
 LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis:
-	.string "Ah, parece que nao tem espaço pra\n"
+	.string "Ah, parece que não tem espaço pra\n"
 	.string "isto.\p"
 	.string "Arrume sua bolsa e me avise.$"
 

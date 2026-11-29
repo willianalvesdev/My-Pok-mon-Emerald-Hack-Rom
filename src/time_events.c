@@ -44,6 +44,9 @@ void UpdateMirageRnd(u16 days)
 
 bool8 IsMirageIslandPresent(void)
 {
+    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+        return TRUE;
+
     const u16 matchMask = 0xFF;
     u16 rnd = (GetMirageRnd() >> 16) & matchMask;
     int i;

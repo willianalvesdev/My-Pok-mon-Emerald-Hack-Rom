@@ -490,7 +490,7 @@ Route119_Text_MayDefeat:
 	.string "nos treinos.$"
 
 Route119_Text_MayPresentForYou:
-	.string "MAY: Mas nao precisava me\n"
+	.string "MAY: Mas não precisava me\n"
 	.string "preocupar! Continua assim!\p"
 	.string "Toma, tenho um presente pra você.$"
 
@@ -499,7 +499,7 @@ Route119_Text_MayExplainFly:
 	.string "você direto pra uma cidade que já\l"
 	.string "visitou.\p"
 	.string "Mas precisa da insígnia de Fortree\n"
-	.string "City pra usar, nao esquece.\p"
+	.string "City pra usar, não esquece.\p"
 	.string "Aproveita pra voltar a Littleroot.\n"
 	.string "Sua mae deve estar preocupada,\l"
 	.string "{PLAYER}{KUN}.\p"
@@ -556,12 +556,12 @@ Route119_Text_ScottYouWonAtFortreeGym:
 Route119_Text_StayAwayFromWeatherInstitute:
 	.string "Estamos de guarda aqui.\p"
 	.string "Ei, você! Fique longe do Weather\n"
-	.string "Institute. Nao é seguro.$"
+	.string "Institute. Não é seguro.$"
 
 Route119_Text_DontGoNearWeatherInstitute:
 	.string "Ficar de guarda é mais chato do\n"
 	.string "que eu imaginava.\p"
-	.string "Ei, você! Nao chegue perto do\n"
+	.string "Ei, você! Não chegue perto do\n"
 	.string "Weather Institute, por favor.$"
 
 Route119_Text_ThoughtFlyByCatchingBirdMons:
@@ -572,9 +572,9 @@ Route119_Text_ThoughtFlyByCatchingBirdMons:
 	.string "Queria ter descoberto isso antes...$"
 
 Route119_Text_TallGrassSnaresBikeTires:
-	.string "Tsc... Nao tem jeito...\p"
+	.string "Tsc... Não tem jeito...\p"
 	.string "O mato alto prende as rodas da\n"
-	.string "bicicleta. Nao dá pra pedalar aqui.$"
+	.string "bicicleta. Não dá pra pedalar aqui.$"
 
 Route119_Text_CanYourMonMakeSecretBase:
 	.string "Seu Pokémon consegue usar Secret\n"

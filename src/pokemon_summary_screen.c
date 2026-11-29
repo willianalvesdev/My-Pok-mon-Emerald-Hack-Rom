@@ -19,7 +19,6 @@
 #include "international_string_util.h"
 #include "item.h"
 #include "link.h"
-#include "line_break.h"
 #include "m4a.h"
 #include "malloc.h"
 #include "menu.h"
@@ -768,7 +767,7 @@ static const TaskFunc sTextPrinterTasks[] =
     [PSS_PAGE_CONTEST_MOVES] = Task_PrintContestMoves
 };
 
-static const u8 sText_Relearn[] = _("{START_BUTTON} RELEARN"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
+static const u8 sText_Relearn[] = _("{START_BUTTON}"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
 
 static const u8 sMemoNatureTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
 static const u8 sMemoMiscTextColor[] = _("{COLOR WHITE}{SHADOW DARK_GRAY}"); // This is also affected by palettes, apparently
@@ -3591,21 +3590,7 @@ static void BufferMonTrainerMemo(void)
 
 static void PrintMonTrainerMemo(void)
 {
-    static const u8 fonts[] = {FONT_NORMAL, FONT_SMALL, FONT_SMALL_NARROWER};
-    u8 windowId = AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_MEMO);
-    u32 fontId = FONT_NORMAL;
-
-    // Translated memos must fit after the nature, level and location are expanded.
-    for (u32 i = 0; i < ARRAY_COUNT(fonts); i++)
-    {
-        fontId = fonts[i];
-        u32 rows = GetWindowAttribute(windowId, WINDOW_HEIGHT) * 8 / GetFontAttribute(fontId, FONTATTR_MAX_LETTER_HEIGHT);
-        StripLineBreaks(gStringVar4);
-        BreakStringAutomatic(gStringVar4, WindowWidthPx(windowId) - 1, rows, fontId, HIDE_SCROLL_PROMPT);
-        if (CountLineBreaks(gStringVar4) < rows)
-            break;
-    }
-    PrintTextOnWindowWithFont(windowId, gStringVar4, 0, 1, 0, 0, fontId);
+    PrintTextOnWindow(AddWindowFromTemplateList(sPageInfoTemplate, PSS_DATA_WINDOW_INFO_MEMO), gStringVar4, 0, 1, 0, 0);
 }
 
 static void BufferNatureString(void)
@@ -4792,7 +4777,7 @@ static inline void ShowUtilityPrompt(s16 mode)
     const u8* promptText = NULL;
     const u8* gText_SkillPageIvs = COMPOUND_STRING("IVs");
     const u8* gText_SkillPageEvs = COMPOUND_STRING("EVs");
-    const u8* gText_SkillPageStats = COMPOUND_STRING("STATS");
+    const u8* gText_SkillPageStats = COMPOUND_STRING("STATUS");
     const u8* gText_Rename = COMPOUND_STRING("RENAME");
 
     if (sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)

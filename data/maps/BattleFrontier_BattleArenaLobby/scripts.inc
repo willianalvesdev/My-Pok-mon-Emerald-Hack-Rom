@@ -387,7 +387,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainChallenge:
 	.string "o juiz decide o resultado.\p"
 	.string "Se quiser parar o desafio por um\n"
 	.string "tempo, salve o jogo.\p"
-	.string "Se sair sem salvar, nao poderá\n"
+	.string "Se sair sem salvar, não poderá\n"
 	.string "continuar de onde parou.\p"
 	.string "Se vencer sete treinadores\n"
 	.string "seguidos, você ganha Pontos de\l"
@@ -406,7 +406,7 @@ BattleFrontier_BattleArenaLobby_Text_SelectThreeMons:
 	.string "Certo, escolha seus três Pokémon.$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Ei, você ainda nao tem três\n"
+	.string "Ei, você ainda não tem três\n"
 	.string "Pokémon que possam participar.\p"
 	.string "Para entrar, precisa trazer três\n"
 	.string "Pokémon de espécies diferentes.\p"
@@ -418,7 +418,7 @@ BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsEnd:
 	.string "Volte quando estiver tudo pronto.$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50:
-	.string "Ei, você ainda nao tem três\n"
+	.string "Ei, você ainda não tem três\n"
 	.string "Pokémon que possam participar.\p"
 	.string "Para entrar, precisa trazer três\n"
 	.string "Pokémon de espécies diferentes.\p"
@@ -484,7 +484,7 @@ BattleFrontier_BattleArenaLobby_Text_RecordLastMatch:
 BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack:
 	.string "Perdi na decisao do JUIZ...\p"
 	.string "Acho que só usar golpes de defesa\n"
-	.string "e nao atacar nao foi uma boa\l"
+	.string "e não atacar não foi uma boa\l"
 	.string "ideia...$"
 
 BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked:
@@ -526,7 +526,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules:
 	.string "O JUIZ escolhe quem venceu com\n"
 	.string "base no que cada Pokémon fez na\l"
 	.string "batalha.\p"
-	.string "Além disso, você nao pode trocar\n"
+	.string "Além disso, você não pode trocar\n"
 	.string "de Pokémon até o resultado da\l"
 	.string "luta ser decidido.$"
 
@@ -552,7 +552,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 	.string "aumentam a nota.\p"
 	.string "Se o adversário usar PROTECT ou\n"
 	.string "DETECT e impedir seu ataque, sua\l"
-	.string "nota nao cai.$"
+	.string "nota não cai.$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules:
 	.string "O terceiro ponto avaliado é o\n"

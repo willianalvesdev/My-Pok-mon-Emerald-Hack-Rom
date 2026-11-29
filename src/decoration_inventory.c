@@ -1,6 +1,8 @@
 #include "global.h"
 #include "constants/decorations.h"
 #include "decoration.h"
+#include "pokedex.h"
+#include "constants/pokedex.h"
 #include "decoration_inventory.h"
 
 EWRAM_DATA struct DecorationInventory gDecorationInventories[DECORCAT_COUNT] = {};
@@ -20,6 +22,7 @@ void SetDecorationInventoriesPointers(void)
     SET_DECOR_INV(DECORCAT_POSTER, gSaveBlock1Ptr->decorationPosters);
     SET_DECOR_INV(DECORCAT_DOLL, gSaveBlock1Ptr->decorationDolls);
     SET_DECOR_INV(DECORCAT_CUSHION, gSaveBlock1Ptr->decorationCushions);
+    UnlockCaughtRegiDolls();
     InitDecorationContextItems();
 }
 
@@ -40,7 +43,7 @@ void ClearDecorationInventories(void)
 s8 GetFirstEmptyDecorSlot(u8 category)
 {
     s8 i;
-    for (i = 0; i < (s8)gDecorationInventories[category].size; i++)
+    for (i = 0; i < (s8)gDecorationInventories[category].size - (category == DECORCAT_DOLL ? 3 : 0); i++)
     {
         if (gDecorationInventories[category].items[i] == DECOR_NONE)
             return i;
@@ -156,4 +159,27 @@ u8 GetNumOwnedDecorations(void)
         count += GetNumOwnedDecorationsInCategory(category);
 
     return count;
+}
+
+// Keep three doll slots available for the capture rewards.
+void UnlockCaughtRegiDolls(void)
+{
+    static const u16 dex[] = {NATIONAL_DEX_REGIROCK, NATIONAL_DEX_REGICE, NATIONAL_DEX_REGISTEEL};
+    static const u8 dolls[] = {DECOR_REGIROCK_DOLL, DECOR_REGICE_DOLL, DECOR_REGISTEEL_DOLL};
+    struct DecorationInventory *inventory = &gDecorationInventories[DECORCAT_DOLL];
+    u32 i, j;
+
+    for (i = 0; i < ARRAY_COUNT(dex); i++)
+    {
+        if (!GetSetPokedexFlag(dex[i], FLAG_GET_CAUGHT) || CheckHasDecoration(dolls[i]))
+            continue;
+        for (j = 0; j < inventory->size; j++)
+        {
+            if (inventory->items[j] == DECOR_NONE)
+            {
+                inventory->items[j] = dolls[i];
+                break;
+            }
+        }
+    }
 }

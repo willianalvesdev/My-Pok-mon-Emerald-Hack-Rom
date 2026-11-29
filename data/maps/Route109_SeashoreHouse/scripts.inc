@@ -136,14 +136,14 @@ Route109_SeashoreHouse_Text_HereYouGo:
 	.string "Aqui está!$"
 
 Route109_SeashoreHouse_Text_NotEnoughMoney:
-	.string "Você nao tem dinheiro suficiente.$"
+	.string "Você não tem dinheiro suficiente.$"
 
 Route109_SeashoreHouse_Text_ThatsTooBad:
 	.string "Nao? Que pena.$"
 
 Route109_SeashoreHouse_Text_DwayneIntro:
 	.string "Se quer batalhar na Seashore\n"
-	.string "House, nao vai encontrar ninguém\l"
+	.string "House, não vai encontrar ninguém\l"
 	.string "mais animado que eu, camarada!$"
 
 Route109_SeashoreHouse_Text_DwayneDefeated:
@@ -170,10 +170,10 @@ Route109_SeashoreHouse_Text_JohannaPostBattle:
 
 Route109_SeashoreHouse_Text_SimonIntro:
 	.string "Vou mostrar como meus Pokémon sao\n"
-	.string "incríveis, mas nao vai chorar!$"
+	.string "incríveis, mas não vai chorar!$"
 
 Route109_SeashoreHouse_Text_SimonDefeated:
-	.string "...Eu perdi, mas nao vou chorar...$"
+	.string "...Eu perdi, mas não vou chorar...$"
 
 Route109_SeashoreHouse_Text_SimonPostBattle:
 	.string "Se um dos meus Pokémon soubesse\n"

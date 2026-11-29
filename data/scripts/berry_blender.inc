@@ -19,7 +19,7 @@ BerryBlender_Text_LetsBerryBlender:
 	.string "Hora de usar o Berry Blender!$"
 
 BerryBlender_Text_ExplainBerryBlending:
-	.string "Vou explicar rapidinho. Nao se\n"
+	.string "Vou explicar rapidinho. Não se\n"
 	.string "preocupe, é simples.\p"
 	.string "Quando a seta do Berry Blender\n"
 	.string "chegar à sua marca, aperte A.\p"
@@ -27,13 +27,13 @@ BerryBlender_Text_ExplainBerryBlending:
 	.string "tentando.$"
 
 BerryBlender_Text_DontHaveAnyBerries:
-	.string "Ah, você nao tem Berries?\p"
-	.string "Sem elas, nao dá pra fazer\n"
+	.string "Ah, você não tem Berries?\p"
+	.string "Sem elas, não dá pra fazer\n"
 	.string "{POKEBLOCK}S.$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
-	.string "Assim nao dá, né?\p"
-	.string "Se nao se importar, pode ficar com\n"
+	.string "Assim não dá, né?\p"
+	.string "Se não se importar, pode ficar com\n"
 	.string "uma das minhas Berries que\l"
 	.string "sobraram.\p"
 	.string "Aí fazemos {POKEBLOCK}S juntos no\n"
@@ -42,7 +42,7 @@ BerryBlender_Text_CanHaveOneOfMyBerries:
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
 	.string "Se tivesse alguma Berry sobrando,\n"
 	.string "daria uma pra você...\p"
-	.string "Mas hoje nao tenho. Vai ficar pra\n"
+	.string "Mas hoje não tenho. Vai ficar pra\n"
 	.string "outra hora.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
@@ -51,7 +51,7 @@ BerryBlender_Text_PokeblockCaseIsFull:
 	.string "depois.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "Você nao tem uma caixa de\n"
+	.string "Você não tem uma caixa de\n"
 	.string "{POKEBLOCK}.\p"
 	.string "Consiga uma caixa de {POKEBLOCK} e\n"
 	.string "volte aqui.$"
@@ -89,8 +89,8 @@ BerryBlender_Text_ExplainBerryBlending2:
 	.string "É só isso. Fácil, né?$"
 
 BerryBlender_Text_DontHaveAnyBerries2:
-	.string "Espera, você nao tem Berries.\p"
-	.string "Sem elas, nao dá pra fazer\n"
+	.string "Espera, você não tem Berries.\p"
+	.string "Sem elas, não dá pra fazer\n"
 	.string "{POKEBLOCK}S.\p"
 	.string "Quando conseguir algumas,\n"
 	.string "estaremos aqui pra misturar.$"
@@ -102,7 +102,7 @@ BerryBlender_Text_PokeblockCaseIsFull2:
 	.string "depois.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "Espera, você nao tem uma caixa de\n"
+	.string "Espera, você não tem uma caixa de\n"
 	.string "{POKEBLOCK}.\p"
 	.string "Consiga uma caixa de {POKEBLOCK} e\n"
 	.string "volte depois.$"
@@ -135,8 +135,8 @@ BerryBlender_Text_ExplainBerryBlending3:
 	.string "É só isso. Simples, né?$"
 
 BerryBlender_Text_DontHaveAnyBerries3:
-	.string "Você nao tem Berries, né?\p"
-	.string "Sem elas, nao dá pra fazer\n"
+	.string "Você não tem Berries, né?\p"
+	.string "Sem elas, não dá pra fazer\n"
 	.string "{POKEBLOCK}S.\p"
 	.string "Sempre fazemos {POKEBLOCK}S aqui.\n"
 	.string "Quando conseguir uma Berry ou\l"
@@ -149,7 +149,7 @@ BerryBlender_Text_PokeblockCaseIsFull3:
 	.string "depois.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "Parece que você ainda nao tem uma\n"
+	.string "Parece que você ainda não tem uma\n"
 	.string "caixa de {POKEBLOCK}.\p"
 	.string "Precisa conseguir uma caixa de\n"
 	.string "{POKEBLOCK} antes de voltar.$"
@@ -189,7 +189,7 @@ BerryBlender_Text_AllPlayersArrived:
 	.string "{STR_VAR_3} chegaram.$"
 
 BerryBlender_Text_NoBerriesLink:
-	.string "Você nao tem Berries. Nao é\n"
+	.string "Você não tem Berries. Não é\n"
 	.string "possível usar o Berry Blender.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
@@ -198,8 +198,8 @@ BerryBlender_Text_PokeblockCaseIsFullLink:
 	.string "Blender.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "Você nao tem uma caixa de\n"
-	.string "{POKEBLOCK}. Nao é possível usar o\l"
+	.string "Você não tem uma caixa de\n"
+	.string "{POKEBLOCK}. Não é possível usar o\l"
 	.string "Berry Blender.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
@@ -212,9 +212,9 @@ BerryBlender_Text_MakePokeblocksUsingBerryBlender:
 	.string "Blender.$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
-	.string "Ah, você nao tem Berries?\p"
-	.string "Assim nao dá, né?\p"
-	.string "Se nao se importar, pode ficar com\n"
+	.string "Ah, você não tem Berries?\p"
+	.string "Assim não dá, né?\p"
+	.string "Se não se importar, pode ficar com\n"
 	.string "uma das minhas Berries que\l"
 	.string "sobraram.$"
 
@@ -224,10 +224,10 @@ BerryBlender_Text_UseItToMakePokeblocksTogether:
 	.string "Blender.$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
-	.string "Ah, você nao tem Berries?\p"
+	.string "Ah, você não tem Berries?\p"
 	.string "Se tivesse alguma sobrando, daria\n"
 	.string "uma pra você...\p"
-	.string "Mas hoje nao tenho. Desculpa.$"
+	.string "Mas hoje não tenho. Desculpa.$"
 
 BerryBlender_EventScript_BerryBlender1::
 	lockall

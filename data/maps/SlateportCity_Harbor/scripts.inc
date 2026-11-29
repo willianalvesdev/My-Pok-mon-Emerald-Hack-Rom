@@ -383,14 +383,14 @@ SlateportCity_Harbor_EventScript_TradedScanner::
 SlateportCity_Harbor_Text_FerryServiceUnavailable:
 	.string "Como? Você quer embarcar?\p"
 	.string "Desculpa, as viagens de barco\n"
-	.string "ainda nao estao disponíveis...$"
+	.string "ainda não estao disponíveis...$"
 
 SlateportCity_Harbor_Text_MayISeeYourTicket:
 	.string "Oi! Veio pegar o barco? Posso ver\n"
 	.string "seu Ticket?$"
 
 SlateportCity_Harbor_Text_YouMustHaveTicket:
-	.string "{PLAYER} nao tem o Ticket...\p"
+	.string "{PLAYER} não tem o Ticket...\p"
 	.string "Desculpa, mas precisa de um Ticket\n"
 	.string "pra embarcar.$"
 
@@ -434,7 +434,7 @@ SlateportCity_Harbor_Text_SubTooSmallForMe:
 	.string "na exploraçao submarina.\p"
 	.string "Mas o submarino é pequeno demais\n"
 	.string "pra mim.\p"
-	.string "Se eu entrasse, nao sobrava\n"
+	.string "Se eu entrasse, não sobrava\n"
 	.string "espaço pro capitao...$"
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
@@ -465,7 +465,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "CAPT. STERN: Ah, {PLAYER}{KUN}...\p"
 	.string "Entao a Team Aqua saiu antes de\n"
 	.string "você conseguir impedir...\p"
-	.string "Nao se culpe. Isso nao é\n"
+	.string "Nao se culpe. Isso não é\n"
 	.string "responsabilidade sua.\p"
 	.string "Pra acompanhar um submarino,\n"
 	.string "precisaria de um Pokémon que saiba\l"
@@ -475,7 +475,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "mergulhadores lá...$"
 
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
-	.string "CAPT. STERN: Nao dá pra acompanhar\n"
+	.string "CAPT. STERN: Não dá pra acompanhar\n"
 	.string "um submarino desse jeito...\p"
 	.string "Precisaria de um Pokémon que saiba\n"
 	.string "Dive.\p"
@@ -508,7 +508,7 @@ SlateportCity_Harbor_Text_WouldYouTradeScanner:
 
 SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow:
 	.string "CAPT. STERN: Tem certeza, {PLAYER}{KUN}?\n"
-	.string "Esse Scanner nao tem muita\l"
+	.string "Esse Scanner não tem muita\l"
 	.string "utilidade pra você...\p"
 	.string "Tudo bem. Se quiser trocar, é só\n"
 	.string "avisar.$"

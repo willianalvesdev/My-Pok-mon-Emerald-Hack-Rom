@@ -130,8 +130,8 @@ AquaHideout_B2F_Text_Grunt6Intro:
 	.string "Painéis de teletransporte! A mais\n"
 	.string "avançada tecnologia de nosso\l"
 	.string "esconderijo!\p"
-	.string "Você nao faz a menor ideia de onde\n"
-	.string "está, nao é?\p"
+	.string "Você não faz a menor ideia de onde\n"
+	.string "está, não é?\p"
 	.string "Deixar o inimigo confuso e exausto,\n"
 	.string "e depois... atacar com tudo! Esse\l"
 	.string "é o nosso plano!$"
@@ -141,7 +141,7 @@ AquaHideout_B2F_Text_Grunt6Defeat:
 	.string "cansado você está!$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle:
-	.string "Meu Deus, nao consigo me lembrar\n"
+	.string "Meu Deus, não consigo me lembrar\n"
 	.string "onde coloquei a MASTER BALL.\p"
 	.string "Se ela sumir, o chefe vai me\n"
 	.string "matar...$"

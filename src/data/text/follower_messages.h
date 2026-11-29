@@ -149,7 +149,7 @@ static const u8 sSadMsg01[] = _("{STR_VAR_1} está pisando nos\n"
 static const u8 sSadMsg02[] = _("{STR_VAR_1} parece um pouco\n"
         "cansado.");
 // Conditional messages begin, index 3
-static const u8 sSadMsg03[] = _("{STR_VAR_1} nao está feliz.");
+static const u8 sSadMsg03[] = _("{STR_VAR_1} não está feliz.");
 static const u8 sSadMsg04[] = _("{STR_VAR_1} vai cair!\n");
 static const u8 sSadMsg05[] = _("{STR_VAR_1} parece prestes a\n"
         "cair!");
@@ -213,7 +213,7 @@ static const u8 sPensiveMsg06[] = _("{STR_VAR_1} deu um bocejo\n"
         "muito alto!");
 static const u8 sPensiveMsg07[] = _("{STR_VAR_1} está relaxando à\n"
         "vontade.");
-static const u8 sPensiveMsg08[] = _("{STR_VAR_1} nao tira os olhos\n"
+static const u8 sPensiveMsg08[] = _("{STR_VAR_1} não tira os olhos\n"
         "do seu rosto.");
 static const u8 sPensiveMsg09[] = _("{STR_VAR_1} olha com atençao\n"
         "para seu rosto.");
@@ -286,7 +286,7 @@ const struct FollowerMsgInfo gFollowerLoveMessages[] = {
 // Unconditional surprised messages
 static const u8 sSurpriseMsg00[] = _("{STR_VAR_1} está quase caindo!");
 static const u8 sSurpriseMsg01[] = _("{STR_VAR_1} esbarrou em você!");
-static const u8 sSurpriseMsg02[] = _("{STR_VAR_1} ainda nao parece\n"
+static const u8 sSurpriseMsg02[] = _("{STR_VAR_1} ainda não parece\n"
         "acostumado com o próprio nome.");
 static const u8 sSurpriseMsg03[] = _("{STR_VAR_1} está olhando lá\n"
         "embaixo.");
@@ -342,7 +342,7 @@ const struct FollowerMsgInfo gFollowerSurpriseMessages[] = {
 // Unconditional curious messages
 static const u8 sCuriousMsg00[] = _("Seu Pokémon está procurando\n"
         "alguma coisa ao redor sem parar.");
-static const u8 sCuriousMsg01[] = _("Seu Pokémon nao olhou por onde\n"
+static const u8 sCuriousMsg01[] = _("Seu Pokémon não olhou por onde\n"
         "andava e esbarrou em você!");
 static const u8 sCuriousMsg02[] = _("Snif, snif! Tem alguma coisa por\n"
         "perto?");

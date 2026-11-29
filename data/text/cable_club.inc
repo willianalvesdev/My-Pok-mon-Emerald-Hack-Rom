@@ -64,7 +64,7 @@ CableClub_Text_DirectYouToYourRoom:
 	.string "Vou levar você à sua sala.$"
 
 Text_SomeoneIsNotReadyToLink:
-	.string "Alguém ainda nao está pronto pra\n"
+	.string "Alguém ainda não está pronto pra\n"
 	.string "conectar.\p"
 	.string "Voltem quando todos estiverem\n"
 	.string "preparados.$"
@@ -141,17 +141,17 @@ CableClub_Text_HopeToSeeYouAgain:
 	.string "Espero ver você de novo!$"
 
 CableClub_Text_NotSetUpForFarAwayRegion:
-	.string "Desculpa. Ainda nao estamos\n"
+	.string "Desculpa. Ainda não estamos\n"
 	.string "preparados pra fazer trocas com\l"
 	.string "treinadores de outra regiao\l"
 	.string "distante...$"
 
 CableClub_Text_OtherTrainerNotReady:
-	.string "O outro treinador nao está pronto.$"
+	.string "O outro treinador não está pronto.$"
 
 CableClub_Text_YouHaveAMonThatCantBeTaken:
 	.string "Você tem pelo menos um Pokémon\n"
-	.string "que nao pode levar.$"
+	.string "que não pode levar.$"
 
 RecordCorner_Text_TakeSeatAndWait:
 	.string "Sente e aguarde, por favor.$"
@@ -166,12 +166,12 @@ CableClub_Text_CantMixWithJapaneseGame:
 	.string "Nao é possível misturar registros\n"
 	.string "com versoes japonesas de Ruby ou\l"
 	.string "Sapphire.\p"
-	.string "Também nao dá pra misturar ao\n"
+	.string "Também não dá pra misturar ao\n"
 	.string "mesmo tempo Emerald japonês e\l"
 	.string "Ruby ou Sapphire de outros países.$"
 
 CableClub_Text_AdapterNotConnected:
-	.string "O Wireless Adapter nao está\n"
+	.string "O Wireless Adapter não está\n"
 	.string "conectado direito.$"
 
 CableClub_Text_ParticipantsStepUpToCounter:
@@ -227,13 +227,13 @@ CableClub_Text_NeedTwoMonsForUnionRoom:
 
 CableClub_Text_NoEnigmaBerryInUnionRoom:
 	.string "Pokémon segurando {STR_VAR_1}\n"
-	.string "Berry nao podem entrar na Union\l"
+	.string "Berry não podem entrar na Union\l"
 	.string "Room.$"
 
 CableClub_Text_UnionRoomAdapterNotConnected:
 	.string "Esta é a Union Room do Pokémon\n"
 	.string "Wireless Club.\p"
-	.string "Seu Wireless Adapter nao está\n"
+	.string "Seu Wireless Adapter não está\n"
 	.string "conectado direito.\p"
 	.string "Volte outra hora.$"
 
@@ -257,7 +257,7 @@ MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo:
 	.string "Só participam Pokémon pequenos, de\n"
 	.string "até cerca de 70 centímetros.\p"
 	.string "Os que só nadam, cavam ou voam\n"
-	.string "nao sabem pular bem e nao podem\l"
+	.string "nao sabem pular bem e não podem\l"
 	.string "participar.\p"
 	.string "Se todos pularem no tempo certo,\n"
 	.string "coisas boas acontecem.$"
@@ -284,7 +284,7 @@ MossdeepCity_GameCorner_1F_Text_ComeAgain:
 	.string "Muito bem, volte sempre!$"
 
 MossdeepCity_GameCorner_1F_Text_AdapterNotConnected:
-	.string "O Wireless Adapter nao está\n"
+	.string "O Wireless Adapter não está\n"
 	.string "conectado. Volte quando conectar!$"
 
 MossdeepCity_GameCorner_1F_Text_PlayWhichGame:
@@ -294,7 +294,7 @@ MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon:
 	.string "Qual Pokémon quer inscrever?$"
 
 MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
-	.string "Tudo pronto! Nao deixe os outros\n"
+	.string "Tudo pronto! Não deixe os outros\n"
 	.string "vencerem você!$"
 
 @ Unused
@@ -302,7 +302,7 @@ MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
 	.string "Já vai embora? Volte sempre!$"
 
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
-	.string "Parece que você nao tem nenhum\n"
+	.string "Parece que você não tem nenhum\n"
 	.string "Pokémon que possa participar...\p"
 	.string "Quer que eu explique quais podem\n"
 	.string "entrar?$"
@@ -310,7 +310,7 @@ MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
 MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed:
 	.string "Pokémon Jump aceita Pokémon de\n"
 	.string "até cerca de 70 centímetros.\p"
-	.string "Os que nao sabem pular nao podem\n"
+	.string "Os que não sabem pular não podem\n"
 	.string "entrar, como os que só nadam,\l"
 	.string "cavam ou voam.\p"
 	.string "É só isso.$"
@@ -439,7 +439,7 @@ CableClub_Text_ExplainWirelessClub:
 	.string "À direita fica o Direct Corner, pra\n"
 	.string "trocar ou batalhar diretamente com\l"
 	.string "seus amigos.\p"
-	.string "Se nao encontrar seus amigos,\n"
+	.string "Se não encontrar seus amigos,\n"
 	.string "tente ficar mais perto deles.\p"
 	.string "Sem Wireless Adapter, ainda pode\n"
 	.string "usar um cabo GBA Game Link no\l"

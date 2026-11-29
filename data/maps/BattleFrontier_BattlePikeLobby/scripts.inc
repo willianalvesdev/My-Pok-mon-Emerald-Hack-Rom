@@ -307,7 +307,7 @@ BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode:
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50:
 	.string "Desculpe, mas...\p"
-	.string "Você nao tem três Pokémon que\n"
+	.string "Você não tem três Pokémon que\n"
 	.string "possam participar do Desafio dos\l"
 	.string "Caminhos.\p"
 	.string "Precisa trazer três Pokémon de\n"
@@ -323,7 +323,7 @@ BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd:
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Desculpe, mas...\p"
-	.string "Você nao tem três Pokémon que\n"
+	.string "Você não tem três Pokémon que\n"
 	.string "possam participar do Desafio dos\l"
 	.string "Caminhos.\p"
 	.string "Precisa trazer três Pokémon de\n"
@@ -401,13 +401,13 @@ BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer:
 
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere:
 	.string "Escuta só!\p"
-	.string "Você nao acha que as habilidades\n"
+	.string "Você não acha que as habilidades\n"
 	.string "dos Pokémon podem ajudar bastante\l"
 	.string "aqui?$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose:
-	.string "Que lugar estranho! Nao entendo\n"
+	.string "Que lugar estranho! Não entendo\n"
 	.string "nada!\p"
 	.string "Já tentei várias vezes, mas só\n"
 	.string "encontro treinadores, seja qual\l"
@@ -421,7 +421,7 @@ BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading:
 	.string "Sobre o que você quer ler?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules:
-	.string "Você nao pode usar a Bolsa nem o\n"
+	.string "Você não pode usar a Bolsa nem o\n"
 	.string "POKéNAV durante o Desafio dos\l"
 	.string "Caminhos.$"
 
@@ -432,7 +432,7 @@ BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules:
 
 BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules:
 	.string "Durante o Desafio dos Caminhos,\n"
-	.string "você nao pode mudar a ordem dos\l"
+	.string "você não pode mudar a ordem dos\l"
 	.string "Pokémon.\p"
 	.string "Escolha a ordem antes de começar.$"
 

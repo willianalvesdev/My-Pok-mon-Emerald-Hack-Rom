@@ -16,7 +16,7 @@ SeafloorCavern_Room3_Text_ShellyIntro:
 	.string "Como conseguiu chegar sem um\n"
 	.string "submarino? Que criança\l"
 	.string "impressionante!\p"
-	.string "Mas nao posso deixar você se meter\n"
+	.string "Mas não posso deixar você se meter\n"
 	.string "aqui.\p"
 	.string "E ainda quero uma revanche pelo\n"
 	.string "que aconteceu no Weather\l"
@@ -29,7 +29,7 @@ SeafloorCavern_Room3_Text_ShellyDefeat:
 
 SeafloorCavern_Room3_Text_ShellyPostBattle:
 	.string "Ahahahaha! Você é forte demais.\p"
-	.string "É uma pena que nao faça parte da\n"
+	.string "É uma pena que não faça parte da\n"
 	.string "Team Aqua.\p"
 	.string "Podia aproveitar com a gente o\n"
 	.string "mundo incrível que nosso chefe\l"

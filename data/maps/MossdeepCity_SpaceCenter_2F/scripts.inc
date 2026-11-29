@@ -357,7 +357,7 @@ MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
 	.string "Se a Team Magma levar o\n"
-	.string "combustível, nao vou poder ir pro\l"
+	.string "combustível, não vou poder ir pro\l"
 	.string "espaço!\p"
 	.string "Nao podemos deixar isso acontecer!$"
 
@@ -395,7 +395,7 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat:
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro:
 	.string "Aposto que você quer descansar.\n"
-	.string "Mas eu nao vou deixar!$"
+	.string "Mas eu não vou deixar!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat:
 	.string "Era a gente que devia ter\n"
@@ -423,7 +423,7 @@ MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "dar um jeito em você junto!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "MAXIE: Saia do caminho! Nao ouse\n"
+	.string "MAXIE: Saia do caminho! Não ouse\n"
 	.string "interferir!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
@@ -460,7 +460,7 @@ MossdeepCity_SpaceCenter_Text_TabithaDefeat:
 	.string "Estou com nosso líder...$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "MAXIE: Nao conseguimos provocar a\n"
+	.string "MAXIE: Não conseguimos provocar a\n"
 	.string "erupçao...\p"
 	.string "Nao conseguimos controlar Groudon\n"
 	.string "depois de acordá-lo...\p"
@@ -485,5 +485,5 @@ MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
 	.string "Quero te dar uma coisa pra\n"
 	.string "agradecer pela ajuda.\p"
 	.string "Depois venha me visitar em casa.\p"
-	.string "Ah, nao moro em Rustboro City.\n"
+	.string "Ah, não moro em Rustboro City.\n"
 	.string "Minha casa fica aqui na ilha.$"

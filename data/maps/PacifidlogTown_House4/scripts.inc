@@ -48,6 +48,6 @@ PacifidlogTown_House4_Text_YesTown:
 PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere:
 	.string "Nao? Como assim? Você precisa ter\n"
 	.string "vindo de algum lugar.\p"
-	.string "Espera! Nao vai me dizer que\n"
+	.string "Espera! Não vai me dizer que\n"
 	.string "nasceu no fundo do mar?$"
 

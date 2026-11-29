@@ -21,7 +21,7 @@ MagmaHideout_3F_1R_Text_Grunt9Defeat:
 	.string "Tô passando mal de calor...$"
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
-	.string "Você nao acha estranho a gente\n"
+	.string "Você não acha estranho a gente\n"
 	.string "usar capuz dentro de um vulcao\l"
 	.string "cheio de magma?\p"
 	.string "O uniforme foi aprovado no inverno,\n"
@@ -37,7 +37,7 @@ MagmaHideout_3F_1R_Text_Grunt16Intro:
 	.string "sem pagar!$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "Ah, nao! Nao dá pra confiar em\n"
+	.string "Ah, nao! Não dá pra confiar em\n"
 	.string "você!$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:

@@ -1418,8 +1418,8 @@ SootopolisCity_Text_WhereDidLegendariesGo:
 
 SootopolisCity_Text_TwoPokemonArentAngry:
 	.string "Tenho a impressao de que esses\n"
-	.string "dois Pokémon nao estao com raiva.\p"
-	.string "Acho que nao conseguem controlar\n"
+	.string "dois Pokémon não estao com raiva.\p"
+	.string "Acho que não conseguem controlar\n"
 	.string "o próprio poder...$"
 
 SootopolisCity_Text_FlyingMonStoppedRampage:
@@ -1484,12 +1484,12 @@ SootopolisCity_Text_SootopolisWillBeWrecked:
 	.string "destruída!$"
 
 SootopolisCity_Text_SootopolisDidntGetWrecked:
-	.string "Sootopolis City nao foi destruída!$"
+	.string "Sootopolis City não foi destruída!$"
 
 SootopolisCity_Text_NoOrdinaryTourist:
 	.string "Hum! Veio até Sootopolis? Você nao\n"
 	.string "é um turista comum.\p"
-	.string "Mas acho que isso também nao faz\n"
+	.string "Mas acho que isso também não faz\n"
 	.string "de você um turista extraordinário.$"
 
 SootopolisCity_Text_CityRegainedCalm:
@@ -1534,7 +1534,7 @@ SootopolisCity_Text_SootopolisSkyBeautiful:
 
 SootopolisCity_Text_GiganticPokemonFight:
 	.string "Com dois Pokémon tao grandes\n"
-	.string "brigando desse jeito, nao tem\l"
+	.string "brigando desse jeito, não tem\l"
 	.string "muito oque a gente possa fazer.$"
 
 SootopolisCity_Text_FearedWorstWhenPokemonFlewDown:
@@ -1566,7 +1566,7 @@ SootopolisCity_Text_GroudonPleaseStop:
 	.string "Pare!\p"
 	.string "Agora eu conheço sua força!\p"
 	.string "Se continuar, vai destruir Hoenn\n"
-	.string "inteira, nao só Sootopolis!$"
+	.string "inteira, não só Sootopolis!$"
 
 SootopolisCity_Text_AfterAllOurScheming:
 	.string "MAXIE: Entao Groudon e Kyogre nao\n"
@@ -1582,7 +1582,7 @@ SootopolisCity_Text_KyogreCalmDown:
 	.string "pra cá! É a Red Orb! Acalme-se,\l"
 	.string "Kyogre!\p"
 	.string "...\p"
-	.string "Nao adianta! Ele nao responde!$"
+	.string "Nao adianta! Ele não responde!$"
 
 SootopolisCity_Text_TryingMeaninglessToPokemon:
 	.string "ARCHIE: Kyogre e Groudon foram pra\n"
@@ -1600,7 +1600,7 @@ SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
 	.string "Os dois acordaram de um sono muito\n"
 	.string "longo.\p"
 	.string "Agora estao lutando com uma\n"
-	.string "energia que nao conseguem\l"
+	.string "energia que não conseguem\l"
 	.string "controlar.\p"
 	.string "{PLAYER}{KUN}, estar aqui deve significar\n"
 	.string "que você quer ajudar nesta crise.\p"
@@ -1644,20 +1644,20 @@ SootopolisCity_Text_MaxieArchieLeft:
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
 	.string "WALLACE: Ah, {PLAYER}{KUN}?\p"
-	.string "Ainda nao subiu a Sky Pillar?\p"
+	.string "Ainda não subiu a Sky Pillar?\p"
 	.string "Tenho certeza que consegue chegar\n"
 	.string "ao topo...$"
 
 SootopolisCity_Text_AquaMagmaDidntMeanHarm:
 	.string "WALLACE: {PLAYER}{KUN}...\p"
 	.string "Acho que os líderes da Team Magma\n"
-	.string "e da Team Aqua nao queriam causar\l"
+	.string "e da Team Aqua não queriam causar\l"
 	.string "esse mal.\p"
 	.string "Vale a pena ouvir oque têm a\n"
 	.string "dizer.$"
 
 SootopolisCity_Text_ThankYouForHelpAcceptThis:
-	.string "WALLACE: {PLAYER}{KUN}... Eu nao me\n"
+	.string "WALLACE: {PLAYER}{KUN}... Eu não me\n"
 	.string "enganei sobre você.\p"
 	.string "Graças à sua ajuda, Sootopolis...\n"
 	.string "Nao, Hoenn inteira foi salva.\p"

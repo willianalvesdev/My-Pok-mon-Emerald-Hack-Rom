@@ -427,7 +427,7 @@ RusturfTunnel_Text_Peeko:
 
 RusturfTunnel_Text_GruntIntro:
 	.string "Grah, que droga!\p"
-	.string "Esse Pokémon refém nao serviu pra\n"
+	.string "Esse Pokémon refém não serviu pra\n"
 	.string "nada!\p"
 	.string "E eu ainda fugi pra um túnel sem\n"
 	.string "saída!\p"
@@ -464,7 +464,7 @@ RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
 	.string "...\p"
-	.string "Por que nao continuam cavando? A\n"
+	.string "Por que não continuam cavando? A\n"
 	.string "pedra é dura demais?\p"
 	.string "Minha amada ta esperando em\n"
 	.string "Verdanturf Town, logo do outro\l"
@@ -500,7 +500,7 @@ RusturfTunnel_Text_WandaReunion:
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
 	.string "Do outro lado desta pedra... Meu\n"
 	.string "namorado ta lá.\p"
-	.string "Ele nao cava só pra vir me ver.\p"
+	.string "Ele não cava só pra vir me ver.\p"
 	.string "Machuca as maos trabalhando pra\n"
 	.string "ajudar todo mundo.$"
 
@@ -508,7 +508,7 @@ RusturfTunnel_Text_MikeIntro:
 	.string "Um homem selvagem das montanhas é\n"
 	.string "um montanhês, né?\p"
 	.string "Entao por que um Pokémon das\n"
-	.string "montanhas nao é um pokémonhês?$"
+	.string "montanhas não é um pokémonhês?$"
 
 RusturfTunnel_Text_MikeDefeat:
 	.string "Meus Pokémon... Ficaram sem\n"

@@ -88,9 +88,9 @@ static const struct WindowTemplate sWindowTemplates[] =
     },
     [WIN_BUTTON_LABEL] = {
         .bg = 2,
-        .tilemapLeft = 20,
-        .tilemapTop = 18,
-        .width = 10,
+        .tilemapLeft = 24,
+        .tilemapTop = 16,
+        .width = 6,
         .height = 2,
         .paletteNum = 12,
         .baseBlock = 560
@@ -101,9 +101,9 @@ static const struct WindowTemplate sWindowTemplates[] =
 static const struct WindowTemplate sWindowTemplate_ConfirmYesNo =
 {
     .bg = 0,
-    .tilemapLeft = 18,
+    .tilemapLeft = 24,
     .tilemapTop = 9,
-    .width = 11,
+    .width = 5,
     .height = 4,
     .paletteNum = 14,
     .baseBlock = 572

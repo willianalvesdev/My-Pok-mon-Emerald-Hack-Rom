@@ -313,7 +313,7 @@ Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
 	.string "Mesmo assim, deve ter voltado\n"
 	.string "tantas vezes por causa do meu\l"
 	.string "charme. Só pode!\p"
-	.string "Mas isso nao tem nada a ver com\n"
+	.string "Mas isso não tem nada a ver com\n"
 	.string "minha derrota!\p"
 	.string "Pra lembrar da amizade entre você,\n"
 	.string "que se esforça, e eu, que sou um\l"
@@ -341,7 +341,7 @@ Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward:
 	.string "recompensa!$"
 
 Route110_TrickHouseEnd_Text_NoRoomForThis:
-	.string "Oque? Nao tem espaço? Que tanto\n"
+	.string "Oque? Não tem espaço? Que tanto\n"
 	.string "de coisa você carrega?\p"
 	.string "Tudo bem. Como chegou até mim, vou\n"
 	.string "guardar sua recompensa.$"

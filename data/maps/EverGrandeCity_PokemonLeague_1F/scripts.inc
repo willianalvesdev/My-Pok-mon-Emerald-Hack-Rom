@@ -129,7 +129,7 @@ EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
 	.string "elas.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
-	.string "Você ainda nao conseguiu todas as\n"
+	.string "Você ainda não conseguiu todas as\n"
 	.string "insígnias.\p"
 	.string "Para desafiar a POKéMON LEAGUE,\n"
 	.string "volte quando tiver todas.$"

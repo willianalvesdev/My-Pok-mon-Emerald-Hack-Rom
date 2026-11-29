@@ -46,7 +46,7 @@ BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon:
 	.string "um {STR_VAR_1}.$"
 
 BattleFrontier_Lounge6_Text_WellThatsFineToo:
-	.string "Ah, nao quer? Tudo bem. Volte para\n"
+	.string "Ah, não quer? Tudo bem. Volte para\n"
 	.string "nos visitar.$"
 
 BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined:

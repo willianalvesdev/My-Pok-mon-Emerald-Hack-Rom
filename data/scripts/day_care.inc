@@ -289,7 +289,7 @@ Route117_Text_IllKeepIt:
 	.string "Entao vou ficar com ele. Obrigado!$"
 
 Route117_Text_YouHaveNoRoomForIt:
-	.string "Você nao tem espaço... Volte\n"
+	.string "Você não tem espaço... Volte\n"
 	.string "quando arrumar um lugar.$"
 
 Route117_Text_ReceivedEgg:
@@ -343,7 +343,7 @@ Route117_PokemonDayCare_Text_FineThenComeAgain:
 	.string "Ah, tudo bem. Volte sempre.$"
 
 Route117_PokemonDayCare_Text_NotEnoughMoney:
-	.string "Você nao tem dinheiro suficiente...$"
+	.string "Você não tem dinheiro suficiente...$"
 
 Route117_PokemonDayCare_Text_TakeOtherOneBackToo:
 	.string "Vai pegar o outro de volta também?$"

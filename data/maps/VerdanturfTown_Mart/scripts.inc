@@ -48,7 +48,7 @@ VerdanturfTown_Mart_Text_XSpecialIsCrucial:
 	.string "golpes, mesmo que só por uma luta.$"
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "Parece que nao vendem um guia pra\n"
+	.string "Parece que não vendem um guia pra\n"
 	.string "ganhar na Battle Tent...\p"
 	.string "Vou ter que pensar por conta\n"
 	.string "própria mesmo.$"

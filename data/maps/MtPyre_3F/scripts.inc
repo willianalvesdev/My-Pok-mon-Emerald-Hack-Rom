@@ -47,7 +47,7 @@ MtPyre_3F_Text_WilliamPostBattle:
 
 MtPyre_3F_Text_KaylaIntro:
 	.string "Ahahahaha!\p"
-	.string "Aqui nao é lugar pra crianças.\n"
+	.string "Aqui não é lugar pra crianças.\n"
 	.string "Muito menos pra você!$"
 
 MtPyre_3F_Text_KaylaDefeat:
@@ -93,5 +93,5 @@ MtPyre_3F_Text_GabriellePostRematch:
 	.string "que estao com você agora.\p"
 	.string "E os que ainda vai encontrar...\p"
 	.string "Todos merecem o mesmo carinho.\n"
-	.string "Vejo que você nao esqueceu disso.$"
+	.string "Vejo que você não esqueceu disso.$"
 

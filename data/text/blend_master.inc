@@ -15,7 +15,7 @@ BerryBlender_Text_TooBusyNowIsee:
 	.string "volte!$"
 
 BerryBlender_Text_BlendMasterNoBerries:
-	.string "Hum! Você nao tem nenhuma Berry!\p"
+	.string "Hum! Você não tem nenhuma Berry!\p"
 	.string "Vou ficar aqui o dia todo. Consiga\n"
 	.string "algumas e volte logo!$"
 
@@ -37,7 +37,7 @@ BerryBlender_Text_BlendMasterLetsBerryBlender:
 	.string "Berry Blender!$"
 
 BerryBlender_Text_BlendMasterNoPokeblockCase:
-	.string "Hum! Você ainda nao tem uma caixa\n"
+	.string "Hum! Você ainda não tem uma caixa\n"
 	.string "de {POKEBLOCK}!\p"
 	.string "Vou ficar aqui o dia todo. Consiga\n"
 	.string "uma caixa de {POKEBLOCK} e volte\l"

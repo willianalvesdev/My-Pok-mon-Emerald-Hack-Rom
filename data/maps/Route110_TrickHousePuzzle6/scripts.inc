@@ -66,7 +66,7 @@ Route110_TrickHousePuzzle6_Text_BennyIntro:
 	.string "voar por cima da parede...$"
 
 Route110_TrickHousePuzzle6_Text_BennyDefeat:
-	.string "Guaaah! Nao deu certo!$"
+	.string "Guaaah! Não deu certo!$"
 
 Route110_TrickHousePuzzle6_Text_BennyPostBattle:
 	.string "Ehehehe... Acho que perdi porque\n"

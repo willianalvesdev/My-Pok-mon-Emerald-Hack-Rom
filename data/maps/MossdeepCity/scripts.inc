@@ -304,7 +304,7 @@ MossdeepCity_Movement_ScottExitEast:
 	step_end
 
 MossdeepCity_Text_WantKingsRockStevenGaveMe:
-	.string "Ganhei isto do Steven, mas nao sei\n"
+	.string "Ganhei isto do Steven, mas não sei\n"
 	.string "pra que serve.\p"
 	.string "Acho que se chama King's Rock.\n"
 	.string "Você quer?$"
@@ -312,7 +312,7 @@ MossdeepCity_Text_WantKingsRockStevenGaveMe:
 MossdeepCity_Text_YouCanKeepIt:
 	.string "Pra que você quer isso? Você é\n"
 	.string "estranho.\p"
-	.string "Pode ficar, mas nao conta pro\n"
+	.string "Pode ficar, mas não conta pro\n"
 	.string "Steven.$"
 
 MossdeepCity_Text_StevensHouseOverThere:
@@ -412,7 +412,7 @@ MossdeepCity_Text_ScottSomethingWrongWithTown:
 	.string "Mas a cidade ta estranha. Só falam\n"
 	.string "de uma carta de ameaça e do\l"
 	.string "centro espacial...\p"
-	.string "Acho que isso nao tem nada a ver\n"
+	.string "Acho que isso não tem nada a ver\n"
 	.string "comigo.$"
 
 MossdeepCity_Text_SootopolisNewGymLeader:

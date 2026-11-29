@@ -112,7 +112,7 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "Fechado! Vamos buscar esse título\n"
 	.string "juntos!\p"
 	.string "Você precisa juntar insígnias, mas\n"
-	.string "os líderes nao vao pegar leve. É\l"
+	.string "os líderes não vao pegar leve. É\l"
 	.string "aí que entram minhas dicas!\p"
 	.string "Roxanne usa Pokémon Rock. Eles\n"
 	.string "sao resistentes, mas sofrem contra\l"
@@ -138,11 +138,11 @@ RustboroCity_Gym_Text_JoshDefeat:
 	.string "Você foi bom demais pra mim...$"
 
 RustboroCity_Gym_Text_JoshPostBattle:
-	.string "Você ainda nao viu o poder\n"
+	.string "Você ainda não viu o poder\n"
 	.string "assustador do tipo Rock!$"
 
 RustboroCity_Gym_Text_TommyIntro:
-	.string "Se nao consegue me vencer, nao\n"
+	.string "Se não consegue me vencer, nao\n"
 	.string "tem chance contra Roxanne!$"
 
 RustboroCity_Gym_Text_TommyDefeat:
@@ -228,7 +228,7 @@ RustboroCity_Gym_Text_RoxanneRegisterCall:
 	.string "Brawly contou que você ta\n"
 	.string "avançando muito rápido entre os\l"
 	.string "treinadores.\p"
-	.string "Nao quero pensar que nao consigo\n"
+	.string "Nao quero pensar que não consigo\n"
 	.string "vencer você.\p"
 	.string "Vou preparar meu ginásio pra\n"
 	.string "receber outro desafio seu.\p"

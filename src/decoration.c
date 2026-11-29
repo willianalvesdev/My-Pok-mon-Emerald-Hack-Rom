@@ -64,8 +64,8 @@
 
 struct DecorationItemsMenu
 {
-    struct ListMenuItem items[41];
-    u8 names[41][24];
+    struct ListMenuItem items[44];
+    u8 names[44][24];
     u8 numMenuItems;
     u8 maxShownItems;
     u8 scrollIndicatorsTaskId;

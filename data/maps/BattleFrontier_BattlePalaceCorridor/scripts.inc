@@ -128,7 +128,7 @@ BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
 	.string "Em vez de obrigar um Pokémon a\n"
-	.string "fazer algo de que nao gosta, deixe\l"
+	.string "fazer algo de que não gosta, deixe\l"
 	.string "que ele faça o que gosta e sabe\l"
 	.string "fazer.\p"
 	.string "Tente pensar como ele e imagine\n"

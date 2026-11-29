@@ -515,7 +515,7 @@ BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons:
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle:
 	.string "SPENSER: Guahaha!\p"
-	.string "Você nao se assustou com minha\n"
+	.string "Você não se assustou com minha\n"
 	.string "pose! Foi mal por tentar isso!\p"
 	.string "Ei! Traga aquilo aqui!$"
 

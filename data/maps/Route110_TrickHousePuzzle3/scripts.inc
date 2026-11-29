@@ -312,7 +312,7 @@ Route110_TrickHousePuzzle3_Text_JustinIntro:
 
 Route110_TrickHousePuzzle3_Text_JustinDefeat:
 	.string "Já tô passando dificuldade e você\n"
-	.string "ainda me vence? Nao é justo!$"
+	.string "ainda me vence? Não é justo!$"
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle:
 	.string "Aqui só tem porta! É apertado e\n"

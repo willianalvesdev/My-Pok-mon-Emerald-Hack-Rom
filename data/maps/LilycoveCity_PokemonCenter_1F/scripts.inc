@@ -61,6 +61,6 @@ LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
 	.string "Aqueles malandros que roubam\n"
 	.string "Pokémon e meteoritos...\p"
-	.string "Faz tempo que nao vejo eles por\n"
+	.string "Faz tempo que não vejo eles por\n"
 	.string "aqui.$"
 

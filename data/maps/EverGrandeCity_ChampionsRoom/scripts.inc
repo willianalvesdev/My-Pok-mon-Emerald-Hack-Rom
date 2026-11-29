@@ -273,7 +273,7 @@ EverGrandeCity_ChampionsRoom_Text_MayAdvice:
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
 	.string "MAY: Hein? O quê, o quê?\p"
-	.string "{PLAYER}{KUN}... Nao me diga que... Já\n"
+	.string "{PLAYER}{KUN}... Não me diga que... Já\n"
 	.string "acabou?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
@@ -288,7 +288,7 @@ EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "PROF. BIRCH: Viu só, {RIVAL}?\p"
-	.string "Eu nao disse que nao precisava se\n"
+	.string "Eu não disse que não precisava se\n"
 	.string "preocupar com {PLAYER}{KUN}?\p"
 	.string "... ... ... ... {PLAYER}{KUN}, você\n"
 	.string "conseguiu.\p"
@@ -330,7 +330,7 @@ EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 	.string "BRENDAN: O quêêê?! ... ... ... ...\n"
 	.string "... ...\p"
-	.string "Se essa é a regra, nao tem oque\n"
+	.string "Se essa é a regra, não tem oque\n"
 	.string "fazer.\p"
 	.string "Mandou bem, {PLAYER}! Parabéns!$"
 

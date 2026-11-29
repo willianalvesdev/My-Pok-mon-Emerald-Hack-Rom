@@ -65,7 +65,7 @@ SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
 	.string "É bom demais ficar com eles!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Os Pokémon nao sao nossos amigos?\p"
+	.string "Os Pokémon não sao nossos amigos?\p"
 	.string "Por que tao fora de controle\n"
 	.string "assim?$"
 

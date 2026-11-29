@@ -217,13 +217,13 @@ RustboroCity_PokemonSchool_Text_ExplainPoison:
 
 RustboroCity_PokemonSchool_Text_ExplainParalysis:
 	.string "Um Pokémon paralisado perde Speed\n"
-	.string "e às vezes nao consegue agir na\l"
+	.string "e às vezes não consegue agir na\l"
 	.string "batalha.\p"
 	.string "A paralisia continua depois da\n"
 	.string "luta. Use Parlyz Heal pra curar.$"
 
 RustboroCity_PokemonSchool_Text_ExplainSleep:
-	.string "Um Pokémon dormindo nao consegue\n"
+	.string "Um Pokémon dormindo não consegue\n"
 	.string "atacar.\p"
 	.string "Ele pode acordar sozinho, mas\n"
 	.string "continua dormindo se a batalha\l"
@@ -244,7 +244,7 @@ RustboroCity_PokemonSchool_Text_ExplainFreeze:
 	.string "descongelar.$"
 
 RustboroCity_PokemonSchool_Text_StudentsWhoDontStudyGetQuickClaw:
-	.string "Os alunos que nao estudam\n"
+	.string "Os alunos que não estudam\n"
 	.string "conhecem minha Quick Claw de\l"
 	.string "perto.\p"
 	.string "Seu jeito de usar este item vai\n"
@@ -269,7 +269,7 @@ RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
 
 RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems:
 	.string "Os Pokémon podem segurar itens,\n"
-	.string "mas nao sabem usar coisas como\l"
+	.string "mas não sabem usar coisas como\l"
 	.string "Potion e Antidote sozinhos.$"
 
 RustboroCity_PokemonSchool_Text_ConfusedPokemonAttacksItself:
@@ -313,7 +313,7 @@ RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut:
 	.string "tem esse golpe.$"
 
 RustboroCity_PokemonSchool_Text_StudentTalentLevelUnknown:
-	.string "SCOTT: Hum... Ainda nao conheço o\n"
+	.string "SCOTT: Hum... Ainda não conheço o\n"
 	.string "talento dos alunos daqui. Mas eles\l"
 	.string "têm futuro.$"
 

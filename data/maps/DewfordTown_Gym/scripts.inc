@@ -346,7 +346,7 @@ DewfordTown_Gym_Text_LilithIntro:
 	.string "escuro?$"
 
 DewfordTown_Gym_Text_LilithDefeat:
-	.string "Ah, você... Nao quero nem saber!$"
+	.string "Ah, você... Não quero nem saber!$"
 
 DewfordTown_Gym_Text_LilithPostBattle:
 	.string "Tomara que você se perca e volte\n"

@@ -350,7 +350,7 @@ BattlePyramid_Text_OneItemRemaining3::
 
 BattlePyramid_Text_ZeroItemsRemaining3::
 	.string "Como está seu estoque de itens?\p"
-	.string "Acho que nao sobrou mais nada\n"
+	.string "Acho que não sobrou mais nada\n"
 	.string "neste andar. Se cuida!$"
 
 BattlePyramid_Text_EightItemsRemaining4::
@@ -404,7 +404,7 @@ BattlePyramid_Text_OneItemRemaining4::
 BattlePyramid_Text_ZeroItemsRemaining4::
 	.string "Você é forte, entao merece uma\n"
 	.string "dica!\p"
-	.string "Parece que nao sobrou nenhum item\n"
+	.string "Parece que não sobrou nenhum item\n"
 	.string "no chao.$"
 
 BattlePyramid_Text_EightItemsRemaining5::
@@ -440,7 +440,7 @@ BattlePyramid_Text_OneItemRemaining5::
 	.string "andar da PYRAMID...$"
 
 BattlePyramid_Text_ZeroItemsRemaining5::
-	.string "Ouvi dizer que nao tem nenhum item\n"
+	.string "Ouvi dizer que não tem nenhum item\n"
 	.string "neste andar da PYRAMID...$"
 
 BattlePyramid_Text_EightItemsRemaining6::
@@ -485,7 +485,7 @@ BattlePyramid_Text_OneItemRemaining6::
 
 BattlePyramid_Text_ZeroItemsRemaining6::
 	.string "Já pegou algum item?\p"
-	.string "Acho que nao sobrou nenhum neste\n"
+	.string "Acho que não sobrou nenhum neste\n"
 	.string "andar.$"
 
 BattlePyramid_Text_SevenTrainersRemaining1::
@@ -566,7 +566,7 @@ BattlePyramid_Text_OneTrainersRemaining2::
 
 BattlePyramid_Text_ZeroTrainersRemaining2::
 	.string "Que raiva!\p"
-	.string "Mas nao sobrou nenhum treinador\n"
+	.string "Mas não sobrou nenhum treinador\n"
 	.string "pra te enfrentar!$"
 
 BattlePyramid_Text_SevenTrainersRemaining3::
@@ -651,7 +651,7 @@ BattlePyramid_Text_OneTrainersRemaining4::
 	.string "andar.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining4::
-	.string "Agora nao sobrou ninguém que possa\n"
+	.string "Agora não sobrou ninguém que possa\n"
 	.string "te vencer...$"
 
 BattlePyramid_Text_SevenTrainersRemaining5::
@@ -722,5 +722,5 @@ BattlePyramid_Text_OneTrainersRemaining6::
 	.string "treinador?$"
 
 BattlePyramid_Text_ZeroTrainersRemaining6::
-	.string "Agora nao sobrou nenhum treinador\n"
+	.string "Agora não sobrou nenhum treinador\n"
 	.string "pra te enfrentar...$"

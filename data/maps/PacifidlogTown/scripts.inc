@@ -42,7 +42,7 @@ PacifidlogTown_Text_SkyPillarTooScary:
 	.string "Sky Pillar?\p"
 	.string "Ah, você ta falando daquela torre\n"
 	.string "enorme um pouco mais longe.\p"
-	.string "Eu nao subiria lá. Tenho medo de\n"
+	.string "Eu não subiria lá. Tenho medo de\n"
 	.string "altura.\p"
 	.string "Viver no nível do mar em Pacifidlog\n"
 	.string "já ta bom demais.$"

@@ -128,7 +128,7 @@ BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName:
 	.string "aposto que ia se esforçar mais!$"
 
 BattleFrontier_RankingHall_Text_MyNamesNotUpThere:
-	.string "Hum... Meu nome nao está ali...\p"
-	.string "Também, né? Ainda nao tentei\n"
+	.string "Hum... Meu nome não está ali...\p"
+	.string "Também, né? Ainda não tentei\n"
 	.string "nenhum desafio.$"
 

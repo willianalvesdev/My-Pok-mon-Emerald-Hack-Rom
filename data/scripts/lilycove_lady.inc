@@ -536,7 +536,7 @@ LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing:
 	.string "{STR_VAR_3} me deu\n"
 	.string "{STR_VAR_2} dizendo que era\l"
 	.string "{STR_VAR_1}.\p"
-	.string "Mas nao era {STR_VAR_1}. Nem\n"
+	.string "Mas não era {STR_VAR_1}. Nem\n"
 	.string "um pouco.$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing:
@@ -557,7 +557,7 @@ LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye:
 	.string "Ah, é? Entao, até mais...$"
 
 LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare:
-	.string "Ah... Nao quer dividir?$"
+	.string "Ah... Não quer dividir?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt:
 	.string "Ah, esse {STR_VAR_2} é\n"
@@ -587,7 +587,7 @@ LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn:
 	.string "Espero que guarde com carinho...$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt:
-	.string "Ah, nao posso dar se você nao\n"
+	.string "Ah, não posso dar se você nao\n"
 	.string "tiver espaço.\p"
 	.string "Arrume sua bolsa e volte aqui...$"
 
@@ -664,7 +664,7 @@ LilycoveCity_PokemonCenter_1F_Text_PickYourPrize:
 	.string "prêmio fica comigo!$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize:
-	.string "Sem escolher um prêmio, nao dá pra\n"
+	.string "Sem escolher um prêmio, não dá pra\n"
 	.string "criar o desafio.\p"
 	.string "Vai desistir?$"
 
@@ -705,7 +705,7 @@ LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
 LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
 	.string "Preciso da sua ajuda! Pode me dar\n"
 	.string "um {POKEBLOCK}? Só um!\p"
-	.string "Ah... Você nao tem uma caixa de\n"
+	.string "Ah... Você não tem uma caixa de\n"
 	.string "{POKEBLOCK}? Que pena. Fica pra\l"
 	.string "próxima!$"
 
@@ -714,7 +714,7 @@ LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
 	.string "um {POKEBLOCK}? Só um!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock:
-	.string "Ah! Nao pode me dar um\n"
+	.string "Ah! Não pode me dar um\n"
 	.string "{POKEBLOCK}?!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
@@ -726,7 +726,7 @@ LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
 	.string "Pokémon agora mesmo.$"
 
 LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks:
-	.string "Parece que nao mudou nada...\p"
+	.string "Parece que não mudou nada...\p"
 	.string "Hum...\p"
 	.string "Bom, muito obrigada mesmo assim!$"
 

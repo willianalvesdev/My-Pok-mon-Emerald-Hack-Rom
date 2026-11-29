@@ -1,7 +1,7 @@
 const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     [EC_INDEX(EC_WORD_IDOL)] =
     {
-        .text = COMPOUND_STRING("IDOL"),
+        .text = COMPOUND_STRING("ÍDOLO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ADVENTURE),
         .enabled = TRUE,
     },
@@ -13,73 +13,73 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_SONG)] =
     {
-        .text = COMPOUND_STRING("SONG"),
+        .text = COMPOUND_STRING("CANÇAO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BALL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MOVIE)] =
     {
-        .text = COMPOUND_STRING("MOVIE"),
+        .text = COMPOUND_STRING("FILME"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BIKE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SWEETS)] =
     {
-        .text = COMPOUND_STRING("SWEETS"),
+        .text = COMPOUND_STRING("DOCES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BOARD),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CHAT)] =
     {
-        .text = COMPOUND_STRING("CHAT"),
+        .text = COMPOUND_STRING("CONVERSA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BOOK),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CHILD_S_PLAY)] =
     {
-        .text = COMPOUND_STRING("CHILD'S PLAY"),
+        .text = COMPOUND_STRING("BRINCADEIRA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CAMERA),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOYS)] =
     {
-        .text = COMPOUND_STRING("TOYS"),
+        .text = COMPOUND_STRING("BRINQUED"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CARDS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MUSIC)] =
     {
-        .text = COMPOUND_STRING("MUSIC"),
+        .text = COMPOUND_STRING("MÚSICA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CHANNEL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CARDS)] =
     {
-        .text = COMPOUND_STRING("CARDS"),
+        .text = COMPOUND_STRING("CARTAS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CHAT),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SHOPPING)] =
     {
-        .text = COMPOUND_STRING("SHOPPING"),
+        .text = COMPOUND_STRING("COMPRAS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CHILD_S_PLAY),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CAMERA)] =
     {
-        .text = COMPOUND_STRING("CAMERA"),
+        .text = COMPOUND_STRING("CÂMERA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COLLECTION),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_VIEWING)] =
     {
-        .text = COMPOUND_STRING("VIEWING"),
+        .text = COMPOUND_STRING("ASSISTIN"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COMICS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SPECTATOR)] =
     {
-        .text = COMPOUND_STRING("SPECTATOR"),
+        .text = COMPOUND_STRING("ESPECTADO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COMPLETE),
         .enabled = TRUE,
     },
@@ -91,7 +91,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_GAME)] =
     {
-        .text = COMPOUND_STRING("GAME"),
+        .text = COMPOUND_STRING("JOGO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DATE),
         .enabled = TRUE,
     },
@@ -103,25 +103,25 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_COLLECTION)] =
     {
-        .text = COMPOUND_STRING("COLLECTION"),
+        .text = COMPOUND_STRING("COLEÇAO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DIET),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_COMPLETE)] =
     {
-        .text = COMPOUND_STRING("COMPLETE"),
+        .text = COMPOUND_STRING("COMPLETO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FASHION),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MAGAZINE)] =
     {
-        .text = COMPOUND_STRING("MAGAZINE"),
+        .text = COMPOUND_STRING("REVISTA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FESTIVAL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WALK)] =
     {
-        .text = COMPOUND_STRING("WALK"),
+        .text = COMPOUND_STRING("A PÉ"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FISHING),
         .enabled = TRUE,
     },
@@ -133,91 +133,91 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_HOBBY)] =
     {
-        .text = COMPOUND_STRING("HOBBY"),
+        .text = COMPOUND_STRING("PASSATEM"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GAME),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SPORTS)] =
     {
-        .text = COMPOUND_STRING("SPORTS"),
+        .text = COMPOUND_STRING("ESPORTES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GOURMET),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SOFTWARE)] =
     {
-        .text = COMPOUND_STRING("SOFTWARE"),
+        .text = COMPOUND_STRING("PROGRAMA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HERO),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SONGS)] =
     {
-        .text = COMPOUND_STRING("SONGS"),
+        .text = COMPOUND_STRING("CANÇOES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HEROINE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DIET)] =
     {
-        .text = COMPOUND_STRING("DIET"),
+        .text = COMPOUND_STRING("DIETA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HOBBY),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TREASURE)] =
     {
-        .text = COMPOUND_STRING("TREASURE"),
+        .text = COMPOUND_STRING("TESOURO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HOLIDAY),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TRAVEL)] =
     {
-        .text = COMPOUND_STRING("TRAVEL"),
+        .text = COMPOUND_STRING("VIAJAR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_IDOL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DANCE)] =
     {
-        .text = COMPOUND_STRING("DANCE"),
+        .text = COMPOUND_STRING("DANÇA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LOCOMOTIVE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CHANNEL)] =
     {
-        .text = COMPOUND_STRING("CHANNEL"),
+        .text = COMPOUND_STRING("CANAL"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LOOK),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MAKING)] =
     {
-        .text = COMPOUND_STRING("MAKING"),
+        .text = COMPOUND_STRING("FAZENDO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MAGAZINE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_FISHING)] =
     {
-        .text = COMPOUND_STRING("FISHING"),
+        .text = COMPOUND_STRING("PESCA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MAKING),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DATE)] =
     {
-        .text = COMPOUND_STRING("DATE"),
+        .text = COMPOUND_STRING("ENCONTRO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MOVIE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DESIGN)] =
     {
-        .text = COMPOUND_STRING("DESIGN"),
+        .text = COMPOUND_STRING("DESENHO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MUSIC),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_LOCOMOTIVE)] =
     {
-        .text = COMPOUND_STRING("LOCOMOTIVE"),
+        .text = COMPOUND_STRING("LOCOMOTIVA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_NAP),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_PLUSH_DOLL)] =
     {
-        .text = COMPOUND_STRING("PLUSH DOLL"),
+        .text = COMPOUND_STRING("PELÚCIA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_PC),
         .enabled = TRUE,
     },
@@ -229,55 +229,55 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_FLOWERS)] =
     {
-        .text = COMPOUND_STRING("FLOWERS"),
+        .text = COMPOUND_STRING("FLORES"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_PLUSH_DOLL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HERO)] =
     {
-        .text = COMPOUND_STRING("HERO"),
+        .text = COMPOUND_STRING("HERÓI"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_RPG),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_NAP)] =
     {
-        .text = COMPOUND_STRING("NAP"),
+        .text = COMPOUND_STRING("COCHILO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SHOPPING),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HEROINE)] =
     {
-        .text = COMPOUND_STRING("HEROINE"),
+        .text = COMPOUND_STRING("HEROÍNA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SOFTWARE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_FASHION)] =
     {
-        .text = COMPOUND_STRING("FASHION"),
+        .text = COMPOUND_STRING("MODA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SONG),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ADVENTURE)] =
     {
-        .text = COMPOUND_STRING("ADVENTURE"),
+        .text = COMPOUND_STRING("AVENTURA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SONGS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BOARD)] =
     {
-        .text = COMPOUND_STRING("BOARD"),
+        .text = COMPOUND_STRING("TABULEIR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SPECTATOR),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BALL)] =
     {
-        .text = COMPOUND_STRING("BALL"),
+        .text = COMPOUND_STRING("BOLA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SPORTS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BOOK)] =
     {
-        .text = COMPOUND_STRING("BOOK"),
+        .text = COMPOUND_STRING("LIVRO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SWEETS),
         .enabled = TRUE,
     },
@@ -289,37 +289,37 @@ const struct EasyChatWordInfo gEasyChatGroup_Hobbies[] = {
     },
     [EC_INDEX(EC_WORD_COMICS)] =
     {
-        .text = COMPOUND_STRING("COMICS"),
+        .text = COMPOUND_STRING("QUADRINH"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TRAVEL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HOLIDAY)] =
     {
-        .text = COMPOUND_STRING("HOLIDAY"),
+        .text = COMPOUND_STRING("FERIADO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TREASURE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_PLANS)] =
     {
-        .text = COMPOUND_STRING("PLANS"),
+        .text = COMPOUND_STRING("PLANOS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TRENDY),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TRENDY)] =
     {
-        .text = COMPOUND_STRING("TRENDY"),
+        .text = COMPOUND_STRING("NA MODA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_VACATION),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_VACATION)] =
     {
-        .text = COMPOUND_STRING("VACATION"),
+        .text = COMPOUND_STRING("FÉRIAS"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_VIEWING),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_LOOK)] =
     {
-        .text = COMPOUND_STRING("LOOK"),
+        .text = COMPOUND_STRING("OLHAR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_WALK),
         .enabled = TRUE,
     },

@@ -255,7 +255,7 @@ BattleFrontier_ScottsHouse_Text_ExpectingGreatThings:
 BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers:
 	.string "SCOTT: Cada treinador é uma pessoa\n"
 	.string "diferente, com sua própria vida.\p"
-	.string "Mas, numa batalha, nao importa\n"
+	.string "Mas, numa batalha, não importa\n"
 	.string "quem você é.\p"
 	.string "Todos ficam em pé de igualdade!\p"
 	.string "Eu adoro isso nas batalhas.\p"
@@ -292,7 +292,7 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 	.string "todos os Símbolos de prata!\p"
 	.string "Que incrível! Você é forte mesmo,\n"
 	.string "como eu imaginava!\p"
-	.string "Normalmente eu nao faria isso, mas\n"
+	.string "Normalmente eu não faria isso, mas\n"
 	.string "a ocasiao é especial!\p"
 	.string "Quero que fique com isto. Tenho\n"
 	.string "certeza de que vai aproveitar bem.$"
@@ -300,7 +300,7 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols:
 	.string "SCOTT: Espero que esteja gostando\n"
 	.string "de tudo na BATTLE FRONTIER.\p"
-	.string "...Espera um pouco... Nao acredito\n"
+	.string "...Espera um pouco... Não acredito\n"
 	.string "no que estou vendo!\p"
 	.string "Seu FRONTIER PASS! Você conseguiu\n"
 	.string "todos os Símbolos de ouro!\p"

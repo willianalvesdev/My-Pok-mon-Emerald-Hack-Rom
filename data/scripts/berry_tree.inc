@@ -338,7 +338,7 @@ BerryTree_Text_BerryPocketFull:
 	.string "{STR_VAR_1}.$"
 
 BerryTree_Text_BerryLeftUnpicked:
-	.string "{PLAYER} nao colheu\n"
+	.string "{PLAYER} não colheu\n"
 	.string "{STR_VAR_1}.$"
 
 BerryTree_Text_WantToWater:
@@ -395,7 +395,7 @@ BerryTree_Text_WantToPick_Mutation:
 	.string "Quer colher?$"
 
 BerryTree_Text_BerryLeftUnpicked_Mutation:
-	.string "{PLAYER} nao colheu {STR_VAR_1}\n"
+	.string "{PLAYER} não colheu {STR_VAR_1}\n"
 	.string "nem {STR_VAR_3}.$"
 
 BerryTree_Text_BerryPocketFull_Mutation:

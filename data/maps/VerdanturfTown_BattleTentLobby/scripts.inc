@@ -324,15 +324,15 @@ VerdanturfTown_BattleTentLobby_EventScript_ExitRules::
 	end
 
 VerdanturfTown_BattleTentLobby_Text_MonsReluctantToUseDislikedMoves:
-	.string "Aqui, se um Pokémon nao gosta de\n"
-	.string "um golpe, pode nao querer usar\l"
-	.string "ele. Nao importa a força.\p"
+	.string "Aqui, se um Pokémon não gosta de\n"
+	.string "um golpe, pode não querer usar\l"
+	.string "ele. Não importa a força.\p"
 	.string "Por exemplo, um Pokémon Gentle\n"
-	.string "pode nao gostar de machucar o\l"
+	.string "pode não gostar de machucar o\l"
 	.string "adversário.\p"
-	.string "Se nao ta rendendo oque poderia,\n"
+	.string "Se não ta rendendo oque poderia,\n"
 	.string "talvez esteja tentando usar um\l"
-	.string "golpe que nao combina com ele.$"
+	.string "golpe que não combina com ele.$"
 
 VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry:
 	.string "Minha irma costuma ser gentil. Mas,\n"
@@ -344,7 +344,7 @@ VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry:
 VerdanturfTown_BattleTentLobby_Text_AttractionRunsDeep:
 	.string "Meu carinho pelo meu Pokémon... É\n"
 	.string "muito forte...\p"
-	.string "Ah, oi! Nao viu isso, né? Bom, nao\n"
+	.string "Ah, oi! Não viu isso, né? Bom, nao\n"
 	.string "importa.\p"
 	.string "Quer esta TM pro seu Pokémon?$"
 

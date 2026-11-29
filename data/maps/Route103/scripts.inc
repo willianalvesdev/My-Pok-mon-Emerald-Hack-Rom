@@ -327,7 +327,7 @@ Route103_Text_BrendanLetsBattle:
 	.string "treinador!$"
 
 Route103_Text_BrendanDefeated:
-	.string "Hum, você nao é nada ruim,\n"
+	.string "Hum, você não é nada ruim,\n"
 	.string "{PLAYER}.$"
 
 Route103_Text_BrendanTimeToHeadBack:

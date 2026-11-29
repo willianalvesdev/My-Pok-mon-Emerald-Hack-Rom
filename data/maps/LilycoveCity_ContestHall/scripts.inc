@@ -325,7 +325,7 @@ LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
 	.string "estilosos rendem boas\l"
 	.string "apresentaçoes.\p"
 	.string "Mas golpes de inteligência ou\n"
-	.string "fofura nao funcionam tao bem, por\l"
+	.string "fofura não funcionam tao bem, por\l"
 	.string "exemplo.$"
 
 LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
@@ -362,7 +362,7 @@ LilycoveCity_ContestHall_Text_EnteredWrongContest:
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
 	.string "Passei anos usando tudo oque sei\n"
 	.string "pra criar este Pokémon inteligente.\p"
-	.string "Ele nao vai perder tao fácil pro\n"
+	.string "Ele não vai perder tao fácil pro\n"
 	.string "Pokémon de um novato.\p"
 	.string "Minha querida, você ta vendo isso?$"
 
@@ -377,7 +377,7 @@ LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife:
 	.string "Ah, nao!\p"
 	.string "O Leech Life do meu Zubat é tao\n"
 	.string "fofo que eu usei várias vezes!\p"
-	.string "Mas esse povo nao gostou nada!$"
+	.string "Mas esse povo não gostou nada!$"
 
 LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa:
 	.string "Kiaaaah! Você ta lindo, vovô!$"
@@ -430,7 +430,7 @@ LilycoveCity_ContestHall_Text_OverdidGrooming:
 LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam:
 	.string "Esse Aurora Beam brilha tanto que\n"
 	.string "o juiz nem vai conseguir enxergar!\p"
-	.string "Espera... Assim ele também nao vai\n"
+	.string "Espera... Assim ele também não vai\n"
 	.string "ver a apresentaçao!$"
 
 LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:

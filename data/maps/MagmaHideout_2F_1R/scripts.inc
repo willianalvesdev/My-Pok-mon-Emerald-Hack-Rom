@@ -24,7 +24,7 @@ MagmaHideout_2F_1R_EventScript_Grunt5::
 MagmaHideout_2F_1R_Text_Grunt14Intro:
 	.string "Oque?! Só pode entrar gente da\n"
 	.string "Team Magma aqui!\p"
-	.string "Você nao ta de uniforme...\p"
+	.string "Você não ta de uniforme...\p"
 	.string "Muito suspeito! Vamos batalhar!$"
 
 MagmaHideout_2F_1R_Text_Grunt14Defeat:
@@ -67,6 +67,6 @@ MagmaHideout_2F_1R_Text_Grunt5Defeat:
 	.string "Resmungo...$"
 
 MagmaHideout_2F_1R_Text_Grunt5PostBattle:
-	.string "Na verdade, nao sou muito bom em\n"
+	.string "Na verdade, não sou muito bom em\n"
 	.string "batalhas...$"
 

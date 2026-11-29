@@ -12,7 +12,7 @@ MoveTutor_Text_SwaggerTeach:
 	.string "um dos seus Pokémon.$"
 
 MoveTutor_Text_SwaggerDeclined:
-	.string "Oque, nao quer? Cadê a animaçao?$"
+	.string "Oque, não quer? Cadê a animaçao?$"
 
 MoveTutor_Text_SwaggerWhichMon:
 	.string "Certo, qual Pokémon quer aprender\n"
@@ -50,7 +50,7 @@ MoveTutor_Text_FuryCutterTeach:
 	.string "Quer que eu ensine pra um Pokémon?$"
 
 MoveTutor_Text_FuryCutterDeclined:
-	.string "A gente nao ta na mesma sintonia.$"
+	.string "A gente não ta na mesma sintonia.$"
 
 MoveTutor_Text_FuryCutterWhichMon:
 	.string "Isso! Mostra qual Pokémon vai\n"
@@ -86,7 +86,7 @@ MoveTutor_Text_MetronomeTeach:
 	.string "se desse pra fazer dinheiro\l"
 	.string "aparecer só mexendo um dedo?\l"
 	.string "Posso ensinar Metronome pro seu\l"
-	.string "Pokémon. Nao vai aparecer dinheiro,\l"
+	.string "Pokémon. Não vai aparecer dinheiro,\l"
 	.string "mas ele vai mexer o dedo. Quer?$"
 
 MoveTutor_Text_MetronomeDeclined:
@@ -128,7 +128,7 @@ MoveTutor_Text_SubstituteTeach:
 	.string "Quando vejo o mundo daqui do\n"
 	.string "telhado, penso como seria bom ter\l"
 	.string "várias de mim pra viver de todo\l"
-	.string "jeito. Claro que nao dá. Hihi... Já\l"
+	.string "jeito. Claro que não dá. Hihi... Já\l"
 	.string "sei! Quer que eu ensine Substitute\l"
 	.string "a um Pokémon?$"
 
@@ -147,12 +147,12 @@ MoveTutor_Text_SubstituteTaught:
 	.string "Espero que você também faça isso!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "Nao aguento mais! Nao tem jeito!\n"
+	.string "Nao aguento mais! Não tem jeito!\n"
 	.string "Sou treinador do tipo Lutador. Nao\l"
 	.string "consigo ganhar no ginásio de\l"
 	.string "Mossdeep de jeito nenhum! Argh!\l"
 	.string "Soco! Soco! Soco! Soco! Soco!\l"
-	.string "Soco! Oque foi? Nao me olha assim!\l"
+	.string "Soco! Oque foi? Não me olha assim!\l"
 	.string "Só tô batendo no chao! Quer que\l"
 	.string "eu ensine DynamicPunch pro seu\l"
 	.string "Pokémon?$"

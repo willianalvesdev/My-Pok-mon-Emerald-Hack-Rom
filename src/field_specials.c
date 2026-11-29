@@ -172,14 +172,14 @@ static u16 SampleResortGorgeousReward(void);
 static void Task_ShakeScreen(u8 taskId);
 static void Task_EndScreenShake(u8 taskId);
 
-static const u8 sText_BigGuy[] = _("Big guy");
-static const u8 sText_BigGirl[] = _("Big girl");
-static const u8 sText_Son[] = _("son");
-static const u8 sText_Daughter[] = _("daughter");
-static const u8 sText_99TimesPlus[] = _("99 times +");
-static const u8 sText_1MinutePlus[] = _("1 minute +");
-static const u8 sText_SpaceSeconds[] = _(" seconds");
-static const u8 sText_SpaceTimes[] = _(" time(s)");
+static const u8 sText_BigGuy[] = _("Grandao");
+static const u8 sText_BigGirl[] = _("Grandona");
+static const u8 sText_Son[] = _("um filho");
+static const u8 sText_Daughter[] = _("uma filha");
+static const u8 sText_99TimesPlus[] = _("99 vezes +");
+static const u8 sText_1MinutePlus[] = _("1 minuto +");
+static const u8 sText_SpaceSeconds[] = _(" SEGUNDOS");
+static const u8 sText_SpaceTimes[] = _(" vez(es)");
 
 static const u8 sText_Wallace[] = _("WALLACE");
 static const u8 sText_Steven[] = _("STEVEN");
@@ -5350,7 +5350,7 @@ static void Task_ElevatorShake(u8 taskId)
     }
 }
 
-static const u8 sText_NowOn[] = _("Now on:");
+static const u8 sText_NowOn[] = _("Andar:");
 
 void DrawElevatorCurrentFloorWindow(void)
 {

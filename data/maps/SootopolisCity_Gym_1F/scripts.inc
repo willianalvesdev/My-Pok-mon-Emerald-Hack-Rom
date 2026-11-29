@@ -193,7 +193,7 @@ SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
 	.string "Deixe eu perguntar: você sabia?\n"
-	.string "Ah, nao preciso fazer tanto\l"
+	.string "Ah, não preciso fazer tanto\l"
 	.string "mistério.\p"
 	.string "Fui eu que ensinei a Wallace tudo\n"
 	.string "sobre Pokémon.\p"

@@ -771,7 +771,7 @@ Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
 	.string "Tem um bilhete preso ao\n"
 	.string "pergaminho...\p"
-	.string "“Saí numa viagem. Nao me procure.\n"
+	.string "“Saí numa viagem. Não me procure.\n"
 	.string "Trick Master.”$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
@@ -793,7 +793,7 @@ Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward:
 	.string "Toma, vou dar ela agora!$"
 
 Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
-	.string "Hein? Nao veio buscar sua\n"
+	.string "Hein? Não veio buscar sua\n"
 	.string "recompensa?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:

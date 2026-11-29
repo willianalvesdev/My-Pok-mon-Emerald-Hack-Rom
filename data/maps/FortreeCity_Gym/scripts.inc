@@ -167,7 +167,7 @@ FortreeCity_Gym_Text_EdwardoIntro:
 	.string "Quem gosta de POKÉMONS pássaros\n"
 	.string "sonha em fazer parte deste\l"
 	.string "ginásio.\p"
-	.string "Como membro daqui, nao posso\n"
+	.string "Como membro daqui, não posso\n"
 	.string "perder!$"
 
 FortreeCity_Gym_Text_EdwardoDefeat:
@@ -210,7 +210,7 @@ FortreeCity_Gym_Text_HumbertoIntro:
 	.string "tao linda!$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
-	.string "Urgh! Nao consegui te parar.$"
+	.string "Urgh! Não consegui te parar.$"
 
 FortreeCity_Gym_Text_HumbertoPostBattle:
 	.string "Tome cuidado! Se ficar olhando pra\n"
@@ -229,7 +229,7 @@ FortreeCity_Gym_Text_DariusDefeat:
 
 FortreeCity_Gym_Text_DariusPostBattle:
 	.string "Você me venceu, mas tome cuidado!\n"
-	.string "Os POKÉMONS da WINONA nao estao\l"
+	.string "Os POKÉMONS da WINONA não estao\l"
 	.string "de brincadeira.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
@@ -295,7 +295,7 @@ FortreeCity_Gym_Text_WinonaPreRematch:
 	.string "ir!$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
-	.string "De novo, nao consegui chegar à sua\n"
+	.string "De novo, não consegui chegar à sua\n"
 	.string "altura...$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:

@@ -81,7 +81,7 @@ FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove:
 
 FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon:
 	.string "Desculpe...\p"
-	.string "Parece que nao tenho nenhum golpe\n"
+	.string "Parece que não tenho nenhum golpe\n"
 	.string "pra ensinar a esse POKÉMON.$"
 
 FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale:
@@ -94,6 +94,6 @@ FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
 	.string "HEART SCALE.$"
 
 FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:
-	.string "Hein? Nao tem nenhum golpe que eu\n"
+	.string "Hein? Não tem nenhum golpe que eu\n"
 	.string "possa ensinar a um Ovo.$"
 

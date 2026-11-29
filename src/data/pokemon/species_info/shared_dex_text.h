@@ -1,9 +1,8 @@
 // fallback
 const u8 gFallbackPokedexText[] = _(
-    "This is a newly discovered Pokémon.\n"
-    "It is currently under investigation.\n"
-    "No detailed information is available\n"
-    "at this time.");
+    "Este Pokémon foi descoberto recentemente\n"
+        "e ainda está sendo estudado. Informaçoes\n"
+        "detalhadas não estao disponíveis.");
 
 // Gen 1 families
 const u8 gRaticateAlolaPokedexText[] = _(
@@ -13,16 +12,14 @@ const u8 gRaticateAlolaPokedexText[] = _(
     "over food happen often.");
 
 const u8 gPichuPokedexText[] = _(
-    "It is still inept at retaining electricity.\n"
-    "When it is startled, it discharges power\n"
-    "accidentally. It gets better at holding\n"
-    "power as it grows older.");
+    "Ainda não sabe guardar eletricidade\n"
+        "direito. Quando se assusta, solta energia\n"
+        "sem querer. Melhora conforme cresce.");
 
 const u8 gPikachuPokedexText[] = _(
-    "It stores electricity in the electric sacs\n"
-    "on its cheeks. When it releases pent-up\n"
-    "energy in a burst, the electric power is\n"
-    "equal to a lightning bolt.");
+    "Guarda eletricidade nas bolsas das\n"
+        "bochechas. Ao soltar a energia acumulada\n"
+        "de uma vez, seu poder equivale a um raio.");
 
 const u8 gMarowakAlolaPokedexText[] = _(
     "The cursed flames that light up the bone\n"
@@ -31,30 +28,26 @@ const u8 gMarowakAlolaPokedexText[] = _(
     "pain that will never fade.");
 
 const u8 gEeveePokedexText[] = _(
-    "An Eevee has an unstable genetic makeup\n"
-    "that suddenly mutates due to its\n"
-    "environment. Radiation from various\n"
-    "Stones causes this Pokémon to evolve.");
+    "Seus genes sao instáveis e mudam conforme\n"
+        "o ambiente. A energia de várias pedras faz\n"
+        "com que ele evolua.");
 
 // Gen 2 families
 const u8 gUnownPokedexText[] = _(
-    "This Pokémon is shaped like ancient text\n"
-    "characters. Although research is ongoing,\n"
-    "it is a mystery as to which came first,\n"
-    "the ancient writings or the various Unown.");
+    "Parece uma letra antiga. Os estudiosos\n"
+        "ainda não sabem se a escrita surgiu antes\n"
+        "ou depois destes Pokémon.");
 
 // Gen 4 families
 const u8 gMothimPokedexText[] = _(
-    "It does not keep a nest. While it\n"
-    "loves floral honey, it won't gather\n"
-    "any itself. Instead, it plots to steal\n"
-    "honey collected by Combee.");
+    "Nao faz ninhos. Adora mel, mas não o\n"
+        "recolhe. Em vez disso, tenta roubar o mel\n"
+        "que Combee juntou.");
 
 const u8 gArceusPokedexText[] = _(
-    "It is told in mythology that this Pokémon\n"
-    "emerged from an egg and shaped all there\n"
-    "is in this world, before the universe\n"
-    "even existed.");
+    "As lendas dizem que nasceu de um ovo e deu\n"
+        "forma a tudo neste mundo, antes mesmo de o\n"
+        "universo existir.");
 
 // Gen 5 families
 const u8 gGenesectPokedexText[] = _(

@@ -1,13 +1,22 @@
 #include "global.h"
 
-const u8 gText_MysteryEventBerry[] = _("Obtained a {STR_VAR_2} BERRY!\nDad has it at PETALBURG GYM.");
-const u8 gText_MysteryEventBerryTransform[] = _("The {STR_VAR_1} BERRY transformed into\none {STR_VAR_2} BERRY.");
-const u8 gText_MysteryEventBerryObtained[] = _("The {STR_VAR_1} BERRY has already been\nobtained.");
-const u8 gText_MysteryEventSpecialRibbon[] = _("A special RIBBON was awarded to\nyour party POKéMON.");
-const u8 gText_MysteryEventNationalDex[] = _("The POKéDEX has been upgraded\nwith the NATIONAL MODE.");
-const u8 gText_MysteryEventRareWord[] = _("A rare word has been added.");
-const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1} was sent over!");
-const u8 gText_MysteryEventFullParty[] = _("Your party is full.\n{STR_VAR_1} could not be sent over.");
-const u8 gText_MysteryEventNewTrainer[] = _("A new TRAINER has arrived in\nHOENN.");
-const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("A new adversary has arrived in the\nBATTLE TOWER.");
-const u8 gText_MysteryEventCantBeUsed[] = _("This data can't be used in\nthis version.");
+const u8 gText_MysteryEventBerry[] = _("Ganhou uma {STR_VAR_2} Berry!\n"
+        "Seu pai está com ela no Ginásio Petalb");
+const u8 gText_MysteryEventBerryTransform[] = _("A {STR_VAR_1} Berry virou\n"
+        "uma {STR_VAR_2} Berry.");
+const u8 gText_MysteryEventBerryObtained[] = _("Já conseguiu a\n"
+        "{STR_VAR_1} Berry.");
+const u8 gText_MysteryEventSpecialRibbon[] = _("Os Pokémon da sua equipe\n"
+        "ganharam uma fita especial.");
+const u8 gText_MysteryEventNationalDex[] = _("A Pokédex foi atualizada\n"
+        "com o modo Nacional.");
+const u8 gText_MysteryEventRareWord[] = _("Uma palavra rara foi");
+const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1} foi enviado!");
+const u8 gText_MysteryEventFullParty[] = _("Sua equipe está cheia.\n"
+        "Nao deu pra enviar {STR_VAR_1}.");
+const u8 gText_MysteryEventNewTrainer[] = _("Um novo treinador\n"
+        "chegou em HOENN.");
+const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("Um novo adversário chegou\n"
+        "à Battle Tower.");
+const u8 gText_MysteryEventCantBeUsed[] = _("Estes dados não funcionam\n"
+        "nesta versao.");

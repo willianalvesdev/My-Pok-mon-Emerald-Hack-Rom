@@ -26,5 +26,5 @@ Aide_Text_GetEnoughMonsComeBackForItem::
 	.string "{STR_VAR_2}.$"
 
 Aide_Text_DontHaveAnyRoomForItem::
-	.string "Ah! Você nao tem espaço pra\n"
+	.string "Ah! Você não tem espaço pra\n"
 	.string "{STR_VAR_2}.$"

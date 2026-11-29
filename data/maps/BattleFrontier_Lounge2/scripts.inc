@@ -143,7 +143,7 @@ BattleFrontier_Lounge2_Text_BattleTowerIsHottest::
 	.string "{STR_VAR_1} está em alta.$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
@@ -170,7 +170,7 @@ BattleFrontier_Lounge2_Text_SalonMaidenGoldMons::
 	.string "Dorminhoco do tipo Normal.$"
 
 BattleFrontier_Lounge2_Text_DomeAceIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
@@ -199,7 +199,7 @@ BattleFrontier_Lounge2_Text_DomeAceGoldMons::
 	.string "Aço e Psíquico.$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
@@ -223,7 +223,7 @@ BattleFrontier_Lounge2_Text_FactoryHeadGoldMons::
 	.string "mesmas que as suas.$"
 
 BattleFrontier_Lounge2_Text_PikeQueenIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
@@ -251,7 +251,7 @@ BattleFrontier_Lounge2_Text_PikeQueenGoldMons::
 	.string "Atroz dos tipos Água e Voador.$"
 
 BattleFrontier_Lounge2_Text_ArenaTycoonIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
@@ -280,7 +280,7 @@ BattleFrontier_Lounge2_Text_ArenaTycoonGoldMons::
 	.string "Lutador.$"
 
 BattleFrontier_Lounge2_Text_PalaceMavenIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"
@@ -310,7 +310,7 @@ BattleFrontier_Lounge2_Text_PalaceMavenGoldMons::
 	.string "Água.$"
 
 BattleFrontier_Lounge2_Text_PyramidKingIsThere::
-	.string "Aposto que você nao sabia!\p"
+	.string "Aposto que você não sabia!\p"
 	.string "Um daqueles grandes treinadores\n"
 	.string "que SCOTT chama de FRONTIER\l"
 	.string "BRAINS fica lá.\p"

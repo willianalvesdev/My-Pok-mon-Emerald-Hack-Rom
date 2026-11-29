@@ -111,7 +111,7 @@ LilycoveCity_House3_Text_LearnFromMasterOfPokeblocks:
 
 LilycoveCity_House3_Text_OhAreYouSure:
 	.string "Ah, tem certeza?\p"
-	.string "Você nao precisa aprender tudo\n"
+	.string "Você não precisa aprender tudo\n"
 	.string "sozinho, meu bem!$"
 
 LilycoveCity_House3_Text_ExplainPokeblocks:

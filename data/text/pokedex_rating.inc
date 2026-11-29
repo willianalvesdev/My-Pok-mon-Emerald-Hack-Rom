@@ -74,7 +74,7 @@ gBirchDexRatingText_LessThan150::
 
 gBirchDexRatingText_LessThan160::
 	.string "Às vezes, alguns Pokémon aparecem\n"
-	.string "em grandes grupos. Nao deixa\l"
+	.string "em grandes grupos. Não deixa\l"
 	.string "passar essas chances.$"
 
 gBirchDexRatingText_LessThan170::
@@ -124,7 +124,7 @@ PokedexRating_Text_LessThan10::
 PokedexRating_Text_LessThan20::
 	.string "Você ta no caminho certo! Deixei\n"
 	.string "um HM de Flash com um dos meus\l"
-	.string "ajudantes. Nao esquece de pegar!$"
+	.string "ajudantes. Não esquece de pegar!$"
 
 PokedexRating_Text_LessThan30::
 	.string "Sua Pokédex ainda precisa de mais\n"
@@ -140,7 +140,7 @@ PokedexRating_Text_LessThan40::
 PokedexRating_Text_LessThan50::
 	.string "Sua Pokédex ta indo muito bem!\n"
 	.string "Deixei um Amulet Coin com um dos\l"
-	.string "meus ajudantes. Nao esquece de\l"
+	.string "meus ajudantes. Não esquece de\l"
 	.string "pegar!$"
 
 PokedexRating_Text_LessThan60::

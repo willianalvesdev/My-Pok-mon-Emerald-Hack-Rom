@@ -185,7 +185,7 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_ExitVendingMachine::
 	end
 
 LilycoveCity_DepartmentStoreRooftop_Text_SetDatesForClearOutSales:
-	.string "Essas liquidaçoes nao têm data\n"
+	.string "Essas liquidaçoes não têm data\n"
 	.string "certa?\p"
 	.string "Assisto televisao, mas nunca passa\n"
 	.string "um anúncio.$"

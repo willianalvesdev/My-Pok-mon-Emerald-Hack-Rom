@@ -975,7 +975,7 @@ SlateportCity_Text_EffortRibbonLooksGoodOnIt:
 SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
 	.string "A luz do farol alcança muitos\n"
 	.string "quilômetros.\p"
-	.string "Será que nao assusta os Pokémon\n"
+	.string "Será que não assusta os Pokémon\n"
 	.string "do mar?$"
 
 SlateportCity_Text_SeaweedFullOfLife:
@@ -1035,7 +1035,7 @@ SlateportCity_Text_VisitedMuseumOften:
 	.string "sonhando com os mistérios do mar.$"
 
 SlateportCity_Text_QuitPushing:
-	.string "Ei! Para de empurrar! Nao ta vendo\n"
+	.string "Ei! Para de empurrar! Não ta vendo\n"
 	.string "a fila?$"
 
 SlateportCity_Text_AquaHasPolicy:
@@ -1051,7 +1051,7 @@ SlateportCity_Text_BossIsBrilliant:
 SlateportCity_Text_WhatsNewSchemeIWonder:
 	.string "Qual será o plano novo?\p"
 	.string "Nosso chefe dá medo quando fica\n"
-	.string "bravo. É melhor eu nao fazer\l"
+	.string "bravo. É melhor eu não fazer\l"
 	.string "besteira...$"
 
 SlateportCity_Text_ShouldTakeItAll:
@@ -1059,7 +1059,7 @@ SlateportCity_Text_ShouldTakeItAll:
 	.string "museu, vamos levar tudo!$"
 
 SlateportCity_Text_DontButtIn:
-	.string "Ei, você! Nao se mete!$"
+	.string "Ei, você! Não se mete!$"
 
 SlateportCity_Text_RemindsMeOfLongLineForGames:
 	.string "Uma fila enorme, hein?\p"
@@ -1081,7 +1081,7 @@ SlateportCity_Text_IllReadSignForYou:
 SlateportCity_Text_SaysSomethingLikeSeaIsEndless:
 	.string "Vamos ver...\p"
 	.string "Hum... Acho que diz alguma coisa\n"
-	.string "tipo “a vida no mar nao tem fim”.\p"
+	.string "tipo “a vida no mar não tem fim”.\p"
 	.string "É, tenho quase certeza.$"
 
 SlateportCity_Text_ShouldveBroughtMyGameBoy:
@@ -1104,7 +1104,7 @@ SlateportCity_Text_SeaIsSoWet:
 
 SlateportCity_Text_SinkOldBoats:
 	.string "Sabe oque fazem com os navios\n"
-	.string "velhos que nao conseguem mais\l"
+	.string "velhos que não conseguem mais\l"
 	.string "navegar?\p"
 	.string "Afundam eles pra virarem abrigo\n"
 	.string "pros Pokémon.$"
@@ -1257,7 +1257,7 @@ SlateportCity_Text_CitySign:
 
 SlateportCity_Text_MarketSign:
 	.string "Slateport Market\p"
-	.string "“Produtos que você nao encontra\n"
+	.string "“Produtos que você não encontra\n"
 	.string "em outro lugar!”$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:
@@ -1309,7 +1309,7 @@ SlateportCity_Text_ExchangeBerryPowderForItem:
 	.string "{STR_VAR_1}?$"
 
 SlateportCity_Text_DontHaveEnoughBerryPowder:
-	.string "Ah, que pena. Você nao tem Berry\n"
+	.string "Ah, que pena. Você não tem Berry\n"
 	.string "Powder suficiente.$"
 
 SlateportCity_Text_FineBerryPowderTradeSomethingElse:

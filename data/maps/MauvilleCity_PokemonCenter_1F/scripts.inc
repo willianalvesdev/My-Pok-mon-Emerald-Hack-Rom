@@ -37,7 +37,7 @@ MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
 	.string "Aquele homem fala cada coisa\n"
 	.string "estranha!\p"
 	.string "Ele é engraçado de um jeito\n"
-	.string "esquisito. Nao vou esquecer dele\l"
+	.string "esquisito. Não vou esquecer dele\l"
 	.string "tao cedo!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:

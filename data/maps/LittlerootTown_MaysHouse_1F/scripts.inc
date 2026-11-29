@@ -319,23 +319,23 @@ LittlerootTown_MaysHouse_1F_Movement_MayGoUpstairs2:
 RivalsHouse_1F_Text_OhYoureTheNewNeighbor:
 	.string "Oi! Você é...?\p"
 	.string "...\p"
-	.string "Ah, é {PLAYER}{KUN}, nosso novo vizinho!\p"
-	.string "Temos um {STR_VAR_1} mais ou\n"
+	.string "Ah, é {PLAYER}{KUN}! Você se mudou pra\n"
+	.string "casa aqui do lado!\p"
+	.string "Temos {STR_VAR_1} mais ou\n"
 	.string "menos da sua idade.\p"
-	.string "Nosso {STR_VAR_1} tava animado\n"
-	.string "pra fazer uma nova amizade.\p"
-	.string "Acho que nosso {STR_VAR_1} ta\n"
-	.string "lá em cima.$"
+	.string "{RIVAL} tava querendo fazer uma\n"
+	.string "nova amizade.\p"
+	.string "Acho que {RIVAL} ta lá em cima.$"
 
 RivalsHouse_1F_Text_LikeChildLikeFather:
-	.string "Tal pai, tal filho.\p"
+	.string "Puxou ao pai.\p"
 	.string "Meu marido gosta tanto de Pokémon\n"
 	.string "quanto nossa criança.\p"
-	.string "Se ele nao ta no laboratório, deve\n"
+	.string "Se ele não ta no laboratório, deve\n"
 	.string "estar no meio do mato.$"
 
 RivalsHouse_1F_Text_TooBusyToNoticeVisit:
-	.string "Esse {RIVAL}!\p"
+	.string "Ah, {RIVAL}!\p"
 	.string "Se distrai tanto com os Pokémon\n"
 	.string "que nem percebeu sua visita,\l"
 	.string "{PLAYER}{KUN}.$"
@@ -343,7 +343,7 @@ RivalsHouse_1F_Text_TooBusyToNoticeVisit:
 RivalsHouse_1F_Text_WentOutToRoute103:
 	.string "Ah, {RIVAL} foi pra Route 103 faz\n"
 	.string "pouco tempo.\p"
-	.string "Igual ao pai, {RIVAL} nao consegue\n"
+	.string "Igual ao pai, {RIVAL} não consegue\n"
 	.string "ficar quieto em casa.$"
 
 RivalsHouse_1F_Text_ShouldGoHomeEverySoOften:
@@ -351,7 +351,7 @@ RivalsHouse_1F_Text_ShouldGoHomeEverySoOften:
 	.string "Mas volta pra casa de vez em\n"
 	.string "quando pra sua mae saber que você\l"
 	.string "ta bem.\p"
-	.string "Ela pode nao falar, mas com\n"
+	.string "Ela pode não falar, mas com\n"
 	.string "certeza se preocupa com você,\l"
 	.string "{PLAYER}{KUN}.$"
 
@@ -387,7 +387,7 @@ RivalsHouse_1F_Text_BrendanWhoAreYou:
 	.string "líder de ginásio. Achei que fosse\l"
 	.string "um menino.\p"
 	.string "Sou Brendan. Entao, oi, vizinha!\p"
-	.string "Ei, {PLAYER}, você nao tem um\n"
+	.string "Ei, {PLAYER}, você não tem um\n"
 	.string "Pokémon? Quer que eu capture um\l"
 	.string "pra você?\p"
 	.string "Ah, droga, esqueci... Tinha que\n"

@@ -63,7 +63,7 @@ SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
 	.string "racha todos os blocos do chao.$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-	.string "Veio até aqui, mas nao vai\n"
+	.string "Veio até aqui, mas não vai\n"
 	.string "encontrar Juan se perder pra mim!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
@@ -111,7 +111,7 @@ SootopolisCity_Gym_B1F_Text_BridgetDefeat:
 	.string "Seu nível é alto mesmo!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
-	.string "Ficar num ginásio forte nao basta.\n"
+	.string "Ficar num ginásio forte não basta.\n"
 	.string "Acho que treinar em outros lugares\l"
 	.string "deixa a gente ainda mais forte.\p"
 	.string "E parece mais divertido também.$"
@@ -125,7 +125,7 @@ SootopolisCity_Gym_B1F_Text_OliviaDefeat:
 	.string "Fui derrotada...$"
 
 SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
-	.string "Você tem futuro. Por que nao fica\n"
+	.string "Você tem futuro. Por que não fica\n"
 	.string "aqui treinando com a gente?$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
@@ -139,7 +139,7 @@ SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
 	.string "Parece óbvio, mas a força de um\n"
-	.string "treinador nao depende da idade.$"
+	.string "treinador não depende da idade.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
 	.string "Quando tô com meus Pokémon, o\n"
@@ -175,6 +175,6 @@ SootopolisCity_Gym_B1F_Text_BriannaDefeat:
 	.string "Ah, peguei leve demais com você.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
-	.string "Tenho certeza que você nao vai\n"
+	.string "Tenho certeza que você não vai\n"
 	.string "nem encostar em Juan. Hihihi...$"
 

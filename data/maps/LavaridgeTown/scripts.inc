@@ -290,7 +290,7 @@ LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
 	.string "Mas olha só, {PLAYER}{KUN}... Desafiando\n"
 	.string "ginásios...\p"
 	.string "Aposto que ta se esforçando\n"
-	.string "porque nao quer perder pra mim!\p"
+	.string "porque não quer perder pra mim!\p"
 	.string "{PLAYER}{KUN}, acho que vou desafiar seu\n"
 	.string "pai no ginásio de PETALBURG.\p"
 	.string "Até mais!$"
@@ -318,7 +318,7 @@ LavaridgeTown_Text_HaveEggWillYouTakeIt:
 	.string "Tenho um Ovo aqui.\p"
 	.string "Tentei fazer ele chocar cobrindo\n"
 	.string "com areia quente, perto das águas\l"
-	.string "termais. Mas nao parece\l"
+	.string "termais. Mas não parece\l"
 	.string "suficiente...\p"
 	.string "Ouvi dizer que é melhor levar ele\n"
 	.string "pra passear junto de outros\l"
@@ -379,7 +379,7 @@ LavaridgeTown_Text_IfPokemonInHotSprings:
 	.string "pode dar umas coisas estranhas.\p"
 	.string "Pode virar um banho elétrico, de\n"
 	.string "espuma ou até de lava...\p"
-	.string "Prefiro nao entrar pra conferir.$"
+	.string "Prefiro não entrar pra conferir.$"
 
 LavaridgeTown_Text_HotSpringsClaims:
 	.string "Dizem que essas águas termais\n"

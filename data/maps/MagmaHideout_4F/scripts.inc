@@ -151,7 +151,7 @@ MagmaHideout_4F_Text_Grunt12PostBattle:
 	.string "na sua direçao!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "Ainda nao acabou! Nao vai passar\n"
+	.string "Ainda não acabou! Não vai passar\n"
 	.string "por mim tao fácil!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
@@ -184,7 +184,7 @@ MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "Nada conseguiu despertar você\n"
 	.string "desse sono em meio ao magma...\p"
 	.string "Era esta Blue Orb que você\n"
-	.string "procurava, nao era?\p"
+	.string "procurava, não era?\p"
 	.string "Eu a trouxe. Deixe que seu brilho\n"
 	.string "desperte você!\p"
 	.string "E mostre... Mostre toda a força do\n"
@@ -192,7 +192,7 @@ MagmaHideout_4F_Text_MaxieAwakenGroudon:
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
 	.string "MAXIE: Groudon! Oque houve?\p"
-	.string "A Blue Orb nao era a chave?\p"
+	.string "A Blue Orb não era a chave?\p"
 	.string "Groudon! Pra onde você foi...?$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
@@ -209,10 +209,10 @@ MagmaHideout_4F_Text_MaxieDefeat:
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
 	.string "MAXIE: Deve existir algum motivo\n"
 	.string "pra Groudon ter fugido...\p"
-	.string "É isso que você quer dizer, nao é?\p"
+	.string "É isso que você quer dizer, não é?\p"
 	.string "...\p"
-	.string "Hum... Acha que eu nao sei disso?\p"
-	.string "Sem Groudon, nao tenho mais motivo\n"
+	.string "Hum... Acha que eu não sei disso?\p"
+	.string "Sem Groudon, não tenho mais motivo\n"
 	.string "pra ficar neste vulcao.\p"
 	.string "Vou atrás dele. Nos despedimos\n"
 	.string "aqui!$"

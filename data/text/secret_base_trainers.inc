@@ -8,7 +8,7 @@ SecretBase_Text_Trainer0AcceptBattle:
 	.string "Certo! Vamos nessa!$"
 
 SecretBase_Text_Trainer0DeclineBattle:
-	.string "Ha? Ah, agora nao dá...$"
+	.string "Ha? Ah, agora não dá...$"
 
 SecretBase_Text_Trainer0Defeated::
 	.string "Waaargh! Você é forte demais! Mas\n"
@@ -27,14 +27,14 @@ SecretBase_Text_Trainer0PreChampion:
 SecretBase_Text_Trainer5Intro:
 	.string "Tem muito lugar pra fazer uma\n"
 	.string "Secret Base, mas eu gosto mais\l"
-	.string "daqui. Nao é legal? Ah, quer\l"
+	.string "daqui. Não é legal? Ah, quer\l"
 	.string "batalhar?$"
 
 SecretBase_Text_Trainer5AcceptBattle:
 	.string "Certo, vamos lá!$"
 
 SecretBase_Text_Trainer5DeclineBattle:
-	.string "Ah... Agora nao dá, tudo bem.$"
+	.string "Ah... Agora não dá, tudo bem.$"
 
 SecretBase_Text_Trainer5Defeated::
 	.string "Hmm... A gente perdeu... Mas nao\n"
@@ -47,7 +47,7 @@ SecretBase_Text_Trainer5PostBattle:
 SecretBase_Text_Trainer5PreChampion:
 	.string "Tem muito lugar pra fazer uma\n"
 	.string "Secret Base, mas eu gosto mais\l"
-	.string "daqui. Nao é legal?$"
+	.string "daqui. Não é legal?$"
 
 SecretBase_Text_Trainer1Intro:
 	.string "Esse lugar é disputado. Sempre tem\n"
@@ -61,7 +61,7 @@ SecretBase_Text_Trainer1AcceptBattle:
 	.string "Base!$"
 
 SecretBase_Text_Trainer1DeclineBattle:
-	.string "Ha? É mesmo? Você nao quer ficar\n"
+	.string "Ha? É mesmo? Você não quer ficar\n"
 	.string "aqui?$"
 
 SecretBase_Text_Trainer1Defeated::
@@ -215,7 +215,7 @@ SecretBase_Text_Trainer4AcceptBattle:
 	.string "Mostra do que você é capaz!$"
 
 SecretBase_Text_Trainer4DeclineBattle:
-	.string "Tem hora que a gente nao ta a fim\n"
+	.string "Tem hora que a gente não ta a fim\n"
 	.string "mesmo.$"
 
 SecretBase_Text_Trainer4Defeated::
@@ -250,7 +250,7 @@ SecretBase_Text_Trainer9DeclineBattle:
 
 SecretBase_Text_Trainer9Defeated::
 	.string "Você tem muito talento! Parece que\n"
-	.string "sua força nao tem limite...$"
+	.string "sua força não tem limite...$"
 
 SecretBase_Text_Trainer9PostBattle:
 	.string "Oque achou do meu estilo? Vou\n"

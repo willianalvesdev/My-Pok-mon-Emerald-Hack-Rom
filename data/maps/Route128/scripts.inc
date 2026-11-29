@@ -257,13 +257,13 @@ Route128_Text_MaxieDoYouUnderstandNow:
 	.string "saia completamente do controle!$"
 
 Route128_Text_MaxieResposibilityFallsToArchieAndMe:
-	.string "MAXIE: Nao diga nada, {PLAYER}.\p"
-	.string "Sei que nao tenho direito de\n"
+	.string "MAXIE: Não diga nada, {PLAYER}.\p"
+	.string "Sei que não tenho direito de\n"
 	.string "criticar Archie...\p"
 	.string "Mas, do jeito que está, duvido que\n"
 	.string "nós, humanos, consigamos resolver\l"
 	.string "isso.\p"
-	.string "Ainda assim, nao podemos só\n"
+	.string "Ainda assim, não podemos só\n"
 	.string "assistir sem fazer nada.\p"
 	.string "A responsabilidade de acabar com\n"
 	.string "isso é minha e de Archie...$"
@@ -282,7 +282,7 @@ Route128_Text_StevenWholeWorldWillDrown:
 	.string "Isso é terrível...\p"
 	.string "Depois daquele calor extremo,\n"
 	.string "começou esta chuva sem fim.\p"
-	.string "Se nao parar, Hoenn inteira... Nao,\n"
+	.string "Se não parar, Hoenn inteira... Nao,\n"
 	.string "o mundo inteiro vai afundar.\p"
 	.string "Essa nuvem enorme vem de\n"
 	.string "Sootopolis. Oque estará\l"
@@ -292,8 +292,8 @@ Route128_Text_StevenWholeWorldWillDrown:
 	.string "Sootopolis...$"
 
 Route128_Text_StevenImGoingToSootopolis:
-	.string "{PLAYER}{KUN}... Nao sei oque pretende\n"
-	.string "fazer, mas nao se arrisque sem\l"
+	.string "{PLAYER}{KUN}... Não sei oque pretende\n"
+	.string "fazer, mas não se arrisque sem\l"
 	.string "pensar.\p"
 	.string "Vou pra Sootopolis.$"
 

@@ -60,7 +60,7 @@ RS_MysteryEventsHouse_Text_YouWontBattle:
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
 	.string "Muito bem!\p"
-	.string "Mas minha casa nao é tao\n"
+	.string "Mas minha casa não é tao\n"
 	.string "resistente.\p"
 	.string "Podem usar só três Pokémon de\n"
 	.string "cada lado?$"

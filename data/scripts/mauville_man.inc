@@ -110,7 +110,7 @@ MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt:
 	.string "Você quer?$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor:
-	.string "Espera um pouco. Você nao tem\n"
+	.string "Espera um pouco. Você não tem\n"
 	.string "nenhum enfeite!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade:
@@ -132,7 +132,7 @@ MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor:
 	.string "{STR_VAR_2}?$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse:
-	.string "Esse enfeite está em uso. Nao dá\n"
+	.string "Esse enfeite está em uso. Não dá\n"
 	.string "pra trocar.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC:
@@ -141,7 +141,7 @@ MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC:
 
 MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne:
 	.string "Opa, desculpa! Esse enfeite é\n"
-	.string "muito raro. Nao posso trocar ele!\p"
+	.string "muito raro. Não posso trocar ele!\p"
 	.string "Quer alguma outra coisa?$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Trader::
@@ -242,8 +242,8 @@ MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell:
 	.string "ouvir?$"
 
 MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales:
-	.string "Mas nao conheço nenhum treinador\n"
-	.string "lendário. Entao nao tenho\l"
+	.string "Mas não conheço nenhum treinador\n"
+	.string "lendário. Entao não tenho\l"
 	.string "histórias.\p"
 	.string "Onde vou encontrar alguém que\n"
 	.string "mereça uma lenda?$"
@@ -272,7 +272,7 @@ MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale:
 	.string "lendária?$"
 
 MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend:
-	.string "Hum... Ainda nao me convenceu...\p"
+	.string "Hum... Ainda não me convenceu...\p"
 	.string "Quero notícias que mereçam ser\n"
 	.string "chamadas de lenda.$"
 
@@ -490,7 +490,7 @@ MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory::
 	.string "{STR_VAR_3}.\p"
 	.string "Esse treinador usou Rock Smash\n"
 	.string "{STR_VAR_1} vezes!\p"
-	.string "{STR_VAR_3} nao consegue\n"
+	.string "{STR_VAR_3} não consegue\n"
 	.string "deixar uma pedra inteira!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle::
@@ -519,10 +519,10 @@ MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory::
 	.string "Esse treinador usou Splash\n"
 	.string "{STR_VAR_1} vezes!\p"
 	.string "{STR_VAR_3} se esforçou muito\n"
-	.string "pra nao fazer nada!$"
+	.string "pra não fazer nada!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle::
-	.string "O treinador que nao desiste$"
+	.string "O treinador que não desiste$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction::
 	.string "Precisou usar Struggle$"
@@ -532,7 +532,7 @@ MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory::
 	.string "{STR_VAR_3}.\p"
 	.string "Esse treinador precisou usar\n"
 	.string "Struggle {STR_VAR_1} vezes!\p"
-	.string "{STR_VAR_3} nao desiste nem\n"
+	.string "{STR_VAR_3} não desiste nem\n"
 	.string "quando tudo dá errado!$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle::
@@ -701,7 +701,7 @@ MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory::
 	.string "Esse treinador pulou barrancos\n"
 	.string "{STR_VAR_1} vezes!\p"
 	.string "Se aparece um barranco,\n"
-	.string "{STR_VAR_3} nao consegue\l"
+	.string "{STR_VAR_3} não consegue\l"
 	.string "resistir!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle::

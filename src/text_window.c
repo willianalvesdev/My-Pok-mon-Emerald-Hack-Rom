@@ -51,6 +51,28 @@ static const u16 sTextWindowFrame18_Pal[] = INCGFX_U16("graphics/text_window/18.
 static const u16 sTextWindowFrame19_Pal[] = INCGFX_U16("graphics/text_window/19.png", ".gbapal");
 static const u16 sTextWindowFrame20_Pal[] = INCGFX_U16("graphics/text_window/20.png", ".gbapal");
 
+// Additional user-selectable frames from FireRed/LeafGreen (pret/pokefirered).
+static const u8 sFRLGWindowFrame1_Gfx[] = INCGFX_U8("graphics/text_window/frlg/1.png", ".4bpp");
+static const u16 sFRLGWindowFrame1_Pal[] = INCGFX_U16("graphics/text_window/frlg/1.png", ".gbapal");
+static const u8 sFRLGWindowFrame2_Gfx[] = INCGFX_U8("graphics/text_window/frlg/2.png", ".4bpp");
+static const u16 sFRLGWindowFrame2_Pal[] = INCGFX_U16("graphics/text_window/frlg/2.png", ".gbapal");
+static const u8 sFRLGWindowFrame3_Gfx[] = INCGFX_U8("graphics/text_window/frlg/3.png", ".4bpp");
+static const u16 sFRLGWindowFrame3_Pal[] = INCGFX_U16("graphics/text_window/frlg/3.png", ".gbapal");
+static const u8 sFRLGWindowFrame4_Gfx[] = INCGFX_U8("graphics/text_window/frlg/4.png", ".4bpp");
+static const u16 sFRLGWindowFrame4_Pal[] = INCGFX_U16("graphics/text_window/frlg/4.png", ".gbapal");
+static const u8 sFRLGWindowFrame5_Gfx[] = INCGFX_U8("graphics/text_window/frlg/5.png", ".4bpp");
+static const u16 sFRLGWindowFrame5_Pal[] = INCGFX_U16("graphics/text_window/frlg/5.png", ".gbapal");
+static const u8 sFRLGWindowFrame6_Gfx[] = INCGFX_U8("graphics/text_window/frlg/6.png", ".4bpp");
+static const u16 sFRLGWindowFrame6_Pal[] = INCGFX_U16("graphics/text_window/frlg/6.png", ".gbapal");
+static const u8 sFRLGWindowFrame7_Gfx[] = INCGFX_U8("graphics/text_window/frlg/7.png", ".4bpp");
+static const u16 sFRLGWindowFrame7_Pal[] = INCGFX_U16("graphics/text_window/frlg/7.png", ".gbapal");
+static const u8 sFRLGWindowFrame8_Gfx[] = INCGFX_U8("graphics/text_window/frlg/8.png", ".4bpp");
+static const u16 sFRLGWindowFrame8_Pal[] = INCGFX_U16("graphics/text_window/frlg/8.png", ".gbapal");
+static const u8 sFRLGWindowFrame9_Gfx[] = INCGFX_U8("graphics/text_window/frlg/9.png", ".4bpp");
+static const u16 sFRLGWindowFrame9_Pal[] = INCGFX_U16("graphics/text_window/frlg/9.png", ".gbapal");
+static const u8 sFRLGWindowFrame10_Gfx[] = INCGFX_U8("graphics/text_window/frlg/10.png", ".4bpp");
+static const u16 sFRLGWindowFrame10_Pal[] = INCGFX_U16("graphics/text_window/frlg/10.png", ".gbapal");
+
 static const u16 sTextWindowPalettes[][16] =
 {
     INCGFX_U16("graphics/text_window/message_box.png", ".gbapal"),
@@ -81,7 +103,17 @@ static const struct TilesPal sWindowFrames[WINDOW_FRAMES_COUNT] =
     {sTextWindowFrame17_Gfx, sTextWindowFrame17_Pal},
     {sTextWindowFrame18_Gfx, sTextWindowFrame18_Pal},
     {sTextWindowFrame19_Gfx, sTextWindowFrame19_Pal},
-    {sTextWindowFrame20_Gfx, sTextWindowFrame20_Pal}
+    {sTextWindowFrame20_Gfx, sTextWindowFrame20_Pal},
+    {sFRLGWindowFrame1_Gfx, sFRLGWindowFrame1_Pal},
+    {sFRLGWindowFrame2_Gfx, sFRLGWindowFrame2_Pal},
+    {sFRLGWindowFrame3_Gfx, sFRLGWindowFrame3_Pal},
+    {sFRLGWindowFrame4_Gfx, sFRLGWindowFrame4_Pal},
+    {sFRLGWindowFrame5_Gfx, sFRLGWindowFrame5_Pal},
+    {sFRLGWindowFrame6_Gfx, sFRLGWindowFrame6_Pal},
+    {sFRLGWindowFrame7_Gfx, sFRLGWindowFrame7_Pal},
+    {sFRLGWindowFrame8_Gfx, sFRLGWindowFrame8_Pal},
+    {sFRLGWindowFrame9_Gfx, sFRLGWindowFrame9_Pal},
+    {sFRLGWindowFrame10_Gfx, sFRLGWindowFrame10_Pal},
 };
 
 static const u16 sTextWindowDexNavFrame[] = INCGFX_U16("graphics/text_window/dexnav_pal.pal", ".gbapal");

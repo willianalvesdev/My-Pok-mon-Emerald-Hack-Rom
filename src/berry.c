@@ -78,8 +78,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 20,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("Blooms with delicate pretty flowers."),
-            .description2 = COMPOUND_STRING("The bright red Berry is very spicy."),
+            .description1 = COMPOUND_STRING("Produz flores delicadas e\n"
+        "bonitas."),
+            .description2 = COMPOUND_STRING("A fruta vermelha é muito\n"
+        "picante."),
             .growthDuration = GROWTH_DURATION(12, 12, 18, 24, 16, 24),
             .spicy = 10,
             .dry = 0,
@@ -111,8 +113,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 80,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("The Berry's thick skin and fruit are"),
-            .description2 = COMPOUND_STRING("very tough. It is dry-tasting all over."),
+            .description1 = COMPOUND_STRING("A casca e a polpa sao\n"
+        "grossas"),
+            .description2 = COMPOUND_STRING("e resistentes. Tem sabor\n"
+        "seco."),
             .growthDuration = GROWTH_DURATION(12, 12, 18, 24, 16, 24),
             .spicy = 0,
             .dry = 10,
@@ -144,8 +148,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 40,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("Very sweet and delicious."),
-            .description2 = COMPOUND_STRING("Also very tender - handle with care."),
+            .description1 = COMPOUND_STRING("Muito doce e deliciosa."),
+            .description2 = COMPOUND_STRING("É macia. Manuseie com\n"
+        "cuidado."),
             .growthDuration = GROWTH_DURATION(12, 12, 18, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -177,8 +182,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 32,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("If the leaves grow long and curly,"),
-            .description2 = COMPOUND_STRING("the Berry seems to grow very bitter."),
+            .description1 = COMPOUND_STRING("Se as folhas ficam longas e\n"
+        "curvas,"),
+            .description2 = COMPOUND_STRING("a fruta parece ficar muito\n"
+        "amarga."),
             .growthDuration = GROWTH_DURATION(12, 12, 18, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -210,8 +217,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 50,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("The hard Berry is dense with a rich"),
-            .description2 = COMPOUND_STRING("juice. It is quite sour."),
+            .description1 = COMPOUND_STRING("A fruta dura guarda muito\n"
+        "suco"),
+            .description2 = COMPOUND_STRING("encorpado. É bastante\n"
+        "azeda."),
             .growthDuration = GROWTH_DURATION(12, 12, 18, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -243,8 +252,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 28,
             .maxYield = YIELD_RATE(3, 5, 15, 22),
             .minYield = YIELD_RATE(2, 2, 2, 2),
-            .description1 = COMPOUND_STRING("Grows slower than Cheri and others."),
-            .description2 = COMPOUND_STRING("The smaller the Berry, the tastier."),
+            .description1 = COMPOUND_STRING("Cresce mais devagar que\n"
+        "Cheri."),
+            .description2 = COMPOUND_STRING("Quanto menor, mais gostosa."),
             .growthDuration = GROWTH_DURATION(16, 16, 24, 24, 16, 24),
             .spicy = 10,
             .dry = 0,
@@ -276,8 +286,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 35,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("A peculiar Berry with a mix of flavors."),
-            .description2 = COMPOUND_STRING("Berries grow in half a day."),
+            .description1 = COMPOUND_STRING("Fruta com uma mistura de\n"
+        "sabores."),
+            .description2 = COMPOUND_STRING("As frutas crescem em 12\n"
+        "minutos."),
             .growthDuration = GROWTH_DURATION(12, 16, 24, 24, 16, 24),
             .spicy = 10,
             .dry = 10,
@@ -309,8 +321,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 47,
             .maxYield = YIELD_RATE(3, 5, 15, 20),
             .minYield = YIELD_RATE(2, 2, 4, 4),
-            .description1 = COMPOUND_STRING("Loves sunlight. The Berry's color"),
-            .description2 = COMPOUND_STRING("grows vivid when exposed to the sun."),
+            .description1 = COMPOUND_STRING("Adora sol. A cor da fruta"),
+            .description2 = COMPOUND_STRING("fica mais viva com a luz\n"
+        "solar."),
             .growthDuration = GROWTH_DURATION(12, 16, 24, 24, 16, 24),
             .spicy = 10,
             .dry = 10,
@@ -342,8 +355,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 34,
             .maxYield = YIELD_RATE(2, 5, 20, 18),
             .minYield = YIELD_RATE(1, 2, 3, 2),
-            .description1 = COMPOUND_STRING("Slow to grow. If raised with loving"),
-            .description2 = COMPOUND_STRING("care, it may grow two Berries."),
+            .description1 = COMPOUND_STRING("Cresce devagar. Com cuidado\n"
+        "e"),
+            .description2 = COMPOUND_STRING("carinho, pode dar duas\n"
+        "frutas."),
             .growthDuration = GROWTH_DURATION(48, 48, 72, 48, 32, 48),
             .spicy = 10,
             .dry = 10,
@@ -375,8 +390,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 95,
             .maxYield = YIELD_RATE(3, 5, 20, 27),
             .minYield = YIELD_RATE(2, 2, 3, 3),
-            .description1 = COMPOUND_STRING("Closely related to Oran. The large"),
-            .description2 = COMPOUND_STRING("Berry has a well-rounded flavor."),
+            .description1 = COMPOUND_STRING("Parente de Oran. Esta fruta\n"
+        "grande"),
+            .description2 = COMPOUND_STRING("tem um sabor bem\n"
+        "equilibrado."),
             .growthDuration = GROWTH_DURATION(24, 32, 48, 48, 32, 48),
             .spicy = 10,
             .dry = 10,
@@ -408,8 +425,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 100,
             .maxYield = YIELD_RATE(3, 5, 15, 15),
             .minYield = YIELD_RATE(2, 1, 3, 3),
-            .description1 = COMPOUND_STRING("The Berry, which looks chewed up,"),
-            .description2 = COMPOUND_STRING("brims with spicy substances."),
+            .description1 = COMPOUND_STRING("Parece ter sido mastigada e\n"
+        "está"),
+            .description2 = COMPOUND_STRING("cheia de substâncias\n"
+        "picantes."),
             .growthDuration = GROWTH_DURATION(24, 20, 30, 24, 16, 24),
             .spicy = 10,
             .dry = 0,
@@ -441,8 +460,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 115,
             .maxYield = YIELD_RATE(3, 5, 15, 15),
             .minYield = YIELD_RATE(2, 1, 3, 3),
-            .description1 = COMPOUND_STRING("The Berry is said to have grown lumpy"),
-            .description2 = COMPOUND_STRING("to help Pokémon grip it."),
+            .description1 = COMPOUND_STRING("Dizem que seus caroços\n"
+        "ajudam"),
+            .description2 = COMPOUND_STRING("os Pokémon a segurá-la."),
             .growthDuration = GROWTH_DURATION(24, 20, 30, 24, 16, 24),
             .spicy = 0,
             .dry = 10,
@@ -474,8 +494,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 126,
             .maxYield = YIELD_RATE(3, 5, 15, 15),
             .minYield = YIELD_RATE(2, 1, 3, 3),
-            .description1 = COMPOUND_STRING("The Berry turns curvy as it grows."),
-            .description2 = COMPOUND_STRING("The curvier, the sweeter and tastier."),
+            .description1 = COMPOUND_STRING("A fruta fica curva ao\n"
+        "crescer."),
+            .description2 = COMPOUND_STRING("Quanto mais curva, mais\n"
+        "doce."),
             .growthDuration = GROWTH_DURATION(24, 20, 30, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -507,8 +529,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 64,
             .maxYield = YIELD_RATE(3, 5, 15, 15),
             .minYield = YIELD_RATE(2, 1, 3, 3),
-            .description1 = COMPOUND_STRING("The flower is dainty. It is rare in its"),
-            .description2 = COMPOUND_STRING("ability to grow without light."),
+            .description1 = COMPOUND_STRING("A flor é delicada. Consegue"),
+            .description2 = COMPOUND_STRING("crescer mesmo sem luz."),
             .growthDuration = GROWTH_DURATION(24, 20, 30, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -540,8 +562,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 223,
             .maxYield = YIELD_RATE(3, 5, 15, 15),
             .minYield = YIELD_RATE(2, 1, 3, 3),
-            .description1 = COMPOUND_STRING("The Berry is very big and sour."),
-            .description2 = COMPOUND_STRING("It takes at least a day to grow."),
+            .description1 = COMPOUND_STRING("A fruta é muito grande e\n"
+        "azeda."),
+            .description2 = COMPOUND_STRING("Leva ao menos 24 minutos\n"
+        "para crescer."),
             .growthDuration = GROWTH_DURATION(24, 20, 30, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -573,8 +597,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 120,
             .maxYield = YIELD_RATE(6, 10, 15, 20),
             .minYield = YIELD_RATE(3, 2, 3, 4),
-            .description1 = COMPOUND_STRING("The red Berry tastes slightly spicy."),
-            .description2 = COMPOUND_STRING("It grows quickly in just four hours."),
+            .description1 = COMPOUND_STRING("A fruta vermelha é um pouco\n"
+        "picante."),
+            .description2 = COMPOUND_STRING("Cresce rápido, em só quatro\n"
+        "minutos."),
             .growthDuration = GROWTH_DURATION(4, 8, 12, 24, 16, 24),
             .spicy = 10,
             .dry = 10,
@@ -606,8 +632,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 108,
             .maxYield = YIELD_RATE(6, 10, 15, 20),
             .minYield = YIELD_RATE(3, 2, 3, 4),
-            .description1 = COMPOUND_STRING("The Berry is blue on the outside, but"),
-            .description2 = COMPOUND_STRING("it blackens the mouth when eaten."),
+            .description1 = COMPOUND_STRING("A fruta é azul por fora, mas"),
+            .description2 = COMPOUND_STRING("deixa a boca preta ao ser\n"
+        "comida."),
             .growthDuration = GROWTH_DURATION(4, 8, 12, 24, 16, 24),
             .spicy = 0,
             .dry = 10,
@@ -639,8 +666,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 77,
             .maxYield = YIELD_RATE(6, 10, 15, 20),
             .minYield = YIELD_RATE(3, 2, 3, 4),
-            .description1 = COMPOUND_STRING("This Berry was the seventh"),
-            .description2 = COMPOUND_STRING("discovered in the world. It is sweet."),
+            .description1 = COMPOUND_STRING("Foi a sétima fruta\n"
+        "descoberta"),
+            .description2 = COMPOUND_STRING("no mundo. Tem sabor doce."),
             .growthDuration = GROWTH_DURATION(4, 8, 12, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -672,8 +700,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 74,
             .maxYield = YIELD_RATE(6, 10, 15, 20),
             .minYield = YIELD_RATE(3, 2, 3, 4),
-            .description1 = COMPOUND_STRING("The flower is small and white. It has a"),
-            .description2 = COMPOUND_STRING("delicate balance of bitter and sour."),
+            .description1 = COMPOUND_STRING("A flor pequena e branca tem\n"
+        "um"),
+            .description2 = COMPOUND_STRING("equilíbrio entre amargo e\n"
+        "azedo."),
             .growthDuration = GROWTH_DURATION(4, 8, 12, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -705,8 +735,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 80,
             .maxYield = YIELD_RATE(6, 10, 15, 20),
             .minYield = YIELD_RATE(3, 2, 3, 4),
-            .description1 = COMPOUND_STRING("Weak against wind and cold."),
-            .description2 = COMPOUND_STRING("The fruit is spicy and the skin, sour."),
+            .description1 = COMPOUND_STRING("Nao resiste bem ao vento e\n"
+        "ao frio."),
+            .description2 = COMPOUND_STRING("A polpa é picante e a casca,\n"
+        "azeda."),
             .growthDuration = GROWTH_DURATION(4, 8, 12, 24, 16, 24),
             .spicy = 10,
             .dry = 0,
@@ -738,8 +770,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 135,
             .maxYield = YIELD_RATE(6, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("However much it is watered,"),
-            .description2 = COMPOUND_STRING("it only grows up to six Berries."),
+            .description1 = COMPOUND_STRING("Por mais que seja regada,"),
+            .description2 = COMPOUND_STRING("só produz até seis frutas."),
             .growthDuration = GROWTH_DURATION(12, 32, 48, 48, 32, 48),
             .spicy = 10,
             .dry = 0,
@@ -771,8 +803,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 150,
             .maxYield = YIELD_RATE(6, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A rare variety shaped like a root."),
-            .description2 = COMPOUND_STRING("Grows a very large flower."),
+            .description1 = COMPOUND_STRING("Espécie rara em forma de\n"
+        "raiz."),
+            .description2 = COMPOUND_STRING("Produz uma flor muito\n"
+        "grande."),
             .growthDuration = GROWTH_DURATION(12, 32, 48, 48, 32, 48),
             .spicy = 0,
             .dry = 10,
@@ -804,8 +838,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 110,
             .maxYield = YIELD_RATE(6, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("Loves water. Grows strong even in"),
-            .description2 = COMPOUND_STRING("locations with constant rainfall."),
+            .description1 = COMPOUND_STRING("Adora água. Cresce forte\n"
+        "mesmo"),
+            .description2 = COMPOUND_STRING("onde chove sem parar."),
             .growthDuration = GROWTH_DURATION(12, 32, 48, 48, 32, 48),
             .spicy = 10,
             .dry = 0,
@@ -837,8 +872,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 162,
             .maxYield = YIELD_RATE(6, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A Berry that is very valuable and"),
-            .description2 = COMPOUND_STRING("rarely seen. It is very delicious."),
+            .description1 = COMPOUND_STRING("Fruta valiosa e rara de\n"
+        "encontrar."),
+            .description2 = COMPOUND_STRING("É muito deliciosa."),
             .growthDuration = GROWTH_DURATION(12, 32, 48, 48, 32, 48),
             .spicy = 10,
             .dry = 10,
@@ -870,8 +906,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 149,
             .maxYield = YIELD_RATE(6, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("Despite its tenderness and round"),
-            .description2 = COMPOUND_STRING("shape, the Berry is unimaginably sour."),
+            .description1 = COMPOUND_STRING("Apesar de macia e redonda,"),
+            .description2 = COMPOUND_STRING("é incrivelmente azeda."),
             .growthDuration = GROWTH_DURATION(12, 32, 48, 48, 32, 48),
             .spicy = 0,
             .dry = 10,
@@ -903,8 +939,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 200,
             .maxYield = YIELD_RATE(4, 5, 20, 26),
             .minYield = YIELD_RATE(2, 1, 1, 2),
-            .description1 = COMPOUND_STRING("The Berry is lip-bendingly spicy."),
-            .description2 = COMPOUND_STRING("It takes time to grow."),
+            .description1 = COMPOUND_STRING("É tao picante que entorta a\n"
+        "boca."),
+            .description2 = COMPOUND_STRING("Demora para crescer."),
             .growthDuration = GROWTH_DURATION(24, 32, 48, 48, 32, 48),
             .spicy = 20,
             .dry = 10,
@@ -936,8 +973,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 75,
             .maxYield = YIELD_RATE(4, 10, 15, 15),
             .minYield = YIELD_RATE(2, 2, 3, 3),
-            .description1 = COMPOUND_STRING("A Berry from an ancient era. May not"),
-            .description2 = COMPOUND_STRING("grow unless planted in quantity."),
+            .description1 = COMPOUND_STRING("Fruta de uma época antiga.\n"
+        "Pode"),
+            .description2 = COMPOUND_STRING("precisar de outras para\n"
+        "crescer."),
             .growthDuration = GROWTH_DURATION(24, 24, 36, 24, 16, 24),
             .spicy = 0,
             .dry = 20,
@@ -969,8 +1008,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 140,
             .maxYield = YIELD_RATE(4, 10, 15, 15),
             .minYield = YIELD_RATE(2, 2, 3, 3),
-            .description1 = COMPOUND_STRING("A Berry that is widely said to have"),
-            .description2 = COMPOUND_STRING("a finely balanced flavor."),
+            .description1 = COMPOUND_STRING("Dizem que esta fruta tem"),
+            .description2 = COMPOUND_STRING("um sabor muito equilibrado."),
             .growthDuration = GROWTH_DURATION(24, 24, 36, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -1002,8 +1041,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 226,
             .maxYield = YIELD_RATE(4, 10, 15, 15),
             .minYield = YIELD_RATE(2, 2, 3, 3),
-            .description1 = COMPOUND_STRING("A rare variety that is overgrown with"),
-            .description2 = COMPOUND_STRING("hair. It is quite bitter."),
+            .description1 = COMPOUND_STRING("Uma variedade rara coberta"),
+            .description2 = COMPOUND_STRING("de pelos. É bastante amarga."),
             .growthDuration = GROWTH_DURATION(24, 24, 36, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -1035,8 +1074,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 285,
             .maxYield = YIELD_RATE(4, 10, 15, 15),
             .minYield = YIELD_RATE(2, 2, 3, 3),
-            .description1 = COMPOUND_STRING("Quite sour. Just one bite makes it"),
-            .description2 = COMPOUND_STRING("impossible to taste for three days."),
+            .description1 = COMPOUND_STRING("Muito azeda. Uma mordida\n"
+        "pode"),
+            .description2 = COMPOUND_STRING("tirar o paladar por três\n"
+        "dias."),
             .growthDuration = GROWTH_DURATION(24, 24, 36, 24, 16, 24),
             .spicy = 10,
             .dry = 0,
@@ -1068,8 +1109,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 133,
             .maxYield = YIELD_RATE(2, 15, 15, 15),
             .minYield = YIELD_RATE(1, 2, 3, 3),
-            .description1 = COMPOUND_STRING("The vividly red Berry is very spicy."),
-            .description2 = COMPOUND_STRING("Its warts secrete a spicy substance."),
+            .description1 = COMPOUND_STRING("A fruta vermelha viva é\n"
+        "picante."),
+            .description2 = COMPOUND_STRING("Seus caroços soltam\n"
+        "substância ardida."),
             .growthDuration = GROWTH_DURATION(72, 60, 90, 24, 16, 24),
             .spicy = 40,
             .dry = 10,
@@ -1101,8 +1144,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 244,
             .maxYield = YIELD_RATE(2, 15, 15, 15),
             .minYield = YIELD_RATE(1, 3, 3, 3),
-            .description1 = COMPOUND_STRING("Drifts on the sea from somewhere."),
-            .description2 = COMPOUND_STRING("It is thought to grow elsewhere."),
+            .description1 = COMPOUND_STRING("Chega de algum lugar pelo\n"
+        "mar."),
+            .description2 = COMPOUND_STRING("Acredita-se que cresça\n"
+        "longe daqui."),
             .growthDuration = GROWTH_DURATION(72, 60, 90, 24, 16, 24),
             .spicy = 0,
             .dry = 40,
@@ -1134,8 +1179,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 250,
             .maxYield = YIELD_RATE(2, 15, 15, 15),
             .minYield = YIELD_RATE(1, 2, 3, 3),
-            .description1 = COMPOUND_STRING("A huge Berry, with some over 20"),
-            .description2 = COMPOUND_STRING("inches discovered. Exceedingly sweet."),
+            .description1 = COMPOUND_STRING("Fruta enorme, às vezes com\n"
+        "mais"),
+            .description2 = COMPOUND_STRING("de 50 centímetros. Muito\n"
+        "doce."),
             .growthDuration = GROWTH_DURATION(72, 60, 90, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -1167,8 +1214,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 280,
             .maxYield = YIELD_RATE(2, 15, 15, 15),
             .minYield = YIELD_RATE(1, 3, 3, 3),
-            .description1 = COMPOUND_STRING("Bitter to even look at. It is so"),
-            .description2 = COMPOUND_STRING("bitter, no one has ever eaten it as is."),
+            .description1 = COMPOUND_STRING("Parece amarga só de olhar."),
+            .description2 = COMPOUND_STRING("Ninguém a come ao natural."),
             .growthDuration = GROWTH_DURATION(72, 60, 90, 24, 16, 24),
             .spicy = 0,
             .dry = 0,
@@ -1200,8 +1247,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 300,
             .maxYield = YIELD_RATE(2, 15, 15, 15),
             .minYield = YIELD_RATE(1, 2, 3, 3),
-            .description1 = COMPOUND_STRING("It is glossy and looks delicious, but"),
-            .description2 = COMPOUND_STRING("it is awfully sour. Takes time to grow."),
+            .description1 = COMPOUND_STRING("É brilhante e parece\n"
+        "gostosa,"),
+            .description2 = COMPOUND_STRING("mas é azeda e demora a\n"
+        "crescer."),
             .growthDuration = GROWTH_DURATION(72, 60, 90, 24, 16, 24),
             .spicy = 10,
             .dry = 0,
@@ -1233,8 +1282,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 90,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Said to grow in the tropics once,"),
-            .description2 = COMPOUND_STRING("it boasts an intensely hot spiciness."),
+            .description1 = COMPOUND_STRING("Dizem que já cresceu nos\n"
+        "trópicos."),
+            .description2 = COMPOUND_STRING("É intensamente picante."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 15,
             .dry = 0,
@@ -1266,8 +1316,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 33,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Its flesh is dotted with many tiny"),
-            .description2 = COMPOUND_STRING("bubbles that keep it afloat in water."),
+            .description1 = COMPOUND_STRING("Pequenas bolhas em sua\n"
+        "polpa"),
+            .description2 = COMPOUND_STRING("fazem com que flutue na\n"
+        "água."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 15,
@@ -1299,8 +1351,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 250,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Energy drawn from lightning strikes"),
-            .description2 = COMPOUND_STRING("makes this Berry grow big and rich."),
+            .description1 = COMPOUND_STRING("A energia recebida dos raios"),
+            .description2 = COMPOUND_STRING("a faz crescer grande e\n"
+        "nutritiva."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 0,
@@ -1332,8 +1385,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 156,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("This berry has a vegetable-like flavor,"),
-            .description2 = COMPOUND_STRING("but is rich in health-promoting fiber."),
+            .description1 = COMPOUND_STRING("Tem sabor parecido com\n"
+        "legumes,"),
+            .description2 = COMPOUND_STRING("mas é rica em fibras\n"
+        "saudáveis."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 10,
             .dry = 0,
@@ -1365,8 +1420,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 135,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("This Berry has a refreshing dry and"),
-            .description2 = COMPOUND_STRING("sour flavor. Tastes better chilled."),
+            .description1 = COMPOUND_STRING("Tem sabor seco, azedo e\n"
+        "fresco."),
+            .description2 = COMPOUND_STRING("É mais gostosa quando\n"
+        "gelada."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 10,
@@ -1398,8 +1455,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 77,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Contains a substance that generates"),
-            .description2 = COMPOUND_STRING("heat. Can even fire up a chilly heart."),
+            .description1 = COMPOUND_STRING("Contém algo que gera calor."),
+            .description2 = COMPOUND_STRING("Pode aquecer até um coraçao\n"
+        "frio."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 15,
             .dry = 0,
@@ -1431,8 +1489,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 90,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Brilliant green on the outside, inside"),
-            .description2 = COMPOUND_STRING("it is packed with black-colored flesh."),
+            .description1 = COMPOUND_STRING("Verde e brilhante por fora,"),
+            .description2 = COMPOUND_STRING("guarda uma polpa preta por\n"
+        "dentro."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 15,
@@ -1464,8 +1523,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 42,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("The sweet pulp has just the hint of a"),
-            .description2 = COMPOUND_STRING("a hard-edged and fragrant bite to it."),
+            .description1 = COMPOUND_STRING("A polpa doce tem um leve"),
+            .description2 = COMPOUND_STRING("toque forte e perfumado."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 10,
             .dry = 0,
@@ -1497,8 +1556,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 278,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("This Berry is said to be a cross of"),
-            .description2 = COMPOUND_STRING("two Berries blown in from far away."),
+            .description1 = COMPOUND_STRING("Dizem que surgiu da mistura\n"
+        "de"),
+            .description2 = COMPOUND_STRING("duas frutas trazidas pelo\n"
+        "vento."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 10,
@@ -1530,8 +1591,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 252,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Said to sense human emotions, it swells"),
-            .description2 = COMPOUND_STRING("roundly when a person approaches."),
+            .description1 = COMPOUND_STRING("Sente emoçoes humanas e\n"
+        "incha"),
+            .description2 = COMPOUND_STRING("quando alguém se aproxima."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 0,
@@ -1563,8 +1625,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 42,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("It grows a flower at the tip that lures"),
-            .description2 = COMPOUND_STRING("Bug Pokémon with its stringy petals."),
+            .description1 = COMPOUND_STRING("A flor de sua ponta atrai\n"
+        "insetos"),
+            .description2 = COMPOUND_STRING("com pétalas compridas e\n"
+        "finas."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 20,
             .dry = 0,
@@ -1596,8 +1660,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 28,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Often used for pickles because of its"),
-            .description2 = COMPOUND_STRING("dry flavor. Sometimes eaten raw."),
+            .description1 = COMPOUND_STRING("Seu sabor seco é usado em\n"
+        "conservas."),
+            .description2 = COMPOUND_STRING("Às vezes é comida crua."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 10,
             .dry = 20,
@@ -1629,8 +1694,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 144,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Old superstitions say it has an odd"),
-            .description2 = COMPOUND_STRING("power. A popular good-luck charm."),
+            .description1 = COMPOUND_STRING("Dizem que tem um poder\n"
+        "estranho."),
+            .description2 = COMPOUND_STRING("É popular como amuleto da\n"
+        "sorte."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 10,
@@ -1662,8 +1729,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 23,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Less bitter if enough of this Berry"),
-            .description2 = COMPOUND_STRING("is boiled down. Makes a good jam."),
+            .description1 = COMPOUND_STRING("Fica menos amarga ao ser\n"
+        "fervida."),
+            .description2 = COMPOUND_STRING("Produz uma boa geleia."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 0,
@@ -1695,8 +1763,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 39,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Tiny hooks on the surface latch onto"),
-            .description2 = COMPOUND_STRING("Pokémon to reach far-off places."),
+            .description1 = COMPOUND_STRING("Ganchos na casca\n"
+        "prendem-se aos"),
+            .description2 = COMPOUND_STRING("Pokémon para viajar para\n"
+        "longe."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 0,
@@ -1728,8 +1798,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 265,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("Very tough with a strong flavor. It"),
-            .description2 = COMPOUND_STRING("was used to make medicine in the past."),
+            .description1 = COMPOUND_STRING("É dura e tem um sabor forte."),
+            .description2 = COMPOUND_STRING("Já foi usada para fazer\n"
+        "remédios."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 25,
             .dry = 10,
@@ -1761,8 +1832,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 34,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("It can be made into a whistle that"),
-            .description2 = COMPOUND_STRING("produces an indescribable sound."),
+            .description1 = COMPOUND_STRING("Pode virar um apito que"),
+            .description2 = COMPOUND_STRING("produz um som indescritível."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 25,
@@ -1794,8 +1865,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 111,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A mysterious Berry. It is rumored to"),
-            .description2 = COMPOUND_STRING("contain the power of the sea."),
+            .description1 = COMPOUND_STRING("Uma fruta misteriosa. Dizem\n"
+        "que"),
+            .description2 = COMPOUND_STRING("contém o poder do mar."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 40,
             .dry = 0,
@@ -1827,8 +1899,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 33,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A mysterious Berry. It is rumored to"),
-            .description2 = COMPOUND_STRING("contain the power of the land."),
+            .description1 = COMPOUND_STRING("Uma fruta misteriosa. Dizem\n"
+        "que"),
+            .description2 = COMPOUND_STRING("contém o poder da terra."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 0,
             .dry = 40,
@@ -1860,8 +1933,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 95,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A mysterious Berry. It is rumored to"),
-            .description2 = COMPOUND_STRING("contain the power of the sky."),
+            .description1 = COMPOUND_STRING("Uma fruta misteriosa. Dizem\n"
+        "que"),
+            .description2 = COMPOUND_STRING("contém o poder do céu."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 0,
             .dry = 0,
@@ -1893,8 +1967,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 237,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A mysterious Berry. It is rumored to"),
-            .description2 = COMPOUND_STRING("contain the power of all living things."),
+            .description1 = COMPOUND_STRING("Uma fruta misteriosa. Dizem\n"
+        "que"),
+            .description2 = COMPOUND_STRING("contém o poder de todos os\n"
+        "seres."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 40,
             .dry = 0,
@@ -1926,8 +2002,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 75,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A very mystifying Berry. No telling"),
-            .description2 = COMPOUND_STRING("what may happen or how it can be used."),
+            .description1 = COMPOUND_STRING("Uma fruta muito misteriosa."),
+            .description2 = COMPOUND_STRING("Seu uso e seus efeitos sao\n"
+        "incertos."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 0,
             .dry = 40,
@@ -1959,8 +2036,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 97,
             .maxYield = YIELD_RATE(2, 5, 5, 7),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("Said to be a legendary Berry."),
-            .description2 = COMPOUND_STRING("Holding it supposedly brings joy."),
+            .description1 = COMPOUND_STRING("Dizem que é uma fruta\n"
+        "lendária."),
+            .description2 = COMPOUND_STRING("Segurá-la traria felicidade."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 120, 48, 72),
             .spicy = 10,
             .dry = 10,
@@ -1992,8 +2070,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 153,
             .maxYield = YIELD_RATE(2, 5, 5, 7),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("So strong, it was abandoned at the"),
-            .description2 = COMPOUND_STRING("world's edge. Considered a mirage."),
+            .description1 = COMPOUND_STRING("É tao forte que foi\n"
+        "abandonada"),
+            .description2 = COMPOUND_STRING("no fim do mundo. Parece\n"
+        "miragem."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 120, 48, 72),
             .spicy = 10,
             .dry = 10,
@@ -2025,8 +2105,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 155,
             .maxYield = YIELD_RATE(2, 5, 5, 13),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("A completely enigmatic Berry."),
-            .description2 = COMPOUND_STRING("Appears to have the power of stars."),
+            .description1 = COMPOUND_STRING("Uma fruta totalmente\n"
+        "enigmática."),
+            .description2 = COMPOUND_STRING("Parece ter o poder das\n"
+        "estrelas."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 40,
             .dry = 10,
@@ -2058,8 +2140,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 41,
             .maxYield = YIELD_RATE(2, 5, 5, 13),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("It makes other food eaten at the"),
-            .description2 = COMPOUND_STRING("same time taste sweet."),
+            .description1 = COMPOUND_STRING("Deixa doces os alimentos\n"
+        "que"),
+            .description2 = COMPOUND_STRING("forem comidos ao mesmo\n"
+        "tempo."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 0,
             .dry = 40,
@@ -2091,8 +2175,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 267,
             .maxYield = YIELD_RATE(2, 5, 5, 13),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("The flesh underneath the Custap"),
-            .description2 = COMPOUND_STRING("Berry's skin is sweet and creamy soft."),
+            .description1 = COMPOUND_STRING("A polpa sob a casca de\n"
+        "Custap"),
+            .description2 = COMPOUND_STRING("é doce, cremosa e macia."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 0,
             .dry = 0,
@@ -2124,8 +2209,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 33,
             .maxYield = YIELD_RATE(2, 5, 5, 13),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("The drupelets that make up this berry"),
-            .description2 = COMPOUND_STRING("pop rythmically if handled roughly."),
+            .description1 = COMPOUND_STRING("Seus pequenos gomos\n"
+        "estouram"),
+            .description2 = COMPOUND_STRING("com ritmo ao serem\n"
+        "apertados."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 0,
             .dry = 0,
@@ -2157,8 +2244,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 52,
             .maxYield = YIELD_RATE(2, 5, 5, 13),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("People once worked top-shaped pieces"),
-            .description2 = COMPOUND_STRING("of this berry free to use as toys."),
+            .description1 = COMPOUND_STRING("Antigamente, pedaços em\n"
+        "forma"),
+            .description2 = COMPOUND_STRING("de piao eram usados de\n"
+        "brinquedo."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 10,
             .dry = 0,
@@ -2190,8 +2279,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 35,
             .maxYield = YIELD_RATE(5, 5, 20, 10),
             .minYield = YIELD_RATE(2, 1, 3, 2),
-            .description1 = COMPOUND_STRING("In nature, they grow in wide rings"),
-            .description2 = COMPOUND_STRING("for reasons that are still unknown."),
+            .description1 = COMPOUND_STRING("Na natureza, cresce em\n"
+        "círculos"),
+            .description2 = COMPOUND_STRING("largos por razoes\n"
+        "desconhecidas."),
             .growthDuration = GROWTH_DURATION(84, 72, 108, 48, 32, 48),
             .spicy = 0,
             .dry = 0,
@@ -2223,8 +2314,9 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 0,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("A berry that is incredibly spicy at"),
-            .description2 = COMPOUND_STRING("first, then extremely bitter."),
+            .description1 = COMPOUND_STRING("É incrivelmente picante no\n"
+        "início"),
+            .description2 = COMPOUND_STRING("e fica muito amarga depois."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 30,
             .dry = 30,
@@ -2256,8 +2348,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 0,
             .maxYield = YIELD_RATE(2, 5, 10, 13),
             .minYield = YIELD_RATE(1, 1, 1, 2),
-            .description1 = COMPOUND_STRING("Its outside is very bitter, but its"),
-            .description2 = COMPOUND_STRING("inside tastes like a sweet drink."),
+            .description1 = COMPOUND_STRING("Sua casca é muito amarga,\n"
+        "mas"),
+            .description2 = COMPOUND_STRING("por dentro parece uma\n"
+        "bebida doce."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 96, 48, 72),
             .spicy = 10,
             .dry = 10,
@@ -2289,8 +2383,10 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .size = 0,
             .maxYield = YIELD_RATE(2, 5, 5, 13),
             .minYield = YIELD_RATE(1, 1, 1, 1),
-            .description1 = COMPOUND_STRING("A completely enigmatic Berry."),
-            .description2 = COMPOUND_STRING("Appears to have the power of stars."),
+            .description1 = COMPOUND_STRING("Uma fruta totalmente\n"
+        "enigmática."),
+            .description2 = COMPOUND_STRING("Parece ter o poder das\n"
+        "estrelas."),
             .growthDuration = GROWTH_DURATION(96, 96, 144, 72, 48, 72),
             .spicy = 40,
             .dry = 40,
@@ -2568,7 +2664,11 @@ void BerryTreeTimeUpdate(s32 minutes)
                     if (!BerryTreeGrow(tree))
                         break;
                     if (tree->stage == BERRY_STAGE_BERRIES)
+                    {
                         tree->minutesUntilNextStage = GetStageDurationByBerryType(tree->berry) * ((tree->mulch == ITEM_TO_MULCH(ITEM_STABLE_MULCH)) ? 6 : 4);
+                        if (OW_BERRY_IMMORTAL)
+                            break;
+                    }
                 }
             }
         }
@@ -2722,7 +2822,7 @@ static u8 GetBerryCountByBerryTreeId(u8 id)
 
 static u16 GetStageDurationByBerryType(u8 berry)
 {
-    return GetBerryInfo(berry)->growthDuration * 60 / (OW_BERRY_SIX_STAGES ? 6 : 4);
+    return max(1, GetBerryInfo(berry)->growthDuration / (OW_BERRY_SIX_STAGES ? 6 : 4));
 }
 
 static u8 GetDrainRateByBerryType(u8 berry)

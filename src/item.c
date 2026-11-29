@@ -99,6 +99,7 @@ struct ItemSlot NONNULL BagPocket_GetSlotData(struct BagPocket *pocket, u32 pock
     case POCKET_KEY_ITEMS:
     case POCKET_POKE_BALLS:
     case POCKET_TM_HM:
+    case POCKET_HMS:
     case POCKET_BERRIES:
         return BagPocket_GetSlotDataGeneric(pocket, pocketPos);
     case POCKET_DUMMY:
@@ -122,6 +123,7 @@ void NONNULL BagPocket_SetSlotData(struct BagPocket *pocket, u32 pocketPos, stru
     case POCKET_KEY_ITEMS:
     case POCKET_POKE_BALLS:
     case POCKET_TM_HM:
+    case POCKET_HMS:
     case POCKET_BERRIES:
         BagPocket_SetSlotDataGeneric(pocket, pocketPos, newSlot);
         break;
@@ -157,7 +159,10 @@ void SetBagItemsPointers(void)
     gBagPockets[POCKET_POKE_BALLS].id = POCKET_POKE_BALLS;
 
     gBagPockets[POCKET_TM_HM].itemSlots = gSaveBlock1Ptr->bag.TMsHMs;
-    gBagPockets[POCKET_TM_HM].capacity = BAG_TMHM_COUNT;
+    gBagPockets[POCKET_TM_HM].capacity = BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES;
+    gBagPockets[POCKET_HMS].itemSlots = gSaveBlock1Ptr->bag.TMsHMs + BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES;
+    gBagPockets[POCKET_HMS].capacity = NUM_HIDDEN_MACHINES;
+    gBagPockets[POCKET_HMS].id = POCKET_HMS;
     gBagPockets[POCKET_TM_HM].id = POCKET_TM_HM;
 
     gBagPockets[POCKET_BERRIES].itemSlots = gSaveBlock1Ptr->bag.berries;
@@ -315,6 +320,7 @@ static bool32 NONNULL BagPocket_AddItem(struct BagPocket *pocket, enum Item item
     switch (pocket->id)
     {
     case POCKET_TM_HM:
+    case POCKET_HMS:
     case POCKET_BERRIES:
         for (itemLookupIndex = 0; itemLookupIndex < pocket->capacity && count > 0; itemLookupIndex++)
         {
@@ -878,7 +884,10 @@ u8 GetItemConsumability(enum Item itemId)
 
 enum Pocket GetItemPocket(enum Item itemId)
 {
-    return gItemsInfo[SanitizeItemId(itemId)].pocket;
+    itemId = SanitizeItemId(itemId);
+    if (itemId >= ITEM_HM01 && itemId <= ITEM_HM08)
+        return POCKET_HMS;
+    return gItemsInfo[itemId].pocket;
 }
 
 enum ItemType GetItemType(enum Item itemId)

@@ -200,7 +200,7 @@ BattleFrontier_Lounge3_EventScript_FaceOriginalDirection::
 BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere::
 	.string "...O que você quer?\p"
 	.string "Nao está vendo que estamos\n"
-	.string "ocupados? Nao pode deixar isso pra\l"
+	.string "ocupados? Não pode deixar isso pra\l"
 	.string "depois?$"
 
 BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
@@ -226,84 +226,84 @@ BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle::
 	.string "Estou procurando alguém que vá\n"
 	.string "desafiar as Salas de Batalhas\l"
 	.string "Individuais da BATTLE TOWER.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble::
 	.string "Estou procurando alguém que vá\n"
 	.string "desafiar as Salas de Batalhas em\l"
 	.string "Dupla da BATTLE TOWER.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti::
 	.string "Estou procurando alguém que vá\n"
 	.string "desafiar as Salas de Batalhas em\l"
 	.string "Parceria da BATTLE TOWER.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar do Torneio de Batalhas\l"
 	.string "Individuais do BATTLE DOME.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar do Torneio de Batalhas\l"
 	.string "em Dupla do BATTLE DOME.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar do Desafio de Trocas\l"
 	.string "Individual da BATTLE FACTORY.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar do Desafio de Trocas em\l"
 	.string "Dupla da BATTLE FACTORY.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle::
 	.string "Estou procurando alguém que vá\n"
 	.string "desafiar os Saloes de Batalhas\l"
 	.string "Individuais do BATTLE PALACE.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble::
 	.string "Estou procurando alguém que vá\n"
 	.string "desafiar os Saloes de Batalhas em\l"
 	.string "Dupla do BATTLE PALACE.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleArena::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar do Torneio de Nocautes\l"
 	.string "da BATTLE ARENA.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePike::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar do Desafio dos Caminhos\l"
 	.string "do BATTLE PIKE.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePyramid::
 	.string "Estou procurando alguém que vá\n"
 	.string "participar da Jornada de Batalha\l"
 	.string "da BATTLE PYRAMID.\p"
-	.string "Mas ainda nao achei ninguém com\n"
+	.string "Mas ainda não achei ninguém com\n"
 	.string "jeito de quem vai ganhar.$"
 
 BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe::
@@ -323,7 +323,7 @@ BattleFrontier_Lounge3_Text_HowMuchCanYouSpot::
 	.string "emprestar?$"
 
 BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints::
-	.string "Ah, nao! Você nao tem Pontos de\n"
+	.string "Ah, nao! Você não tem Pontos de\n"
 	.string "Batalha suficientes!\p"
 	.string "Nao fique de brincadeira e fazendo\n"
 	.string "a gente perder tempo!$"
@@ -417,7 +417,7 @@ BattleFrontier_Lounge3_Text_GetToBattlePyramid::
 
 BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints::
 	.string "Ah, é você... Boa tentativa...\p"
-	.string "O problema é que nao posso\n"
+	.string "O problema é que não posso\n"
 	.string "devolver seus Pontos de Batalha...\p"
 	.string "Vamos usar isso como motivo pra\n"
 	.string "tentar com mais força na próxima!$"
@@ -438,7 +438,7 @@ BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge::
 	.string "lembra de mim!$"
 
 BattleFrontier_Lounge3_Text_NotInterested::
-	.string "Nao quer?! Nao precisa ter tanto\n"
+	.string "Nao quer?! Não precisa ter tanto\n"
 	.string "medo de arriscar!$"
 
 BattleFrontier_Lounge3_Text_Oh::

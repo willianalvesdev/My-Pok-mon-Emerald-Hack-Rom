@@ -18,7 +18,7 @@ EventTicket_Text_ShowEonTicket:
 	.string "Todos a bordo!$"
 
 EventTicket_Text_SouthernIslandSailBack:
-	.string "Camarada, nao tem muito oque ver\n"
+	.string "Camarada, não tem muito oque ver\n"
 	.string "ou fazer nesta ilha esquecida.\p"
 	.string "Que tal voltar pra Lilycove?$"
 

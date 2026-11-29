@@ -31,7 +31,7 @@ MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
 	.string "surpreende que tenha descoberto\l"
 	.string "onde me encontrar.\p"
 	.string "Você acha que eu sou só um maluco\n"
-	.string "por pedras? Nao pode ser.\p"
+	.string "por pedras? Não pode ser.\p"
 	.string "Batalhamos lado a lado no centro\n"
 	.string "espacial de Sootopolis. Você sabe\l"
 	.string "do que sou capaz.\p"
@@ -40,7 +40,7 @@ MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
 	.string "dar tudo de si!$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat:
-	.string "Você... Nao imaginava que tinha\n"
+	.string "Você... Não imaginava que tinha\n"
 	.string "ficado tao forte...$"
 
 MeteorFalls_StevensCave_Text_MyPredictionCameTrue:

@@ -82,7 +82,7 @@ FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
 	.string "segurando?\p"
 	.string "Uma MENTAL HERB? Deve ter pegado\n"
 	.string "em algum lugar.\p"
-	.string "Como nao sou treinador, pode ficar\n"
+	.string "Como não sou treinador, pode ficar\n"
 	.string "com ela.$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:

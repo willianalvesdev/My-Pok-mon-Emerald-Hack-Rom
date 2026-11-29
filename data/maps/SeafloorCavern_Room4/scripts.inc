@@ -19,7 +19,7 @@ SeafloorCavern_Room4_Text_Grunt3Defeat:
 
 SeafloorCavern_Room4_Text_Grunt3PostBattle:
 	.string "Nao encontro a saída!\p"
-	.string "Nao é medo, ta? Só nao quero\n"
+	.string "Nao é medo, ta? Só não quero\n"
 	.string "morrer aqui.$"
 
 SeafloorCavern_Room4_Text_Grunt4Intro:

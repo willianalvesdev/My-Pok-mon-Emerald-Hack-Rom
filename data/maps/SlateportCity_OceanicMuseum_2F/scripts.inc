@@ -303,9 +303,9 @@ SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat:
 	.string "Oque?! Eu também perdi!$"
 
 SlateportCity_OceanicMuseum_2F_Text_MeddlingKid:
-	.string "E agora? Se nao pegarmos as\n"
+	.string "E agora? Se não pegarmos as\n"
 	.string "peças, estamos perdidos!\p"
-	.string "Arrgh, nao contava com uma criança\n"
+	.string "Arrgh, não contava com uma criança\n"
 	.string "se metendo nisso!$"
 
 SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong:
@@ -319,17 +319,17 @@ SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "Eu sou Archie, o líder!\p"
 	.string "Por que você está interferindo?\p"
 	.string "Nao! Você é da Team Magma?\p"
-	.string "Nao, sua roupa nao combina com\n"
+	.string "Nao, sua roupa não combina com\n"
 	.string "eles...\p"
 	.string "...\p"
 	.string "Pessoas, Pokémon... Toda vida\n"
 	.string "depende do mar.\p"
 	.string "Por isso a Team Aqua quer aumentar\n"
-	.string "os oceanos. Nao concorda que é um\l"
+	.string "os oceanos. Não concorda que é um\l"
 	.string "grande objetivo?\p"
 	.string "Ah, você ainda é jovem demais pra\n"
 	.string "entender.\p"
-	.string "Mas aviso: nao interfira nos\n"
+	.string "Mas aviso: não interfira nos\n"
 	.string "nossos planos de novo.\p"
 	.string "As consequências vao custar caro!\n"
 	.string "Nao esqueça disso!$"
@@ -343,7 +343,7 @@ SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
 	.string "trouxe as peças da Devon!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
-	.string "CAPT. STERN: Opa! Nao temos tempo\n"
+	.string "CAPT. STERN: Opa! Não temos tempo\n"
 	.string "a perder!\p"
 	.string "Precisamos sair logo pra exploraçao\n"
 	.string "submarina.\p"

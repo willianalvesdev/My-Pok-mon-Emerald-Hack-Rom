@@ -81,7 +81,7 @@ LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
 
 LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
 	.string "{STR_VAR_1} só sabe um golpe,\n"
-	.string "entao nao pode esquecer...$"
+	.string "entao não pode esquecer...$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
 	.string "Hum! Quer que {STR_VAR_1}\n"
@@ -97,11 +97,11 @@ LilycoveCity_MoveDeletersHouse_Text_ComeAgain:
 	.string "Pokémon esqueça um golpe.$"
 
 LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves:
-	.string "Como assim? Um ovo nao devia saber\n"
+	.string "Como assim? Um ovo não devia saber\n"
 	.string "nenhum golpe.$"
 
 LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf:
 	.string "Hum!\p"
-	.string "Seu {STR_VAR_1} nao parece\n"
+	.string "Seu {STR_VAR_1} não parece\n"
 	.string "querer esquecer Surf.$"
 

@@ -858,56 +858,56 @@ static const u8 sTournamentIdToPairedTrainerIds[DOME_TOURNAMENT_TRAINERS_COUNT] 
 // Dome Ace Tucker has their own separate potential text.
 static const u8 *const sBattleDomePotentialTexts[DOME_TOURNAMENT_TRAINERS_COUNT + 1] =
 {
-    COMPOUND_STRING("The best candidate to be a champ!"), // Highest potential
-    COMPOUND_STRING("A sure-finalist team."),
-    COMPOUND_STRING("A likely top-three finisher."),
-    COMPOUND_STRING("A candidate to finish first."),
-    COMPOUND_STRING("A team with top-class potential."),
-    COMPOUND_STRING("The dark horse team this tournament."),
-    COMPOUND_STRING("A better-than-average team."),
-    COMPOUND_STRING("This tournament's average team."),
-    COMPOUND_STRING("A team with average potential."),
-    COMPOUND_STRING("A weaker-than-average team."),
-    COMPOUND_STRING("A team looking for its first win."),
-    COMPOUND_STRING("One win will make this team proud."),
-    COMPOUND_STRING("Overall, a weak team."),
-    COMPOUND_STRING("A team with very low potential."),
-    COMPOUND_STRING("A team unlikely to win the tournament."),
-    COMPOUND_STRING("The team most unlikely to win."), // Lowest potential
-    COMPOUND_STRING("The perfect, invincible superstar!"), // Dome Ace Tucker
+    COMPOUND_STRING("O favorito para ser campeao!"), // Highest potential
+    COMPOUND_STRING("Equipe com presença"),
+    COMPOUND_STRING("Deve ficar entre os três"),
+    COMPOUND_STRING("Candidato ao primeiro"),
+    COMPOUND_STRING("Equipe com potencial de primeira."),
+    COMPOUND_STRING("A surpresa deste torneio."),
+    COMPOUND_STRING("Equipe acima da média."),
+    COMPOUND_STRING("A equipe média deste torneio."),
+    COMPOUND_STRING("Equipe com potencial mediano."),
+    COMPOUND_STRING("Equipe abaixo da média."),
+    COMPOUND_STRING("Busca sua primeira vitória."),
+    COMPOUND_STRING("Uma vitória já traria orgulho."),
+    COMPOUND_STRING("No geral, uma equipe"),
+    COMPOUND_STRING("Equipe com pouco potencial."),
+    COMPOUND_STRING("Dificilmente vencerá o torneio."),
+    COMPOUND_STRING("A equipe com menos chances."), // Lowest potential
+    COMPOUND_STRING("A estrela perfeita e invencível!"), // Dome Ace Tucker
 };
 
 // The second line of text on a trainers info card. It gives information about their battle style (dependent on their party's moves).
 static const u8 *const sBattleDomeOpponentStyleTexts[NUM_BATTLE_STYLES] =
 {
-    [DOME_BATTLE_STYLE_RISKY]           = COMPOUND_STRING("Willing to risk total disaster at times."),
-    [DOME_BATTLE_STYLE_STALL]           = COMPOUND_STRING("Skilled at enduring long battles."),
-    [DOME_BATTLE_STYLE_VARIED]          = COMPOUND_STRING("Varies tactics to suit the opponent."),
-    [DOME_BATTLE_STYLE_COMBO_HIGH]      = COMPOUND_STRING("Has a tough winning pattern."),
-    [DOME_BATTLE_STYLE_RARE_MOVES]      = COMPOUND_STRING("Occasionally uses a very rare move."),  // Seems like the text for these two was swapped
-    [DOME_BATTLE_STYLE_RARE_MOVE]       = COMPOUND_STRING("Uses startling and disruptive moves."), //
-    [DOME_BATTLE_STYLE_HP]              = COMPOUND_STRING("Constantly watches HP in battle."),
-    [DOME_BATTLE_STYLE_STORE_POWER]     = COMPOUND_STRING("Good at storing then loosing power."),
-    [DOME_BATTLE_STYLE_ENFEEBLE_LOW]    = COMPOUND_STRING("Skilled at enfeebling foes."),
-    [DOME_BATTLE_STYLE_LUCK]            = COMPOUND_STRING("Prefers tactics that rely on luck."),
-    [DOME_BATTLE_STYLE_REGAL]           = COMPOUND_STRING("Attacks with a regal atmosphere."),
-    [DOME_BATTLE_STYLE_LOW_PP]          = COMPOUND_STRING("Attacks with powerful, low-PP moves."),
-    [DOME_BATTLE_STYLE_STATUS_ATK]      = COMPOUND_STRING("Skilled at enfeebling, then attacking."),
-    [DOME_BATTLE_STYLE_ENDURE]          = COMPOUND_STRING("Battles while enduring all attacks."),
-    [DOME_BATTLE_STYLE_STATUS]          = COMPOUND_STRING("Skilled at upsetting foes emotionally."),
-    [DOME_BATTLE_STYLE_STRAIGHTFORWARD] = COMPOUND_STRING("Uses strong and straightforward moves."),
-    [DOME_BATTLE_STYLE_AGGRESSIVE]      = COMPOUND_STRING("Aggressively uses strong moves."),
-    [DOME_BATTLE_STYLE_DEF]             = COMPOUND_STRING("Battles while cleverly dodging attacks."),
-    [DOME_BATTLE_STYLE_ENFEEBLE_HIGH]   = COMPOUND_STRING("Skilled at using upsetting attacks."),
-    [DOME_BATTLE_STYLE_POPULAR_POWER]   = COMPOUND_STRING("Uses many popular moves."),
-    [DOME_BATTLE_STYLE_COMBO_LOW]       = COMPOUND_STRING("Has moves for powerful combinations."),
-    [DOME_BATTLE_STYLE_ACCURATE]        = COMPOUND_STRING("Uses high-probability attacks."),
-    [DOME_BATTLE_STYLE_POWERFUL]        = COMPOUND_STRING("Aggressively uses spectacular moves."),
-    [DOME_BATTLE_STYLE_ATK_OVER_DEF]    = COMPOUND_STRING("Emphasizes offense over defense."),
-    [DOME_BATTLE_STYLE_DEF_OVER_ATK]    = COMPOUND_STRING("Emphasizes defense over offense."),
-    [DOME_BATTLE_STYLE_POPULAR_STRONG]  = COMPOUND_STRING("Attacks quickly with strong moves."),
-    [DOME_BATTLE_STYLE_EFFECTS]         = COMPOUND_STRING("Often uses moves with added effects."),
-    [DOME_BATTLE_STYLE_BALANCED]        = COMPOUND_STRING("Uses a well-balanced mix of moves."),
+    [DOME_BATTLE_STYLE_RISKY]           = COMPOUND_STRING("Às vezes arrisca perder tudo."),
+    [DOME_BATTLE_STYLE_STALL]           = COMPOUND_STRING("Resiste bem a batalhas longas."),
+    [DOME_BATTLE_STYLE_VARIED]          = COMPOUND_STRING("Adapta a estratégia ao rival."),
+    [DOME_BATTLE_STYLE_COMBO_HIGH]      = COMPOUND_STRING("Tem uma combinaçao difícil"),
+    [DOME_BATTLE_STYLE_RARE_MOVES]      = COMPOUND_STRING("Às vezes usa um golpe muito raro."),  // Seems like the text for these two was swapped
+    [DOME_BATTLE_STYLE_RARE_MOVE]       = COMPOUND_STRING("Usa golpes que surpreendem e"), //
+    [DOME_BATTLE_STYLE_HP]              = COMPOUND_STRING("Sempre cuida do HP na batalha."),
+    [DOME_BATTLE_STYLE_STORE_POWER]     = COMPOUND_STRING("Sabe guardar e liberar poder."),
+    [DOME_BATTLE_STYLE_ENFEEBLE_LOW]    = COMPOUND_STRING("Sabe enfraquecer os"),
+    [DOME_BATTLE_STYLE_LUCK]            = COMPOUND_STRING("Prefere estratégias baseadas na"),
+    [DOME_BATTLE_STYLE_REGAL]           = COMPOUND_STRING("Ataca com uma postura imponente."),
+    [DOME_BATTLE_STYLE_LOW_PP]          = COMPOUND_STRING("Usa golpes fortes e de poucos PP."),
+    [DOME_BATTLE_STYLE_STATUS_ATK]      = COMPOUND_STRING("Enfraquece o inimigo antes de atacar."),
+    [DOME_BATTLE_STYLE_ENDURE]          = COMPOUND_STRING("Luta resistindo a todos os ataques."),
+    [DOME_BATTLE_STYLE_STATUS]          = COMPOUND_STRING("Sabe abalar o emocional do inimigo."),
+    [DOME_BATTLE_STYLE_STRAIGHTFORWARD] = COMPOUND_STRING("Usa golpes fortes e diretos."),
+    [DOME_BATTLE_STYLE_AGGRESSIVE]      = COMPOUND_STRING("Usa golpes fortes sem hesitar."),
+    [DOME_BATTLE_STYLE_DEF]             = COMPOUND_STRING("Luta desviando dos ataques."),
+    [DOME_BATTLE_STYLE_ENFEEBLE_HIGH]   = COMPOUND_STRING("Usa golpes que perturbam o rival."),
+    [DOME_BATTLE_STYLE_POPULAR_POWER]   = COMPOUND_STRING("Usa muitos golpes"),
+    [DOME_BATTLE_STYLE_COMBO_LOW]       = COMPOUND_STRING("Tem golpes para boas combinaçoes."),
+    [DOME_BATTLE_STYLE_ACCURATE]        = COMPOUND_STRING("Usa ataques de alta precisao."),
+    [DOME_BATTLE_STYLE_POWERFUL]        = COMPOUND_STRING("Usa golpes impressionantes com força."),
+    [DOME_BATTLE_STYLE_ATK_OVER_DEF]    = COMPOUND_STRING("Prioriza o ataque, não a defesa."),
+    [DOME_BATTLE_STYLE_DEF_OVER_ATK]    = COMPOUND_STRING("Prioriza a defesa, não o ataque."),
+    [DOME_BATTLE_STYLE_POPULAR_STRONG]  = COMPOUND_STRING("Ataca rápido com golpes fortes."),
+    [DOME_BATTLE_STYLE_EFFECTS]         = COMPOUND_STRING("Usa muitos golpes com efeitos extras."),
+    [DOME_BATTLE_STYLE_BALANCED]        = COMPOUND_STRING("Usa uma mistura equilibrada de golpes."),
     [DOME_BATTLE_STYLE_UNUSED1]         = COMPOUND_STRING("This is sample message 1."),
     [DOME_BATTLE_STYLE_UNUSED2]         = COMPOUND_STRING("This is sample message 2."),
     [DOME_BATTLE_STYLE_UNUSED3]         = COMPOUND_STRING("This is sample message 3."),
@@ -920,46 +920,46 @@ static const u8 *const sBattleDomeOpponentStatsTexts[] =
     COMPOUND_STRING("Emphasizes HP and ATTACK."),              // DOME_TEXT_TWO_GOOD_STATS and DOME_TEXT_HP start here
     COMPOUND_STRING("Emphasizes HP and DEFENSE."),
     COMPOUND_STRING("Emphasizes HP and SPEED."),
-    COMPOUND_STRING("Emphasizes HP and SP. ATTACK."),
-    COMPOUND_STRING("Emphasizes HP and SP. DEFENSE."),
-    COMPOUND_STRING("Emphasizes ATTACK and DEFENSE."),         // DOME_TEXT_ATK starts here
-    COMPOUND_STRING("Emphasizes ATTACK and SPEED."),
-    COMPOUND_STRING("Emphasizes ATTACK and SP. ATTACK."),
-    COMPOUND_STRING("Emphasizes ATTACK and SP. DEFENSE."),
-    COMPOUND_STRING("Emphasizes DEFENSE and SPEED."),          // DOME_TEXT_DEF starts here
-    COMPOUND_STRING("Emphasizes DEFENSE and SP. ATTACK."),
-    COMPOUND_STRING("Emphasizes DEFENSE and SP. DEFENSE."),
-    COMPOUND_STRING("Emphasizes SPEED and SP. ATTACK."),       // DOME_TEXT_SPEED starts here
-    COMPOUND_STRING("Emphasizes SPEED and SP. DEFENSE."),
-    COMPOUND_STRING("Emphasizes SP. ATTACK and SP. DEFENSE."), // DOME_TEXT_SPATK starts here
-    COMPOUND_STRING("Emphasizes HP."),                         // DOME_TEXT_ONE_GOOD_STAT starts here
-    COMPOUND_STRING("Emphasizes ATTACK."),
-    COMPOUND_STRING("Emphasizes DEFENSE."),
-    COMPOUND_STRING("Emphasizes SPEED."),
-    COMPOUND_STRING("Emphasizes SP. ATTACK."),
-    COMPOUND_STRING("Emphasizes SP. DEFENSE."),
-    COMPOUND_STRING("Neglects HP and ATTACK."),                // DOME_TEXT_TWO_BAD_STATS starts here
-    COMPOUND_STRING("Neglects HP and DEFENSE."),
-    COMPOUND_STRING("Neglects HP and SPEED."),
-    COMPOUND_STRING("Neglects HP and SP. ATTACK."),
-    COMPOUND_STRING("Neglects HP and SP. DEFENSE."),
-    COMPOUND_STRING("Neglects ATTACK and DEFENSE."),
-    COMPOUND_STRING("Neglects ATTACK and SPEED."),
-    COMPOUND_STRING("Neglects ATTACK and SP. ATTACK."),
-    COMPOUND_STRING("Neglects ATTACK and SP. DEFENSE."),
-    COMPOUND_STRING("Neglects DEFENSE and SPEED."),
-    COMPOUND_STRING("Neglects DEFENSE and SP. ATTACK."),
-    COMPOUND_STRING("Neglects DEFENSE and SP. DEFENSE."),
-    COMPOUND_STRING("Neglects SPEED and SP. ATTACK."),
-    COMPOUND_STRING("Neglects SPEED and SP. DEFENSE."),
-    COMPOUND_STRING("Neglects SP. ATTACK and SP. DEFENSE."),
-    COMPOUND_STRING("Neglects HP."),                           // DOME_TEXT_ONE_BAD_STAT starts here
-    COMPOUND_STRING("Neglects ATTACK."),
-    COMPOUND_STRING("Neglects DEFENSE."),
-    COMPOUND_STRING("Neglects SPEED."),
-    COMPOUND_STRING("Neglects SP. ATTACK."),
-    COMPOUND_STRING("Neglects SP. DEFENSE."),
-    [DOME_TEXT_WELL_BALANCED] = COMPOUND_STRING("Raises POKéMON in a well-balanced way."),
+    COMPOUND_STRING("Prioriza HP e ATQ.ESP.."),
+    COMPOUND_STRING("Prioriza HP e DEF.ESP.."),
+    COMPOUND_STRING("Prioriza ATAQUE e DEFESA."),         // DOME_TEXT_ATK starts here
+    COMPOUND_STRING("Prioriza ATAQUE e VELOC.."),
+    COMPOUND_STRING("Prioriza ATAQUE e ATQ.ESP.."),
+    COMPOUND_STRING("Prioriza ATAQUE e DEF.ESP.."),
+    COMPOUND_STRING("Prioriza DEFESA e VELOC.."),          // DOME_TEXT_DEF starts here
+    COMPOUND_STRING("Prioriza DEFESA e ATQ.ESP.."),
+    COMPOUND_STRING("Prioriza DEFESA e DEF.ESP.."),
+    COMPOUND_STRING("Prioriza VELOC. e ATQ.ESP.."),       // DOME_TEXT_SPEED starts here
+    COMPOUND_STRING("Prioriza VELOC. e DEF.ESP.."),
+    COMPOUND_STRING("Prioriza ATQ.ESP. e DEF.ESP.."), // DOME_TEXT_SPATK starts here
+    COMPOUND_STRING("Prioriza HP."),                         // DOME_TEXT_ONE_GOOD_STAT starts here
+    COMPOUND_STRING("Prioriza ATAQUE."),
+    COMPOUND_STRING("Prioriza DEFESA."),
+    COMPOUND_STRING("Prioriza VELOC.."),
+    COMPOUND_STRING("Prioriza ATQ.ESP.."),
+    COMPOUND_STRING("Prioriza DEF.ESP.."),
+    COMPOUND_STRING("Deixa de lado HP e"),                // DOME_TEXT_TWO_BAD_STATS starts here
+    COMPOUND_STRING("Deixa de lado HP e DEFESA."),
+    COMPOUND_STRING("Deixa de lado HP e"),
+    COMPOUND_STRING("Deixa de lado HP e ATQ.ESP.."),
+    COMPOUND_STRING("Deixa de lado HP e DEF.ESP.."),
+    COMPOUND_STRING("Deixa de lado ATAQUE e DEFESA."),
+    COMPOUND_STRING("Deixa de lado ATAQUE e"),
+    COMPOUND_STRING("Deixa de lado ATAQUE e ATQ.ESP.."),
+    COMPOUND_STRING("Deixa de lado ATAQUE e DEF.ESP.."),
+    COMPOUND_STRING("Deixa de lado DEFESA e"),
+    COMPOUND_STRING("Deixa de lado DEFESA e ATQ.ESP.."),
+    COMPOUND_STRING("Deixa de lado DEFESA e DEF.ESP.."),
+    COMPOUND_STRING("Deixa de lado VELOC. e"),
+    COMPOUND_STRING("Deixa de lado VELOC. e DEF.ESP.."),
+    COMPOUND_STRING("Deixa de lado ATQ.ESP. e DEF.ESP.."),
+    COMPOUND_STRING("Deixa de"),                           // DOME_TEXT_ONE_BAD_STAT starts here
+    COMPOUND_STRING("Deixa de lado"),
+    COMPOUND_STRING("Deixa de lado"),
+    COMPOUND_STRING("Deixa de lado"),
+    COMPOUND_STRING("Deixa de lado"),
+    COMPOUND_STRING("Deixa de lado"),
+    [DOME_TEXT_WELL_BALANCED] = COMPOUND_STRING("Cria POKéMON de forma equilibrada."),
 };
 
 static const u8 sInfoTrainerMonX[FRONTIER_PARTY_SIZE] = {104, 136, 104};
@@ -979,32 +979,32 @@ static const u8 sStatTextOffsets[NUM_STATS - 1] =
 
 static const u8 *const sBattleDomeMatchNumberTexts[DOME_TOURNAMENT_MATCHES_COUNT] =
 {
-    COMPOUND_STRING("Round 1, Match 1"),
-    COMPOUND_STRING("Round 1, Match 2"),
-    COMPOUND_STRING("Round 1, Match 3"),
-    COMPOUND_STRING("Round 1, Match 4"),
-    COMPOUND_STRING("Round 1, Match 5"),
-    COMPOUND_STRING("Round 1, Match 6"),
-    COMPOUND_STRING("Round 1, Match 7"),
-    COMPOUND_STRING("Round 1, Match 8"),
-    COMPOUND_STRING("Round 2, Match 1"),
-    COMPOUND_STRING("Round 2, Match 2"),
-    COMPOUND_STRING("Round 2, Match 3"),
-    COMPOUND_STRING("Round 2, Match 4"),
-    COMPOUND_STRING("Semifinal Match 1"),
-    COMPOUND_STRING("Semifinal Match 2"),
-    COMPOUND_STRING("Final Match"),
+    COMPOUND_STRING("Rodada 1, Luta 1"),
+    COMPOUND_STRING("Rodada 1, Luta 2"),
+    COMPOUND_STRING("Rodada 1, Luta 3"),
+    COMPOUND_STRING("Rodada 1, Luta 4"),
+    COMPOUND_STRING("Rodada 1, Luta 5"),
+    COMPOUND_STRING("Rodada 1, Luta 6"),
+    COMPOUND_STRING("Rodada 1, Luta 7"),
+    COMPOUND_STRING("Rodada 1, Luta 8"),
+    COMPOUND_STRING("Rodada 2, Luta 1"),
+    COMPOUND_STRING("Rodada 2, Luta 2"),
+    COMPOUND_STRING("Rodada 2, Luta 3"),
+    COMPOUND_STRING("Rodada 2, Luta 4"),
+    COMPOUND_STRING("Semifinal 1"),
+    COMPOUND_STRING("Semifinal 2"),
+    COMPOUND_STRING("Final"),
 };
 
 static const u8 *const sBattleDomeWinTexts[] =
 {
-    [DOME_TEXT_NO_WINNER_YET]    = COMPOUND_STRING("Let the battle begin!"),
-    [DOME_TEXT_WON_USING_MOVE]   = COMPOUND_STRING("{STR_VAR_1} won using {STR_VAR_2}!"),
-    [DOME_TEXT_CHAMP_USING_MOVE] = COMPOUND_STRING("{STR_VAR_1} became the champ!"),
-    [DOME_TEXT_WON_ON_FORFEIT]   = COMPOUND_STRING("{STR_VAR_1} won by default!"),
-    [DOME_TEXT_CHAMP_ON_FORFEIT] = COMPOUND_STRING("{STR_VAR_1} won outright by default!"),
-    [DOME_TEXT_WON_NO_MOVES]     = COMPOUND_STRING("{STR_VAR_1} won without using a move!"),
-    [DOME_TEXT_CHAMP_NO_MOVES]   = COMPOUND_STRING("{STR_VAR_1} won outright with no moves!"),
+    [DOME_TEXT_NO_WINNER_YET]    = COMPOUND_STRING("Que a batalha"),
+    [DOME_TEXT_WON_USING_MOVE]   = COMPOUND_STRING("{STR_VAR_1}: {STR_VAR_2}!"),
+    [DOME_TEXT_CHAMP_USING_MOVE] = COMPOUND_STRING("{STR_VAR_1} se tornou"),
+    [DOME_TEXT_WON_ON_FORFEIT]   = COMPOUND_STRING("{STR_VAR_1} venceu por"),
+    [DOME_TEXT_CHAMP_ON_FORFEIT] = COMPOUND_STRING("{STR_VAR_1} foi campeao por"),
+    [DOME_TEXT_WON_NO_MOVES]     = COMPOUND_STRING("{STR_VAR_1} venceu sem usar"),
+    [DOME_TEXT_CHAMP_NO_MOVES]   = COMPOUND_STRING("{STR_VAR_1} foi campeao sem usar"),
 };
 
 static const u8 sLeftTrainerMonX[FRONTIER_PARTY_SIZE]  = { 96,  96,  96};

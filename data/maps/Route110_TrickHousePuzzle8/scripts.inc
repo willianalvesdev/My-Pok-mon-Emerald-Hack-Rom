@@ -50,7 +50,7 @@ Route110_TrickHousePuzzle8_Text_KeiraIntro:
 	.string "comigo!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraDefeat:
-	.string "Isso ta errado! Eu nao posso\n"
+	.string "Isso ta errado! Eu não posso\n"
 	.string "perder!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraPostBattle:

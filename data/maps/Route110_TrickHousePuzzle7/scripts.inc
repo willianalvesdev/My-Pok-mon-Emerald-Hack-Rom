@@ -360,18 +360,18 @@ Route110_TrickHousePuzzle7_Text_MarielaIntro:
 	.string "direto ao ponto!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaDefeat:
-	.string "Você vence como se nao fosse\n"
+	.string "Você vence como se não fosse\n"
 	.string "nada!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
-	.string "Hum! Nao tô chateada! Eu, nao!$"
+	.string "Hum! Não tô chateada! Eu, nao!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
 	.string "Fiquei de olho em você desde que\n"
 	.string "chegou!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroDefeat:
-	.string "Esse resultado eu nao vi\n"
+	.string "Esse resultado eu não vi\n"
 	.string "chegando...$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroPostBattle:

@@ -79,7 +79,7 @@ RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
 	.string "É tao difícil todo dia...\p"
 	.string "Oque é difícil? Ainda pergunta?\p"
 	.string "Escolher oque fazer de comida! Ter\n"
-	.string "uma ideia diferente todo dia nao é\l"
+	.string "uma ideia diferente todo dia não é\l"
 	.string "fácil!$"
 
 RustboroCity_Flat1_2F_Text_HelloDoYouKnowFunnyPhrase:
@@ -125,7 +125,7 @@ RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll:
 	.string "seja uma criança muito séria...$"
 
 RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase:
-	.string "Ah, nao conhece nenhuma palavra\n"
+	.string "Ah, não conhece nenhuma palavra\n"
 	.string "boa? Vou pensar em alguma coisa.\p"
 	.string "Que tal “{STR_VAR_1}”? Vamos\n"
 	.string "ver se funciona.$"
@@ -136,15 +136,15 @@ RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll2:
 	.string "seja uma criança muito séria...$"
 
 RustboroCity_Flat1_2F_Text_OhYouDontKnowAny:
-	.string "Ah, nao conhece nenhuma palavra\n"
+	.string "Ah, não conhece nenhuma palavra\n"
 	.string "boa? Vou tentar a frase de antes.\p"
-	.string "Se tiver uma ideia, nao precisa ter\n"
+	.string "Se tiver uma ideia, não precisa ter\n"
 	.string "vergonha de contar, ta?$"
 
 RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper:
 	.string "Obrigado! Você fez minha querida\n"
 	.string "Walda rir!\p"
-	.string "Posso nao parecer especial, mas\n"
+	.string "Posso não parecer especial, mas\n"
 	.string "sou um dos principais pesquisadores\l"
 	.string "da Devon.\p"
 	.string "Quero fazer uma coisa por você\n"

@@ -40,11 +40,11 @@ Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad:
 	.string "Na Cycling Road, você pode pedalar\n"
 	.string "tao rápido quanto quiser.\p"
 	.string "É muito bom sentir a velocidade,\n"
-	.string "mas cuidado pra nao bater em\l"
+	.string "mas cuidado pra não bater em\l"
 	.string "ninguém!$"
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_TooDangerousToWalk:
-	.string "Desculpa, nao pode andar a pé na\n"
+	.string "Desculpa, não pode andar a pé na\n"
 	.string "Cycling Road. É perigoso demais.\p"
 	.string "Volte com uma bicicleta.$"
 

@@ -8,9 +8,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DESK,
         .price = 0,
-        .description = COMPOUND_STRING(
-            "A small desk built\n"
-            "for one."),
+        .description = COMPOUND_STRING("Mesa pequena para uma\n"
+        "pessoa."),
         .tiles = DecorGfx_SMALL_DESK,
         .icon = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     },
@@ -23,9 +22,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DESK,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A small desk built\n"
-            "for one."),
+        .description = COMPOUND_STRING("Mesa pequena para uma\n"
+        "pessoa."),
         .tiles = DecorGfx_SMALL_DESK,
         .icon = {NULL, NULL},
     },
@@ -38,10 +36,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DESK,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A small desk built in\n"
-            "the shape of a POKé\n"
-            "BALL."),
+        .description = COMPOUND_STRING("Mesa pequena em forma de\n"
+        "Poké Ball."),
         .tiles = DecorGfx_POKEMON_DESK,
         .icon = {NULL, NULL},
     },
@@ -54,10 +50,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x2,
         .category = DECORCAT_DESK,
         .price = 6000,
-        .description = COMPOUND_STRING(
-            "A large desk made\n"
-            "of steel. Put some\n"
-            "decorations on it."),
+        .description = COMPOUND_STRING("Mesa grande de aço."),
         .tiles = DecorGfx_HEAVY_DESK,
         .icon = {gDecorIcon_HeavyDesk, gDecorIconPalette_HeavyDesk},
     },
@@ -70,10 +63,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x2,
         .category = DECORCAT_DESK,
         .price = 6000,
-        .description = COMPOUND_STRING(
-            "A large desk made\n"
-            "of wood. Put some\n"
-            "decorations on it."),
+        .description = COMPOUND_STRING("Mesa grande de madeira."),
         .tiles = DecorGfx_RAGGED_DESK,
         .icon = {gDecorIcon_RaggedDesk, gDecorIconPalette_RaggedDesk},
     },
@@ -86,10 +76,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x2,
         .category = DECORCAT_DESK,
         .price = 6000,
-        .description = COMPOUND_STRING(
-            "A large desk made\n"
-            "of leaves. Put some\n"
-            "decorations on it."),
+        .description = COMPOUND_STRING("Mesa grande de folhas."),
         .tiles = DecorGfx_COMFORT_DESK,
         .icon = {gDecorIcon_ComfortDesk, gDecorIconPalette_ComfortDesk},
     },
@@ -102,10 +89,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
-        .description = COMPOUND_STRING(
-            "A huge desk made\n"
-            "of glass. Holds lots\n"
-            "of decorations."),
+        .description = COMPOUND_STRING("Mesa enorme de vidro."),
         .tiles = DecorGfx_PRETTY_DESK,
         .icon = {gDecorIcon_PrettyDesk, gDecorIconPalette_PrettyDesk},
     },
@@ -118,10 +102,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
-        .description = COMPOUND_STRING(
-            "A huge desk made\n"
-            "of brick. Holds lots\n"
-            "of decorations."),
+        .description = COMPOUND_STRING("Mesa enorme de tijolo."),
         .tiles = DecorGfx_BRICK_DESK,
         .icon = {gDecorIcon_BrickDesk, gDecorIconPalette_BrickDesk},
     },
@@ -134,10 +115,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
-        .description = COMPOUND_STRING(
-            "A huge desk made\n"
-            "of logs. Put lots of\n"
-            "decorations on it."),
+        .description = COMPOUND_STRING("Mesa enorme de troncos."),
         .tiles = DecorGfx_CAMP_DESK,
         .icon = {gDecorIcon_CampDesk, gDecorIconPalette_CampDesk},
     },
@@ -150,10 +128,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
-        .description = COMPOUND_STRING(
-            "A huge desk made\n"
-            "of rocks. Holds\n"
-            "many decorations."),
+        .description = COMPOUND_STRING("Mesa enorme de pedras."),
         .tiles = DecorGfx_HARD_DESK,
         .icon = {gDecorIcon_HardDesk, gDecorIconPalette_HardDesk},
     },
@@ -166,9 +141,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "for one."),
+        .description = COMPOUND_STRING("Cadeira pequena para uma\n"
+        "pessoa."),
         .tiles = DecorGfx_SMALL_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -181,10 +155,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair built\n"
-            "in the shape of a\n"
-            "POKé BALL."),
+        .description = COMPOUND_STRING("Cadeira pequena em forma de\n"
+        "Poké Ball."),
         .tiles = DecorGfx_POKEMON_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -197,9 +169,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of steel."),
+        .description = COMPOUND_STRING("Cadeira pequena de aço."),
         .tiles = DecorGfx_HEAVY_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -212,9 +182,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of glass."),
+        .description = COMPOUND_STRING("Cadeira pequena de vidro."),
         .tiles = DecorGfx_PRETTY_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -227,9 +195,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of leaves."),
+        .description = COMPOUND_STRING("Cadeira pequena de folhas."),
         .tiles = DecorGfx_COMFORT_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -242,9 +208,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of wood."),
+        .description = COMPOUND_STRING("Cadeira pequena de madeira."),
         .tiles = DecorGfx_RAGGED_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -257,9 +221,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of brick."),
+        .description = COMPOUND_STRING("Cadeira pequena de tijolo."),
         .tiles = DecorGfx_BRICK_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -272,9 +234,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of logs."),
+        .description = COMPOUND_STRING("Cadeira pequena de troncos."),
         .tiles = DecorGfx_CAMP_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -287,9 +247,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A small chair made\n"
-            "of rock."),
+        .description = COMPOUND_STRING("Cadeira pequena de pedra."),
         .tiles = DecorGfx_HARD_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -302,9 +260,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_PLANT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A vivid red potted\n"
-            "plant."),
+        .description = COMPOUND_STRING("Planta vermelha viva num\n"
+        "vaso."),
         .tiles = DecorGfx_RED_PLANT,
         .icon = {gDecorIcon_RedPlant, gDecorIconPalette_RedPlant},
     },
@@ -317,9 +274,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_PLANT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A flowering tropical\n"
-            "plant in a pot."),
+        .description = COMPOUND_STRING("Planta tropical florida num\n"
+        "vaso."),
         .tiles = DecorGfx_TROPICAL_PLANT,
         .icon = {gDecorIcon_TropicalPlant, gDecorIconPalette_TropicalPlant},
     },
@@ -332,9 +288,7 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_PLANT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A pot of cute\n"
-            "flowers."),
+        .description = COMPOUND_STRING("Vaso com flores bonitas."),
         .tiles = DecorGfx_PRETTY_FLOWERS,
         .icon = {gDecorIcon_PrettyFlowers, gDecorIconPalette_PrettyFlowers},
     },
@@ -347,10 +301,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_PLANT,
         .price = 5000,
-        .description = COMPOUND_STRING(
-            "A large pot with\n"
-            "many colorful\n"
-            "flowers."),
+        .description = COMPOUND_STRING("Vaso grande com muitas\n"
+        "flores coloridas."),
         .tiles = DecorGfx_COLORFUL_PLANT,
         .icon = {gDecorIcon_ColorfulPlant, gDecorIconPalette_ColorfulPlant},
     },
@@ -363,10 +315,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_PLANT,
         .price = 5000,
-        .description = COMPOUND_STRING(
-            "A large, umbrella-\n"
-            "shaped plant in a\n"
-            "big pot."),
+        .description = COMPOUND_STRING("Planta grande em forma de\n"
+        "guarda-chuva."),
         .tiles = DecorGfx_BIG_PLANT,
         .icon = {gDecorIcon_BigPlant, gDecorIconPalette_BigPlant},
     },
@@ -379,9 +329,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_PLANT,
         .price = 5000,
-        .description = COMPOUND_STRING(
-            "A large, impressive\n"
-            "plant in a big pot."),
+        .description = COMPOUND_STRING("Planta grande e imponente\n"
+        "num vaso."),
         .tiles = DecorGfx_GORGEOUS_PLANT,
         .icon = {gDecorIcon_GorgeousPlant, gDecorIconPalette_GorgeousPlant},
     },
@@ -394,10 +343,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A red-colored brick.\n"
-            "Decorations can be\n"
-            "placed on top."),
+        .description = COMPOUND_STRING("Tijolo vermelho para colocar\n"
+        "decoraçoes."),
         .tiles = DecorGfx_RED_BRICK,
         .icon = {gDecorIcon_RedBrick, gDecorIconPalette_RedBrick},
     },
@@ -410,10 +357,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A yellow-colored\n"
-            "brick. Put some\n"
-            "decorations on top."),
+        .description = COMPOUND_STRING("Tijolo amarelo para colocar\n"
+        "decoraçoes."),
         .tiles = DecorGfx_YELLOW_BRICK,
         .icon = {gDecorIcon_YellowBrick, gDecorIconPalette_YellowBrick},
     },
@@ -426,10 +371,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A blue-colored\n"
-            "brick. Put some\n"
-            "decorations on top."),
+        .description = COMPOUND_STRING("Tijolo azul para colocar\n"
+        "decoraçoes."),
         .tiles = DecorGfx_BLUE_BRICK,
         .icon = {gDecorIcon_BlueBrick, gDecorIconPalette_BlueBrick},
     },
@@ -442,10 +385,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A red balloon filled\n"
-            "with water. Bursts\n"
-            "if stepped on."),
+        .description = COMPOUND_STRING("Balao vermelho com água.\n"
+        "Estoura ao pisar."),
         .tiles = DecorGfx_RED_BALLOON,
         .icon = {NULL, NULL},
     },
@@ -458,10 +399,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A blue balloon filled\n"
-            "with water. Bursts\n"
-            "if stepped on."),
+        .description = COMPOUND_STRING("Balao azul com água. Estoura\n"
+        "ao pisar."),
         .tiles = DecorGfx_BLUE_BALLOON,
         .icon = {NULL, NULL},
     },
@@ -474,10 +413,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A yellow balloon\n"
-            "filled with water.\n"
-            "Pops if stepped on."),
+        .description = COMPOUND_STRING("Balao amarelo com água.\n"
+        "Estoura ao pisar."),
         .tiles = DecorGfx_YELLOW_BALLOON,
         .icon = {NULL, NULL},
     },
@@ -490,10 +427,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_ORNAMENT,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large red tent.\n"
-            "You can hide inside\n"
-            "it."),
+        .description = COMPOUND_STRING("Barraca vermelha grande. Dá\n"
+        "para entrar."),
         .tiles = DecorGfx_RED_TENT,
         .icon = {gDecorIcon_RedTent, gDecorIconPalette_RedTent},
     },
@@ -506,10 +441,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_ORNAMENT,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large blue tent.\n"
-            "You can hide inside\n"
-            "it."),
+        .description = COMPOUND_STRING("Barraca azul grande. Dá para\n"
+        "entrar."),
         .tiles = DecorGfx_BLUE_TENT,
         .icon = {gDecorIcon_BlueTent, gDecorIconPalette_BlueTent},
     },
@@ -522,10 +455,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "Place over a hole to\n"
-            "cross to the other\n"
-            "side."),
+        .description = COMPOUND_STRING("Coloque sobre um buraco\n"
+        "para atravessar."),
         .tiles = DecorGfx_SOLID_BOARD,
         .icon = {gDecorIcon_SolidBoard, gDecorIconPalette_SolidBoard},
     },
@@ -538,9 +469,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x4,
         .category = DECORCAT_ORNAMENT,
         .price = 8000,
-        .description = COMPOUND_STRING(
-            "Use to slide down\n"
-            "from the platform."),
+        .description = COMPOUND_STRING("Use para escorregar da\n"
+        "plataforma."),
         .tiles = DecorGfx_SLIDE,
         .icon = {gDecorIcon_Slide, gDecorIconPalette_Slide},
     },
@@ -553,9 +483,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A small fence that\n"
-            "blocks passage."),
+        .description = COMPOUND_STRING("Cerca pequena que bloqueia\n"
+        "a passagem."),
         .tiles = DecorGfx_FENCE_LENGTH,
         .icon = {NULL, NULL},
     },
@@ -568,9 +497,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A small fence that\n"
-            "blocks passage."),
+        .description = COMPOUND_STRING("Cerca pequena que bloqueia\n"
+        "a passagem."),
         .tiles = DecorGfx_FENCE_WIDTH,
         .icon = {NULL, NULL},
     },
@@ -583,10 +511,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_ORNAMENT,
         .price = 800,
-        .description = COMPOUND_STRING(
-            "An old large tire.\n"
-            "Decorations can be\n"
-            "placed on top."),
+        .description = COMPOUND_STRING("Pneu velho e grande. Aceita\n"
+        "decoraçoes."),
         .tiles = DecorGfx_TIRE,
         .icon = {gDecorIcon_Tire, gDecorIconPalette_Tire},
     },
@@ -599,9 +525,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_4x2,
         .category = DECORCAT_ORNAMENT,
         .price = 7000,
-        .description = COMPOUND_STRING(
-            "A large pedestal\n"
-            "with steps."),
+        .description = COMPOUND_STRING("Pedestal grande com\n"
+        "degraus."),
         .tiles = DecorGfx_STAND,
         .icon = {gDecorIcon_Stand, gDecorIconPalette_Stand},
     },
@@ -614,10 +539,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 200,
-        .description = COMPOUND_STRING(
-            "A large ball of mud.\n"
-            "Crumbles if stepped\n"
-            "on."),
+        .description = COMPOUND_STRING("Bola de lama que desmancha\n"
+        "ao pisar."),
         .tiles = DecorGfx_MUD_BALL,
         .icon = {NULL, NULL},
     },
@@ -630,10 +553,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A weird door that\n"
-            "people can walk\n"
-            "right through."),
+        .description = COMPOUND_STRING("Porta estranha que pode ser\n"
+        "atravessada."),
         .tiles = DecorGfx_BREAKABLE_DOOR,
         .icon = {gDecorIcon_BreakableDoor, gDecorIconPalette_BreakableDoor},
     },
@@ -646,10 +567,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "An ornament made\n"
-            "of sand. Crumbles if\n"
-            "touched."),
+        .description = COMPOUND_STRING("Enfeite de areia. Desmancha\n"
+        "ao tocar."),
         .tiles = DecorGfx_SAND_ORNAMENT,
         .icon = {gDecorIcon_SandOrnament, gDecorIconPalette_SandOrnament},
     },
@@ -662,10 +581,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 0,
-        .description = COMPOUND_STRING(
-            "Awarded for 50\n"
-            "straight wins at\n"
-            "the BATTLE TOWER."),
+        .description = COMPOUND_STRING("Prêmio por 50 vitórias na\n"
+        "TORRE DE BATALHA."),
         .tiles = DecorGfx_SILVER_SHIELD,
         .icon = {NULL, NULL},
     },
@@ -678,10 +595,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 0,
-        .description = COMPOUND_STRING(
-            "Awarded for 100\n"
-            "straight wins at\n"
-            "the BATTLE TOWER."),
+        .description = COMPOUND_STRING("Prêmio por 100 vitórias na\n"
+        "TORRE DE BATALHA."),
         .tiles = DecorGfx_GOLD_SHIELD,
         .icon = {NULL, NULL},
     },
@@ -694,10 +609,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 0,
-        .description = COMPOUND_STRING(
-            "A glass replica of\n"
-            "a famous sculpture\n"
-            "at the ART MUSEUM."),
+        .description = COMPOUND_STRING("Réplica de vidro de uma obra\n"
+        "do MUSEU."),
         .tiles = DecorGfx_GLASS_ORNAMENT,
         .icon = {gDecorIcon_GlassOrnament, gDecorIconPalette_GlassOrnament},
     },
@@ -710,9 +623,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A small, gray-\n"
-            "colored toy TV."),
+        .description = COMPOUND_STRING("Televisao de brinquedo\n"
+        "pequena e cinza."),
         .tiles = DecorGfx_TV,
         .icon = {NULL, NULL},
     },
@@ -725,10 +637,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A toy TV modeled\n"
-            "in the image of a\n"
-            "SEEDOT."),
+        .description = COMPOUND_STRING("Televisao de brinquedo em\n"
+        "forma de SEEDOT."),
         .tiles = DecorGfx_ROUND_TV,
         .icon = {NULL, NULL},
     },
@@ -741,10 +651,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A toy TV modeled\n"
-            "in the image of a\n"
-            "SKITTY."),
+        .description = COMPOUND_STRING("Televisao de brinquedo em\n"
+        "forma de SKITTY."),
         .tiles = DecorGfx_CUTE_TV,
         .icon = {NULL, NULL},
     },
@@ -757,10 +665,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "An odd mat that\n"
-            "glitters if stepped\n"
-            "on."),
+        .description = COMPOUND_STRING("Tapete estranho que brilha\n"
+        "ao pisar."),
         .tiles = DecorGfx_GLITTER_MAT,
         .icon = {NULL, NULL},
     },
@@ -773,10 +679,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A trick mat that\n"
-            "jumps when it is\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete de truque que pula\n"
+        "ao pisar."),
         .tiles = DecorGfx_JUMP_MAT,
         .icon = {NULL, NULL},
     },
@@ -789,10 +693,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A trick mat that\n"
-            "spins around when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete de truque que gira\n"
+        "ao pisar."),
         .tiles = DecorGfx_SPIN_MAT,
         .icon = {NULL, NULL},
     },
@@ -805,10 +707,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "a low C note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Dó\n"
+        "grave ao pisar."),
         .tiles = DecorGfx_C_LOW_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -821,10 +721,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "a D note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Ré\n"
+        "ao pisar."),
         .tiles = DecorGfx_D_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -837,10 +735,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "an E note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Mi ao\n"
+        "pisar."),
         .tiles = DecorGfx_E_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -853,10 +749,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "an F note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Fá\n"
+        "ao pisar."),
         .tiles = DecorGfx_F_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -869,10 +763,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "a G note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Sol\n"
+        "ao pisar."),
         .tiles = DecorGfx_G_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -885,10 +777,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "an A note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Lá\n"
+        "ao pisar."),
         .tiles = DecorGfx_A_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -901,10 +791,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "a B note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Si ao\n"
+        "pisar."),
         .tiles = DecorGfx_B_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -917,10 +805,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
-        .description = COMPOUND_STRING(
-            "A mat that plays\n"
-            "a high C note when\n"
-            "stepped on."),
+        .description = COMPOUND_STRING("Tapete que toca a nota Dó\n"
+        "agudo ao pisar."),
         .tiles = DecorGfx_C_HIGH_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -933,10 +819,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat designed with\n"
-            "a SURF image.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de SURF. Coloque\n"
+        "itens sobre ele."),
         .tiles = DecorGfx_SURF_MAT,
         .icon = {gDecorIcon_SurfMat, gDecorIconPalette_SurfMat},
     },
@@ -949,10 +833,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat designed with\n"
-            "a THUNDER image.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de THUNDER. Coloque\n"
+        "itens sobre ele."),
         .tiles = DecorGfx_THUNDER_MAT,
         .icon = {gDecorIcon_ThunderMat, gDecorIconPalette_ThunderMat},
     },
@@ -965,10 +847,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat designed with\n"
-            "a FIRE BLAST image.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de FIRE BLAST.\n"
+        "Coloque itens sobre ele."),
         .tiles = DecorGfx_FIRE_BLAST_MAT,
         .icon = {gDecorIcon_FireBlastMat, gDecorIconPalette_FireBlastMat},
     },
@@ -981,10 +861,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat with a POWDER\n"
-            "SNOW image design.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de POWDER SNOW.\n"
+        "Coloque itens sobre ele."),
         .tiles = DecorGfx_POWDER_SNOW_MAT,
         .icon = {gDecorIcon_PowderSnowMat, gDecorIconPalette_PowderSnowMat},
     },
@@ -997,10 +875,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat designed with\n"
-            "an ATTRACT image.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de ATTRACT. Coloque\n"
+        "itens sobre ele."),
         .tiles = DecorGfx_ATTRACT_MAT,
         .icon = {gDecorIcon_AttractMat, gDecorIconPalette_AttractMat},
     },
@@ -1013,10 +889,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat designed with\n"
-            "a FISSURE image.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de FISSURE. Coloque\n"
+        "itens sobre ele."),
         .tiles = DecorGfx_FISSURE_MAT,
         .icon = {gDecorIcon_FissureMat, gDecorIconPalette_FissureMat},
     },
@@ -1029,10 +903,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
-        .description = COMPOUND_STRING(
-            "A mat designed with\n"
-            "a SPIKES image.\n"
-            "Put items on top."),
+        .description = COMPOUND_STRING("Tapete de SPIKES. Coloque\n"
+        "itens sobre ele."),
         .tiles = DecorGfx_SPIKES_MAT,
         .icon = {gDecorIcon_SpikesMat, gDecorIconPalette_SpikesMat},
     },
@@ -1045,10 +917,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
-        .description = COMPOUND_STRING(
-            "A small poster\n"
-            "printed with POKé\n"
-            "BALLS."),
+        .description = COMPOUND_STRING("Pôster pequeno com desenho\n"
+        "de POKé BALLS."),
         .tiles = DecorGfx_BALL_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1061,9 +931,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
-        .description = COMPOUND_STRING(
-            "A small poster with\n"
-            "a TREECKO print."),
+        .description = COMPOUND_STRING("Pôster pequeno com desenho\n"
+        "de TREECKO."),
         .tiles = DecorGfx_GREEN_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1076,9 +945,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
-        .description = COMPOUND_STRING(
-            "A small poster with\n"
-            "a TORCHIC print."),
+        .description = COMPOUND_STRING("Pôster pequeno com desenho\n"
+        "de TORCHIC."),
         .tiles = DecorGfx_RED_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1091,9 +959,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
-        .description = COMPOUND_STRING(
-            "A small poster with\n"
-            "a MUDKIP print."),
+        .description = COMPOUND_STRING("Pôster pequeno com desenho\n"
+        "de MUDKIP."),
         .tiles = DecorGfx_BLUE_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1106,9 +973,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
-        .description = COMPOUND_STRING(
-            "A small poster with\n"
-            "an AZURILL print."),
+        .description = COMPOUND_STRING("Pôster pequeno com desenho\n"
+        "de AZURILL."),
         .tiles = DecorGfx_CUTE_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1121,10 +987,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
-        .description = COMPOUND_STRING(
-            "A large poster with\n"
-            "a PIKACHU and\n"
-            "PICHU print."),
+        .description = COMPOUND_STRING("Pôster grande com desenho\n"
+        "de PIKACHU e PICHU."),
         .tiles = DecorGfx_PIKA_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1137,9 +1001,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
-        .description = COMPOUND_STRING(
-            "A large poster with\n"
-            "a SEVIPER print."),
+        .description = COMPOUND_STRING("Pôster grande com desenho\n"
+        "de SEVIPER."),
         .tiles = DecorGfx_LONG_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1152,9 +1015,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
-        .description = COMPOUND_STRING(
-            "A large poster with\n"
-            "a RELICANTH print."),
+        .description = COMPOUND_STRING("Pôster grande com desenho\n"
+        "de RELICANTH."),
         .tiles = DecorGfx_SEA_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1167,9 +1029,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
-        .description = COMPOUND_STRING(
-            "A large poster with\n"
-            "a WINGULL print."),
+        .description = COMPOUND_STRING("Pôster grande com desenho\n"
+        "de WINGULL."),
         .tiles = DecorGfx_SKY_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1182,9 +1043,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
-        .description = COMPOUND_STRING(
-            "A large poster with\n"
-            "a SMOOCHUM print."),
+        .description = COMPOUND_STRING("Um pôster grande com uma\n"
+        "estampa de SMOOCHUM."),
         .tiles = DecorGfx_KISS_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1197,10 +1057,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A PICHU doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de PICHU. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_PICHU_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1213,10 +1071,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A PIKACHU doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de PIKACHU. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_PIKACHU_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1229,10 +1085,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A MARILL doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de MARILL. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_MARILL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1245,10 +1099,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A TOGEPI doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de TOGEPI. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_TOGEPI_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1261,10 +1113,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A CYNDAQUIL doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de CYNDAQUIL.\n"
+        "Pode ficar em um tapete ou"),
         .tiles = DecorGfx_CYNDAQUIL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1277,10 +1127,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A CHIKORITA doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de CHIKORITA.\n"
+        "Pode ficar em um tapete ou"),
         .tiles = DecorGfx_CHIKORITA_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1293,10 +1141,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A TOTODILE doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de TOTODILE.\n"
+        "Pode ficar em um tapete ou"),
         .tiles = DecorGfx_TOTODILE_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1309,10 +1155,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A JIGGLYPUFF doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de JIGGLYPUFF.\n"
+        "Coloque sobre um tapete ou"),
         .tiles = DecorGfx_JIGGLYPUFF_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1325,10 +1169,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A MEOWTH doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de MEOWTH. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_MEOWTH_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1341,10 +1183,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A CLEFAIRY doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de CLEFAIRY.\n"
+        "Pode ficar em um tapete ou"),
         .tiles = DecorGfx_CLEFAIRY_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1357,10 +1197,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A DITTO doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de DITTO. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_DITTO_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1373,10 +1211,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A SMOOCHUM doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia de SMOOCHUM.\n"
+        "Pode ficar em um tapete ou"),
         .tiles = DecorGfx_SMOOCHUM_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1389,10 +1225,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A TREECKO doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de TREECKO. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_TREECKO_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1405,10 +1239,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A TORCHIC doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de TORCHIC. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_TORCHIC_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1421,10 +1253,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A MUDKIP doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de MUDKIP. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_MUDKIP_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1437,10 +1267,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A DUSKULL doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de DUSKULL. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_DUSKULL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1453,10 +1281,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A WYNAUT doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de WYNAUT. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_WYNAUT_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1469,10 +1295,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A BALTOY doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de BALTOY. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_BALTOY_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1485,10 +1309,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A KECLEON doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de KECLEON. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_KECLEON_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1501,10 +1323,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "An AZURILL doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de AZURILL. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_AZURILL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1517,10 +1337,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A SKITTY doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de SKITTY. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_SKITTY_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1533,10 +1351,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A SWABLU doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de SWABLU. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_SWABLU_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1549,10 +1365,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A GULPIN doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de GULPIN. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_GULPIN_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1565,10 +1379,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A LOTAD doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de LOTAD. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_LOTAD_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1581,10 +1393,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING(
-            "A SEEDOT doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Boneco de SEEDOT. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_SEEDOT_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1597,10 +1407,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A PIKACHU cushion.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Almofada de PIKACHU.\n"
+        "Coloque sobre um tapete ou"),
         .tiles = DecorGfx_PIKA_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1613,10 +1421,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A MARILL cushion.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Almofada de MARILL. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_ROUND_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1629,10 +1435,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A SMOOCHUM\n"
-            "cushion. Place it on\n"
-            "a mat or a desk."),
+        .description = COMPOUND_STRING("Uma almofada de SMOOCHUM.\n"
+        "Pode ficar em um tapete ou"),
         .tiles = DecorGfx_KISS_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1645,10 +1449,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A ZIGZAGOON\n"
-            "cushion. Place it on\n"
-            "a mat or a desk."),
+        .description = COMPOUND_STRING("Almofada de ZIGZAGOON.\n"
+        "Coloque sobre um tapete ou"),
         .tiles = DecorGfx_ZIGZAG_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1661,10 +1463,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A SPINDA cushion.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Almofada de SPINDA. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_SPIN_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1677,10 +1477,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A SABLEYE cushion.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Almofada de SABLEYE.\n"
+        "Coloque sobre um tapete ou"),
         .tiles = DecorGfx_DIAMOND_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1693,10 +1491,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A BALL cushion.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Almofada de BALL. Coloque\n"
+        "sobre um tapete ou mesa."),
         .tiles = DecorGfx_BALL_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1709,10 +1505,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A grass-mark\n"
-            "cushion. Place it on\n"
-            "a mat or a desk."),
+        .description = COMPOUND_STRING("Almofada com marca de\n"
+        "planta. Use num tapete ou"),
         .tiles = DecorGfx_GRASS_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1725,10 +1519,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A fire-mark\n"
-            "cushion. Place it on\n"
-            "a mat or a desk."),
+        .description = COMPOUND_STRING("Almofada com marca de fogo.\n"
+        "Use num tapete ou mesa."),
         .tiles = DecorGfx_FIRE_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1741,10 +1533,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
-        .description = COMPOUND_STRING(
-            "A water-mark\n"
-            "cushion. Place it on\n"
-            "a mat or a desk."),
+        .description = COMPOUND_STRING("Almofada com marca de água.\n"
+        "Use num tapete ou mesa."),
         .tiles = DecorGfx_WATER_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1757,10 +1547,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_SNORLAX_DOLL,
         .icon = {gDecorIcon_SnorlaxDoll, gDecorIconPalette_SnorlaxDoll},
     },
@@ -1773,10 +1561,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_RHYDON_DOLL,
         .icon = {gDecorIcon_RhydonDoll, gDecorIconPalette_RhydonDoll},
     },
@@ -1789,10 +1575,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_LAPRAS_DOLL,
         .icon = {gDecorIcon_LaprasDoll, gDecorIconPalette_LaprasDoll},
     },
@@ -1805,10 +1589,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_VENUSAUR_DOLL,
         .icon = {gDecorIcon_VenusaurDoll, gDecorIconPalette_VenusaurDoll},
     },
@@ -1821,10 +1603,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_CHARIZARD_DOLL,
         .icon = {gDecorIcon_CharizardDoll, gDecorIconPalette_CharizardDoll},
     },
@@ -1837,10 +1617,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_BLASTOISE_DOLL,
         .icon = {gDecorIcon_BlastoiseDoll, gDecorIconPalette_BlastoiseDoll},
     },
@@ -1853,10 +1631,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_WAILMER_DOLL,
         .icon = {gDecorIcon_WailmerDoll, gDecorIconPalette_WailmerDoll},
     },
@@ -1869,10 +1645,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_REGIROCK_DOLL,
         .icon = {gDecorIcon_RegirockDoll, gDecorIconPalette_RegirockDoll},
     },
@@ -1885,10 +1659,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_REGICE_DOLL,
         .icon = {gDecorIcon_RegiceDoll, gDecorIconPalette_RegiceDoll},
     },
@@ -1901,10 +1673,8 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
-        .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+        .description = COMPOUND_STRING("Uma pelúcia grande. Pode\n"
+        "ficar em um tapete ou numa"),
         .tiles = DecorGfx_REGISTEEL_DOLL,
         .icon = {gDecorIcon_RegisteelDoll, gDecorIconPalette_RegisteelDoll},
     }

@@ -218,13 +218,13 @@ RustboroCity_DevonCorp_2F_EventScript_WorkOnNext::
 RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon:
 	.string "Estamos criando um aparelho pra\n"
 	.string "conversar com os Pokémon.\p"
-	.string "Mas ainda nao tivemos muito\n"
+	.string "Mas ainda não tivemos muito\n"
 	.string "sucesso...$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls:
 	.string "Tô criando novos tipos de Poké\n"
 	.string "Balls...\p"
-	.string "Mas ainda nao avancei muito...$"
+	.string "Mas ainda não avancei muito...$"
 
 RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
 	.string "Finalmente criamos novos tipos de\n"
@@ -254,7 +254,7 @@ RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams:
 	.string "Tô tentando criar um aparelho que\n"
 	.string "mostre os sonhos dos Pokémon...\p"
-	.string "Mas nao ta indo muito bem.$"
+	.string "Mas não ta indo muito bem.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils:
 	.string "Tô criando um aparelho pra reviver\n"
@@ -279,7 +279,7 @@ RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne:
 	.string "Só posso reviver um de cada vez.$"
 
 RustboroCity_DevonCorp_2F_Text_MissingFossil:
-	.string "Você nao tem esse fóssil na Bolsa.$"
+	.string "Você não tem esse fóssil na Bolsa.$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
 	.string "Ótimo! Vamos começar agora.\p"
@@ -307,17 +307,17 @@ RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
 	.string "Opa, você já ta com Pokémon\n"
-	.string "demais. Nao tem espaço pra este.$"
+	.string "demais. Não tem espaço pra este.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
 	.string "Tô tentando criar uma funçao nova\n"
 	.string "pro PokéNav...\p"
-	.string "Mas nao ta indo bem.$"
+	.string "Mas não ta indo bem.$"
 
 RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext:
 	.string "Bom, oque vou criar agora?\p"
 	.string "Nossa empresa deixa a gente\n"
 	.string "transformar ideias em realidade.\p"
-	.string "Um engenheiro nao podia pedir um\n"
+	.string "Um engenheiro não podia pedir um\n"
 	.string "lugar melhor.$"
 

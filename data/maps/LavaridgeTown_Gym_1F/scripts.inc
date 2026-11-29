@@ -186,7 +186,7 @@ LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
 	.string "usa POKÉMONS do tipo Fogo.\p"
 	.string "A paixao dela pelos POKÉMONS\n"
 	.string "queima mais que um vulcao.\p"
-	.string "Cuidado pra nao se queimar! Use\n"
+	.string "Cuidado pra não se queimar! Use\n"
 	.string "Água pra esfriar essa batalha e vá\l"
 	.string "com tudo!$"
 
@@ -198,7 +198,7 @@ LavaridgeTown_Gym_1F_Text_ColeIntro:
 	.string "Ai, ai, ai! Ta quente!$"
 
 LavaridgeTown_Gym_1F_Text_ColeDefeat:
-	.string "O suor caiu nos meus olhos. Nao tô\n"
+	.string "O suor caiu nos meus olhos. Não tô\n"
 	.string "enxergando...$"
 
 LavaridgeTown_Gym_1F_Text_ColePostBattle:
@@ -207,7 +207,7 @@ LavaridgeTown_Gym_1F_Text_ColePostBattle:
 	.string "Também alivia dores nas juntas.$"
 
 LavaridgeTown_Gym_1F_Text_AxleIntro:
-	.string "Tô tentando relaxar. Nao venha me\n"
+	.string "Tô tentando relaxar. Não venha me\n"
 	.string "estressar!$"
 
 LavaridgeTown_Gym_1F_Text_AxleDefeat:
@@ -233,7 +233,7 @@ LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
 	.string "Você tem talento, mas nossa líder\n"
 	.string "FLANNERY é forte.\p"
-	.string "Se nao tomar cuidado, vai se\n"
+	.string "Se não tomar cuidado, vai se\n"
 	.string "queimar feio.$"
 
 LavaridgeTown_Gym_1F_Text_GeraldIntro:
@@ -241,7 +241,7 @@ LavaridgeTown_Gym_1F_Text_GeraldIntro:
 	.string "de calor?$"
 
 LavaridgeTown_Gym_1F_Text_GeraldDefeat:
-	.string "O fogo nao estava quente o\n"
+	.string "O fogo não estava quente o\n"
 	.string "bastante...$"
 
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
@@ -307,7 +307,7 @@ LavaridgeTown_Gym_1F_Text_FlanneryIntro:
 	.string "Confiaram a mim o... Nao, espera.\p"
 	.string "Sou FLANNERY, a líder deste\n"
 	.string "ginásio!\p"
-	.string "É... Nao me subestime só porque\n"
+	.string "É... Não me subestime só porque\n"
 	.string "comecei há pouco tempo!\p"
 	.string "Com as técnicas que aprendi com\n"
 	.string "meu avô, vou... É... Mostrar os\l"
@@ -363,7 +363,7 @@ LavaridgeTown_Gym_1F_Text_GymStatueCertified:
 	.string "FLANNERY: {PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
-	.string "FLANNERY: Nao vou desanimar por\n"
+	.string "FLANNERY: Não vou desanimar por\n"
 	.string "perder uma batalha.\p"
 	.string "Eu amo os POKÉMONS. Amo batalhar.\n"
 	.string "E... Amo este ginásio!\p"
@@ -381,7 +381,7 @@ LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
 	.string "Vamos fazer outra dessas um dia!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
-	.string "FLANNERY: Nao vou desanimar por\n"
+	.string "FLANNERY: Não vou desanimar por\n"
 	.string "perder uma batalha.\p"
 	.string "Eu amo os POKÉMONS. Amo batalhar.\n"
 	.string "E... Amo este ginásio!\p"

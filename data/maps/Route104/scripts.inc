@@ -1019,11 +1019,11 @@ Route104_Text_OnlyThrowBallAtWildPokemon:
 	.string "selvagens.$"
 
 Route104_Text_ImNotATrainer:
-	.string "Ah, nao sou treinador.\p"
+	.string "Ah, não sou treinador.\p"
 	.string "Mas é verdade: quando dois\n"
 	.string "treinadores se olham, começa uma\l"
 	.string "batalha.\p"
-	.string "Se nao quiser lutar, fique fora da\n"
+	.string "Se não quiser lutar, fique fora da\n"
 	.string "vista deles.$"
 
 Route104_Text_LikeFillingMouthWithSeedsTakeThis:
@@ -1097,7 +1097,7 @@ Route104_Text_MayHaventRaisedPokemon:
 	.string "MAY: Ué, oque foi?\p"
 	.string "Nao anda capturando ou treinando\n"
 	.string "seus Pokémon?\p"
-	.string "Assim nao dá pra ser um bom\n"
+	.string "Assim não dá pra ser um bom\n"
 	.string "treinador!$"
 
 Route104_Text_MayLetsBattle:
@@ -1106,7 +1106,7 @@ Route104_Text_MayLetsBattle:
 
 Route104_Text_MayIntro:
 	.string "MAY: Você acabou de virar\n"
-	.string "treinador, {PLAYER}{KUN}. Nao vou\l"
+	.string "treinador, {PLAYER}{KUN}. Não vou\l"
 	.string "perder!$"
 
 Route104_Text_MayDefeat:
@@ -1116,7 +1116,7 @@ Route104_Text_MayDefeat:
 Route104_Text_MayPostBattle:
 	.string "MAY: Dá pra ver que você ta\n"
 	.string "cuidando bem dos seus Pokémon.\p"
-	.string "Mas nao deixe eles só batalhando.\n"
+	.string "Mas não deixe eles só batalhando.\n"
 	.string "Seja como Mr. Briney.\p"
 	.string "Fazer amizade com eles também é\n"
 	.string "importante.$"
@@ -1143,7 +1143,7 @@ Route104_Text_BrendanDoingGreatLetsBattle:
 	.string "batalha?$"
 
 Route104_Text_BrendanNoConfidence:
-	.string "BRENDAN: Oque foi? Nao confia nos\n"
+	.string "BRENDAN: Oque foi? Não confia nos\n"
 	.string "seus Pokémon?$"
 
 Route104_Text_BrendanLetsBattle:
@@ -1152,7 +1152,7 @@ Route104_Text_BrendanLetsBattle:
 
 Route104_Text_BrendanIntro:
 	.string "BRENDAN: Sei que você começou\n"
-	.string "agora, mas nao vou pegar leve!$"
+	.string "agora, mas não vou pegar leve!$"
 
 Route104_Text_BrendanDefeat:
 	.string "Hum... Você é bom.$"
@@ -1160,7 +1160,7 @@ Route104_Text_BrendanDefeat:
 Route104_Text_BrendanPostBattle:
 	.string "BRENDAN: Você ta aprendendo a\n"
 	.string "lidar bem com os Pokémon.\p"
-	.string "Mas nao devia só fazer eles\n"
+	.string "Mas não devia só fazer eles\n"
 	.string "batalharem.\p"
 	.string "Igual ao Mr. Briney, é importante\n"
 	.string "fazer amizade com eles também.$"

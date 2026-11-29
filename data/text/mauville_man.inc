@@ -59,5 +59,5 @@ GiddyText_LyingBackInTheGreenGrass::
 	.string "bom demais!$"
 
 GiddyText_SecretBasesAreSoWonderful::
-	.string "Secret Bases sao incríveis! Nao dá\n"
+	.string "Secret Bases sao incríveis! Não dá\n"
 	.string "uma empolgaçao?$"

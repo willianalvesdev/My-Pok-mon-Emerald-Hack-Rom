@@ -27,7 +27,7 @@ RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays:
 
 RustboroCity_Flat2_2F_Text_MyDaddyMadeThisYouCanHaveIt:
 	.string "Meu pai trabalha na empresa.\p"
-	.string "Foi ele que fez isto! Nao sei\n"
+	.string "Foi ele que fez isto! Não sei\n"
 	.string "usar, entao pode ficar.$"
 
 RustboroCity_Flat2_2F_Text_GoingToWorkAtDevonToo:

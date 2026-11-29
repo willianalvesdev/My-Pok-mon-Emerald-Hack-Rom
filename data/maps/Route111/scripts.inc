@@ -589,7 +589,7 @@ Route111_Text_VictoriaIntro:
 	.string "Agora é minha vez!$"
 
 Route111_Text_VictoriaDefeat:
-	.string "Meu Deus! Nao acredito que você é\n"
+	.string "Meu Deus! Não acredito que você é\n"
 	.string "tao forte!$"
 
 Route111_Text_VictoriaPostBattle:
@@ -620,11 +620,11 @@ Route111_Text_VickyDefeat:
 	.string "tava certa...$"
 
 Route111_Text_VickyPostBattle:
-	.string "Se nao tiver pressa, venha passar\n"
+	.string "Se não tiver pressa, venha passar\n"
 	.string "um tempo com a gente.$"
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
-	.string "Se nao treinar mais seus Pokémon,\n"
+	.string "Se não treinar mais seus Pokémon,\n"
 	.string "vai ser difícil continuar vencendo.\p"
 	.string "Ouvi dizer que a Elite Four é bem\n"
 	.string "mais forte que qualquer líder de\l"
@@ -675,7 +675,7 @@ Route111_Text_MirageTowerClearlyVisible:
 	.string "bem ali!\p"
 	.string "Mas parece tao frágil... Pode\n"
 	.string "desabar a qualquer momento.\p"
-	.string "Quero entrar, mas nao consigo criar\n"
+	.string "Quero entrar, mas não consigo criar\n"
 	.string "coragem...$"
 
 Route111_Text_ThatWasShockingSandRainedDown:
@@ -687,7 +687,7 @@ Route111_Text_ThatWasShockingSandRainedDown:
 
 Route111_Text_MirageTowerHasntBeenSeenSince:
 	.string "Desde nossa conversa, a torre de\n"
-	.string "areia nao apareceu mais.\p"
+	.string "areia não apareceu mais.\p"
 	.string "Talvez fosse uma miragem mesmo...$"
 
 Route111_Text_ClawFossilDisappeared:

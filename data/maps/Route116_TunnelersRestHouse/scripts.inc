@@ -42,7 +42,7 @@ Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf:
 	.string "Verdanturf. Ele quer muito abrir o\l"
 	.string "caminho.\p"
 	.string "Diz que, cavando aos poucos e sem\n"
-	.string "máquinas, nao vai assustar os\l"
+	.string "máquinas, não vai assustar os\l"
 	.string "Pokémon nem prejudicar a natureza.\p"
 	.string "Será que já conseguiu?$"
 

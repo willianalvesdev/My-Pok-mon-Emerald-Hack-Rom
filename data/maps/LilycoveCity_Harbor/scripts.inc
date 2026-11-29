@@ -537,14 +537,14 @@ LilycoveCity_Harbor_Movement_SailorBoardWithBrineyEast:
 LilycoveCity_Harbor_Text_FerryUnavailable:
 	.string "Como? Você quer embarcar?\p"
 	.string "Desculpa, as viagens de barco\n"
-	.string "ainda nao estao disponíveis...$"
+	.string "ainda não estao disponíveis...$"
 
 LilycoveCity_Harbor_Text_MayISeeYourTicket:
 	.string "Oi! Veio pegar o barco? Posso ver\n"
 	.string "seu Ticket?$"
 
 LilycoveCity_Harbor_Text_NoTicket:
-	.string "{PLAYER} nao tem o Ticket...\p"
+	.string "{PLAYER} não tem o Ticket...\p"
 	.string "Desculpa, mas você precisa de um\n"
 	.string "Ticket pra embarcar.$"
 
@@ -570,7 +570,7 @@ LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo:
 	.string "Entao, pra onde você quer ir?$"
 
 LilycoveCity_Harbor_Text_SailorFerryUnavailable:
-	.string "Enquanto nao terminam o barco, a\n"
+	.string "Enquanto não terminam o barco, a\n"
 	.string "gente fica aqui sem fazer nada...\p"
 	.string "O pessoal do estaleiro de\n"
 	.string "Slateport podia se apressar um\l"

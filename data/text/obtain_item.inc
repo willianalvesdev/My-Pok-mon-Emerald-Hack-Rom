@@ -22,7 +22,7 @@ gText_ObtainedTheDecor::
 	.string "Recebeu {STR_VAR_2}!$"
 
 gText_NoRoomLeftForAnother::
-	.string "Que pena! Nao cabe mais um\n"
+	.string "Que pena! Não cabe mais um\n"
 	.string "{STR_VAR_2}...$"
 
 gText_TheDecorWasTransferredToThePC::
@@ -54,5 +54,5 @@ gText_CoinCaseIsFull::
 	.string "cheio...$"
 
 gText_NothingToPutThemIn::
-	.string "Que pena! Você nao tem onde\n"
+	.string "Que pena! Você não tem onde\n"
 	.string "guardar...$"

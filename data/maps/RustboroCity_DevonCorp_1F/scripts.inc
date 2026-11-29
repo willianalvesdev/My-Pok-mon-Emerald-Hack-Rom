@@ -96,9 +96,9 @@ RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct:
 
 RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
 	.string "Aquela encomenda roubada...\p"
-	.string "Ela é importante, mas nao é\n"
+	.string "Ela é importante, mas não é\n"
 	.string "qualquer um que sabe usar.\p"
-	.string "Acho que aquele ladrao nao era\n"
+	.string "Acho que aquele ladrao não era\n"
 	.string "muito esperto.$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:

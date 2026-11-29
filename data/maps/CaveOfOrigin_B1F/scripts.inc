@@ -72,7 +72,7 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "GROUDON e KYOGRE, os dois\n"
 	.string "POKÉMONS causando essa destruiçao,\l"
 	.string "sao considerados superantigos.\p"
-	.string "Mas nao existem só esses dois.\p"
+	.string "Mas não existem só esses dois.\p"
 	.string "Tem mais um em algum lugar.\p"
 	.string "Um POKÉMON superantigo chamado\n"
 	.string "RAYQUAZA.\p"
@@ -96,7 +96,7 @@ CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin:
 CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat:
 	.string "WALLACE: No MT. PYRE?\p"
 	.string "Falei com a senhora de lá há\n"
-	.string "pouco, e ela nao comentou nada\l"
+	.string "pouco, e ela não comentou nada\l"
 	.string "sobre isso.\p"
 	.string "Duvido que estivesse tentando\n"
 	.string "esconder alguma coisa de mim...\p"
@@ -104,13 +104,13 @@ CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat:
 	.string "calma?$"
 
 CaveOfOrigin_B1F_Text_CantYouRememberSomehow:
-	.string "WALLACE: O quê? Nao lembra? Hum...\n"
+	.string "WALLACE: O quê? Não lembra? Hum...\n"
 	.string "Isso é um problema...\p"
 	.string "Tente lembrar de alguma pista.$"
 
 CaveOfOrigin_B1F_Text_WellHeadToSkyPillar:
 	.string "WALLACE: No SKY PILLAR?\p"
 	.string "É isso! Deve ser o SKY PILLAR!\p"
-	.string "{PLAYER}{KUN}, nao temos tempo a\n"
+	.string "{PLAYER}{KUN}, não temos tempo a\n"
 	.string "perder! Vamos pra lá agora!$"
 

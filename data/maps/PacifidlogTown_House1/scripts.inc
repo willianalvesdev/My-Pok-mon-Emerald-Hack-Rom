@@ -20,6 +20,6 @@ PacifidlogTown_House1_Text_RegiStory:
 
 PacifidlogTown_House1_Text_SixDotsOpenThreeDoors:
 	.string "“Seis pontos abrem três portas.”\p"
-	.string "Meu avô dizia isso, mas nao sei\n"
+	.string "Meu avô dizia isso, mas não sei\n"
 	.string "oque significa.$"
 

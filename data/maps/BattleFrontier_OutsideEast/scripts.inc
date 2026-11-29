@@ -273,7 +273,7 @@ BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier:
 BattleFrontier_OutsideEast_Text_PyramidTooHarsh:
 	.string "A BATTLE PYRAMID é difícil demais!\n"
 	.string "Nao consigo chegar ao topo!\p"
-	.string "Já que nao tem outro jeito, talvez\n"
+	.string "Já que não tem outro jeito, talvez\n"
 	.string "eu possa subir pelo lado de\l"
 	.string "fora...$"
 
@@ -318,10 +318,10 @@ BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody:
 	.string "olhando no BATTLE PALACE...$"
 
 BattleFrontier_OutsideEast_Text_OnceBeatGymLeader:
-	.string "Hoje posso nao parecer grande\n"
+	.string "Hoje posso não parecer grande\n"
 	.string "coisa, mas já venci um líder de\l"
 	.string "ginásio.\p"
-	.string "Quem sabe eu nao tente brilhar de\n"
+	.string "Quem sabe eu não tente brilhar de\n"
 	.string "novo?$"
 
 BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles:
@@ -363,13 +363,13 @@ BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid:
 	.string "Nao conhece? Claro que nao! Acabei\n"
 	.string "de inventar!\p"
 	.string "O que significa? Isso, meu amigo,\n"
-	.string "eu nao sei dizer!$"
+	.string "eu não sei dizer!$"
 
 BattleFrontier_OutsideEast_Text_GotWipedOut:
 	.string "Cara! Eu nunca tinha perdido!\p"
 	.string "Mas acabaram comigo sem me dar a\n"
 	.string "menor chance!\p"
-	.string "E ainda disseram que eu nao tenho\n"
+	.string "E ainda disseram que eu não tenho\n"
 	.string "talento?! Poxa!$"
 
 BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower:

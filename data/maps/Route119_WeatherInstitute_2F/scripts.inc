@@ -224,7 +224,7 @@ Route119_WeatherInstitute_2F_Text_Grunt3Defeat:
 	.string "Você me pegou!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
-	.string "Você nao faz ideia do que a Team\n"
+	.string "Você não faz ideia do que a Team\n"
 	.string "Aqua quer! Sai do nosso caminho!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
@@ -239,14 +239,14 @@ Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
 	.string "Hum, e daí? Oque queremos...\p"
-	.string "Oque queremos de verdade nao ta\n"
+	.string "Oque queremos de verdade não ta\n"
 	.string "aqui... Ihihihihi...$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
 	.string "Ahahahaha!\p"
 	.string "Vai se meter nos assuntos da Team\n"
 	.string "Aqua?\p"
-	.string "Ou você nao tem medo de nada, ou\n"
+	.string "Ou você não tem medo de nada, ou\n"
 	.string "nao entende nada. Talvez os dois!\p"
 	.string "Essa sua carinha chega a irritar.\n"
 	.string "Vou acabar com você!$"
@@ -256,7 +256,7 @@ Route119_WeatherInstitute_2F_Text_ShellyDefeat:
 	.string "jeito irritante!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "Já nao bastava a Team Magma\n"
+	.string "Já não bastava a Team Magma\n"
 	.string "fazendo besteira, agora tem você!\p"
 	.string "Por que gosta tanto de se meter\n"
 	.string "nos nossos assuntos?$"
@@ -283,7 +283,7 @@ Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
 
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
-	.string "Hum? Parece que nao tem espaço\n"
+	.string "Hum? Parece que não tem espaço\n"
 	.string "pra este Pokémon.$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:

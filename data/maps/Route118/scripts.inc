@@ -273,7 +273,7 @@ Route118_Text_TryYourLuckFishing:
 	.string "pescando.$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "Você nao gosta de pescar?$"
+	.string "Você não gosta de pescar?$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
 	.string "Tente pescar vários Pokémon com\n"

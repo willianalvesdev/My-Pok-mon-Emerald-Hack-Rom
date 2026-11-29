@@ -71,7 +71,7 @@ EverGrandeCity_DrakesRoom_Text_IntroSpeech:
 	.string "Sabe oque é preciso pra batalhar\n"
 	.string "ao lado deles?\p"
 	.string "Sabe do que precisamos?\p"
-	.string "Se nao sabe, nunca vai me vencer!$"
+	.string "Se não sabe, nunca vai me vencer!$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat:
 	.string "Tenho que admitir. Foi excelente.$"

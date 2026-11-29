@@ -475,11 +475,11 @@ MauvilleCity_Text_UncleYourePushingIt:
 	.string "Você ficou bem mais forte desde\n"
 	.string "que começou a conviver com os\l"
 	.string "Pokémon.\p"
-	.string "Mas nao acha cedo pra desafiar um\n"
+	.string "Mas não acha cedo pra desafiar um\n"
 	.string "ginásio?$"
 
 MauvilleCity_Text_WallyWeCanBeatAnyone:
-	.string "WALLY: Nao tô exagerando.\p"
+	.string "WALLY: Não tô exagerando.\p"
 	.string "Se eu e Ralts juntarmos nossas\n"
 	.string "forças, podemos vencer qualquer\l"
 	.string "um!$"
@@ -494,15 +494,15 @@ MauvilleCity_Text_WallyWillYouBattleMe:
 	.string "comigo?$"
 
 MauvilleCity_Text_WallyMyUncleWontKnowImStrong:
-	.string "WALLY: Ah... Se você nao batalhar\n"
-	.string "comigo, {PLAYER}, meu tio nao vai\l"
+	.string "WALLY: Ah... Se você não batalhar\n"
+	.string "comigo, {PLAYER}, meu tio não vai\l"
 	.string "ver que fiquei mais forte.$"
 
 MauvilleCity_Text_UncleCanYouBattleWally:
 	.string "TIO: É {PLAYER}{KUN}, né? Pode batalhar\n"
 	.string "com Wally só desta vez?\p"
-	.string "Acho que ele nao vai ouvir mais\n"
-	.string "nada enquanto nao tentar.$"
+	.string "Acho que ele não vai ouvir mais\n"
+	.string "nada enquanto não tentar.$"
 
 MauvilleCity_Text_WallyPleaseBattleMe:
 	.string "WALLY: {PLAYER}, por favor! Batalha\n"
@@ -528,7 +528,7 @@ MauvilleCity_Text_ThankYouNotEnoughToBattle:
 	.string "verdade vai além disso.$"
 
 MauvilleCity_Text_UncleNoNeedToBeDown:
-	.string "TIO: Wally, nao precisa ficar\n"
+	.string "TIO: Wally, não precisa ficar\n"
 	.string "assim.\p"
 	.string "Você ainda pode ficar cada vez\n"
 	.string "mais forte.\p"
@@ -580,7 +580,7 @@ MauvilleCity_Text_WattsonNeedFavorTakeKey:
 	.string "Mauville.$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-	.string "WATTSON: Nao se preocupe, você\n"
+	.string "WATTSON: Não se preocupe, você\n"
 	.string "consegue.\p"
 	.string "A entrada de New Mauville fica\n"
 	.string "perto da Route 110. É só usar Surf\l"

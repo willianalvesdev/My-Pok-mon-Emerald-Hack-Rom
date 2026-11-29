@@ -1,7 +1,7 @@
 MatchCall_WildBattleText1::
 	.string "Oi, {PLAYER}{KUN}! Sou {STR_VAR_1}.\p"
 	.string "Vi um {STR_VAR_2} faz um\n"
-	.string "tempo, mas nao consegui capturar.\p"
+	.string "tempo, mas não consegui capturar.\p"
 	.string "Foi por pouco! Até a próxima!$"
 
 MatchCall_WildBattleText2::
@@ -23,7 +23,7 @@ MatchCall_WildBattleText4::
 	.string "Conhece {STR_VAR_2}? Quase\n"
 	.string "peguei um.\p"
 	.string "Achei que tinha conseguido, mas\n"
-	.string "fugiu. Da próxima nao escapa!\p"
+	.string "fugiu. Da próxima não escapa!\p"
 	.string "Até mais.$"
 
 MatchCall_WildBattleText5::
@@ -81,7 +81,7 @@ MatchCall_WildBattleText11::
 MatchCall_WildBattleText12::
 	.string "Oi, {PLAYER}{KUN}. Sou {STR_VAR_1}.\n"
 	.string "Ainda anda capturando Pokémon?\p"
-	.string "Também tô tentando, mas nao é\n"
+	.string "Também tô tentando, mas não é\n"
 	.string "fácil.\p"
 	.string "Tem muita coisa pra aprender sobre\n"
 	.string "Pokémon!$"
@@ -105,9 +105,9 @@ MatchCall_WildBattleText14::
 MatchCall_WildBattleText15::
 	.string "Ei, {PLAYER}! Sou {STR_VAR_1}!\p"
 	.string "Pensei em tentar capturar uns\n"
-	.string "Pokémon, mas nao acho nenhum! Nao\l"
+	.string "Pokémon, mas não acho nenhum! Nao\l"
 	.string "entendo!\p"
-	.string "Já nao sei oque fazer. Até mais!$"
+	.string "Já não sei oque fazer. Até mais!$"
 
 MatchCall_NegativeBattleText1::
 	.string "Oi, {PLAYER}{KUN}! Sou {STR_VAR_1}.\p"
@@ -140,7 +140,7 @@ MatchCall_NegativeBattleText4::
 MatchCall_NegativeBattleText5::
 	.string "Oi, {PLAYER}! Sou {STR_VAR_1}.\p"
 	.string "Como vao as coisas? Tô batalhando,\n"
-	.string "mas quase nao ganho.\p"
+	.string "mas quase não ganho.\p"
 	.string "Nao consigo acertar o ritmo. Se\n"
 	.string "cuide!$"
 
@@ -155,7 +155,7 @@ MatchCall_NegativeBattleText6::
 MatchCall_NegativeBattleText7::
 	.string "Aqui é {STR_VAR_1}. Como vao\n"
 	.string "as coisas?\p"
-	.string "Perdi uma batalha ontem e nao paro\n"
+	.string "Perdi uma batalha ontem e não paro\n"
 	.string "de pensar nisso.\p"
 	.string "Preciso de um plano... Até mais.$"
 
@@ -223,7 +223,7 @@ MatchCall_PositiveBattleText3::
 	.string "Como vao as batalhas?\p"
 	.string "Outro dia meu {STR_VAR_2} fez\n"
 	.string "bonito!\p"
-	.string "Na próxima contra você, nao vou\n"
+	.string "Na próxima contra você, não vou\n"
 	.string "perder, {PLAYER}!$"
 
 MatchCall_PositiveBattleText4::
@@ -248,7 +248,7 @@ MatchCall_PositiveBattleText6::
 	.string "Como ta indo? Tô numa boa\n"
 	.string "sequência. Acabei de vencer outra\l"
 	.string "batalha.\p"
-	.string "Na próxima contra você, nao vou\n"
+	.string "Na próxima contra você, não vou\n"
 	.string "perder!$"
 
 MatchCall_PositiveBattleText7::
@@ -293,7 +293,7 @@ MatchCall_PositiveBattleText12::
 	.string "Espero que esteja bem. Continuo\n"
 	.string "cheio de vida! Acabei de ganhar\l"
 	.string "outra batalha.\p"
-	.string "Ainda nao vou dar lugar pra vocês,\n"
+	.string "Ainda não vou dar lugar pra vocês,\n"
 	.string "jovens!$"
 
 MatchCall_PositiveBattleText13::
@@ -387,7 +387,7 @@ MatchCall_SameRouteBattleRequestText10::
 MatchCall_SameRouteBattleRequestText11::
 	.string "Ah, {PLAYER}{KUN}. Sou {STR_VAR_1}.\p"
 	.string "Entao você ta em {STR_VAR_2}?\p"
-	.string "Precisamos batalhar, nao acha? Vou\n"
+	.string "Precisamos batalhar, não acha? Vou\n"
 	.string "esperar por aqui! Até já!$"
 
 MatchCall_SameRouteBattleRequestText12::
@@ -588,24 +588,24 @@ MatchCall_PersonalizedText7::
 	.string "que sorrir e aguentar...\p"
 	.string "Você é a única pessoa com quem\n"
 	.string "posso falar assim. Na próxima,\l"
-	.string "prometo nao reclamar!$"
+	.string "prometo não reclamar!$"
 
 MatchCall_PersonalizedText8::
 	.string "Uhuu, sou {STR_VAR_1}! Tudo\n"
 	.string "bem?\p"
 	.string "Tô treinando meus Pokémon pra\n"
-	.string "alcançar você. Na próxima, nao vou\l"
+	.string "alcançar você. Na próxima, não vou\l"
 	.string "perder!\p"
 	.string "É bom ter amigos treinadores, né?\n"
 	.string "Até a próxima!$"
 
 MatchCall_PersonalizedText9::
 	.string "Sou {STR_VAR_1}... Agora, atrás\n"
-	.string "de você... Nao tinha alguma\l"
+	.string "de você... Não tinha alguma\l"
 	.string "coisa...?\p"
 	.string "O poder dos Pokémon que descansam\n"
 	.string "no Mt. Pyre me conta sobre você...\p"
-	.string "Vá embora rápido e nao olhe pra\n"
+	.string "Vá embora rápido e não olhe pra\n"
 	.string "trás...\p"
 	.string "Hihihi... Até mais...$"
 
@@ -746,7 +746,7 @@ MatchCall_PersonalizedText24::
 MatchCall_PersonalizedText25::
 	.string "Snif... Sou {STR_VAR_1}...\p"
 	.string "Roxanne brigou comigo na aula\n"
-	.string "hoje. Mas nao fiquei com raiva\l"
+	.string "hoje. Mas não fiquei com raiva\l"
 	.string "dela.\p"
 	.string "Ela explica oque fiz errado pra eu\n"
 	.string "aprender. Amanha vou pra escola de\l"
@@ -769,7 +769,7 @@ MatchCall_PersonalizedText27::
 	.string "Adoro cuidar dela e dos Pokémon.\n"
 	.string "Sao tao fofos, quase meus irmaos!\p"
 	.string "Oi, Meg! Comprou os paezinhos?\p"
-	.string "Hein? Nao trato você como minha\n"
+	.string "Hein? Não trato você como minha\n"
 	.string "empregada! Perdeu a batalha, entao\l"
 	.string "foi comprar o pao de castigo!\p"
 	.string "Você é especial pra mim, Meg!\p"
@@ -801,7 +801,7 @@ MatchCall_PersonalizedText29::
 MatchCall_PersonalizedText30::
 	.string "Sou {STR_VAR_1}. Me chamam de\n"
 	.string "especialista.\p"
-	.string "Mas sei que nao cheguei aqui\n"
+	.string "Mas sei que não cheguei aqui\n"
 	.string "sozinho. Só com a ajuda dos\l"
 	.string "Pokémon um treinador consegue\l"
 	.string "isso.\p"
@@ -829,7 +829,7 @@ MatchCall_PersonalizedText32::
 	.string "seda!\p"
 	.string "Quando batalhei com você, {PLAYER}{KUN},\n"
 	.string "ele ficou áspero e esquisito.\p"
-	.string "Você nao acreditou mesmo, né?\n"
+	.string "Você não acreditou mesmo, né?\n"
 	.string "Ehehehe, é só isso! Tchau!$"
 
 MatchCall_PersonalizedText33::
@@ -886,7 +886,7 @@ MatchCall_PersonalizedText37::
 
 MatchCall_PersonalizedText38::
 	.string "Oi, sou {STR_VAR_1}.\p"
-	.string "Nado sem parar, mas nao consigo\n"
+	.string "Nado sem parar, mas não consigo\n"
 	.string "chegar a Ever Grande.\p"
 	.string "Será que tô dando voltas? Nao,\n"
 	.string "impossível! Wahahaha. Se cuide!$"
@@ -921,7 +921,7 @@ MatchCall_PersonalizedText41::
 MatchCall_PersonalizedText42::
 	.string "Aqui é {STR_VAR_1}.\p"
 	.string "Meu {STR_VAR_2} ficou ainda\n"
-	.string "mais forte. Nao vou perder de novo\l"
+	.string "mais forte. Não vou perder de novo\l"
 	.string "pra você. Espere pela próxima!\p"
 	.string "Até mais!$"
 
@@ -954,14 +954,14 @@ MatchCall_PersonalizedText46::
 	.string "Sabia que é mais fácil boiar no mar\n"
 	.string "do que na piscina? Só de ficar\l"
 	.string "parado, seu corpo flutua.\p"
-	.string "Mas cuidado pra nao ser levado pra\n"
+	.string "Mas cuidado pra não ser levado pra\n"
 	.string "longe...\p"
 	.string "Onde eu tô, afinal? Preciso ir!$"
 
 MatchCall_PersonalizedText47::
 	.string "Oi, {PLAYER}{KUN}! Sou {STR_VAR_1}.\n"
 	.string "Tô nas montanhas.\p"
-	.string "O chao é irregular e nao consigo\n"
+	.string "O chao é irregular e não consigo\n"
 	.string "montar a barraca...\p"
 	.string "Já sei! Posso pedir pro meu\n"
 	.string "Pokémon deixar ele plano! Vou\l"
@@ -976,7 +976,7 @@ MatchCall_PersonalizedText48::
 
 MatchCall_PersonalizedText49::
 	.string "Aqui é {STR_VAR_1}!\p"
-	.string "Sou marinheiro, mas agora nao tô\n"
+	.string "Sou marinheiro, mas agora não tô\n"
 	.string "num barco. Como se chama um\l"
 	.string "marinheiro em terra?\p"
 	.string "Fiquei pensando nisso enquanto\n"
@@ -987,7 +987,7 @@ MatchCall_PersonalizedText50::
 	.string "Sou {STR_VAR_1}. Conseguiu mais\n"
 	.string "Pokémon?\p"
 	.string "Se capturar um novo, venha\n"
-	.string "mostrar! Nao vou pedir ele pra mim,\l"
+	.string "mostrar! Não vou pedir ele pra mim,\l"
 	.string "juro.\p"
 	.string "Tô esperando. Até mais.$"
 
@@ -1074,7 +1074,7 @@ MatchCall_PersonalizedText59::
 	.string "também é assim? Suado, com cheiro\l"
 	.string "de treino e chamando todo mundo\l"
 	.string "de “onda grande”?\p"
-	.string "Bom, essa inveja nao combina\n"
+	.string "Bom, essa inveja não combina\n"
 	.string "comigo. Esqueça essa conversa! Até\l"
 	.string "mais!$"
 
@@ -1093,7 +1093,7 @@ MatchCall_PersonalizedText60::
 
 MatchCall_PersonalizedText61::
 	.string "Oi, sou {STR_VAR_1}! Ganhamos\n"
-	.string "uma batalha! Nao é sempre que\l"
+	.string "uma batalha! Não é sempre que\l"
 	.string "acontece.\p"
 	.string "Foi contra um nadador legal e\n"
 	.string "minha irma ficou brava! Queria\l"
@@ -1110,7 +1110,7 @@ MatchCall_PersonalizedText62::
 	.string "mas a correnteza me trouxe de\l"
 	.string "volta.\p"
 	.string "Ainda sou fraco nas batalhas\n"
-	.string "também... Pode rir, mas nao vou\l"
+	.string "também... Pode rir, mas não vou\l"
 	.string "desistir.\p"
 	.string "Meu dia de descobrir uma ruína\n"
 	.string "nova vai chegar! Até mais!$"
@@ -1677,7 +1677,7 @@ MatchCall_Text_Mom2::
 	.string "você pegou bem no orgulho dele!$"
 
 MatchCall_Text_Mom3::
-	.string "MAE: {PLAYER}... Nao esquenta\n"
+	.string "MAE: {PLAYER}... Não esquenta\n"
 	.string "comigo nem com a casa. Vai\l"
 	.string "aproveitar a vida! Pode gastar\l"
 	.string "esses Running Shoes até furar!$"
@@ -1763,7 +1763,7 @@ MatchCall_Text_Wattson_PostRematch::
 MatchCall_Text_Flannery_Preparing::
 	.string "FLANNERY: {PLAYER}... Nossa batalha\n"
 	.string "me mostrou o quanto eu ainda tinha\l"
-	.string "pra aprender. Mas nao vou parar\l"
+	.string "pra aprender. Mas não vou parar\l"
 	.string "por aqui! Vou treinar mais e\l"
 	.string "reabrir o ginásio. Quando chegar a\l"
 	.string "hora, {PLAYER}, volta pra enfrentar\l"
@@ -1793,7 +1793,7 @@ MatchCall_Text_Winona_Preparing::
 	.string "WINONA: Oi, {PLAYER}! Nossa batalha\n"
 	.string "me ajudou a perceber meus pontos\l"
 	.string "fracos! Quando eu reabrir o\l"
-	.string "ginásio, nao vou perder de novo!$"
+	.string "ginásio, não vou perder de novo!$"
 
 MatchCall_Text_Winona_PreparingPostGame::
 	.string "WINONA: Você conseguiu, {PLAYER}! A\n"
@@ -1856,7 +1856,7 @@ MatchCall_Text_Juan_Preparing::
 MatchCall_Text_Juan_PreparingPostGame::
 	.string "JUAN: Fufu... {PLAYER}{KUN}... Você\n"
 	.string "finalmente alcançou seu objetivo.\l"
-	.string "Eu nao estava errado sobre seu\l"
+	.string "Eu não estava errado sobre seu\l"
 	.string "talento... Gostaria de enfrentar\l"
 	.string "você de novo, agora que chegou\l"
 	.string "tao longe.$"
@@ -1900,7 +1900,7 @@ MatchCall_Text_Drake::
 	.string "Battle Frontier que testa os\l"
 	.string "treinadores. Mas, pra ter uma\l"
 	.string "batalha de verdade, nada supera a\l"
-	.string "Liga Pokémon! Nao acha, {PLAYER}?$"
+	.string "Liga Pokémon! Não acha, {PLAYER}?$"
 
 MatchCall_Text_Wallace::
 	.string "WALLACE: Olá, {PLAYER}{KUN}. Encontrou\n"
@@ -1945,7 +1945,7 @@ MatchCall_Text_May2::
 	.string "MAY: Oi, {PLAYER}{KUN}! Cidades pequenas\n"
 	.string "como Petalburg e Dewford têm\l"
 	.string "ginásio, né? Mas Slateport, com\l"
-	.string "aquele porto enorme, nao tem.\l"
+	.string "aquele porto enorme, não tem.\l"
 	.string "Quando construírem um lá, vou\l"
 	.string "tentar uma vaga de líder.$"
 
@@ -2003,7 +2003,7 @@ MatchCall_Text_May10::
 	.string "submarino!$"
 
 MatchCall_Text_May11::
-	.string "MAY: Oi, {PLAYER}{KUN}! Nao é legal?\n"
+	.string "MAY: Oi, {PLAYER}{KUN}! Não é legal?\n"
 	.string "Mesmo sem barco, a gente consegue\l"
 	.string "atravessar o mar com um golpe de\l"
 	.string "Pokémon. E tem mais! Também tem\l"
@@ -2031,8 +2031,8 @@ MatchCall_Text_May14::
 	.string "agora, né?$"
 
 MatchCall_Text_May15::
-	.string "MAY: Nao tem mais um treinador em\n"
-	.string "Hoenn que nao conheça você,\l"
+	.string "MAY: Não tem mais um treinador em\n"
+	.string "Hoenn que não conheça você,\l"
 	.string "{PLAYER}{KUN}! Quando digo que sou sua\l"
 	.string "amiga, {PLAYER}{KUN}, todo mundo fica\l"
 	.string "surpreso!$"
@@ -2048,7 +2048,7 @@ MatchCall_Text_Brendan2::
 	.string "BRENDAN: E aí, {PLAYER}! Nao\n"
 	.string "entendo como Petalburg e Dewford\l"
 	.string "têm ginásio, mas Slateport, com\l"
-	.string "aquele porto enorme, nao tem.\l"
+	.string "aquele porto enorme, não tem.\l"
 	.string "Quando construírem um lá, vou\l"
 	.string "tentar uma vaga de líder.$"
 
@@ -2110,7 +2110,7 @@ MatchCall_Text_Brendan10::
 	.string "de submarino!$"
 
 MatchCall_Text_Brendan11::
-	.string "BRENDAN: E aí, {PLAYER}! Nao é\n"
+	.string "BRENDAN: E aí, {PLAYER}! Não é\n"
 	.string "demais? Mesmo sem barco, a gente\l"
 	.string "consegue atravessar o mar com um\l"
 	.string "golpe de Pokémon. E tem um que\l"
@@ -2139,8 +2139,8 @@ MatchCall_Text_Brendan14::
 	.string "falta bem pouco!$"
 
 MatchCall_Text_Brendan15::
-	.string "BRENDAN: Nao tem um treinador em\n"
-	.string "Hoenn que nao conheça você,\l"
+	.string "BRENDAN: Não tem um treinador em\n"
+	.string "Hoenn que não conheça você,\l"
 	.string "{PLAYER}! Quando digo que sou seu\l"
 	.string "amigo, {PLAYER}, o pessoal fica até\l"
 	.string "com inveja!$"
@@ -2186,7 +2186,7 @@ MatchCall_Text_Wally6::
 
 MatchCall_Text_Wally7::
 	.string "WALLY: Ah, {PLAYER}! Antes de\n"
-	.string "conhecer você, eu quase nao saía\l"
+	.string "conhecer você, eu quase não saía\l"
 	.string "de casa... Agora tô numa aventura\l"
 	.string "com meus próprios Pokémon...\l"
 	.string "{PLAYER}... Obrigado...$"
@@ -2223,20 +2223,20 @@ MatchCall_Text_Scott4::
 MatchCall_Text_Scott5::
 	.string "SCOTT: Ah, oi, {PLAYER}{KUN}. Será que\n"
 	.string "tem treinador forte no fundo do\l"
-	.string "mar? Nao consigo ir lá conferir.\l"
-	.string "Pra começar, nao sei nadar. E\l"
-	.string "também nao crio Pokémon...$"
+	.string "mar? Não consigo ir lá conferir.\l"
+	.string "Pra começar, não sei nadar. E\l"
+	.string "também não crio Pokémon...$"
 
 MatchCall_Text_Scott6::
 	.string "SCOTT: Oi, oi, {PLAYER}{KUN}! Com todas\n"
 	.string "as insígnias, você pode desafiar a\l"
 	.string "Liga Pokémon, sabia? Com seu\l"
-	.string "talento, virar campeao nao é\l"
+	.string "talento, virar campeao não é\l"
 	.string "nenhum sonho impossível. Mas\l"
 	.string "existe um lugar ainda melhor! Por\l"
 	.string "enquanto, só vou dizer isso. Você\l"
 	.string "vai descobrir depois que vencer a\l"
-	.string "Liga e entrar pro Hall of Fame!$"
+	.string "Liga e entrar pro Hall da fama!$"
 
 MatchCall_Text_Scott7::
 	.string "... ... ... ... ... ... ... ... ...\n"
@@ -2257,7 +2257,7 @@ MatchCall_Text_Norman2::
 
 MatchCall_Text_Norman3::
 	.string "PAI: Entendi... Você conseguiu\n"
-	.string "quatro insígnias... Agora nao tem\l"
+	.string "quatro insígnias... Agora não tem\l"
 	.string "como adiar. Vamos batalhar, como\l"
 	.string "eu prometi. Pode vir quando quiser.\l"
 	.string "Estamos esperando!$"
@@ -2271,7 +2271,7 @@ MatchCall_Text_Norman4::
 
 MatchCall_Text_Norman5::
 	.string "PAI: Ah, oi, {PLAYER}! Oque? Magma\n"
-	.string "Emblem? Nao sei oque é isso. Mas,\l"
+	.string "Emblem? Não sei oque é isso. Mas,\l"
 	.string "com esse nome, deve ter alguma\l"
 	.string "ligaçao com um vulcao!$"
 
@@ -2283,7 +2283,7 @@ MatchCall_Text_Norman_Preparing::
 MatchCall_Text_Norman_PreparingPostGame::
 	.string "PAI: {PLAYER}! Quem diria que você\n"
 	.string "ia virar campeao da Liga Pokémon...\l"
-	.string "Muito bem! Nao vou ficar pra trás!$"
+	.string "Muito bem! Não vou ficar pra trás!$"
 
 MatchCall_Text_Norman_RematchReady::
 	.string "PAI: Hmm? {PLAYER}? Ligou numa hora\n"
@@ -2307,7 +2307,7 @@ MatchCall_Text_Steven1::
 MatchCall_Text_Steven2::
 	.string "STEVEN: Oi, {PLAYER}{KUN}! Já conheci\n"
 	.string "muitos treinadores, mas você tem\l"
-	.string "um jeito só seu. Nao parece com\l"
+	.string "um jeito só seu. Não parece com\l"
 	.string "nenhum deles.$"
 
 MatchCall_Text_Steven3::
@@ -2321,23 +2321,23 @@ MatchCall_Text_Steven3::
 MatchCall_Text_Steven4::
 	.string "STEVEN: Alô? {PLAYER}{KUN}? Tô com um\n"
 	.string "problema aqui no Space Center.\l"
-	.string "Desculpa, nao posso falar agora.\l"
+	.string "Desculpa, não posso falar agora.\l"
 	.string "Tchau!$"
 
 MatchCall_Text_Steven5::
-	.string "STEVEN: Ah! {PLAYER}{KUN}! Nao precisa\n"
+	.string "STEVEN: Ah! {PLAYER}{KUN}! Não precisa\n"
 	.string "falar nada. A hora de conversar já\l"
 	.string "passou. Você precisa acreditar em\l"
 	.string "si e fazer oque é certo.$"
 
 MatchCall_Text_Steven6::
 	.string "... ... ... ... ... ... Steven\n"
-	.string "parece nao estar recebendo a\l"
+	.string "parece não estar recebendo a\l"
 	.string "ligaçao...$"
 
 MatchCall_Text_Steven7::
 	.string "STEVEN: {PLAYER}{KUN}... Parabéns por\n"
-	.string "entrar pro Hall of Fame. ... ...\l"
+	.string "entrar pro Hall da fama. ... ...\l"
 	.string "... ... ... ... ... ... ... ... ...\l"
 	.string "... Espero que a gente se encontre\l"
 	.string "de novo por aí!$"
@@ -2404,7 +2404,7 @@ MatchCall_Text_MrStone5::
 MatchCall_Text_MrStone6::
 	.string "SR. STONE: Oque? Você enfrentou o\n"
 	.string "próprio pai e venceu? Que coisa\l"
-	.string "incrível! Nao sabia que tinha feito\l"
+	.string "incrível! Não sabia que tinha feito\l"
 	.string "amizade com alguém tao especial!\l"
 	.string "Wahaha!$"
 

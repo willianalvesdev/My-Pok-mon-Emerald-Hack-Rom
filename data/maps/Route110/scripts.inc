@@ -740,7 +740,7 @@ Route110_Movement_BirchExit4:
 
 Route110_Text_WeCantTalkAboutAquaActivities:
 	.string "As atividades da Team Aqua...\n"
-	.string "Ainda nao podemos falar sobre\l"
+	.string "Ainda não podemos falar sobre\l"
 	.string "elas.$"
 
 Route110_Text_KickUpARuckus:
@@ -865,7 +865,7 @@ Route110_Text_ChallengeReactionGood:
 
 Route110_Text_ChallengeReactionOk:
 	.string "Você ainda ta aprendendo.\p"
-	.string "Mas espero que nao esqueça de se\n"
+	.string "Mas espero que não esqueça de se\n"
 	.string "divertir pedalando.$"
 
 Route110_Text_ChallengeReactionBad:
@@ -875,7 +875,7 @@ Route110_Text_ChallengeReactionBad:
 
 Route110_Text_ChallengeReactionWorst:
 	.string "...Fiquei sem palavras.\p"
-	.string "Talvez o ciclismo nao seja pra\n"
+	.string "Talvez o ciclismo não seja pra\n"
 	.string "você.\p"
 	.string "Pense com carinho em devolver essa\n"
 	.string "bicicleta ao Rydel antes que ela\l"
@@ -897,9 +897,9 @@ Route110_Text_AcroBikesDoNotQualify:
 	.string "Na Cycling Road, quem usa Mach\n"
 	.string "Bike recebe uma avaliaçao pelo\l"
 	.string "tempo e pelas colisoes.\p"
-	.string "Acro Bike nao entra na avaliaçao.\n"
+	.string "Acro Bike não entra na avaliaçao.\n"
 	.string "Como ela faz curvas com\l"
-	.string "facilidade, nao seria justo.$"
+	.string "facilidade, não seria justo.$"
 
 Route110_Text_SlateportCitySign:
 	.string "Route 110 {DOWN_ARROW} Slateport City$"
@@ -946,7 +946,7 @@ Route110_Text_BestRecord:
 Route110_Text_ThereIsNoRecord:
 	.string "MELHOR RECORDE ATÉ AGORA\p"
 	.string "Parece que ninguém tentou o\n"
-	.string "desafio. Nao tem nenhum recorde...$"
+	.string "desafio. Não tem nenhum recorde...$"
 
 Route110_Text_ImagineSeeingYouHere:
 	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}! Nao\n"

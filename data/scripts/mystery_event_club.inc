@@ -132,7 +132,7 @@ Text_WhatsYourProfile:
 	.string "Como é seu perfil?$"
 
 Text_DontBeLikeThat:
-	.string "Ah... Nao seja assim. Pode me\n"
+	.string "Ah... Não seja assim. Pode me\n"
 	.string "contar seu perfil.$"
 
 Text_DecidedNotTo:

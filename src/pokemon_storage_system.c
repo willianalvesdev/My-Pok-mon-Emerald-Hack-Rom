@@ -859,20 +859,24 @@ void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method);
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon);
 void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
-static const u8 gText_JustOnePkmn[] = _("There is just one POKéMON with you.");
-static const u8 gText_PartyFull[] = _("Your party is full!");
-static const u8 gText_Box[] = _("BOX");
+static const u8 gText_JustOnePkmn[] = _("Você só tem um Pokémon com você.");
+static const u8 gText_PartyFull[] = _("Seu grupo tá");
+static const u8 gText_Box[] = _("BOX ");
 
 struct {
     const u8 *text;
     const u8 *desc;
 } static const sMainMenuTexts[OPTIONS_COUNT] =
 {
-    [OPTION_WITHDRAW]   = {COMPOUND_STRING("WITHDRAW POKéMON"), COMPOUND_STRING("Move POKéMON stored in BOXES to\nyour party.")},
-    [OPTION_DEPOSIT]    = {COMPOUND_STRING("DEPOSIT POKéMON"),  COMPOUND_STRING("Store POKéMON in your party in BOXES.")},
-    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("MOVE POKéMON"),     COMPOUND_STRING("Organize the POKéMON in BOXES and\nin your party.")},
-    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("MOVE ITEMS"),       COMPOUND_STRING("Move items held by any POKéMON\nin a BOX or your party.")},
-    [OPTION_EXIT]       = {COMPOUND_STRING("SEE YA!"),          COMPOUND_STRING("Return to the previous menu.")}
+    [OPTION_WITHDRAW]   = {COMPOUND_STRING("RETIRAR POKéMON"), COMPOUND_STRING("Pega Pokémon guardado em BOXES\n"
+        "para o grupo")},
+    [OPTION_DEPOSIT]    = {COMPOUND_STRING("GUARDAR POKéMON"),  COMPOUND_STRING("Guarda Pokémon do seu grupo\n"
+        "em BOXES.")},
+    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("MOVER"),     COMPOUND_STRING("Organizar os Pokémon em BOXES\n"
+        "e no seu grupo.")},
+    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("MOVER ITENS"),       COMPOUND_STRING("Pega itens de qualquer Pokémon\n"
+        "em BOXES ou no grupo.")},
+    [OPTION_EXIT]       = {COMPOUND_STRING("Até mais!"),          COMPOUND_STRING("Retorna para o menu anterior")}
 };
 
 static const struct WindowTemplate sWindowTemplate_MainMenu =
@@ -1049,38 +1053,38 @@ static const u8 gText_PkmnIsSelected[] = _("{DYNAMIC 0} is selected.");
 
 static const struct StorageMessage sMessages[] =
 {
-    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Exit from the BOX?"),         MSG_VAR_NONE},
-    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("What do you want to do?"),    MSG_VAR_NONE},
-    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Please pick a theme."),       MSG_VAR_NONE},
-    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Pick the wallpaper."),        MSG_VAR_NONE},
+    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Sair da caixa?"),         MSG_VAR_NONE},
+    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("O que quer fazer?"),    MSG_VAR_NONE},
+    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Escolha um tema."),       MSG_VAR_NONE},
+    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Escolha o fundo."),        MSG_VAR_NONE},
     [MSG_IS_SELECTED]            = {gText_PkmnIsSelected,                          MSG_VAR_MON_NAME_1},
-    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Jump to which BOX?"),         MSG_VAR_NONE},
-    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Deposit in which BOX?"),      MSG_VAR_NONE},
+    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Ir pra qual caixa?"),         MSG_VAR_NONE},
+    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Colocar em qual BOX?"),      MSG_VAR_NONE},
     [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("{DYNAMIC 0} was deposited."), MSG_VAR_MON_NAME_1},
-    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("The BOX is full."),           MSG_VAR_NONE},
-    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Release this POKéMON?"),      MSG_VAR_NONE},
+    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("A caixa está"),           MSG_VAR_NONE},
+    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Liberta este POKéMON?"),      MSG_VAR_NONE},
     [MSG_WAS_RELEASED]           = {COMPOUND_STRING("{DYNAMIC 0} was released."),  MSG_VAR_RELEASE_MON_1},
     [MSG_BYE_BYE]                = {COMPOUND_STRING("Bye-bye, {DYNAMIC 0}!"),      MSG_VAR_RELEASE_MON_3},
-    [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark your POKéMON."),         MSG_VAR_NONE},
-    [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last POKéMON!"),  MSG_VAR_NONE},
+    [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark seu POKéMON."),         MSG_VAR_NONE},
+    [MSG_LAST_POKE]              = {COMPOUND_STRING("É seu último Pokémon!"),  MSG_VAR_NONE},
     [MSG_PARTY_FULL]             = {gText_YourPartysFull,                          MSG_VAR_NONE},
-    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a POKéMON!"),  MSG_VAR_NONE},
-    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),   MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an EGG."),  MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Can't release a fused mon."), MSG_VAR_NONE},
-    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continue BOX operations?"),   MSG_VAR_NONE},
+    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("Você está segurando um"),  MSG_VAR_NONE},
+    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Qual você vai levar?"),   MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("Nao dá pra soltar um ovo."),  MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Nao dá pra soltar um"), MSG_VAR_NONE},
+    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continua operando a BOX?"),   MSG_VAR_NONE},
     [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} came back!"),     MSG_VAR_MON_NAME_1},
-    [MSG_WORRIED]                = {COMPOUND_STRING("Was it worried about you?"),  MSG_VAR_NONE},
+    [MSG_WORRIED]                = {COMPOUND_STRING("Estava preocupado com"),  MSG_VAR_NONE},
     [MSG_SURPRISE]               = {COMPOUND_STRING("… … … … !"),                  MSG_VAR_NONE},
-    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Please remove the MAIL."),    MSG_VAR_NONE},
+    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Retire o Mail primeiro."),    MSG_VAR_NONE},
     [MSG_IS_SELECTED2]           = {gText_PkmnIsSelected,                          MSG_VAR_ITEM_NAME},
-    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("GIVE to a POKéMON?"),         MSG_VAR_NONE},
-    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Placed item in the BAG."),    MSG_VAR_ITEM_NAME},
-    [MSG_BAG_FULL]               = {COMPOUND_STRING("The BAG is full."),           MSG_VAR_NONE},
-    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Put this item in the BAG?"),  MSG_VAR_NONE},
+    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("Dar para POKéMON?"),         MSG_VAR_NONE},
+    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Colocou item na BOLSA."),    MSG_VAR_ITEM_NAME},
+    [MSG_BAG_FULL]               = {COMPOUND_STRING("BOLSA cheia."),           MSG_VAR_NONE},
+    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Colocar o item na BOLSA?"),  MSG_VAR_NONE},
     [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} is now held."),   MSG_VAR_ITEM_NAME},
     [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Changed to {DYNAMIC 0}."),    MSG_VAR_ITEM_NAME},
-    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("MAIL can't be stored!"),      MSG_VAR_NONE},
+    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("Nao dá pra guardar"),      MSG_VAR_NONE},
 };
 
 static const struct WindowTemplate sYesNoWindowTemplate =
@@ -7751,10 +7755,10 @@ static u8 HandleInput(void)
 static void AddBoxOptionsMenu(void)
 {
     InitMenu();
-    SetMenuText(MENU_JUMP);
-    SetMenuText(MENU_WALLPAPER);
     SetMenuText(MENU_NAME);
+    SetMenuText(MENU_WALLPAPER);
     SetMenuText(MENU_CANCEL);
+    SetMenuText(MENU_JUMP);
 }
 
 static u8 SetSelectionMenuTexts(void)
@@ -8074,50 +8078,50 @@ static void InitMenu(void)
     sStorage->menuWindow.baseBlock = 92;
 }
 
-static const u8 gPCText_Give[] = _("GIVE");
+static const u8 gPCText_Give[] = _("DAR");
 
 static const u8 *const sMenuTexts[] =
 {
-    [MENU_CANCEL]     = COMPOUND_STRING("CANCEL"),
-    [MENU_STORE]      = COMPOUND_STRING("STORE"),
+    [MENU_CANCEL]     = COMPOUND_STRING("Voltar"),
+    [MENU_STORE]      = COMPOUND_STRING("GUARDAR"),
     [MENU_WITHDRAW]   = COMPOUND_STRING("WITHDRAW"),
-    [MENU_MOVE]       = COMPOUND_STRING("MOVE"),
-    [MENU_SHIFT]      = COMPOUND_STRING("SHIFT"),
-    [MENU_PLACE]      = COMPOUND_STRING("PLACE"),
-    [MENU_SUMMARY]    = COMPOUND_STRING("SUMMARY"),
-    [MENU_RELEASE]    = COMPOUND_STRING("RELEASE"),
+    [MENU_MOVE]       = COMPOUND_STRING("MOVER"),
+    [MENU_SHIFT]      = COMPOUND_STRING("TROCAR"),
+    [MENU_PLACE]      = COMPOUND_STRING("LOCAL"),
+    [MENU_SUMMARY]    = COMPOUND_STRING("RESUMO"),
+    [MENU_RELEASE]    = COMPOUND_STRING("SOLTAR"),
     [MENU_MARK]       = COMPOUND_STRING("MARK"),
-    [MENU_JUMP]       = COMPOUND_STRING("JUMP"),
-    [MENU_WALLPAPER]  = COMPOUND_STRING("WALLPAPER"),
-    [MENU_NAME]       = COMPOUND_STRING("NAME"),
-    [MENU_TAKE]       = COMPOUND_STRING("TAKE"),
+    [MENU_JUMP]       = COMPOUND_STRING("PULAR"),
+    [MENU_WALLPAPER]  = COMPOUND_STRING("FUNDO"),
+    [MENU_NAME]       = COMPOUND_STRING("NOME"),
+    [MENU_TAKE]       = COMPOUND_STRING("PEGAR"),
     [MENU_GIVE]       = gPCText_Give,
     [MENU_GIVE_2]     = gPCText_Give,
-    [MENU_SWITCH]     = COMPOUND_STRING("SWITCH"),
-    [MENU_BAG]        = COMPOUND_STRING("BAG"),
+    [MENU_SWITCH]     = COMPOUND_STRING("TROCAR"),
+    [MENU_BAG]        = COMPOUND_STRING("BOLSA"),
     [MENU_INFO]       = COMPOUND_STRING("INFO"),
-    [MENU_SCENERY_1]  = COMPOUND_STRING("SCENERY 1"),
-    [MENU_SCENERY_2]  = COMPOUND_STRING("SCENERY 2"),
-    [MENU_SCENERY_3]  = COMPOUND_STRING("SCENERY 3"),
-    [MENU_ETCETERA]   = COMPOUND_STRING("ETCETERA"),
-    [MENU_FRIENDS]    = COMPOUND_STRING("FRIENDS"),
-    [MENU_FOREST]     = COMPOUND_STRING("FOREST"),
-    [MENU_CITY]       = COMPOUND_STRING("CITY"),
-    [MENU_DESERT]     = COMPOUND_STRING("DESERT"),
-    [MENU_SAVANNA]    = COMPOUND_STRING("SAVANNA"),
-    [MENU_CRAG]       = COMPOUND_STRING("CRAG"),
-    [MENU_VOLCANO]    = COMPOUND_STRING("VOLCANO"),
-    [MENU_SNOW]       = COMPOUND_STRING("SNOW"),
-    [MENU_CAVE]       = COMPOUND_STRING("CAVE"),
-    [MENU_BEACH]      = COMPOUND_STRING("BEACH"),
-    [MENU_SEAFLOOR]   = COMPOUND_STRING("SEAFLOOR"),
-    [MENU_RIVER]      = COMPOUND_STRING("RIVER"),
-    [MENU_SKY]        = COMPOUND_STRING("SKY"),
-    [MENU_POLKADOT]   = COMPOUND_STRING("POLKA-DOT"),
-    [MENU_POKECENTER] = COMPOUND_STRING("POKéCENTER"),
-    [MENU_MACHINE]    = COMPOUND_STRING("MACHINE"),
+    [MENU_SCENERY_1]  = COMPOUND_STRING("CENÁRIO 1"),
+    [MENU_SCENERY_2]  = COMPOUND_STRING("CENÁRIO 2"),
+    [MENU_SCENERY_3]  = COMPOUND_STRING("CENÁRIO 3"),
+    [MENU_ETCETERA]   = COMPOUND_STRING("OUTROS"),
+    [MENU_FRIENDS]    = COMPOUND_STRING("AMIGOS"),
+    [MENU_FOREST]     = COMPOUND_STRING("FLORESTA"),
+    [MENU_CITY]       = COMPOUND_STRING("CIDADE"),
+    [MENU_DESERT]     = COMPOUND_STRING("DESERTO"),
+    [MENU_SAVANNA]    = COMPOUND_STRING("SAVANA"),
+    [MENU_CRAG]       = COMPOUND_STRING("ROCHEDO"),
+    [MENU_VOLCANO]    = COMPOUND_STRING("VULCAO"),
+    [MENU_SNOW]       = COMPOUND_STRING("NEVE"),
+    [MENU_CAVE]       = COMPOUND_STRING("CAVERNA"),
+    [MENU_BEACH]      = COMPOUND_STRING("PRAIA"),
+    [MENU_SEAFLOOR]   = COMPOUND_STRING("FUNDO DO"),
+    [MENU_RIVER]      = COMPOUND_STRING("RIO"),
+    [MENU_SKY]        = COMPOUND_STRING("CÉU"),
+    [MENU_POLKADOT]   = COMPOUND_STRING("BOLINHAS"),
+    [MENU_POKECENTER] = COMPOUND_STRING("CENTRO PKMN"),
+    [MENU_MACHINE]    = COMPOUND_STRING("MÁQUINA"),
     [MENU_SIMPLE]     = COMPOUND_STRING("SIMPLE"),
-    [MENU_SELECT]     = COMPOUND_STRING("SELECT"),
+    [MENU_SELECT]     = COMPOUND_STRING("SELECION"),
 };
 
 static void SetMenuText(u8 textId)

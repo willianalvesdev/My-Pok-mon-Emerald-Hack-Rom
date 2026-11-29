@@ -83,20 +83,34 @@ static void CB2_OpenPokeblockFromBag(void);
 static void ItemUseOnFieldCB_Honey(u8 taskId);
 static bool32 IsValidLocationForVsSeeker(void);
 
-static const u8 sText_CantDismountBike[] = _("You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItemFinderNearby[] = _("Huh?\nThe ITEMFINDER's responding!\pThere's an item buried around here!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItemFinderOnTop[] = _("Oh!\nThe ITEMFINDER's shaking wildly!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItemFinderNothing[] = _("… … … …Nope!\nThere's no response.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CoinCase[] = _("Your COINS:\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PowderQty[] = _("POWDER QTY: {STR_VAR_1}{PAUSE_UNTIL_PRESS}");
-static const u8 sText_BootedUpTM[] = _("Booted up a TM.");
-static const u8 sText_BootedUpHM[] = _("Booted up an HM.");
-static const u8 sText_TMHMContainedVar1[] = _("It contained\n{STR_VAR_1}.\pTeach {STR_VAR_1}\nto a POKéMON?");
-static const u8 sText_UsedVar2WildLured[] = _("{PLAYER} used the\n{STR_VAR_2}.\pWild POKéMON will be lured.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_UsedVar2WildRepelled[] = _("{PLAYER} used the\n{STR_VAR_2}.\pWild POKéMON will be repelled.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PlayedPokeFluteCatchy[] = _("Played the POKé FLUTE.\pNow, that's a catchy tune!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PlayedPokeFlute[] = _("Played the POKé FLUTE.");
-static const u8 sText_PokeFluteAwakenedMon[] = _("The POKé FLUTE awakened sleeping\nPOKéMON.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CantDismountBike[] = _("Nao pode desmontar da BIKE aqui.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItemFinderNearby[] = _("Hein?\n"
+        "O ITEMFINDER está respondendo!\p"
+        "Há um item enterrado por aqui!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItemFinderOnTop[] = _("Opa!\n"
+        "O Itemfinder está tremendo muito!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItemFinderNothing[] = _("… … … …Nada!\n"
+        "Nao há resposta.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CoinCase[] = _("Suas fichas:\n"
+        "{STR_VAR_1}{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PowderQty[] = _("PÓ BERRY: {STR_VAR_1}{PAUSE_UNTIL_PRESS}");
+static const u8 sText_BootedUpTM[] = _("Usa o TM.");
+static const u8 sText_BootedUpHM[] = _("Iniciou uma HM.");
+static const u8 sText_TMHMContainedVar1[] = _("Ele contém\n"
+        "{STR_VAR_1}.\p"
+        "Ensina {STR_VAR_1}\n"
+        "para POKéMON?");
+static const u8 sText_UsedVar2WildLured[] = _("{PLAYER} usou\n"
+        "{STR_VAR_2}.\p"
+        "Vai atrair Pokémon selvagens.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_UsedVar2WildRepelled[] = _("{PLAYER} usou\n"
+        "{STR_VAR_2}.\p"
+        "Vai afastar Pokémon selvagens.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayedPokeFluteCatchy[] = _("Tocou a Poké Flute.\p"
+        "Essa música não sai da cabeça!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayedPokeFlute[] = _("Tocou a Poké Flute.");
+static const u8 sText_PokeFluteAwakenedMon[] = _("A Poké Flute acordou os\n"
+        "Pokémon que estavam dormindo.{PAUSE_UNTIL_PRESS}");
 
 // EWRAM variables
 EWRAM_DATA static TaskFunc sItemUseOnFieldCB = NULL;
@@ -1140,9 +1154,12 @@ bool32 CanThrowBall(void)
     return (GetBallThrowableState() == BALL_THROW_ABLE);
 }
 
-static const u8 sText_CantThrowPokeBall_TwoMons[] = _("Cannot throw a ball!\nThere are two Pokémon out there!\p");
-static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("Cannot throw a ball!\nThere's no Pokémon in sight!\p");
-static const u8 sText_CantThrowPokeBall_Disabled[] = _("POKé BALLS cannot be used\nright now!\p");
+static const u8 sText_CantThrowPokeBall_TwoMons[] = _("Nao dá pra jogar uma Pokébola!\n"
+        "Tem dois Pokémon em campo!\p");
+static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("Nao dá pra jogar uma Pokébola!\n"
+        "Nao há Pokémon à vista!\p");
+static const u8 sText_CantThrowPokeBall_Disabled[] = _("Nao dá pra usar Pokébolas\n"
+        "agora!\p");
 
 static void ItemUseInBattle_ShowPartyMenu(u8 taskId)
 {

@@ -247,7 +247,7 @@ SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
 	.string "Mandaram a gente se reunir aqui,\n"
 	.string "entao viemos...\p"
 	.string "Mas o chefe, que era o mais\n"
-	.string "importante, nao chegou.$"
+	.string "importante, não chegou.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
 	.string "Se eu roubar essas coisas, será\n"
@@ -258,12 +258,12 @@ SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
 	.string "fazer umas maldades...$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-	.string "Se nossos capangas nao tivessem\n"
+	.string "Se nossos capangas não tivessem\n"
 	.string "feito besteira em Rustboro, nao\l"
 	.string "precisaríamos estar aqui!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "Eu nao tinha ¥50, entao demorei\n"
+	.string "Eu não tinha ¥50, entao demorei\n"
 	.string "pra passar pela recepcionista.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
@@ -277,7 +277,7 @@ SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
 	.string "exemplo!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-	.string "O mar nao tem fim e é profundo\n"
+	.string "O mar não tem fim e é profundo\n"
 	.string "demais...\p"
 	.string "Deve ter muitos Pokémon que a\n"
 	.string "gente nem conhece.$"

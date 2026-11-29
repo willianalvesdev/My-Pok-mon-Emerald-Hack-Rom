@@ -107,14 +107,14 @@ PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
 PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
 	.string "Hein? Você viu Wally em Ever\n"
 	.string "Grande City?\p"
-	.string "Ah, {PLAYER}{KUN}, nao brinca.\p"
-	.string "Ele pode estar melhor, mas nao iria\n"
+	.string "Ah, {PLAYER}{KUN}, não brinca.\p"
+	.string "Ele pode estar melhor, mas não iria\n"
 	.string "tao longe sozinho.$"
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
 	.string "Wally contou tao feliz que tinha\n"
 	.string "capturado um Pokémon...\p"
-	.string "Fazia tempo que nao via ele sorrir\n"
+	.string "Fazia tempo que não via ele sorrir\n"
 	.string "assim.$"
 
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:

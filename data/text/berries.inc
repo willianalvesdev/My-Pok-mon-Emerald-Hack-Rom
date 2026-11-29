@@ -175,7 +175,7 @@ Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis:
 Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
 	.string "Enquanto suas plantas de Berry\n"
 	.string "crescem, regue com o Wailmer Pail.\p"
-	.string "Ah, se nao colher por um tempo, as\n"
+	.string "Ah, se não colher por um tempo, as\n"
 	.string "Berries caem no chao. Mas depois\l"
 	.string "brotam de novo!\p"
 	.string "Legal, né? Parece que elas querem\n"
@@ -224,5 +224,5 @@ SootopolisCity_Text_ThenILoveAutumn:
 	.string "De qual estaçao você gosta?$"
 
 SootopolisCity_Text_OhDoesntMatter:
-	.string "Ah... Nao importa...\p"
+	.string "Ah... Não importa...\p"
 	.string "Tem tanta coisa que quero saber...$"

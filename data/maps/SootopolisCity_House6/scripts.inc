@@ -32,7 +32,7 @@ SootopolisCity_House6_EventScript_NoRoomForWailmerDoll::
 	end
 
 SootopolisCity_House6_Text_FirstGuestInWhileTakeDoll:
-	.string "Oi! Fazia tempo que nao recebíamos\n"
+	.string "Oi! Fazia tempo que não recebíamos\n"
 	.string "visita.\p"
 	.string "Você alegrou meu dia. Vou dar um\n"
 	.string "boneco grande de Wailmer!$"
@@ -41,11 +41,11 @@ SootopolisCity_House6_Text_TakeGoodCareOfIt:
 	.string "Cuide bem dele!$"
 
 SootopolisCity_House6_Text_IllHoldItForYou:
-	.string "Ah, você quer, mas nao agora? Tudo\n"
+	.string "Ah, você quer, mas não agora? Tudo\n"
 	.string "bem, vou guardar.$"
 
 SootopolisCity_House6_Text_DontWantThisDoll:
-	.string "Tem certeza que nao quer esse\n"
+	.string "Tem certeza que não quer esse\n"
 	.string "boneco?$"
 
 SootopolisCity_House6_Text_LovePlushDolls:

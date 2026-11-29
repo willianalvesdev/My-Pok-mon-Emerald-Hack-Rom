@@ -146,7 +146,7 @@ LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 	.string "Esse lugar ta cheio de bonecos\n"
 	.string "fofos.\p"
 	.string "Devia comprar alguns pra mim\n"
-	.string "também, nao só pros meus filhos.$"
+	.string "também, não só pros meus filhos.$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
 	.string "Ainda sou pequeno pra cuidar de\n"

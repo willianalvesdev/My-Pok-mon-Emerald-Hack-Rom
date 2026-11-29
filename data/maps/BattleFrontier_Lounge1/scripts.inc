@@ -159,7 +159,7 @@ BattleFrontier_Lounge1_Text_PokemonBreederIntro:
 	.string "quanto eu, vai reconhecer o\l"
 	.string "potencial de um Pokémon só de\l"
 	.string "olhar.\p"
-	.string "Você é um treinador. Nao tem\n"
+	.string "Você é um treinador. Não tem\n"
 	.string "curiosidade sobre o potencial dos\l"
 	.string "seus Pokémon?\p"
 	.string "Vamos! Deixe eu dar uma olhada!$"
@@ -225,12 +225,12 @@ BattleFrontier_Lounge1_Text_StatOutstanding:
 	.string "...Hum... Essa é a minha avaliaçao.$"
 
 BattleFrontier_Lounge1_Text_StatFlawless:
-	.string "É perfeito! Nao tem o que\n"
+	.string "É perfeito! Não tem o que\n"
 	.string "melhorar! ...Hum... Essa é a minha\l"
 	.string "avaliaçao.$"
 
 BattleFrontier_Lounge1_Text_NoTimeForMyAdvice:
-	.string "O quê? Nao tem tempo para os meus\n"
+	.string "O quê? Não tem tempo para os meus\n"
 	.string "conselhos?\p"
 	.string "É bom aprender com a experiência\n"
 	.string "dos mais velhos!$"
@@ -249,7 +249,7 @@ BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon:
 BattleFrontier_Lounge1_Text_EvenICantTell:
 	.string "Sou especialista, mas nem eu\n"
 	.string "consigo avaliar um Pokémon que\l"
-	.string "ainda nao nasceu!\p"
+	.string "ainda não nasceu!\p"
 	.string "Mostre um Pokémon! É de um\n"
 	.string "Pokémon que preciso!$"
 

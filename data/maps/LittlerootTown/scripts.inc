@@ -978,7 +978,7 @@ LittlerootTown_Text_CanYouGoSeeWhatsHappening:
 	.string "Tem uns Pokémon assustadores lá\n"
 	.string "fora! Dá pra ouvir eles gritando!\p"
 	.string "Queria ver oque ta acontecendo,\n"
-	.string "mas nao tenho nenhum Pokémon...\p"
+	.string "mas não tenho nenhum Pokémon...\p"
 	.string "Você pode ir olhar por mim?$"
 
 LittlerootTown_Text_YouSavedBirch:
@@ -1007,7 +1007,7 @@ LittlerootTown_Text_BirchSomethingToShowYouAtLab:
 	.string "PROF. BIRCH: Olha só, {PLAYER}{KUN}!\n"
 	.string "Você foi muito bem!\p"
 	.string "Desde o começo vi algo especial em\n"
-	.string "você, mas nao esperava tudo isso.\p"
+	.string "você, mas não esperava tudo isso.\p"
 	.string "Ah, ainda tem a Pokédex que te\n"
 	.string "dei?\p"
 	.string "Quero te mostrar uma coisa. Vamos\n"

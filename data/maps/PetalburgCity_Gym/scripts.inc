@@ -1220,9 +1220,9 @@ PetalburgCity_Gym_Text_DadGoCollectBadges:
 	.string "forte.$"
 
 PetalburgCity_Gym_Text_NormanGoToRustboro:
-	.string "PAI: Hum? Nao vai ao ginásio de\n"
+	.string "PAI: Hum? Não vai ao ginásio de\n"
 	.string "Rustboro City?\p"
-	.string "Ainda nao seria um bom desafio\n"
+	.string "Ainda não seria um bom desafio\n"
 	.string "batalhar com um iniciante.\p"
 	.string "{PLAYER}, quero enfrentar você\n"
 	.string "quando estiver bem mais forte.\p"
@@ -1260,7 +1260,7 @@ PetalburgCity_Gym_Text_NormanIntro:
 
 PetalburgCity_Gym_Text_NormanDefeat:
 	.string "...\p"
-	.string "Eu... Nao consigo acreditar.\n"
+	.string "Eu... Não consigo acreditar.\n"
 	.string "{PLAYER}...\p"
 	.string "Perdi pra você, {PLAYER}?\p"
 	.string "Mas regras sao regras! Tome isto.$"
@@ -1297,7 +1297,7 @@ PetalburgCity_Gym_Text_PleaseComeWithMe:
 	.string "coisa pra dar a você.$"
 
 PetalburgCity_Gym_Text_LetMeBorrowPlayer:
-	.string "Norman, você nao se importa, né?\p"
+	.string "Norman, você não se importa, né?\p"
 	.string "Vou levar {PLAYER}{KUN} comigo por um\n"
 	.string "instante.$"
 
@@ -1305,7 +1305,7 @@ PetalburgCity_Gym_Text_DadGoingToKeepTraining:
 	.string "PAI: {PLAYER}, visite sua mae de\n"
 	.string "vez em quando.\p"
 	.string "Vou ficar aqui e treinar o dobro.\p"
-	.string "Como treinador, nao vou sossegar\n"
+	.string "Como treinador, não vou sossegar\n"
 	.string "até conseguir minha revanche,\l"
 	.string "{PLAYER}!$"
 
@@ -1322,7 +1322,7 @@ PetalburgCity_Gym_Text_GymGuideAdvice:
 	.string "quando você vence os treinadores\l"
 	.string "da sala.\p"
 	.string "Opa! As portas daqui já tao\n"
-	.string "abertas, nao precisa me atacar!\p"
+	.string "abertas, não precisa me atacar!\p"
 	.string "Os treinadores daqui usam vários\n"
 	.string "itens.\p"
 	.string "A porta da esquerda leva à sala da\n"
@@ -1354,7 +1354,7 @@ PetalburgCity_Gym_Text_RandallPostBattle:
 	.string "defesa.$"
 
 PetalburgCity_Gym_Text_RandallPostBadge:
-	.string "Ganhar ou perder nao pode impedir\n"
+	.string "Ganhar ou perder não pode impedir\n"
 	.string "você de continuar treinando com\l"
 	.string "seus Pokémon.\p"
 	.string "Pra mim, é isso que um líder de\n"
@@ -1455,7 +1455,7 @@ PetalburgCity_Gym_Text_AlexiaIntro:
 	.string "atacar.$"
 
 PetalburgCity_Gym_Text_AlexiaDefeat:
-	.string "Nossa defesa nao foi suficiente...$"
+	.string "Nossa defesa não foi suficiente...$"
 
 PetalburgCity_Gym_Text_AlexiaPostBattle:
 	.string "Aprendi uma boa liçao com você.\p"
@@ -1546,10 +1546,10 @@ PetalburgCity_Gym_Text_NormanPreRematch:
 	.string "viria.\p"
 	.string "Nunca recusaria um desafio seu.\p"
 	.string "Você entende, né? Aqui dentro, ser\n"
-	.string "pai e filho nao muda a batalha.\p"
+	.string "pai e filho não muda a batalha.\p"
 	.string "Na verdade, por sermos pai e filho,\n"
 	.string "devemos dar o nosso melhor um pelo\l"
-	.string "outro. Nao acha, {PLAYER}?$"
+	.string "outro. Não acha, {PLAYER}?$"
 
 PetalburgCity_Gym_Text_NormanRematchDefeat:
 	.string "Ah... Haha... Talvez eu tenha\n"

@@ -223,12 +223,12 @@ LilycoveCity_LilycoveMuseum_2F_Text_ThisIsExhibitHall:
 	.string "exposiçoes especiais.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ExplainExhibitHall:
-	.string "Como você pode ver, ainda nao tem\n"
+	.string "Como você pode ver, ainda não tem\n"
 	.string "nenhuma pintura aqui.\p"
 	.string "As obras clássicas já ficam no\n"
 	.string "térreo. Quero algo diferente pra\l"
 	.string "este salao.\p"
-	.string "A arte nao é feita só de obras\n"
+	.string "A arte não é feita só de obras\n"
 	.string "antigas e famosas!\p"
 	.string "Quero pinturas modernas e cheias\n"
 	.string "de vida, com Pokémon que parecem\l"

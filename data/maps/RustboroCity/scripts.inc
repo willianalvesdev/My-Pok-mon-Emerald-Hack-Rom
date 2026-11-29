@@ -1035,7 +1035,7 @@ RustboroCity_Text_HeyThatsRustborosGymBadge:
 	.string "Pra mim, é a mais bonita de todas!$"
 
 RustboroCity_Text_YoureNewAroundHere:
-	.string "Ah, quem é você? Nao conheço seu\n"
+	.string "Ah, quem é você? Não conheço seu\n"
 	.string "rosto.\p"
 	.string "Acabou de entrar na escola de\n"
 	.string "treinadores?$"
@@ -1044,7 +1044,7 @@ RustboroCity_Text_GymLeaderIsntEasyWithFire:
 	.string "Desafiei a líder, mas...\p"
 	.string "Vai ser difícil ganhar com meus\n"
 	.string "Pokémon Fire.\p"
-	.string "Eles nao se dao bem contra\n"
+	.string "Eles não se dao bem contra\n"
 	.string "Pokémon Rock...$"
 
 RustboroCity_Text_MrBrineyWalksInTheTunnel:
@@ -1084,7 +1084,7 @@ RustboroCity_Text_TradePokemonGrowFast:
 	.string "Um Pokémon recebido numa troca\n"
 	.string "cresce mais rápido.\p"
 	.string "Mas, sem certas insígnias, ele\n"
-	.string "pode nao obedecer...$"
+	.string "pode não obedecer...$"
 
 RustboroCity_Text_OutOfTheWay:
 	.string "Sai! Sai da frente!$"
@@ -1143,7 +1143,7 @@ RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
 	.string "MAY: Ué, oque foi?\p"
 	.string "Nao anda capturando ou treinando\n"
 	.string "seus Pokémon?\p"
-	.string "Assim nao dá pra ser um bom\n"
+	.string "Assim não dá pra ser um bom\n"
 	.string "treinador!$"
 
 RustboroCity_Text_MayWantToBattle:
@@ -1152,7 +1152,7 @@ RustboroCity_Text_MayWantToBattle:
 
 RustboroCity_Text_MayImNotGoingToLose:
 	.string "MAY: Você acabou de virar\n"
-	.string "treinador, {PLAYER}{KUN}. Nao vou\l"
+	.string "treinador, {PLAYER}{KUN}. Não vou\l"
 	.string "perder!$"
 
 RustboroCity_Text_MayDefeat:
@@ -1163,7 +1163,7 @@ RustboroCity_Text_MayMrBrineyHint:
 	.string "MAY: Aliás, aquele Mr. Briney que\n"
 	.string "acabei de encontrar...\p"
 	.string "Você se mudou faz pouco tempo,\n"
-	.string "entao talvez nao saiba, {PLAYER}{KUN},\l"
+	.string "entao talvez não saiba, {PLAYER}{KUN},\l"
 	.string "mas ele já foi um marinheiro muito\l"
 	.string "respeitado.$"
 
@@ -1190,7 +1190,7 @@ RustboroCity_Text_BrendanPassedBrineyWantToBattle:
 	.string "pra testar o quanto melhorou?$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
-	.string "BRENDAN: Oque foi? Nao confia nos\n"
+	.string "BRENDAN: Oque foi? Não confia nos\n"
 	.string "seus Pokémon?$"
 
 RustboroCity_Text_BrendanWantToBattle:
@@ -1199,7 +1199,7 @@ RustboroCity_Text_BrendanWantToBattle:
 
 RustboroCity_Text_BrendanIWontGoEasy:
 	.string "BRENDAN: Sei que começou agora,\n"
-	.string "mas nao vou pegar leve!$"
+	.string "mas não vou pegar leve!$"
 
 RustboroCity_Text_BrendanDefeat:
 	.string "Hum... Você é bom.$"
@@ -1208,7 +1208,7 @@ RustboroCity_Text_BrendanMrBrineyHint:
 	.string "BRENDAN: Conhece Mr. Briney,\n"
 	.string "aquele que acabei de encontrar?\p"
 	.string "Como se mudou faz pouco tempo,\n"
-	.string "talvez nao saiba, {PLAYER}, mas ele\l"
+	.string "talvez não saiba, {PLAYER}, mas ele\l"
 	.string "já foi um grande marinheiro.$"
 
 RustboroCity_Text_TunnelNearingCompletion:

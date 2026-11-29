@@ -258,7 +258,7 @@ MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
 	.string "Aqua!$"
 
 MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
-	.string "ARCHIE: Nao vi você antes, no\n"
+	.string "ARCHIE: Não vi você antes, no\n"
 	.string "museu de Slateport?\p"
 	.string "Ah, seu nome é {PLAYER}.\p"
 	.string "Na hora, achei que fosse um\n"

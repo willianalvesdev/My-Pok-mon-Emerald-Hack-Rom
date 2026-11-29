@@ -174,7 +174,7 @@ SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:
 	.string "Pokémon nunca ganha.\p"
 	.string "Fui falar isso pro juiz e ele nem\n"
 	.string "me ouviu! Que droga!\p"
-	.string "Ei, você! Nao fala nada. Só pega\n"
+	.string "Ei, você! Não fala nada. Só pega\n"
 	.string "isto!$"
 
 @ Unused
@@ -183,7 +183,7 @@ SlateportCity_ContestHall_Text_ExplainTorment:
 	.string "Ta me ouvindo?\p"
 	.string "Ela impede o outro de usar o mesmo\n"
 	.string "golpe duas vezes seguidas.\p"
-	.string "E nao tô tentando atormentar\n"
+	.string "E não tô tentando atormentar\n"
 	.string "você, ta?$"
 
 @ Unused
@@ -193,13 +193,13 @@ SlateportCity_ContestHall_Text_MCStepUpTakePartInContest:
 	.string "Venha participar dos nossos\n"
 	.string "concursos!\p"
 	.string "Tenho certeza que vai se sair bem.\n"
-	.string "Meu olho nao falha!$"
+	.string "Meu olho não falha!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest:
 	.string "JUIZ: Oi! Vejo que você é um\n"
 	.string "treinador!\p"
-	.string "Entao nao pode perder os\n"
+	.string "Entao não pode perder os\n"
 	.string "concursos Pokémon!\p"
 	.string "Pegue um Contest Pass em\n"
 	.string "Verdanturf City e participe quando\l"
@@ -214,7 +214,7 @@ SlateportCity_ContestHall_Text_ItsAppealTime:
 SlateportCity_ContestHall_Text_DidntPayAttentionToAppeal:
 	.string "Nao deram muita atençao ao meu\n"
 	.string "Pokémon...\p"
-	.string "Hum, esse juiz nao reconhece uma\n"
+	.string "Hum, esse juiz não reconhece uma\n"
 	.string "coisa boa nem quando ta na frente\l"
 	.string "dele.$"
 
@@ -261,7 +261,7 @@ SlateportCity_ContestHall_Text_MyMonBetterThanThatLot:
 @ Unused
 SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon:
 	.string "Quando um Pokémon faz uma\n"
-	.string "apresentaçao animada, nao dá\l"
+	.string "apresentaçao animada, não dá\l"
 	.string "vontade de se mexer junto?$"
 
 @ Unused

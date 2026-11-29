@@ -10,6 +10,7 @@ struct DecorationInventory
 extern struct DecorationInventory gDecorationInventories[];
 
 void SetDecorationInventoriesPointers(void);
+void UnlockCaughtRegiDolls(void);
 void ClearDecorationInventories(void);
 s8 GetFirstEmptyDecorSlot(u8 category);
 bool8 CheckHasDecoration(u8 decor);

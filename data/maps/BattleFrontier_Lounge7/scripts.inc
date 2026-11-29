@@ -308,7 +308,7 @@ BattleFrontier_Lounge7_Text_LeftTutorIntro:
 	.string "Eu era conhecida como a mais forte\n"
 	.string "entre as belas treinadoras!\p"
 	.string "... ... ... ... ... ...\p"
-	.string "O que foi? Nao acredita em mim?\p"
+	.string "O que foi? Não acredita em mim?\p"
 	.string "Nao sou como aquela convencida\n"
 	.string "ali. Eu tenho talento de verdade!\p"
 	.string "Vou provar. Posso ensinar golpes\n"
@@ -338,7 +338,7 @@ BattleFrontier_Lounge7_Text_TeachMoveToWhichMon:
 	.string "vai aprender o golpe.$"
 
 BattleFrontier_Lounge7_Text_HaventGotEnoughPoints:
-	.string "Mas o quê...? Você nao tem Pontos\n"
+	.string "Mas o quê...? Você não tem Pontos\n"
 	.string "de Batalha suficientes!$"
 
 BattleFrontier_Lounge7_Text_IllTakeBattlePoints:
@@ -346,7 +346,7 @@ BattleFrontier_Lounge7_Text_IllTakeBattlePoints:
 	.string "seus Pontos de Batalha, obrigada!$"
 
 BattleFrontier_Lounge7_Text_YouDontWantTo:
-	.string "O quê? Nao quer...\p"
+	.string "O quê? Não quer...\p"
 	.string "Quando quiser ver meu talento, é\n"
 	.string "só voltar aqui!$"
 
@@ -357,7 +357,7 @@ BattleFrontier_Lounge7_Text_RightTutorIntro:
 	.string "Eu era conhecida como uma nadadora\n"
 	.string "imbatível!\p"
 	.string "... ... ... ... ... ...\p"
-	.string "O que foi? Nao acredita em mim?\p"
+	.string "O que foi? Não acredita em mim?\p"
 	.string "Nao sou como aquela boba ali. Eu\n"
 	.string "tenho experiência de verdade!\p"
 	.string "Posso provar. Ensino golpes fortes\n"
@@ -374,7 +374,7 @@ BattleFrontier_Lounge7_Text_RightTutorWelcomeBack:
 BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong:
 	.string "Pelo jeito que essas senhoras\n"
 	.string "falam mal uma da outra, parece que\l"
-	.string "elas nao se dao bem.\p"
+	.string "elas não se dao bem.\p"
 	.string "Mas, se fosse verdade, nao\n"
 	.string "ficariam aqui juntas, né?$"
 
@@ -383,7 +383,7 @@ BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
 	.string "senhoras eram fortes e bonitas.\p"
 	.string "Eram as estrelas entre nós,\n"
 	.string "treinadores.\p"
-	.string "Mesmo hoje, a idade nao diminuiu o\n"
+	.string "Mesmo hoje, a idade não diminuiu o\n"
 	.string "talento delas.\p"
 	.string "Na verdade, estao ainda melhores\n"
 	.string "com os golpes Pokémon.\p"

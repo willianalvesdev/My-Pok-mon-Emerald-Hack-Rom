@@ -218,7 +218,7 @@ Route117_EventScript_Aisha::
 Route117_Text_DayCarePokemonHadNewMove:
 	.string "Deixei meu Pokémon na Day Care.\p"
 	.string "Quando peguei ele de volta, sabia\n"
-	.string "um golpe que eu nao tinha\l"
+	.string "um golpe que eu não tinha\l"
 	.string "ensinado. Fiquei muito surpreso!$"
 
 Route117_Text_ArentTheseFlowersPretty:

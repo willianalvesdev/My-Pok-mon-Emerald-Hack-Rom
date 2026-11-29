@@ -364,7 +364,7 @@ Route116_Text_DiggingTunnelWhenGoonOrderedMeOut:
 	.string "Nnn... Roar! Oque ta acontecendo?\p"
 	.string "Eu tava cavando sem ferramentas e\n"
 	.string "um bandido mandou eu sair!\p"
-	.string "Os Pokémon lá dentro nao gostam\n"
+	.string "Os Pokémon lá dentro não gostam\n"
 	.string "de barulho alto. Podem ficar\l"
 	.string "agitados.\p"
 	.string "Por isso paramos de usar máquinas\n"
@@ -398,7 +398,7 @@ Route116_Text_NewBallAvailableAtMart:
 	.string "mais!$"
 
 Route116_Text_BagIsJamPacked:
-	.string "Sua bolsa ta cheia. Nao consigo\n"
+	.string "Sua bolsa ta cheia. Não consigo\n"
 	.string "dar esta Repeat Ball.$"
 
 Route116_Text_TokenOfAppreciation:
@@ -415,18 +415,18 @@ Route116_Text_MayISeeThoseGlasses:
 	.string "instante?$"
 
 Route116_Text_NotWhatImLookingForMaybeTheyArentHere:
-	.string "Hum... Sao BlackGlasses. Nao sao\n"
+	.string "Hum... Sao BlackGlasses. Não sao\n"
 	.string "os que procuro...\p"
 	.string "Talvez meus óculos nem estejam\n"
 	.string "por aqui...$"
 
 Route116_Text_CantFindGlassesNotHere:
-	.string "Hum... Nao encontro meus óculos em\n"
-	.string "lugar nenhum... Talvez nao estejam\l"
+	.string "Hum... Não encontro meus óculos em\n"
+	.string "lugar nenhum... Talvez não estejam\l"
 	.string "por aqui...$"
 
 Route116_Text_NotWhatImLookingFor:
-	.string "Hum... Sao BlackGlasses. Nao sao\n"
+	.string "Hum... Sao BlackGlasses. Não sao\n"
 	.string "os que procuro...$"
 
 Route116_Text_RouteSignRustboro:

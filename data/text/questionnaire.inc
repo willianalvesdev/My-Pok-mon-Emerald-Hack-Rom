@@ -35,5 +35,5 @@ MysteryGift_Text_TheresATicketForYou::
 
 MysteryGift_Text_TryUsingItAtLilycovePort::
 	.string "Parece que dá pra usar no porto de\n"
-	.string "Lilycove. Por que nao vai lá\l"
+	.string "Lilycove. Por que não vai lá\l"
 	.string "descobrir pra que serve?$"

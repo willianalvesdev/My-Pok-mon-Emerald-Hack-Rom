@@ -460,14 +460,14 @@ MtPyre_Summit_Text_Grunt3Defeat:
 	.string "atrapalha a Team Magma...$"
 
 MtPyre_Summit_Text_Grunt3PostBattle:
-	.string "Heh, nao importa! Conseguimos\n"
+	.string "Heh, não importa! Conseguimos\n"
 	.string "ganhar tempo!\p"
 	.string "O chefe já deve ter pegado oque\n"
 	.string "queria!$"
 
 MtPyre_Summit_Text_Grunt4Intro:
 	.string "Ah, já sei! Você tentou entrar pra\n"
-	.string "Team Magma e nao deixaram!\p"
+	.string "Team Magma e não deixaram!\p"
 	.string "Mas nem pense que a Team Aqua vai\n"
 	.string "aceitar você!$"
 
@@ -491,7 +491,7 @@ MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
 	.string "Muito bem, equipe! Vamos embora!$"
 
 MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
-	.string "Ah, nao... Isso nao pode\n"
+	.string "Ah, nao... Isso não pode\n"
 	.string "acontecer...\p"
 	.string "Levaram a Blue Orb e também a Red\n"
 	.string "Orb...\p"
@@ -502,7 +502,7 @@ MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 	.string "com elas?\p"
 	.string "...\p"
 	.string "Foi a Team Magma que veio buscar a\n"
-	.string "Blue Orb primeiro, nao foi?\p"
+	.string "Blue Orb primeiro, não foi?\p"
 	.string "Na pressa, deixaram isto aqui. Nao\n"
 	.string "sei bem oque é.\p"
 	.string "Quero que você fique com isso.\n"
@@ -532,7 +532,7 @@ MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs:
 	.string "Os dois homens que levaram as Orbs\n"
 	.string "voltaram pra devolver elas por\l"
 	.string "vontade própria.\p"
-	.string "Talvez nao sejam tao maus assim...$"
+	.string "Talvez não sejam tao maus assim...$"
 
 MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
 	.string "A terra, o mar e o céu...\p"
@@ -563,7 +563,7 @@ MtPyre_Summit_Text_GroudonKyogreTale:
 	.string "criou continentes.\p"
 	.string "O do mar levantou ondas enormes e\n"
 	.string "abriu os oceanos.\p"
-	.string "A luta parecia nao ter fim.\n"
+	.string "A luta parecia não ter fim.\n"
 	.string "Grandes incêndios e tempestades\l"
 	.string "tomaram o mundo.\p"
 	.string "A Blue Orb e a Red Orb acabaram\n"
@@ -598,7 +598,7 @@ MtPyre_Summit_Text_HoennTrioTale:
 	.string "criou continentes.\p"
 	.string "O do mar levantou ondas enormes e\n"
 	.string "abriu os oceanos.\p"
-	.string "A luta parecia nao ter fim.\n"
+	.string "A luta parecia não ter fim.\n"
 	.string "Grandes incêndios e tempestades\l"
 	.string "tomaram o mundo.\p"
 	.string "Foi entao que o Pokémon do céu\n"

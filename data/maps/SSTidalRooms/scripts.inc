@@ -84,7 +84,7 @@ SSTidalRooms_Text_MicahDefeat:
 	.string "Seus amigos sao fortes mesmo.$"
 
 SSTidalRooms_Text_MicahPostBattle:
-	.string "Um amigo nao precisa ser humano.\n"
+	.string "Um amigo não precisa ser humano.\n"
 	.string "Pra mim, os Pokémon sao grandes\l"
 	.string "amigos!$"
 
@@ -110,11 +110,11 @@ SSTidalRooms_Text_JedDefeat:
 
 SSTidalRooms_Text_JedPostBattle:
 	.string "JED: É a primeira vez que a força\n"
-	.string "do nosso amor nao vence! Você\l"
+	.string "do nosso amor não vence! Você\l"
 	.string "deve ser um treinador incrível!$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "JED: Só tem um Pokémon? Nao fica\n"
+	.string "JED: Só tem um Pokémon? Não fica\n"
 	.string "meio solitário assim?$"
 
 SSTidalRooms_Text_LeaIntro:
@@ -125,7 +125,7 @@ SSTidalRooms_Text_LeaDefeat:
 	.string "LEA: Ah, nao!$"
 
 SSTidalRooms_Text_LeaPostBattle:
-	.string "LEA: Nao acredito! A força do\n"
+	.string "LEA: Não acredito! A força do\n"
 	.string "nosso amor falhou... Você deve ser\l"
 	.string "um treinador incrível!$"
 
@@ -162,10 +162,10 @@ SSTidalRooms_Text_NaomiPostBattle:
 	.string "agradável.$"
 
 SSTidalRooms_Text_NotSuspiciousTakeThis:
-	.string "É... Oi! Nao tô fazendo nada\n"
+	.string "É... Oi! Não tô fazendo nada\n"
 	.string "suspeito! Pode levar isto! De\l"
 	.string "graça!\p"
-	.string "Eu nao roubei de ninguém, juro!\n"
+	.string "Eu não roubei de ninguém, juro!\n"
 	.string "Nunca faria isso! Pode usar sem\l"
 	.string "medo!$"
 

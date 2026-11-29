@@ -56,16 +56,16 @@ MtPyre_6F_Text_ValeriePostRematch:
 	.string "Às vezes, brincam...$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "Se perdeu? Nao precisa ter medo,\n"
+	.string "Se perdeu? Não precisa ter medo,\n"
 	.string "eu tô aqui!$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "Você nao tava perdido?$"
+	.string "Você não tava perdido?$"
 
 MtPyre_6F_Text_CedricPostBattle:
 	.string "Achei que um treinador perdido ia\n"
 	.string "estar assustado e seria fácil de\l"
 	.string "vencer.\p"
-	.string "Foi uma ideia suja. Nao vou fazer\n"
+	.string "Foi uma ideia suja. Não vou fazer\n"
 	.string "isso de novo...$"
 

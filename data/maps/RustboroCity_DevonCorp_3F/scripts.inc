@@ -250,7 +250,7 @@ RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
 	.string "MR. STONE: Um Pokémon segurando\n"
 	.string "Exp. Share recebe parte da\l"
 	.string "experiência das batalhas.\p"
-	.string "Mesmo que nao tenha entrado pra\n"
+	.string "Mesmo que não tenha entrado pra\n"
 	.string "lutar.\p"
 	.string "É muito útil pra treinar Pokémon\n"
 	.string "fracos.$"
@@ -258,7 +258,7 @@ RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
 RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
 	.string "MR. STONE: Desde jovem, me dedico\n"
 	.string "ao trabalho.\p"
-	.string "Por isso nao entendo muito de\n"
+	.string "Por isso não entendo muito de\n"
 	.string "modas e essas coisas.\p"
 	.string "Mas todo jovem quer virar\n"
 	.string "treinador da Liga Pokémon?$"

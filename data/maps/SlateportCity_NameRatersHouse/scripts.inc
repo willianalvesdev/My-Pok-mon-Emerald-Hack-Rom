@@ -101,7 +101,7 @@ SlateportCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
 
 SlateportCity_NameRatersHouse_Text_MagnificentName:
 	.string "Hum... {STR_VAR_1}!\p"
-	.string "Que apelido maravilhoso! Nao tem\n"
+	.string "Que apelido maravilhoso! Não tem\n"
 	.string "oque melhorar!\p"
 	.string "Cuide bem de {STR_VAR_1}, agora\n"
 	.string "e sempre.$"

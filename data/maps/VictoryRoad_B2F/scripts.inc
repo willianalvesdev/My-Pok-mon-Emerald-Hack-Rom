@@ -93,7 +93,7 @@ VictoryRoad_B2F_Text_FelixPostBattle:
 	.string "Nao consigo evitar o nervoso de\n"
 	.string "estar tao perto da Liga Pokémon.\p"
 	.string "Finjo tranquilidade, mas minha\n"
-	.string "barriga nao colabora.$"
+	.string "barriga não colabora.$"
 
 VictoryRoad_B2F_Text_DianneIntro:
 	.string "Os melhores dos melhores se reúnem\n"

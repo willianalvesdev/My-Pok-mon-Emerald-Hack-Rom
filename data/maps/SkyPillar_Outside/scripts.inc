@@ -156,7 +156,7 @@ SkyPillar_Outside_Text_SituationGettingWorse:
 	.string "piorando...$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:
-	.string "WALLACE: Isso nao é bom...\p"
+	.string "WALLACE: Isso não é bom...\p"
 	.string "As mudanças no clima já chegaram\n"
 	.string "até aqui.\p"
 	.string "{PLAYER}{KUN}, Rayquaza deve estar mais\n"

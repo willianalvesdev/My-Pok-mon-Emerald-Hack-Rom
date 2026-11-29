@@ -340,7 +340,7 @@ BattleFrontier_OutsideWest_Text_MayISeeYourTicket:
 	.string "seu ticket?$"
 
 BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard:
-	.string "{PLAYER} nao tem a PASSAGEM...\p"
+	.string "{PLAYER} não tem a PASSAGEM...\p"
 	.string "Sinto muito.\p"
 	.string "Você precisa de uma PASSAGEM para\n"
 	.string "embarcar.$"
@@ -367,7 +367,7 @@ BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo:
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
 	.string "Sou o melhor entre meus amigos.\n"
-	.string "Mas aqui... Nao consegui fazer\l"
+	.string "Mas aqui... Não consegui fazer\l"
 	.string "nada!$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower:
@@ -435,7 +435,7 @@ BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling:
 	.string "Acho que sou a única pessoa aqui\n"
 	.string "que, por algum motivo, prefere\l"
 	.string "pescar a batalhar.\p"
-	.string "Hein? Nao dá para pescar nada\n"
+	.string "Hein? Não dá para pescar nada\n"
 	.string "aqui? Que pena...$"
 
 BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol:
@@ -459,7 +459,7 @@ BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe:
 	.string "Mas onde fica a entrada?$"
 
 BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
-	.string "Até pouco tempo atrás, nao tinha\n"
+	.string "Até pouco tempo atrás, não tinha\n"
 	.string "nada aqui.\p"
 	.string "Agora olha só! Incrível! Vou\n"
 	.string "trazer minha mae para conhecer.$"
@@ -483,7 +483,7 @@ BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike:
 	.string "Ela tinha um olhar bem assustador,\n"
 	.string "de quem estava de mau humor.\p"
 	.string "Croc, nhac...\p"
-	.string "Ela ficou furiosa: “Você nao para\n"
+	.string "Ela ficou furiosa: “Você não para\n"
 	.string "de comer?!” Depois acabou comigo.\p"
 	.string "Foi uma experiência de arrepiar,\n"
 	.string "pode ter certeza.\p"

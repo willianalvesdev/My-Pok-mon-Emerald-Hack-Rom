@@ -295,7 +295,7 @@ Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
 	.string "antigos?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "Você nao trouxe nenhum tesouro\n"
+	.string "Você não trouxe nenhum tesouro\n"
 	.string "pra mim...\p"
 	.string "Se encontrar algum Shard, como Red\n"
 	.string "Shard, venha trocar comigo!$"

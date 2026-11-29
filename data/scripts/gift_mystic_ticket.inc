@@ -44,7 +44,7 @@ sText_MysticTicketForYou:
 sText_MysticTicketUseAtPort:
 	.string "Parece que pode ser usado no\n"
 	.string "porto de Lilycove City.\p"
-	.string "Por que nao vai lá descobrir?$"
+	.string "Por que não vai lá descobrir?$"
 
 sText_MysticTicketThankYou:
 	.string "Obrigado por usar o sistema\n"

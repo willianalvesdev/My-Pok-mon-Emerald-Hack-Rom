@@ -362,7 +362,7 @@ OldaleTown_Text_PotionExplanation:
 	.string "mais que um Centro Pokémon.$"
 
 OldaleTown_Text_WaitDontComeInHere:
-	.string "Aaaaah! Espera! Nao entra aqui,\n"
+	.string "Aaaaah! Espera! Não entra aqui,\n"
 	.string "por favor!\p"
 	.string "Acabei de descobrir pegadas de um\n"
 	.string "Pokémon raro!\p"

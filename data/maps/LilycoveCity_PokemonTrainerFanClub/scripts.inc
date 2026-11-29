@@ -578,7 +578,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_YoureOneWeWantToWin:
 	.string "ganhar!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_OthersDontKnowYoureTheBest:
-	.string "Esse povo ainda nao entendeu que\n"
+	.string "Esse povo ainda não entendeu que\n"
 	.string "você é o melhor!\p"
 	.string "Mostra pra eles, {PLAYER}!$"
 
@@ -605,7 +605,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou:
 
 LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan:
 	.string "Ai... Brawly...\p"
-	.string "Ah, nao! Espera! Nao foi isso que\n"
+	.string "Ah, nao! Espera! Não foi isso que\n"
 	.string "eu quis dizer!\p"
 	.string "Sou seu fa, claro!\p"
 	.string "Vai lá e me dá orgulho!$"
@@ -633,7 +633,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_YourFatherNeverGaveUpSoKeepOnBattling:
 	.string "Seu pai nunca desistia, mesmo\n"
 	.string "quando tudo parecia dar errado.\l"
 	.string "Isso eu sei.\p"
-	.string "Você também nao pode desistir\n"
+	.string "Você também não pode desistir\n"
 	.string "quando perde. Continua batalhando!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_LongWayToGoComparedToNorman:
@@ -714,7 +714,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_YoureAmazingAfterAll:
 	.string "{PLAYER}! Você é incrível mesmo!\p"
 	.string "Desde a primeira vez que vi você,\n"
 	.string "sabia que tinha algo especial.\p"
-	.string "Eu nao tava errado!$"
+	.string "Eu não tava errado!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ImInYourCorner:
 	.string "Deixa os outros pra lá. Eu tô do\n"
@@ -726,14 +726,14 @@ LilycoveCity_PokemonTrainerFanClub_Text_ThinkTrainerIsNumberOne:
 	.string "Você é um bom treinador.\p"
 	.string "Mas, pra mim, {STR_VAR_1} ainda\n"
 	.string "é o melhor.\p"
-	.string "É só minha opiniao, nao precisa\n"
+	.string "É só minha opiniao, não precisa\n"
 	.string "esquentar com isso.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YoureMaybeStrongerThanTrainer:
 	.string "Você é forte mesmo. Talvez até\n"
 	.string "mais que {STR_VAR_1}.\p"
 	.string "Mas {STR_VAR_1} precisa de mim.\p"
-	.string "Se eu nao torcer por\n"
+	.string "Se eu não torcer por\n"
 	.string "{STR_VAR_1}, quem vai?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouChangedMyMind:
@@ -771,18 +771,18 @@ LilycoveCity_PokemonTrainerFanClub_Text_YouImpressive:
 LilycoveCity_PokemonTrainerFanClub_Text_OnlyIRecognizeYourTrueWorth:
 	.string "Mesmo que só eu veja seu valor,\n"
 	.string "tudo bem.\p"
-	.string "Acho que os outros nao entendem\n"
+	.string "Acho que os outros não entendem\n"
 	.string "essa força que você tem por\l"
 	.string "dentro.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HaventRealizedPotential:
 	.string "Vejo força no seu olhar.\p"
-	.string "Mas você ainda nao descobriu tudo\n"
+	.string "Mas você ainda não descobriu tudo\n"
 	.string "oque pode fazer.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YourePowerfulButNotTrueStrength:
 	.string "Você tem muita força, é verdade.\p"
-	.string "Mas ainda nao é a força de\n"
+	.string "Mas ainda não é a força de\n"
 	.string "verdade!\p"
 	.string "A verdadeira força é...!\p"
-	.string "Na real, eu também nao sei.$"
+	.string "Na real, eu também não sei.$"

@@ -264,7 +264,7 @@ Route101_Text_PleaseHelp:
 	.string "Tem uma Poké Ball na minha bolsa!$"
 
 Route101_Text_DontLeaveMe:
-	.string "P-pra onde você vai?! Nao me deixa\n"
+	.string "P-pra onde você vai?! Não me deixa\n"
 	.string "aqui!$"
 
 Route101_Text_YouSavedMe:
@@ -274,7 +274,7 @@ Route101_Text_YouSavedMe:
 	.string "atacado.\p"
 	.string "Você me salvou. Muito obrigado!\p"
 	.string "Ah, você é {PLAYER}{KUN}!\p"
-	.string "Aqui nao é um bom lugar pra\n"
+	.string "Aqui não é um bom lugar pra\n"
 	.string "conversar. Passa no meu\l"
 	.string "laboratório depois, ta?$"
 

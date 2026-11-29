@@ -15,12 +15,12 @@ FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
 	.string "fazemos o Set KO Tourney.\p"
 	.string "Você entra com três Pokémon, na\n"
 	.string "ordem em que vao batalhar. Cada um\l"
-	.string "entra sozinho e nao pode ser\l"
+	.string "entra sozinho e não pode ser\l"
 	.string "trocado até a rodada acabar.\p"
 	.string "Se ninguém vencer em três turnos,\n"
 	.string "os juízes decidem.\p"
 	.string "Pra interromper o desafio, salve o\n"
-	.string "jogo. Sem salvar, nao vai poder\l"
+	.string "jogo. Sem salvar, não vai poder\l"
 	.string "continuar de onde parou.\p"
 	.string "Se vencer três treinadores\n"
 	.string "seguidos, ganha um prêmio.$"
@@ -39,21 +39,21 @@ FallarborTown_BattleTentLobby_Text_SelectThreeMons:
 	.string "Pokémon.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Você ainda nao tem os três\n"
+	.string "Você ainda não tem os três\n"
 	.string "Pokémon necessários pra entrar.\p"
-	.string "Eles nao podem segurar itens\n"
+	.string "Eles não podem segurar itens\n"
 	.string "iguais.\p"
-	.string "Ovos{STR_VAR_1} nao podem\n"
+	.string "Ovos{STR_VAR_1} não podem\n"
 	.string "participar.\p"
 	.string "Volte quando estiver tudo pronto.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Você ainda nao tem os três\n"
+	.string "Você ainda não tem os três\n"
 	.string "Pokémon necessários pra entrar.\p"
 	.string "Precisam ser de espécies\n"
-	.string "diferentes e nao podem segurar\l"
+	.string "diferentes e não podem segurar\l"
 	.string "itens iguais.\p"
-	.string "Ovos{STR_VAR_1} nao podem\n"
+	.string "Ovos{STR_VAR_1} não podem\n"
 	.string "participar.\p"
 	.string "Volte quando estiver tudo pronto.$"
 
@@ -121,7 +121,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent:
 	.string "Se vencer três treinadores\n"
 	.string "seguidos, ganha um prêmio.\p"
 	.string "Pra interromper o desafio, salve o\n"
-	.string "jogo antes. Se nao salvar, será\l"
+	.string "jogo antes. Se não salvar, será\l"
 	.string "desclassificado.$"
 
 VerdanturfTown_BattleTentLobby_Text_ReturnFortified:
@@ -134,22 +134,22 @@ VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
 	.string "nível livre. Qual você escolhe?$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Ah... Você ainda nao tem os três\n"
+	.string "Ah... Você ainda não tem os três\n"
 	.string "Pokémon necessários.\p"
 	.string "Precisam ser de espécies\n"
-	.string "diferentes e nao podem segurar\l"
+	.string "diferentes e não podem segurar\l"
 	.string "itens iguais.\p"
-	.string "Ovos{STR_VAR_1} nao podem\n"
+	.string "Ovos{STR_VAR_1} não podem\n"
 	.string "participar.\p"
 	.string "Volte quando estiver tudo pronto.$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Ah... Você ainda nao tem os três\n"
+	.string "Ah... Você ainda não tem os três\n"
 	.string "Pokémon necessários.\p"
 	.string "Precisam ser de espécies\n"
-	.string "diferentes e nao podem segurar\l"
+	.string "diferentes e não podem segurar\l"
 	.string "itens iguais.\p"
-	.string "Ovos{STR_VAR_1} nao podem\n"
+	.string "Ovos{STR_VAR_1} não podem\n"
 	.string "participar.\p"
 	.string "Volte quando estiver tudo pronto.$"
 
@@ -254,7 +254,7 @@ SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
 	.string "aceite este prêmio.$"
 
 SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
-	.string "Ah, parece que nao tem espaço pra\n"
+	.string "Ah, parece que não tem espaço pra\n"
 	.string "isto.\p"
 	.string "Arrume sua bolsa e me avise.$"
 
@@ -290,7 +290,7 @@ SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
 SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
 	.string "No Battle Swap, você só usa três\n"
 	.string "Pokémon.\p"
-	.string "Sua equipe nao pode ter espécies\n"
+	.string "Sua equipe não pode ter espécies\n"
 	.string "repetidas, seja na escolha inicial\l"
 	.string "ou nas trocas.$"
 
@@ -310,11 +310,11 @@ SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
 SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
 	.string "Dois pontos importantes sobre as\n"
 	.string "trocas.\p"
-	.string "Você nao pode conferir os\n"
+	.string "Você não pode conferir os\n"
 	.string "atributos do Pokémon antes de\l"
 	.string "receber ele.\p"
 	.string "A ordem da equipe é definida na\n"
-	.string "escolha inicial e nao muda com as\l"
+	.string "escolha inicial e não muda com as\l"
 	.string "trocas.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainMonRules:
@@ -347,7 +347,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules:
 	.string "qualquer custo, se proteger ou\l"
 	.string "atrapalhar o adversário.\p"
 	.string "Cada um tem golpes favoritos, que\n"
-	.string "usa bem, e outros que nao gosta\l"
+	.string "usa bem, e outros que não gosta\l"
 	.string "de usar.$"
 
 @ Unused
@@ -364,11 +364,11 @@ VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
 	.string "Sem as ordens do treinador, um\n"
-	.string "Pokémon pode nao usar bem certos\l"
+	.string "Pokémon pode não usar bem certos\l"
 	.string "golpes.\p"
 	.string "Ele tem dificuldade com golpes de\n"
-	.string "que nao gosta.\p"
-	.string "Se todos os golpes nao combinarem\n"
+	.string "que não gosta.\p"
+	.string "Se todos os golpes não combinarem\n"
 	.string "com a natureza, talvez ele nao\l"
 	.string "mostre toda sua força.$"
 

@@ -76,7 +76,7 @@ EverGrandeCity_PhoebesRoom_Text_Defeat:
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
 	.string "Você também tem uma ligaçao forte\n"
 	.string "com seus POKÉMONS.\p"
-	.string "Eu nao percebi isso, entao nao é\n"
+	.string "Eu não percebi isso, entao não é\n"
 	.string "surpresa que tenha perdido.\p"
 	.string "Quero ver até onde vocês\n"
 	.string "conseguem chegar juntos.\p"

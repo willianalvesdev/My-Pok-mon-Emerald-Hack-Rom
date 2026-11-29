@@ -485,7 +485,7 @@ BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge:
 	.string "de Batalha?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
-	.string "Aconteceu algum erro. Nao foi\n"
+	.string "Aconteceu algum erro. Não foi\n"
 	.string "possível salvar seu resultado.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay:
@@ -504,7 +504,7 @@ BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel:
 	.string "BATTLE TOWER...\p"
 	.string "Ouvi vários comentários sobre\n"
 	.string "você...\p"
-	.string "Sinceramente, o que ouvi nao me\n"
+	.string "Sinceramente, o que ouvi não me\n"
 	.string "impressionou...\p"
 	.string "Vim te encontrar por um motivo...\n"
 	.string "Só um...$"
@@ -524,7 +524,7 @@ BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol:
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime:
 	.string "... ... ... ... ... ...\p"
 	.string "Você confia no seu talento para\n"
-	.string "batalhas Pokémon, nao é?\p"
+	.string "batalhas Pokémon, não é?\p"
 	.string "Continue batalhando e vencendo.\p"
 	.string "Vou esperar por você. Até nosso\n"
 	.string "próximo encontro...$"
@@ -537,7 +537,7 @@ BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack:
 	.string "chegar até mim... Posso lutar sem\l"
 	.string "pegar leve...\p"
 	.string "Faz tanto tempo...\p"
-	.string "Tanto tempo que nao consigo\n"
+	.string "Tanto tempo que não consigo\n"
 	.string "batalhar sem pensar em mais\l"
 	.string "nada...$"
 

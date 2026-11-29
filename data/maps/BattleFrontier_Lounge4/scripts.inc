@@ -25,7 +25,7 @@ BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles:
 	.string "Ufa...\p"
 	.string "Preciso respirar um pouco depois\n"
 	.string "dessas batalhas intensas...\p"
-	.string "Mas, mesmo agora, nao paro de\n"
+	.string "Mas, mesmo agora, não paro de\n"
 	.string "pensar em estratégias e\l"
 	.string "combinaçoes.$"
 

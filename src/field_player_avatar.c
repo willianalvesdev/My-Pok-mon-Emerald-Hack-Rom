@@ -59,6 +59,7 @@ struct SpinData
 };
 
 static EWRAM_DATA u8 sSpinStartFacingDir = 0;
+static EWRAM_DATA bool8 sRunningToggled = FALSE;
 EWRAM_DATA struct ObjectEvent gObjectEvents[OBJECT_EVENTS_COUNT] = {};
 EWRAM_DATA struct PlayerAvatar gPlayerAvatar = {};
 EWRAM_DATA struct SpinData gPlayerSpinData = {};
@@ -357,10 +358,23 @@ static u8 ObjectEventCB2_NoMovement2(void)
     return 0;
 }
 
+static void UpdateRunningToggle(u16 newKeys)
+{
+    if (!gSaveBlock2Ptr->optionsRunToggle)
+        sRunningToggled = FALSE;
+    else if (!gPlayerAvatar.preventStep
+          && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ON_FOOT)
+          && FlagGet(FLAG_SYS_B_DASH)
+          && (newKeys & B_BUTTON))
+        sRunningToggled ^= 1;
+}
+
 void PlayerStep(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
+    // Read taps even while the current walking animation is still playing.
+    UpdateRunningToggle(newKeys);
     HideShowWarpArrow(playerObjEvent);
     if (gPlayerAvatar.preventStep == FALSE && !TryUpdatePlayerSpinDirection())
     {
@@ -902,14 +916,14 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
         }
         else
         {
-            // speed 2 is fast, same speed as running
-            PlayerWalkFast(direction);
+            // Use the same movement speed as the Acro Bike.
+            PlayerRideWaterCurrent(direction);
         }
         return;
     }
 
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_UNDERWATER)
-     && (heldKeys & B_BUTTON)
+     && (gSaveBlock2Ptr->optionsRunToggle ? sRunningToggled : (heldKeys & B_BUTTON))
      && FlagGet(FLAG_SYS_B_DASH)
      && IsRunningDisallowed(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior) == 0
      && !FollowerNPCComingThroughDoor()

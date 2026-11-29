@@ -613,7 +613,8 @@ struct SaveBlock2
              u16 optionsBattleSceneOff:1; // whether battle animations are disabled
              u16 regionMapZoom:1; // whether the map is zoomed in
              u16 optionsFollowers:1; // Whether Pokémon follow the player
-             //u16 padding1:3;
+             u16 optionsRunToggle:1; // Press B to toggle running instead of holding it
+             //u16 padding1:2;
              //u16 padding2;
     /*0x18*/ struct Pokedex pokedex;
     /*0x90*/ u8 filler_90[0x8];
@@ -1154,7 +1155,7 @@ struct SaveBlock1
     /*0x2752*/ u8 decorationOrnaments[30];
     /*0x2770*/ u8 decorationMats[30];
     /*0x278E*/ u8 decorationPosters[10];
-    /*0x2798*/ u8 decorationDolls[40];
+    /*0x2798*/ u8 decorationDolls[43];
     /*0x27C0*/ u8 decorationCushions[10];
     /*0x27CC*/ TVShow tvShows[TV_SHOWS_COUNT];
     /*0x27CA*/ //u8 padding4[2];

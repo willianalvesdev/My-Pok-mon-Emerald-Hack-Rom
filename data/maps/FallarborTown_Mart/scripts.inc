@@ -60,6 +60,6 @@ FallarborTown_Mart_Text_Skitty:
 
 FallarborTown_Mart_Text_SellNuggetIFound:
 	.string "Este NUGGET que achei... Acho que\n"
-	.string "vou vender, já que nao serve pra\l"
+	.string "vou vender, já que não serve pra\l"
 	.string "mais nada.$"
 

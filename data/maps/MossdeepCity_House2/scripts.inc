@@ -61,7 +61,7 @@ MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
 	.string "Nao consigo visitar meu amigo em\n"
 	.string "Fortree, mas meu Pokémon leva\l"
 	.string "nossas cartas.\p"
-	.string "Mesmo longe, nao me sinto sozinha.$"
+	.string "Mesmo longe, não me sinto sozinha.$"
 
 MossdeepCity_House2_Text_Wingull:
 	.string "WINGULL: Pihyoh!$"

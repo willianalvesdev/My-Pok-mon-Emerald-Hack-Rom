@@ -67,7 +67,7 @@ SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails:
 	.string "vai ali...\p"
 	.string "Onde encaixa esta coisa? E aquela\n"
 	.string "pecinha?\p"
-	.string "Aaaargh! Nao tô entendendo nada!$"
+	.string "Aaaargh! Não tô entendendo nada!$"
 
 SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern:
 	.string "Hum? Oi, sou Dock.\p"

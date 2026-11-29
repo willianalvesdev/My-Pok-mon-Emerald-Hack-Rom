@@ -104,7 +104,7 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Conhece Seedot? Quase nao aparece\n"
+	.string "Conhece Seedot? Quase não aparece\n"
 	.string "em Sootopolis.\p"
 	.string "Adoro Seedot grandes. Quanto\n"
 	.string "maior, melhor!\p"
@@ -178,7 +178,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
 	.string "Hum... Já vi Lotad maior que esse.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
-	.string "Olha só, interessante! Mas nao é\n"
+	.string "Olha só, interessante! Mas não é\n"
 	.string "um Lotad!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:

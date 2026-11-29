@@ -569,7 +569,7 @@ BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Temos um probleminha!\p"
-	.string "Você nao tem os três Pokémon\n"
+	.string "Você não tem os três Pokémon\n"
 	.string "necessários para o desafio.\p"
 	.string "Lembre também de tirar todos os\n"
 	.string "itens que eles estao segurando.\p"
@@ -577,7 +577,7 @@ BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "Temos um probleminha!\p"
-	.string "Você nao tem os três Pokémon\n"
+	.string "Você não tem os três Pokémon\n"
 	.string "necessários para o desafio.\p"
 	.string "Eles devem ser de espécies\n"
 	.string "diferentes e estar no nível 50 ou\l"
@@ -649,7 +649,7 @@ BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag:
 	.string "na Bolsa de Batalha, {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep:
-	.string "Infelizmente, nao cabe tudo na\n"
+	.string "Infelizmente, não cabe tudo na\n"
 	.string "Bolsa de Batalha.\p"
 	.string "Escolha os itens que vai deixar na\n"
 	.string "Bolsa de Batalha e com seus\l"

@@ -43,7 +43,7 @@ MossdeepCity_Mart_Text_ReviveIsFantastic:
 	.string "Revive é ótimo!\p"
 	.string "Use num Pokémon desmaiado pra ele\n"
 	.string "acordar.\p"
-	.string "Mas cuidado: Revive nao recupera\n"
+	.string "Mas cuidado: Revive não recupera\n"
 	.string "os PP dos golpes.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:

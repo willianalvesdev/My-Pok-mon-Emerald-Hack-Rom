@@ -122,7 +122,7 @@ ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile:
 	.string "teria um perfil ótimo...$"
 
 ProfileMan_Text_NotIntoItRightNow:
-	.string "Ah, nao quer agora?\p"
+	.string "Ah, não quer agora?\p"
 	.string "Tudo bem, pode ser quando quiser!$"
 
 ProfileMan_Text_YouHaveWonderfulSmile:

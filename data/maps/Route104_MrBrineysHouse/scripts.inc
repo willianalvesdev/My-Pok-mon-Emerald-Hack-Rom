@@ -107,7 +107,7 @@ Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
 	.string "em Dewford e um pacote pra\l"
 	.string "Slateport?\p"
 	.string "Sua vida ta corrida, hein!\p"
-	.string "Claro, isso nao é problema. Veio\n"
+	.string "Claro, isso não é problema. Veio\n"
 	.string "falar com a pessoa certa! Vamos\l"
 	.string "pra Dewford.$"
 

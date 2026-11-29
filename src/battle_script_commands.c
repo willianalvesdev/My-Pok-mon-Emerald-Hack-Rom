@@ -8323,7 +8323,11 @@ static void Cmd_givecaughtmon(void)
                 break;
         }
 
-        if (GiveCapturedMonToPlayer(caughtMon) != MON_GIVEN_TO_PARTY
+        u8 captureResult = GiveCapturedMonToPlayer(caughtMon);
+        if (captureResult == MON_GIVEN_TO_PARTY || captureResult == MON_GIVEN_TO_PC)
+            RecordLakeTrioCapture(GetMonData(caughtMon, MON_DATA_SPECIES));
+
+        if (captureResult != MON_GIVEN_TO_PARTY
          && gBattleCommunication[MULTISTRING_CHOOSER] != B_MSG_SWAPPED_INTO_PARTY)
         {
             if (!ShouldShowBoxWasFullMessage())

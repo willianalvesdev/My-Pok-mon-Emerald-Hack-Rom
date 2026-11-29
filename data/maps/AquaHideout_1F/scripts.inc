@@ -51,14 +51,14 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 	end
 
 AquaHideout_1F_Text_OurBossIsSnatchingSomething:
-	.string "O que você veio fazer aqui? nao ta\n"
+	.string "O que você veio fazer aqui? não ta\n"
 	.string "vendo que aqui é a base do Team\l"
 	.string "Aqua?\p"
 	.string "Se veio atrás do chefe ele nao\n"
 	.string "está aqui, ele foi buscar algo\l"
 	.string "importante.\p"
 	.string "... onde?\p"
-	.string "Isso nao é da sua conta.$"
+	.string "Isso não é da sua conta.$"
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
 	.string "Ei Ei, por acaso você é um capanga\n"
@@ -72,7 +72,7 @@ AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
 AquaHideout_1F_Text_BossWentToJackASubmarine:
 	.string "Ei Ei Ei, Oque você ta fazendo\n"
 	.string "aqui?\p"
-	.string "O nosso chefe nao está aqui, ele\n"
+	.string "O nosso chefe não está aqui, ele\n"
 	.string "saiu em um submarino.\p"
 	.string "... onde ele foi?\p"
 	.string "Acha mesmo que vou te contar?$"
@@ -80,10 +80,10 @@ AquaHideout_1F_Text_BossWentToJackASubmarine:
 AquaHideout_1F_Text_BossIsOnRoute122:
 	.string "Quem é você? Oque ta fazendo\n"
 	.string "aqui?\p"
-	.string "O nosso chefe nao está aqui, ele\n"
+	.string "O nosso chefe não está aqui, ele\n"
 	.string "foi ao MT. PYRE na ROUTE 122.\p"
 	.string "... porque ele foi pra lá?\p"
-	.string "Nao sei, sou novo aqui, nao me\n"
+	.string "Nao sei, sou novo aqui, não me\n"
 	.string "falaram nada.$"
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney:
@@ -97,10 +97,10 @@ AquaHideout_1F_Text_TeamMagmaAtMtChimney:
 AquaHideout_1F_Text_BossIsInSlateportCity:
 	.string "Quem é você? Oque ta fazendo\n"
 	.string "aqui?\p"
-	.string "O nosso chefe nao está aqui, ele\n"
+	.string "O nosso chefe não está aqui, ele\n"
 	.string "foi pra SLATEPORT CITY!\p"
 	.string "... porque ele foi pra lá?\p"
-	.string "Nao sei, nao quero saber, e tenho\n"
+	.string "Nao sei, não quero saber, e tenho\n"
 	.string "raiva de quem sabe.$"
 
 AquaHideout_1F_Text_Grunt1Intro:

@@ -285,7 +285,7 @@ LittlerootTown_BrendansHouse_1F_Movement_BrendanGoUpstairs2:
 
 PlayersHouse_1F_Text_IsntItNiceInHere:
 	.string "MAE: Olha só, {PLAYER}! Aqui dentro\n"
-	.string "até que é bonitinho, nao é?$"
+	.string "até que é bonitinho, não é?$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
 	.string "Os Pokémons da mudança carregam\n"
@@ -390,17 +390,17 @@ PlayersHouse_1F_Text_RunningShoesManual:
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
 	.string "PAI: Hum?\p"
 	.string "Olha só, {PLAYER}!\p"
-	.string "Faz tempo que nao vejo você.\n"
+	.string "Faz tempo que não vejo você.\n"
 	.string "Parece mais forte.\p"
 	.string "É a impressao que eu tenho. Mas\n"
-	.string "seu velho ainda nao desistiu!\p"
+	.string "seu velho ainda não desistiu!\p"
 	.string "Ah, tenho uma coisa pra você.\n"
 	.string "Alguém chamado Mr. Briney mandou\l"
 	.string "isto.$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
 	.string "PAI: Hum, um Ticket de barco?\p"
-	.string "Se nao me engano, tem portos em\n"
+	.string "Se não me engano, tem portos em\n"
 	.string "Slateport e Lilycove.$"
 
 PlayersHouse_1F_Text_BetterGetBackToGym:
@@ -425,7 +425,7 @@ PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
 	.string "Um Pokémon de cor BZZT... foi\n"
 	.string "visto voando em vários lugares de\l"
 	.string "Hoenn.\p"
-	.string "Ainda nao sabemos que Pokémon é\n"
+	.string "Ainda não sabemos que Pokémon é\n"
 	.string "esse.\p"
 	.string "Voltamos agora ao filme.$"
 

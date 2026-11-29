@@ -1014,7 +1014,7 @@ BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveLost:
 	.string "de perder?$"
 
 BattleFrontier_BattleTowerLobby_Text_DontThinkMuchAboutIt:
-	.string "Ah, você nao pensa muito nisso?\n"
+	.string "Ah, você não pensa muito nisso?\n"
 	.string "Você é bem tranquilo.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChangedYourMind:
@@ -1029,7 +1029,7 @@ BattleFrontier_BattleTowerLobby_Text_ThatsHowYouFeel:
 BattleFrontier_BattleTowerLobby_Text_WinsInRowRecorded:
 	.string "A quantidade de vitórias seguidas\n"
 	.string "fica registrada.\p"
-	.string "É melhor eu nao passar vergonha\n"
+	.string "É melhor eu não passar vergonha\n"
 	.string "perdendo!$"
 
 BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins:
@@ -1084,7 +1084,7 @@ BattleFrontier_BattleTowerLobby_Text_RecordLastMatch:
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50:
 	.string "Opa!\p"
-	.string "Você nao tem {STR_VAR_2}\n"
+	.string "Você não tem {STR_VAR_2}\n"
 	.string "Pokémon que possam participar.\p"
 	.string "Precisa trazer {STR_VAR_2}\n"
 	.string "Pokémon de espécies diferentes, no\l"
@@ -1099,7 +1099,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd:
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Opa!\p"
-	.string "Você nao tem {STR_VAR_2}\n"
+	.string "Você não tem {STR_VAR_2}\n"
 	.string "Pokémon que possam participar.\p"
 	.string "Precisa trazer {STR_VAR_2}\n"
 	.string "Pokémon de espécies diferentes.\p"
@@ -1109,7 +1109,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
 	.string "Opa!\p"
-	.string "Você nao tem três Pokémon que\n"
+	.string "Você não tem três Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer três Pokémon de\n"
 	.string "espécies diferentes, no nível 50\l"
@@ -1120,7 +1120,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
 	.string "Opa!\p"
-	.string "Você nao tem três Pokémon que\n"
+	.string "Você não tem três Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer três Pokémon de\n"
 	.string "espécies diferentes.\p"
@@ -1130,7 +1130,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
 	.string "Opa!\p"
-	.string "Você nao tem quatro Pokémon que\n"
+	.string "Você não tem quatro Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer quatro Pokémon de\n"
 	.string "espécies diferentes, no nível 50\l"
@@ -1141,7 +1141,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
 	.string "Opa!\p"
-	.string "Você nao tem quatro Pokémon que\n"
+	.string "Você não tem quatro Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer quatro Pokémon de\n"
 	.string "espécies diferentes.\p"
@@ -1151,7 +1151,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
 	.string "Opa!\p"
-	.string "Você nao tem dois Pokémon que\n"
+	.string "Você não tem dois Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer dois Pokémon de\n"
 	.string "espécies diferentes, no nível 50\l"
@@ -1162,7 +1162,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis:
 	.string "Opa!\p"
-	.string "Você nao tem dois Pokémon que\n"
+	.string "Você não tem dois Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer dois Pokémon de\n"
 	.string "espécies diferentes.\p"
@@ -1415,5 +1415,5 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules:
 	.string "balcao de inscriçao.\p"
 	.string "Eles precisam ser de espécies\n"
 	.string "diferentes dos da outra pessoa.\p"
-	.string "Neste modo, nao dá para parar o\n"
+	.string "Neste modo, não dá para parar o\n"
 	.string "desafio no meio.$"

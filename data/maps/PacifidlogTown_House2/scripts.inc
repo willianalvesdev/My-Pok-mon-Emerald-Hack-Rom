@@ -104,10 +104,10 @@ PacifidlogTown_House2_Text_AhYourPokemon:
 PacifidlogTown_House2_Text_AdoringPokemonTakeThis:
 	.string "Ele gosta muito de você.\p"
 	.string "Um Pokémon tao carinhoso merece\n"
-	.string "uma TM como esta, nao acha?$"
+	.string "uma TM como esta, não acha?$"
 
 PacifidlogTown_House2_Text_PutInSomeMoreEffort:
-	.string "Hum... Nao ta ruim, mas também nao\n"
+	.string "Hum... Não ta ruim, mas também nao\n"
 	.string "ta bom.\p"
 	.string "Como treinador, você precisa se\n"
 	.string "esforçar um pouco mais.$"
@@ -120,7 +120,7 @@ PacifidlogTown_House2_Text_ViciousPokemonTakeThis:
 PacifidlogTown_House2_Text_ExplainReturnFrustration:
 	.string "Se um Pokémon gosta muito de\n"
 	.string "você, Return fica mais forte.\p"
-	.string "Se nao gosta, Frustration ganha\n"
+	.string "Se não gosta, Frustration ganha\n"
 	.string "força.$"
 
 PacifidlogTown_House2_Text_GetGoodTMInXDays:

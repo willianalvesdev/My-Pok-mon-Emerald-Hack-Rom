@@ -214,11 +214,11 @@ Route23_Movement_WalkDown::
 Text_OnlySkilledTrainersAllowedThrough::
 	.string "Só treinadores de muita habilidade\n"
 	.string "podem passar.\p"
-	.string "Você ainda nao tem\n"
+	.string "Você ainda não tem\n"
 	.string "{STR_VAR_1}!$"
 
 Text_CantLetYouPass::
-	.string "Regras sao regras. Nao posso\n"
+	.string "Regras sao regras. Não posso\n"
 	.string "deixar você passar.$"
 
 Text_OhThatsBadgeGoRightAhead::
@@ -227,7 +227,7 @@ Text_OhThatsBadgeGoRightAhead::
 Text_OnlyPassWithBadgeDontHaveYet::
 	.string "Só pode passar com\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Você ainda nao tem\n"
+	.string "Você ainda não tem\n"
 	.string "{STR_VAR_1}.\p"
 	.string "Precisa dessa insígnia pra chegar\n"
 	.string "à Liga Pokémon.$"

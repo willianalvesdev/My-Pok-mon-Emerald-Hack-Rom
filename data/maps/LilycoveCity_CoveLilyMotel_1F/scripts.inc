@@ -89,7 +89,7 @@ LilycoveCity_CoveLilyMotel_1F_Text_NoGuestsWithTeamAqua:
 	.string "turistas sumiram.$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_CantSeeTheTV:
-	.string "Ei, sai da frente! Nao tô\n"
+	.string "Ei, sai da frente! Não tô\n"
 	.string "enxergando a televisao!$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem:

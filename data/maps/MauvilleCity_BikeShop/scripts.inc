@@ -189,7 +189,7 @@ MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
 	.string "RYDEL: Ah, é?\p"
-	.string "Entao acho que você nao precisa\n"
+	.string "Entao acho que você não precisa\n"
 	.string "de uma das minhas bicicletas.$"
 
 MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:

@@ -179,11 +179,11 @@ Text_PowerPlantMachine::
 	.string "nao mexer!$"
 
 Text_Telephone::
-	.string "É um telefone. Melhor nao usar.$"
+	.string "É um telefone. Melhor não usar.$"
 
 Text_Computer::
 	.string "Só tem palavras complicadas e\n"
-	.string "números que nao fazem sentido...$"
+	.string "números que não fazem sentido...$"
 
 Text_AdvertisingPoster::
 	.string "É um cartaz de propaganda de\n"

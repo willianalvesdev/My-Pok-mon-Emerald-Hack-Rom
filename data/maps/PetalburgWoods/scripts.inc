@@ -316,7 +316,7 @@ PetalburgWoods_EventScript_JamesRematch::
 	end
 
 PetalburgWoods_Text_NotAOneToBeFound:
-	.string "Hum... Nao encontro nenhum...$"
+	.string "Hum... Não encontro nenhum...$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
 	.string "Oi, viu algum Shroomish por aqui?\p"
@@ -340,7 +340,7 @@ PetalburgWoods_Text_YouHaveToHelpMe:
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
 	.string "Hein? Oque pensa que ta fazendo?\n"
 	.string "Vai proteger ele?\p"
-	.string "A Team Aqua nao tem pena de quem\n"
+	.string "A Team Aqua não tem pena de quem\n"
 	.string "atrapalha, nem de criança!\p"
 	.string "Vamos batalhar!$"
 
@@ -358,7 +358,7 @@ PetalburgWoods_Text_YouveGotSomeNerve:
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "Ufa... Foi por pouco!\p"
-	.string "Graças a você, ele nao levou estes\n"
+	.string "Graças a você, ele não levou estes\n"
 	.string "documentos importantes.\p"
 	.string "Já sei! Vou te dar uma Great Ball\n"
 	.string "pra agradecer!$"
@@ -432,7 +432,7 @@ PetalburgWoods_Text_StayOutOfTallGrass:
 
 PetalburgWoods_Text_HiddenItemsExplanation:
 	.string "Às vezes tem coisas no chao que\n"
-	.string "você nao consegue ver.\p"
+	.string "você não consegue ver.\p"
 	.string "Por isso sempre olho por onde\n"
 	.string "ando.$"
 

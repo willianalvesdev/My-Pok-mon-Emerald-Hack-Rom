@@ -722,7 +722,7 @@ DewfordTown_Text_GreatHaulInSomeBigOnes:
 	.string "grandoes!$"
 
 DewfordTown_Text_FishingAdvice:
-	.string "Ei, nao desanima! Vou te dar umas\n"
+	.string "Ei, não desanima! Vou te dar umas\n"
 	.string "dicas.\p"
 	.string "Fique de frente pra água e use a\n"
 	.string "vara.\p"
@@ -745,7 +745,7 @@ DewfordTown_Text_XIsTheBiggestHappeningThingRight:
 	.string "né?$"
 
 DewfordTown_Text_TellMeWhatsNewAndIn:
-	.string "Ué? Isso nao ta na moda?\p"
+	.string "Ué? Isso não ta na moda?\p"
 	.string "Entao me conta, oque ta fazendo\n"
 	.string "sucesso agora?$"
 

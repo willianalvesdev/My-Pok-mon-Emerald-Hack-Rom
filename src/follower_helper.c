@@ -15,66 +15,100 @@
 #define TYPE_NOT_TYPE1 NUMBER_OF_MON_TYPES
 
 // difficult conditional messages follow
-static const u8 sCondMsg00[] = _("{STR_VAR_1} danced happily.");
-static const u8 sCondMsg01[] = _("{STR_VAR_1} danced beautifully.");
+static const u8 sCondMsg00[] = _("{STR_VAR_1} dançou com");
+static const u8 sCondMsg01[] = _("{STR_VAR_1} dançou muito bem.");
 static const u8* const sCelebiTexts[] = {sCondMsg00, sCondMsg01, NULL};
-static const u8 sCondMsg02[] = _("{STR_VAR_1} emitted fire and shouted.");
-static const u8 sCondMsg03[] = _("{STR_VAR_1} is vigorously producing\nfire!");
-static const u8 sCondMsg04[] = _("{STR_VAR_1} spat fire!");
-static const u8 sCondMsg05[] = _("{STR_VAR_1} is vigorously breathing\nfire!");
+static const u8 sCondMsg02[] = _("{STR_VAR_1} soltou fogo e gritou.");
+static const u8 sCondMsg03[] = _("{STR_VAR_1} está produzindo\n"
+        "muito fogo!");
+static const u8 sCondMsg04[] = _("{STR_VAR_1} cuspiu");
+static const u8 sCondMsg05[] = _("{STR_VAR_1} está soltando\n"
+        "muito fogo pela boca!");
 static const u8* const sFireTexts[] = {sCondMsg02, sCondMsg03, sCondMsg04, sCondMsg05, NULL};
-static const u8 sCondMsg06[] = _("{STR_VAR_1} is staring straight at\nthe POKéMON LEAGUE.");
-static const u8 sCondMsg07[] = _("Your POKéMON is staring intently at\nthe mountain peak.");
-static const u8 sCondMsg08[] = _("Sniff sniff, something smells good!");
-static const u8 sCondMsg09[] = _("Your POKéMON is surveying the\nshelves restlessly.");
-static const u8 sCondMsg10[] = _("{STR_VAR_1} is staring intently at\nthe shelves.");
+static const u8 sCondMsg06[] = _("{STR_VAR_1} está olhando para\n"
+        "a LIGA POKéMON.");
+static const u8 sCondMsg07[] = _("Seu POKéMON está olhando\n"
+        "para o topo da montanha.");
+static const u8 sCondMsg08[] = _("Snif, snif… Que cheiro bom!");
+static const u8 sCondMsg09[] = _("Seu POKéMON observa as\n"
+        "prateleiras sem parar.");
+static const u8 sCondMsg10[] = _("{STR_VAR_1} observa as\n"
+        "prateleiras com atençao.");
 static const u8* const sShopTexts[] = {sCondMsg09, sCondMsg10, NULL};
-static const u8 sCondMsg11[] = _("{STR_VAR_1} focused with a sharp\ngaze!");
-static const u8 sCondMsg12[] = _("{STR_VAR_1} seems very interested in\nthe bicycles.");
-static const u8 sCondMsg13[] = _("{STR_VAR_1} seems to want to touch\nthe machines!");
-static const u8 sCondMsg14[] = _("{STR_VAR_1} is swaying with the\nboat!");
-static const u8 sCondMsg15[] = _("{STR_VAR_1} is dancing along with\nthe rolling of the ship.");
-static const u8 sCondMsg16[] = _("{STR_VAR_1} doesn't want to get off\nthe boat yet!");
+static const u8 sCondMsg11[] = _("{STR_VAR_1} lançou um olhar\n"
+        "atento!");
+static const u8 sCondMsg12[] = _("{STR_VAR_1} parece interessado\n"
+        "nas bicicletas.");
+static const u8 sCondMsg13[] = _("{STR_VAR_1} parece querer tocar\n"
+        "nas máquinas!");
+static const u8 sCondMsg14[] = _("{STR_VAR_1} balança junto\n"
+        "com o barco!");
+static const u8 sCondMsg15[] = _("{STR_VAR_1} dança junto\n"
+        "com o balanço do navio.");
+static const u8 sCondMsg16[] = _("{STR_VAR_1} ainda não quer\n"
+        "descer do barco!");
 static const u8* const sBoatTexts[] = {sCondMsg14, sCondMsg15, sCondMsg16, NULL};
-static const u8 sCondMsg17[] = _("{STR_VAR_1} is listening to the\nsound of the machines.");
+static const u8 sCondMsg17[] = _("{STR_VAR_1} está escutando\n"
+        "o som das máquinas.");
 static const u8* const sMachineTexts[] = {sCondMsg13, sCondMsg17, NULL};
-static const u8 sCondMsg18[] = _("Waah! Your POKéMON suddenly splashed\nwater!");
-static const u8 sCondMsg19[] = _("Your POKéMON is blowing sand in the\nair!");
-static const u8 sCondMsg20[] = _("{STR_VAR_1} is playing around,\nplucking bits of grass.");
-static const u8 sCondMsg21[] = _("Your POKéMON is happily looking at\nyour footprints!");
-static const u8 sCondMsg22[] = _("{STR_VAR_1} is feeling nervous and a\ntouch claustrophobic.");
-static const u8 sCondMsg23[] = _("{STR_VAR_1} is cautious about the\nconfined area!");
+static const u8 sCondMsg18[] = _("Ah! Seu POKéMON jogou\n"
+        "água de repente!");
+static const u8 sCondMsg19[] = _("Seu POKéMON está jogando\n"
+        "areia para o alto!");
+static const u8 sCondMsg20[] = _("{STR_VAR_1} brinca arrancando\n"
+        "pedacinhos de grama.");
+static const u8 sCondMsg21[] = _("Seu POKéMON está olhando\n"
+        "suas pegadas com alegria!");
+static const u8 sCondMsg22[] = _("{STR_VAR_1} parece nervoso\n"
+        "neste lugar apertado.");
+static const u8 sCondMsg23[] = _("{STR_VAR_1} está atento\n"
+        "a este lugar fechado!");
 static const u8* const sElevatorTexts[] = {sCondMsg22, sCondMsg23, NULL};
-static const u8 sCondMsg24[] = _("A cold wind suddenly blew by!");
-static const u8 sCondMsg25[] = _("Your POKéMON almost slipped and fell\nover!");
-static const u8 sCondMsg26[] = _("Your POKéMON seems surprised to\ntouch ice.");
+static const u8 sCondMsg24[] = _("Um vento frio soprou de");
+static const u8 sCondMsg25[] = _("Seu POKéMON quase\n"
+        "escorregou e caiu!");
+static const u8 sCondMsg26[] = _("Seu POKéMON parece\n"
+        "surpreso ao tocar o gelo.");
 static const u8* const sColdTexts[] = {sCondMsg24, sCondMsg25, sCondMsg26, NULL};
-static const u8 sCondMsg27[] = _("Your POKéMON has a flower petal on\nits face!");
-static const u8 sCondMsg28[] = _("{STR_VAR_1} is growling softly.");
-static const u8 sCondMsg29[] = _("{STR_VAR_1} is trembling with fear.");
-static const u8 sCondMsg30[] = _("{STR_VAR_1} seems somehow sad…");
+static const u8 sCondMsg27[] = _("Seu POKéMON está com uma\n"
+        "pétala de flor no rosto!");
+static const u8 sCondMsg28[] = _("{STR_VAR_1} está rosnando baixo.");
+static const u8 sCondMsg29[] = _("{STR_VAR_1} treme de medo.");
+static const u8 sCondMsg30[] = _("{STR_VAR_1} parece meio triste…");
 static const u8* const sFearTexts[] = {sCondMsg29, sCondMsg30, NULL};
-static const u8 sCondMsg31[] = _("{STR_VAR_1} is taking shelter in the\ngrass from the rain.");
-static const u8 sCondMsg32[] = _("{STR_VAR_1} seems very cold.");
-static const u8 sCondMsg33[] = _("{STR_VAR_1} is staring at the sea.");
-static const u8 sCondMsg34[] = _("Your POKéMON is staring intently at\nthe sea!");
-static const u8 sCondMsg35[] = _("{STR_VAR_1} is looking at the\nsurging sea.");
+static const u8 sCondMsg31[] = _("{STR_VAR_1} está se abrigando da\n"
+        "chuva na grama.");
+static const u8 sCondMsg32[] = _("{STR_VAR_1} parece com muito");
+static const u8 sCondMsg33[] = _("{STR_VAR_1} está olhando o mar.");
+static const u8 sCondMsg34[] = _("Seu POKéMON está olhando\n"
+        "o mar com atençao!");
+static const u8 sCondMsg35[] = _("{STR_VAR_1} observa o\n"
+        "mar agitado.");
 static const u8* const sSeaTexts[] = {sCondMsg33, sCondMsg34, sCondMsg35, NULL};
-static const u8 sCondMsg36[] = _("{STR_VAR_1} is listening to the\nsound of the waterfall.");
-static const u8 sCondMsg37[] = _("{STR_VAR_1} seems to be happy about\nthe rain!");
-static const u8 sCondMsg38[] = _("{STR_VAR_1} is staring at its\nreflection in the water.");
-static const u8 sCondMsg39[] = _("{STR_VAR_1} seems to relax as it\nhears the sound of rustling leaves…");
-static const u8 sCondMsg40[] = _("{STR_VAR_1} is gnawing at the ice.");
-static const u8 sCondMsg41[] = _("{STR_VAR_1} is touching the ice.");
+static const u8 sCondMsg36[] = _("{STR_VAR_1} está ouvindo\n"
+        "o som da cachoeira.");
+static const u8 sCondMsg37[] = _("{STR_VAR_1} parece feliz\n"
+        "com a chuva!");
+static const u8 sCondMsg38[] = _("{STR_VAR_1} observa seu\n"
+        "reflexo na água.");
+static const u8 sCondMsg39[] = _("{STR_VAR_1} relaxa ao ouvir\n"
+        "o barulho das folhas…");
+static const u8 sCondMsg40[] = _("{STR_VAR_1} está mordendo o gelo.");
+static const u8 sCondMsg41[] = _("{STR_VAR_1} está tocando no gelo.");
 static const u8* const sIceTexts[] = {sCondMsg26, sCondMsg40, sCondMsg41, NULL};
-static const u8 sCondMsg42[] = _("{STR_VAR_1}'s burn looks painful!");
-static const u8 sCondMsg43[] = _("{STR_VAR_1} is happy to see what's\noutdoors!");
-static const u8 sCondMsg44[] = _("{STR_VAR_1} is looking up at the\nsky.");
+static const u8 sCondMsg42[] = _("A queimadura de {STR_VAR_1}\n"
+        "parece dolorida!");
+static const u8 sCondMsg43[] = _("{STR_VAR_1} está feliz por ver\n"
+        "o lado de fora!");
+static const u8 sCondMsg44[] = _("{STR_VAR_1} olha para o céu.");
 static const u8* const sDayTexts[] = {sCondMsg43, sCondMsg44, NULL};
-static const u8 sCondMsg45[] = _("Your POKéMON is staring spellbound\nat the night sky!");
-static const u8 sCondMsg46[] = _("Your POKéMON is happily gazing at\nthe beautiful, starry sky!");
+static const u8 sCondMsg45[] = _("Seu POKéMON olha encantado\n"
+        "para o céu noturno!");
+static const u8 sCondMsg46[] = _("Seu POKéMON olha feliz para\n"
+        "o lindo céu estrelado!");
 static const u8* const sNightTexts[] = {sCondMsg45, sCondMsg46, NULL};
-static const u8 sCondMsg50[] = _("{STR_VAR_1} is disturbed by the\nabnormal weather!");
+static const u8 sCondMsg50[] = _("{STR_VAR_1} está incomodado\n"
+        "com o clima estranho!");
 
 // See the struct definition in follower_helper.h for more info
 const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT] =

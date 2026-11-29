@@ -1092,7 +1092,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol:
 BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime:
 	.string "... ... ... ... ... ...\p"
 	.string "Achei que você seria mais fácil de\n"
-	.string "vencer. Nao vou cometer esse erro\l"
+	.string "vencer. Não vou cometer esse erro\l"
 	.string "de novo...$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched:
@@ -1114,7 +1114,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro:
 	.string "maravilhoso...\p"
 	.string "Para esse público, eu sou o DOME\n"
 	.string "ACE... Eu carrego os sonhos e as\l"
-	.string "esperanças deles... Nao posso\l"
+	.string "esperanças deles... Não posso\l"
 	.string "sumir de vista...\p"
 	.string "Preciso brilhar! Cada vez mais!\n"
 	.string "Preciso iluminar todos que estao\l"

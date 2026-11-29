@@ -82,7 +82,7 @@ Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
 	.string "Nosso chefe sabe de tudo.\p"
 	.string "Mas eu sou só um capanga. Como\n"
 	.string "vou saber oque ele pensa?\p"
-	.string "Meu cargo nao vem com acesso à\n"
+	.string "Meu cargo não vem com acesso à\n"
 	.string "cabeça do chefe.$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
@@ -110,7 +110,7 @@ Route119_WeatherInstitute_1F_Text_WowYoureStrong:
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
 	.string "O professor adora chuva. Isso é\n"
 	.string "fato.\p"
-	.string "Mas, se nao parar de chover, as\n"
+	.string "Mas, se não parar de chover, as\n"
 	.string "pessoas vao ter problemas. Isso\l"
 	.string "também é fato.\p"
 	.string "Por isso ele estuda como\n"
@@ -125,7 +125,7 @@ Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather:
 
 Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
 	.string "Oi! Você salvou a gente!\p"
-	.string "Só nao entendo oque a Team Aqua\n"
+	.string "Só não entendo oque a Team Aqua\n"
 	.string "queria.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed:

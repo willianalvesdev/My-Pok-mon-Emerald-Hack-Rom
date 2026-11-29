@@ -56,11 +56,11 @@ FortreeCity_House1_Text_MonYouTakeCare:
 	.string "Se cuida, {STR_VAR_2}!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
-	.string "É, nao. Isso aí nao é um\n"
+	.string "É, nao. Isso aí não é um\n"
 	.string "{STR_VAR_1}.$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "Nao? Nao vai trocar? Mesmo depois\n"
+	.string "Nao? Não vai trocar? Mesmo depois\n"
 	.string "de eu abrir meu coraçao?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:

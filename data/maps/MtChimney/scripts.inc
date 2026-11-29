@@ -568,9 +568,9 @@ MtChimney_Text_MaxieIntro:
 	.string "Pokémon a se desenvolverem.\p"
 	.string "Pra isso, precisamos do poder que\n"
 	.string "dorme nesta montanha...\p"
-	.string "Ah! Você nao precisava saber\n"
+	.string "Ah! Você não precisava saber\n"
 	.string "tanto.\p"
-	.string "Mas nao importa! Vou mostrar oque\n"
+	.string "Mas não importa! Vou mostrar oque\n"
 	.string "acontece com quem interfere no\l"
 	.string "nosso grande plano!$"
 
@@ -581,7 +581,7 @@ MtChimney_Text_MaxieDefeat:
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
 	.string "MAXIE: Já chega. Vou recuar desta\n"
 	.string "vez.\p"
-	.string "Mas nao pense que viu o fim da\n"
+	.string "Mas não pense que viu o fim da\n"
 	.string "Team Magma.\p"
 	.string "Fufufu... Mesmo sem o Meteorite,\n"
 	.string "se conseguirmos aquela Orb...\l"
@@ -644,7 +644,7 @@ MtChimney_Text_MeteoritesPackAmazingPower:
 	.string "incrível!$"
 
 MtChimney_Text_YouBetterNotMessWithUs:
-	.string "É melhor nao se meter com a\n"
+	.string "É melhor não se meter com a\n"
 	.string "gente!\p"
 	.string "Estamos tentando acordar aquilo\n"
 	.string "pelo bem de todo mundo!$"
@@ -686,14 +686,14 @@ MtChimney_Text_ArchieThankYou:
 	.string "Com sua ajuda, impedimos o plano\n"
 	.string "de destruiçao da Team Magma!\p"
 	.string "Mas... De que lado você está?\p"
-	.string "Ah, nao importa.\p"
+	.string "Ah, não importa.\p"
 	.string "Vamos continuar de olho e seguir\n"
 	.string "atrás da Team Magma.\p"
 	.string "Nos veremos de novo, {PLAYER}!$"
 
 MtChimney_Text_MagmaOutnumbersUs:
 	.string "Droga... Tem mais gente da Team\n"
-	.string "Magma! Nao estamos dando conta!$"
+	.string "Magma! Não estamos dando conta!$"
 
 MtChimney_Text_LessHabitatForWaterPokemon:
 	.string "Se aumentarem os continentes, os\n"
@@ -718,7 +718,7 @@ MtChimney_Text_ThankYouDear:
 	.string "Obrigada, meu bem!$"
 
 MtChimney_Text_YouveNotGotTheMoney:
-	.string "Ah, meu bem. Sem dinheiro, nao dá\n"
+	.string "Ah, meu bem. Sem dinheiro, não dá\n"
 	.string "pra comprar.$"
 
 MtChimney_Text_OhFineThen:
@@ -744,7 +744,7 @@ MtChimney_Text_PlayerLeftMeteorite:
 	.string "estava.$"
 
 MtChimney_Text_MachineMakesNoResponse:
-	.string "A máquina nao dá nenhum sinal de\n"
+	.string "A máquina não dá nenhum sinal de\n"
 	.string "resposta.$"
 
 MtChimney_Text_RouteSign:
@@ -783,7 +783,7 @@ MtChimney_Text_ShelbyPostRematch:
 	.string "seus Pokémon se tornaram um só.$"
 
 MtChimney_Text_MelissaIntro:
-	.string "Tô pegando fogo! Nao aguento\n"
+	.string "Tô pegando fogo! Não aguento\n"
 	.string "mais, preciso batalhar!$"
 
 MtChimney_Text_MelissaDefeat:
@@ -842,7 +842,7 @@ MtChimney_Text_SawyerRegister:
 
 MtChimney_Text_SawyerRematchIntro:
 	.string "Tô feliz, cercado de gente animada\n"
-	.string "por aqui. Nao vou perder!$"
+	.string "por aqui. Não vou perder!$"
 
 MtChimney_Text_SawyerRematchDefeat:
 	.string "Nossa, continua com o mesmo fogo\n"

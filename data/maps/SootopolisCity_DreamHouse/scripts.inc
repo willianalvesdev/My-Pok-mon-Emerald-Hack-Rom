@@ -5,6 +5,7 @@ SootopolisCity_DreamHouse_MapScripts::
 SootopolisCity_DreamHouse_OnTransition:
 	clearflag FLAG_TEMP_1
 	call_if_unset FLAG_SYS_GAME_CLEAR, SootopolisCity_DreamHouse_HideWitch
+	call_if_set FLAG_FINISHED_DREAM_DARKRAI, SootopolisCity_DreamHouse_HideWitch
 	end
 
 SootopolisCity_DreamHouse_HideWitch:
@@ -99,7 +100,7 @@ SootopolisCity_DreamHouse_Text_Request:
 
 SootopolisCity_DreamHouse_Text_Confirm:
 	.string "Tem certeza de que quer me\n"
-	.string "entregar {STR_VAR_1}? Nao vai\l"
+	.string "entregar {STR_VAR_1}? Não vai\l"
 	.string "poder pegar ele de volta.$"
 
 SootopolisCity_DreamHouse_Text_Thanks:
@@ -117,7 +118,7 @@ SootopolisCity_DreamHouse_Text_Rest:
 	.string "A esfera vai guiar seu sono.$"
 
 SootopolisCity_DreamHouse_Text_Invalid:
-	.string "Esse nao é o Pokémon que eu pedi.$"
+	.string "Esse não é o Pokémon que eu pedi.$"
 
 SootopolisCity_DreamHouse_Text_NeedsPartner:
 	.string "Antes de entregar, deixe outro\n"

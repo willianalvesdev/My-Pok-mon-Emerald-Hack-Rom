@@ -50,31 +50,31 @@ FourIsland_House2_Text_BragAboutWhatToday::
 
 FourIsland_House2_Text_WowHoFLowest::
 	.string "Oh, wow, you made it into the\n"
-	.string "HALL OF FAME.\p"
+	.string "Hall da fama.\p"
 	.string "That's pretty good, yup!\n"
 	.string "I'll give you one of these.$"
 
 FourIsland_House2_Text_WowHoFLow::
 	.string "Oh, wow, you've entered the\n"
-	.string "HALL OF FAME often!\p"
+	.string "Hall da fama often!\p"
 	.string "That's impressive, yup!\n"
 	.string "I'll give you one of these.$"
 
 FourIsland_House2_Text_WowHoFHigh::
 	.string "Whoa! You've made it into the\n"
-	.string "HALL OF FAME that often?\l"
+	.string "Hall da fama that often?\l"
 	.string "That's seriously incredible, yup!\p"
 	.string "You own the POKéMON LEAGUE!\n"
 	.string "I'll give you one of these.$"
 
 FourIsland_House2_Text_WowHoFHighest::
 	.string "No way! You've gone into the\n"
-	.string "HALL OF FAME that many times?\p"
+	.string "Hall da fama that many times?\p"
 	.string "You're beyond incredible, yup!\n"
 	.string "That's it, I have to give you this.$"
 
 FourIsland_House2_Text_HoFStickerApplied::
-	.string "The HALL OF FAME STICKER was\n"
+	.string "The Hall da fama STICKER was\n"
 	.string "applied to the TRAINER CARD.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryHoF::

@@ -312,7 +312,7 @@ Route113_GlassWorkshop_Text_LetsSeeCollectedAshes:
 	.string "ufa.$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshNeedX:
-	.string "Hum... Ainda nao tem cinza\n"
+	.string "Hum... Ainda não tem cinza\n"
 	.string "suficiente pra fazer vidro, ufa.\p"
 	.string "Você precisa andar {STR_VAR_1}\n"
 	.string "passos pelas cinzas pra eu fazer\l"
@@ -364,7 +364,7 @@ Route113_GlassWorkshop_Text_NoRoomInPC:
 	.string "ufa.$"
 
 Route113_GlassWorkshop_Text_HaventGotYourSootSack:
-	.string "Hein? Você nao trouxe sua Soot\n"
+	.string "Hein? Você não trouxe sua Soot\n"
 	.string "Sack, ufa.\p"
 	.string "Precisa levar ela pra juntar\n"
 	.string "cinzas, ufa.$"

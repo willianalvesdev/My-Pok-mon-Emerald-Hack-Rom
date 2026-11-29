@@ -430,7 +430,7 @@ LilycoveCity_Text_MayBattleMe:
 	.string "ver seus Pokémon!$"
 
 LilycoveCity_Text_MayWontBeBeaten:
-	.string "MAY: Meus Pokémon nao vao perder\n"
+	.string "MAY: Meus Pokémon não vao perder\n"
 	.string "pros seus, {PLAYER}{KUN}!$"
 
 LilycoveCity_Text_MayDefeat:
@@ -479,9 +479,9 @@ LilycoveCity_Text_MayYouGoingToBattleFrontier:
 LilycoveCity_Text_BrendanShoppingLetsBattle:
 	.string "BRENDAN: Opa, {PLAYER}!\p"
 	.string "Vim resolver umas coisas pro meu\n"
-	.string "pai. Nao, nao tô comprando\l"
+	.string "pai. Nao, não tô comprando\l"
 	.string "bonecos.\p"
-	.string "Faz um tempo que a gente nao se\n"
+	.string "Faz um tempo que a gente não se\n"
 	.string "vê.\p"
 	.string "Vamos batalhar pra ver quem andou\n"
 	.string "treinando melhor?$"
@@ -495,7 +495,7 @@ LilycoveCity_Text_BrendanBattleMe:
 	.string "quem andou treinando melhor?$"
 
 LilycoveCity_Text_BrendanWontBeBeaten:
-	.string "BRENDAN: Ah, pode vir. Nao vou\n"
+	.string "BRENDAN: Ah, pode vir. Não vou\n"
 	.string "perder pra você, {PLAYER}.$"
 
 LilycoveCity_Text_BrendanDefeat:
@@ -542,11 +542,11 @@ LilycoveCity_Text_MovedLootIntoHideoutToday:
 	.string "Hoje levamos mais coisa roubada\n"
 	.string "pro nosso esconderijo secreto...\p"
 	.string "Q-quem é você?! Eu tava falando\n"
-	.string "sozinho! Nao vale usar isso como\l"
+	.string "sozinho! Não vale usar isso como\l"
 	.string "prova!$"
 
 LilycoveCity_Text_ChanceToDoBigThings:
-	.string "Sou só um capanga, nao sei oque o\n"
+	.string "Sou só um capanga, não sei oque o\n"
 	.string "chefe ta planejando...\p"
 	.string "Mas na Team Aqua eu ainda vou\n"
 	.string "fazer algo grande!\p"

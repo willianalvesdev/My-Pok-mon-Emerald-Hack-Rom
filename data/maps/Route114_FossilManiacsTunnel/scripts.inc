@@ -75,7 +75,7 @@ Route114_FossilManiacsTunnel_Text_FossilsAreWonderful:
 	.string "Fósseis sao tao... Maravilhosos...$"
 
 Route114_FossilManiacsTunnel_Text_NotSafeThatWay:
-	.string "Ah... Nao é seguro ir por ali...\p"
+	.string "Ah... Não é seguro ir por ali...\p"
 	.string "Eu tava cavando quando a parede\n"
 	.string "inteira caiu.\p"
 	.string "Acho que abriu uma caverna enorme\n"

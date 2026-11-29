@@ -48,7 +48,7 @@ MagmaHideout_1F_Text_Grunt2Defeat:
 	.string "Argh! Você me derrubou!$"
 
 MagmaHideout_1F_Text_Grunt2PostBattle:
-	.string "Mudei de ideia, nao vou contar.\n"
+	.string "Mudei de ideia, não vou contar.\n"
 	.string "Você descobre quando chegar lá!\p"
 	.string "É melhor deixar a surpresa pro\n"
 	.string "final, né?$"

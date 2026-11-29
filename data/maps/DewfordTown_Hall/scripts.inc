@@ -269,7 +269,7 @@ DewfordTown_Hall_Text_GettingBoredOfTrend:
 
 DewfordTown_Hall_Text_TeachingMonAboutTrend:
 	.string "Tô ensinando meu POKÉMON sobre\n"
-	.string "“{STR_VAR_1}“, mas nao ta\l"
+	.string "“{STR_VAR_1}“, mas não ta\l"
 	.string "dando muito certo.\p"
 	.string "Acho que é demais pra ele.$"
 
@@ -292,7 +292,7 @@ DewfordTown_Hall_Text_NotEasyToKeepUp:
 
 DewfordTown_Hall_Text_TVShowAboutTrend:
 	.string "Essa história toda de\n"
-	.string "“{STR_VAR_1}“... Nao tem um\l"
+	.string "“{STR_VAR_1}“... Não tem um\l"
 	.string "programa na televisao sobre isso?$"
 
 DewfordTown_Hall_Text_IsTrendMorePopularAcrossSea:
@@ -309,7 +309,7 @@ DewfordTown_Hall_Text_CollectTrendMerchandise:
 	.string "“{STR_VAR_1}“...\p"
 	.string "E livros ilustrados oficiais de\n"
 	.string "“{STR_VAR_1}“.\p"
-	.string "Hehe, isso tudo é meu! Nao vou\n"
+	.string "Hehe, isso tudo é meu! Não vou\n"
 	.string "dividir com você!$"
 
 DewfordTown_Hall_Text_BooksAboutTrend:
@@ -346,7 +346,7 @@ DewfordTown_Hall_Text_SawTrendCoolestThing:
 DewfordTown_Hall_Text_AllegedTrendNotAuthentic:
 	.string "Ah, nao, nao.\p"
 	.string "Esse “{STR_VAR_1}“ que você\n"
-	.string "diz ter visto nao era o verdadeiro.\p"
+	.string "diz ter visto não era o verdadeiro.\p"
 	.string "O de verdade é muito mais... Como\n"
 	.string "eu posso dizer? Marcante, mas\l"
 	.string "suave!\p"
@@ -389,7 +389,7 @@ DewfordTown_Hall_Text_TrendHasBecomePartOfLife:
 
 DewfordTown_Hall_Text_TrendWeighsHeavilyOnMind:
 	.string "Como? Chegou a tanto assim?\p"
-	.string "Mas é verdade que você nao para\n"
+	.string "Mas é verdade que você não para\n"
 	.string "de pensar em “{STR_VAR_1}“,\l"
 	.string "acordado ou dormindo.\p"
 	.string "Você é mesmo o professor de\n"
@@ -409,7 +409,7 @@ DewfordTown_Hall_Text_WellBeTrendDuo:
 DewfordTown_Hall_Text_GiveYouSludgeBomb:
 	.string "Pra mim, SLUDGE BOMB é o auge da\n"
 	.string "moda. É o melhor.\p"
-	.string "Hein? Você nao conhece SLUDGE\n"
+	.string "Hein? Você não conhece SLUDGE\n"
 	.string "BOMB?\p"
 	.string "Que situaçao triste. Vou te dar\n"
 	.string "um.$"

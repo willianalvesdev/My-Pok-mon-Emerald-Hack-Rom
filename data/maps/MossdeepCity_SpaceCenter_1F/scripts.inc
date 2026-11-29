@@ -311,7 +311,7 @@ MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter:
 	.string "Aqueles bandidos da Team Magma\n"
 	.string "tao de olho no nosso centro\l"
 	.string "espacial.\p"
-	.string "Mas isso nao vai atrapalhar o\n"
+	.string "Mas isso não vai atrapalhar o\n"
 	.string "lançamento do foguete!$"
 
 MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt:
@@ -366,7 +366,7 @@ MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel:
 	.string "Nao sei pra que precisam dele, mas\n"
 	.string "nao podemos deixar levarem.\p"
 	.string "Vou ficar de olho por aqui.\n"
-	.string "Enquanto isso, por que nao conhece\l"
+	.string "Enquanto isso, por que não conhece\l"
 	.string "a cidade?$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Intro:
@@ -428,7 +428,7 @@ MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice:
 	.string "espacial: como vao? Estamos bem.\p"
 	.string "Vamos visitar vocês em breve pra\n"
 	.string "levar o combustível dos foguetes.\p"
-	.string "Por favor, nao tentem impedir.\n"
+	.string "Por favor, não tentem impedir.\n"
 	.string "Vamos levar de qualquer jeito.\p"
 	.string "Por um mundo com mais terra! Team\n"
 	.string "Magma.”$"

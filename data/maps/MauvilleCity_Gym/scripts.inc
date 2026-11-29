@@ -284,7 +284,7 @@ MauvilleCity_Gym_Text_KirkPostBattle:
 	.string "coraçao! Uou, yeah!$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
-	.string "Treinei com Wattson! Nao vou\n"
+	.string "Treinei com Wattson! Não vou\n"
 	.string "perder tao fácil!$"
 
 MauvilleCity_Gym_Text_ShawnDefeat:
@@ -301,7 +301,7 @@ MauvilleCity_Gym_Text_BenIntro:
 	.string "Legal, né?$"
 
 MauvilleCity_Gym_Text_BenDefeat:
-	.string "Perder nao tem graça...$"
+	.string "Perder não tem graça...$"
 
 MauvilleCity_Gym_Text_BenPostBattle:
 	.string "Wattson gosta de preparar umas\n"
@@ -396,7 +396,7 @@ MauvilleCity_Gym_Text_WattsonPreRematch:
 	.string "com meus Pokémon!\p"
 	.string "Wahahahaha!\p"
 	.string "Vou fazer as faíscas voarem!\n"
-	.string "Depois nao diga que nao avisei!$"
+	.string "Depois não diga que não avisei!$"
 
 MauvilleCity_Gym_Text_WattsonRematchDefeat:
 	.string "Ufa... Nossas baterias acabaram...$"

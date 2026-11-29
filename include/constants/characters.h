@@ -1,6 +1,12 @@
 #ifndef GUARD_CHARACTERS_H
 #define GUARD_CHARACTERS_H
 
+#define CHAR_A_TILDE 0x0A
+#define CHAR_a_TILDE 0x18
+#define CHAR_O_TILDE 0x1F
+#define CHAR_o_TILDE 0x2F
+#define CHAR_TILDE 0x30
+
 #define CHAR_SPACE             0x00
 #define CHAR_A_GRAVE           0x01
 #define CHAR_A_ACUTE           0x02

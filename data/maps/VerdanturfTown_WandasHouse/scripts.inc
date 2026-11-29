@@ -84,7 +84,7 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntEverGrande::
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech:
 	.string "WALLY: Perdi pra você, {PLAYER},\n"
-	.string "mas já nao tô triste.\p"
+	.string "mas já não tô triste.\p"
 	.string "Encontrei um objetivo novo. Com\n"
 	.string "meu Ralts, vou desafiar os\l"
 	.string "ginásios e virar um grande\l"
@@ -106,7 +106,7 @@ VerdanturfTown_WandasHouse_Text_WallysNextDoor:
 	.string "Preciso contar uma coisa: o\n"
 	.string "ambiente daqui fez muito bem pra\l"
 	.string "saúde dele.\p"
-	.string "Talvez nao seja só o ambiente.\n"
+	.string "Talvez não seja só o ambiente.\n"
 	.string "Acho que os Pokémon também deram\l"
 	.string "esperança ao menino.$"
 
@@ -128,7 +128,7 @@ VerdanturfTown_WandasHouse_Text_MeetWanda:
 	.string "pra cá.$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "WANDA: Nao se preocupe com Wally.\n"
+	.string "WANDA: Não se preocupe com Wally.\n"
 	.string "Ele vai ficar bem.\p"
 	.string "Conheço meu primo, e ele também\n"
 	.string "tem os Pokémon com ele.$"
@@ -153,7 +153,7 @@ VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
 	.string "Se acontecesse alguma coisa com\n"
-	.string "Wally, eu nao conseguiria olhar\l"
+	.string "Wally, eu não conseguiria olhar\l"
 	.string "pros pais dele em Petalburg...$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:

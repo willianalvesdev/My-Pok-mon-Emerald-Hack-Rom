@@ -60,4 +60,4 @@ Route124_EVResetHouse_Text_NoPokemon:
 	.string "Traga um Pokémon do seu time.$"
 
 Route124_EVResetHouse_Text_Egg:
-	.string "Ovo ainda nao pode treinar.$"
+	.string "Ovo ainda não pode treinar.$"

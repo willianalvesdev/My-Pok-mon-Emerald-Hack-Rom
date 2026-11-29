@@ -190,7 +190,7 @@ Route123_Text_RouteSign:
 
 Route123_Text_RouteSignMtPyre:
 	.string "{UP_ARROW} Mt. Pyre\p"
-	.string "“Proibido para quem nao tem\n"
+	.string "“Proibido para quem não tem\n"
 	.string "coragem.”$"
 
 Route123_Text_BerryMastersHouse:

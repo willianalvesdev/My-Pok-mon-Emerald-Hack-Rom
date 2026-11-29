@@ -44,4 +44,4 @@ ShoalCave_Text_WasShoalSaltNowNothing:
 
 ShoalCave_Text_WasShoallShellNowNothing:
 	.string "Tinha uma Shoal Shell aqui, mas\n"
-	.string "agora nao tem nada.$"
+	.string "agora não tem nada.$"

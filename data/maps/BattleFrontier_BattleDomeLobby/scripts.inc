@@ -486,7 +486,7 @@ BattleFrontier_BattleDomeLobby_Text_SelectThreeMons:
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Opa!\p"
-	.string "Você nao tem três Pokémon que\n"
+	.string "Você não tem três Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Eles também precisam estar\n"
 	.string "segurando itens diferentes.\p"
@@ -497,7 +497,7 @@ BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsEnd:
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50:
 	.string "Opa!\p"
-	.string "Você nao tem três Pokémon que\n"
+	.string "Você não tem três Pokémon que\n"
 	.string "possam participar.\p"
 	.string "Precisa trazer três Pokémon de\n"
 	.string "espécies diferentes, no nível 50\l"

@@ -68,7 +68,7 @@ MeteorFalls_1F_2R_Text_NicolasIntro:
 	.string "especial?$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
-	.string "Urgh! Nao esperava que você fosse\n"
+	.string "Urgh! Não esperava que você fosse\n"
 	.string "tao forte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
@@ -88,7 +88,7 @@ MeteorFalls_1F_2R_Text_NicolasRematchIntro:
 	.string "melhorou!$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
-	.string "Urgh! Nao esperava que você fosse\n"
+	.string "Urgh! Não esperava que você fosse\n"
 	.string "tao forte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:

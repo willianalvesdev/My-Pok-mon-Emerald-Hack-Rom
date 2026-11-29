@@ -472,9 +472,9 @@ BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch:
 BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
 	.string "Ei, você!\p"
 	.string "Está achando que aqui é fácil\n"
-	.string "porque nao precisa treinar sua\l"
+	.string "porque não precisa treinar sua\l"
 	.string "própria equipe?\p"
-	.string "Eu nao contaria com uma vitória\n"
+	.string "Eu não contaria com uma vitória\n"
 	.string "tao fácil.\p"
 	.string "Sem conhecer bem os Pokémon e\n"
 	.string "seus golpes, vai ser difícil\l"
@@ -539,7 +539,7 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
 	.string "Há duas coisas importantes sobre\n"
 	.string "as trocas.\p"
-	.string "Primeiro, você nao pode conferir os\n"
+	.string "Primeiro, você não pode conferir os\n"
 	.string "atributos do Pokémon que vai\l"
 	.string "receber.\p"
 	.string "Segundo, os Pokémon ficam na\n"

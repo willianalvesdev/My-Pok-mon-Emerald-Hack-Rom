@@ -181,7 +181,7 @@ BravoTrainerBattleTower_Text_LostFinal::
 	.string "perdeu pro {STR_VAR_2} de\l"
 	.string "{STR_VAR_1}, no último\l"
 	.string "obstáculo. Boa tentativa! Mas\l"
-	.string "merece reconhecimento. Nao é\l"
+	.string "merece reconhecimento. Não é\l"
 	.string "sempre que a gente encontra uma\l"
 	.string "dupla famosa como {STR_VAR_1}\l"
 	.string "e {STR_VAR_2}. Perguntamos\l"
@@ -191,7 +191,7 @@ BravoTrainerBattleTower_Text_LostFinal::
 BravoTrainerBattleTower_Text_Satisfied::
 	.string "A resposta foi: “Gostei muito!”\n"
 	.string "Que resposta boa de ouvir! Bravo,\l"
-	.string "treinador! Nao é incrível poder\l"
+	.string "treinador! Não é incrível poder\l"
 	.string "sair de uma batalha assim? Deu pra\l"
 	.string "entender o tamanho dessa alegria\l"
 	.string "quando ouvimos:$"
@@ -199,7 +199,7 @@ BravoTrainerBattleTower_Text_Satisfied::
 BravoTrainerBattleTower_Text_Unsatisfied::
 	.string "A resposta foi: “Nao gostei\n"
 	.string "muito...” Deu pra perceber uma\l"
-	.string "tristeza na voz. Mas nao é fácil\l"
+	.string "tristeza na voz. Mas não é fácil\l"
 	.string "sair de toda batalha com a\l"
 	.string "sensaçao de dever cumprido, né? A\l"
 	.string "gente entendeu o tamanho da\l"
@@ -337,7 +337,7 @@ gTVFanClubOpinionsText01::
 	.string "“Oque pensou quando viu seu\l"
 	.string "{STR_VAR_2} pela primeira vez?”\l"
 	.string "“{STR_VAR_3}!” Isso! Que grito\l"
-	.string "bonito! Nao traz de volta as\l"
+	.string "bonito! Não traz de volta as\l"
 	.string "lembranças daqueles dias?$"
 
 gTVFanClubOpinionsText02::
@@ -420,13 +420,13 @@ SlateportCity_OceanicMuseum_1F_Text_InterviewRequest:
 	.string "Ah? Você gosta de Pokémon?\n"
 	.string "Trabalho pra TV e tô juntando\l"
 	.string "histórias recentes de Pokémon e\l"
-	.string "treinadores. Se nao se importar,\l"
+	.string "treinadores. Se não se importar,\l"
 	.string "pode contar alguma coisa sobre\l"
 	.string "você?$"
 
 SlateportCity_OceanicMuseum_1F_Text_InterviewRequestShort:
 	.string "Tô juntando histórias recentes de\n"
-	.string "Pokémon e treinadores. Se nao se\l"
+	.string "Pokémon e treinadores. Se não se\l"
 	.string "importar, pode contar alguma coisa\l"
 	.string "sobre você?$"
 
@@ -684,7 +684,7 @@ gTVNameRaterText07::
 
 gTVNameRaterText08::
 	.string "Um apelido bonito pra um Pokémon\n"
-	.string "cheio de charme! Nao tenho dúvida\l"
+	.string "cheio de charme! Não tenho dúvida\l"
 	.string "de que vai encantar todo mundo\l"
 	.string "nos Contests.$"
 
@@ -737,7 +737,7 @@ gTVNameRaterText17::
 	.string "de Pokémon. Por exemplo, pegar o\l"
 	.string "nome de {STR_VAR_2} pra formar\l"
 	.string "{STR_VAR_1}{STR_VAR_3}.\l"
-	.string "Isso nao fica bom.$"
+	.string "Isso não fica bom.$"
 
 gTVNameRaterText18::
 	.string "Preciso dizer que {STR_VAR_1} é\n"
@@ -757,7 +757,7 @@ gTVPokemonAnglerText00::
 	.string "segredo. Veja {STR_VAR_1} ali.\l"
 	.string "Já deixou {STR_VAR_3} Pokémon\l"
 	.string "escaparem, mas {STR_VAR_1}\l"
-	.string "continua esperando. Nao desistir:\l"
+	.string "continua esperando. Não desistir:\l"
 	.string "essa é a regra pra pegar\l"
 	.string "{STR_VAR_2}. APRESENTADOR:\l"
 	.string "Entendi... Opa! {STR_VAR_1}\l"
@@ -818,14 +818,14 @@ gTVPokemonTodayFailedText03::
 	.string "caiu!$"
 
 gTVPokemonTodayFailedText04::
-	.string "MANA: Ei, isso nao é legal! Nao\n"
+	.string "MANA: Ei, isso não é legal! Nao\n"
 	.string "pode rir da desgraça dos outros!\l"
 	.string "Pobre {STR_VAR_1}. Que pena!\l"
 	.string "MANO: É verdade! Desculpa por rir.$"
 
 gTVPokemonTodayFailedText05::
 	.string "MANA: Bufufu... MANO: Ei! Você riu\n"
-	.string "também! MANA: Ha?! Nao ri nada! É\l"
+	.string "também! MANA: Ha?! Não ri nada! É\l"
 	.string "sério! Pobre {STR_VAR_1}. Que\l"
 	.string "pena! MANO: ...$"
 
@@ -835,7 +835,7 @@ gTVPokemonTodayFailedText06::
 	.string "tempo já acabou? Ah! Nao\l"
 	.string "conseguimos mostrar nenhum Pokémon\l"
 	.string "hoje! MANO: Até a próxima! MANA:\l"
-	.string "Ei, nao termina o programa sem mim!$"
+	.string "Ei, não termina o programa sem mim!$"
 
 gTVPokemonTodaySuccessfulText00::
 	.string "Oi! Começa agora o Pokémon Hoje!\n"
@@ -948,7 +948,7 @@ SmartShopper_Text_RandomComment2::
 
 SmartShopper_Text_RandomComment3::
 	.string "REPÓRTER: {STR_VAR_2}?! Mas\n"
-	.string "logo {STR_VAR_3}?! Nao pensei\l"
+	.string "logo {STR_VAR_3}?! Não pensei\l"
 	.string "que alguém compraria tanto. Nossa,\l"
 	.string "eu só consigo pagar um ou dois por\l"
 	.string "vez...$"
@@ -958,7 +958,7 @@ SmartShopper_Text_RandomComment4::
 	.string "monte de {STR_VAR_2}. Mas foi\l"
 	.string "demais, e me arrependi... Desde\l"
 	.string "entao, só compro o necessário.\l"
-	.string "Opa! Nao viemos falar de mim!$"
+	.string "Opa! Não viemos falar de mim!$"
 
 SmartShopper_Text_SecondItem::
 	.string "VENDEDOR: {STR_VAR_1} também\n"
@@ -1087,7 +1087,7 @@ gTVTodaysRivalTrainerText02::
 	.string "conseguiu nenhuma insígnia!$"
 
 gTVTodaysRivalTrainerText03::
-	.string "Nosso rival ainda nao conseguiu\n"
+	.string "Nosso rival ainda não conseguiu\n"
 	.string "nenhum símbolo da Battle Frontier.$"
 
 gTVTodaysRivalTrainerText04::
@@ -1139,12 +1139,12 @@ TrendWatcher_Text_FemaleTaughtMePhrase::
 	.string "de Littleroot...$"
 
 TrendWatcher_Text_PhraseWasHopeless::
-	.string "Mas nao tinha jeito. Fiz festival\n"
+	.string "Mas não tinha jeito. Fiz festival\n"
 	.string "de {STR_VAR_1} {STR_VAR_2}!\l"
 	.string "Concurso de {STR_VAR_1}\l"
 	.string "{STR_VAR_2}! Tentei ensinar\l"
 	.string "todo mundo, mas... Talvez a parte\l"
-	.string "{STR_VAR_1} nao tenha\l"
+	.string "{STR_VAR_1} não tenha\l"
 	.string "ajudado... APRESENTADOR: Ah, com\l"
 	.string "licença, amigo, preciso saber do\l"
 	.string "que ta na moda agora...$"
@@ -1164,7 +1164,7 @@ TrendWatcher_Text_Outro::
 	.string "APRESENTADOR: ...Ah... Entao é\n"
 	.string "isso, pessoal antenado!\l"
 	.string "{STR_VAR_1} {STR_VAR_2}...\l"
-	.string "Ah... Nao fez sucesso em Dewford!\l"
+	.string "Ah... Não fez sucesso em Dewford!\l"
 	.string "Meu tempo acabou. Até mais!\l"
 	.string "SENHOR: {STR_VAR_1}\l"
 	.string "{STR_VAR_2}!$"
@@ -1267,7 +1267,7 @@ gTVBreakingNewsText04::
 	.string "transmissao desse momento feliz!$"
 
 gTVBreakingNewsText05::
-	.string "{STR_VAR_1} nao conseguiu\n"
+	.string "{STR_VAR_1} não conseguiu\n"
 	.string "capturar um raro {STR_VAR_2}!\l"
 	.string "Estamos ao vivo perto de\l"
 	.string "{STR_VAR_3}! Foi aqui que\l"
@@ -1330,7 +1330,7 @@ gTVSecretBaseVisitText00::
 
 gTVSecretBaseVisitText01::
 	.string "Ah! Que maravilha! Esse\n"
-	.string "{STR_VAR_2}... Nao era oque eu\l"
+	.string "{STR_VAR_2}... Não era oque eu\l"
 	.string "esperava encontrar aqui!$"
 
 gTVSecretBaseVisitText02::
@@ -1363,7 +1363,7 @@ gTVSecretBaseVisitText06::
 	.string "conta da Secret Base!$"
 
 gTVSecretBaseVisitText07::
-	.string "Uau! Nao tem nada aqui. Esse vazio\n"
+	.string "Uau! Não tem nada aqui. Esse vazio\n"
 	.string "muda a Secret Base inteira.$"
 
 gTVSecretBaseVisitText08::
@@ -1448,7 +1448,7 @@ gTVThePokemonBattleSeminarText00::
 gTVThePokemonBattleSeminarText01::
 	.string "E usou {STR_VAR_3} no\n"
 	.string "{STR_VAR_2}... Hmm...\l"
-	.string "{STR_VAR_1}! Essa nao foi uma\l"
+	.string "{STR_VAR_1}! Essa não foi uma\l"
 	.string "boa escolha!$"
 
 gTVThePokemonBattleSeminarText02::
@@ -1589,7 +1589,7 @@ TVSpotTheCuties_Text_RibbonIntro::
 TVSpotTheCuties_Text_RibbonChampion::
 	.string "A Champion Ribbon chama muita\n"
 	.string "atençao. {STR_VAR_2} ganhou\l"
-	.string "quando entrou pro Hall of Fame.\l"
+	.string "quando entrou pro Hall da fama.\l"
 	.string "Ela destaca a coragem de\l"
 	.string "{STR_VAR_2}. {STR_VAR_2} e\l"
 	.string "a Champ Ribbon! Essa combinaçao é\l"
@@ -1895,7 +1895,7 @@ TVSecretBaseSecrets_Text_TookXStepsBeforeLeaving::
 
 TVSecretBaseSecrets_Text_BaseFailedToInterestPlayer::
 	.string "Hmm... Parece que a base de\n"
-	.string "{STR_VAR_1} nao chamou a\l"
+	.string "{STR_VAR_1} não chamou a\l"
 	.string "atençao de {STR_VAR_2}...$"
 
 TVSecretBaseSecrets_Text_PlayerEnjoyedBase::
@@ -1915,12 +1915,12 @@ TVSecretBaseSecrets_Text_Outro::
 	.string "Base! Valeu pela companhia!$"
 
 TVSecretBaseSecrets_Text_StoppedMoving1::
-	.string "A visita parou! Nao se mexe mais!\n"
+	.string "A visita parou! Não se mexe mais!\n"
 	.string "Será que a base de {STR_VAR_1}\l"
 	.string "foi tao sem graça?$"
 
 TVSecretBaseSecrets_Text_StoppedMoving2::
-	.string "A visita parou! Nao se mexe mais!\n"
+	.string "A visita parou! Não se mexe mais!\n"
 	.string "Será que cansou?$"
 
 TVSecretBaseSecrets_Text_UsedChair::
@@ -2001,8 +2001,8 @@ TVSecretBaseSecrets_Text_DeclinedBattle::
 	.string "Ta conversando com\n"
 	.string "{STR_VAR_1}! Parece que vai ter\l"
 	.string "batalha! E... Nao, a visita\l"
-	.string "recusou! Nao vai ter batalha! Será\l"
-	.string "que {STR_VAR_1} nao agradou?$"
+	.string "recusou! Não vai ter batalha! Será\l"
+	.string "que {STR_VAR_1} não agradou?$"
 
 TVSecretBaseSecrets_Text_UsedPoster::
 	.string "Ta encarando um pôster! Será que\n"
@@ -2032,7 +2032,7 @@ TVSecretBaseSecrets_Text_UsedSandOrnament::
 
 TVSecretBaseSecrets_Text_UsedDesk::
 	.string "Ta passando o dedo na mesa!\n"
-	.string "Parece que nao gosta de poeira!\l"
+	.string "Parece que não gosta de poeira!\l"
 	.string "Nao sabia que se importava tanto\l"
 	.string "com limpeza!$"
 
@@ -2132,7 +2132,7 @@ gTVSafariFanClubText05::
 gTVSafariFanClubText06::
 	.string "GUIA: Ninguém ta indo muito bem.\n"
 	.string "{STR_VAR_1} teve bastante\l"
-	.string "dificuldade. Outro dia, nao pegou\l"
+	.string "dificuldade. Outro dia, não pegou\l"
 	.string "nenhum Pokémon. Nenhum mesmo!$"
 
 gTVSafariFanClubText07::
@@ -2143,7 +2143,7 @@ gTVSafariFanClubText07::
 
 gTVSafariFanClubText08::
 	.string "Acho que teria mais sorte usando\n"
-	.string "{POKEBLOCK}S. Naquela vez, nao usou\l"
+	.string "{POKEBLOCK}S. Naquela vez, não usou\l"
 	.string "nenhum.$"
 
 gTVSafariFanClubText09::
@@ -2164,7 +2164,7 @@ ContestLiveUpdates_Text_Intro::
 	.string "APRESENTADOR: Valeu pela\l"
 	.string "companhia! Estamos no local do\l"
 	.string "{STR_VAR_1}, que acabou de\l"
-	.string "terminar. A plateia ainda nao quer\l"
+	.string "terminar. A plateia ainda não quer\l"
 	.string "ir embora. PESSOA: {STR_VAR_2}!\l"
 	.string "PESSOA: {STR_VAR_3}!\l"
 	.string "APRESENTADOR: Como ouviram, venceu\l"
@@ -2182,7 +2182,7 @@ ContestLiveUpdates_Text_WonBothRounds::
 	.string "continuar ganhando!$"
 
 ContestLiveUpdates_Text_BetterRound2::
-	.string "PESSOA: O {STR_VAR_2} nao foi\n"
+	.string "PESSOA: O {STR_VAR_2} não foi\n"
 	.string "bem na primeira avaliaçao, mas\l"
 	.string "arrasou na segunda! Foi uma virada\l"
 	.string "incrível pro {STR_VAR_2}! Viva!$"
@@ -2191,7 +2191,7 @@ ContestLiveUpdates_Text_EqualRounds::
 	.string "PESSOA: O {STR_VAR_2} manteve\n"
 	.string "o nível nas duas avaliaçoes.\l"
 	.string "{STR_VAR_3} e seu\l"
-	.string "{STR_VAR_2} nao sao uma dupla\l"
+	.string "{STR_VAR_2} não sao uma dupla\l"
 	.string "qualquer!$"
 
 ContestLiveUpdates_Text_BetterRound1::
@@ -2203,7 +2203,7 @@ ContestLiveUpdates_Text_BetterRound1::
 
 ContestLiveUpdates_Text_GotNervous::
 	.string "PESSOA: Quando o {STR_VAR_2}\n"
-	.string "ficou nervoso, nao consegui parar\l"
+	.string "ficou nervoso, não consegui parar\l"
 	.string "de torcer. Queria dizer pra esse\l"
 	.string "{STR_VAR_2}: “Parabéns!”$"
 
@@ -2266,7 +2266,7 @@ ContestLiveUpdates_Text_VeryTough::
 ContestLiveUpdates_Text_TookBreak::
 	.string "PESSOA: Até quando o\n"
 	.string "{STR_VAR_2} parou de se\l"
-	.string "apresentar, nao consegui tirar os\l"
+	.string "apresentar, não consegui tirar os\l"
 	.string "olhos dele. Esse {STR_VAR_2}\l"
 	.string "me encantou.$"
 
@@ -2293,7 +2293,7 @@ ContestLiveUpdates_Text_TalkAboutAnotherMon::
 	.string "de {STR_VAR_2}...$"
 
 ContestLiveUpdates_Text_FailedToAppeal::
-	.string "Ficou tao nervoso que nao fez\n"
+	.string "Ficou tao nervoso que não fez\n"
 	.string "nenhuma apresentaçao na segunda\l"
 	.string "avaliaçao. Na próxima, espero ver\l"
 	.string "pelo menos uma apresentaçao desse\l"
@@ -2318,14 +2318,14 @@ ContestLiveUpdates_Text_NotExcitingEnough::
 ContestLiveUpdates_Text_LostAfterWinningRound1::
 	.string "Ficou em primeiro na avaliaçao\n"
 	.string "inicial, mas as apresentaçoes da\l"
-	.string "segunda parte nao funcionaram.\l"
+	.string "segunda parte não funcionaram.\l"
 	.string "Acabou sofrendo uma virada feia.\l"
 	.string "Aposto que {STR_VAR_1} ta\l"
 	.string "estudando como melhorar os apelos\l"
 	.string "agora.$"
 
 ContestLiveUpdates_Text_NeverExciting::
-	.string "A plateia nao se animou com nenhum\n"
+	.string "A plateia não se animou com nenhum\n"
 	.string "dos apelos na segunda avaliaçao.\l"
 	.string "Espero que pare de se preocupar\l"
 	.string "tanto com os outros Pokémon e\l"
@@ -2335,7 +2335,7 @@ ContestLiveUpdates_Text_LostBySmallMargin::
 	.string "Perdeu pro {STR_VAR_2} de\n"
 	.string "{STR_VAR_1} por muito pouco.\l"
 	.string "Deve doer chegar tao perto e nao\l"
-	.string "conseguir. Nao me surpreenderia se\l"
+	.string "conseguir. Não me surpreenderia se\l"
 	.string "{STR_VAR_3} estivesse chorando\l"
 	.string "pelo resultado.$"
 
@@ -2381,7 +2381,7 @@ gTVPokemonBattleUpdateText02::
 
 gTVPokemonBattleUpdateText03::
 	.string "O {STR_VAR_2} de\n"
-	.string "{STR_VAR_1} nao foi bem, e isso\l"
+	.string "{STR_VAR_1} não foi bem, e isso\l"
 	.string "pesou bastante.$"
 
 gTVPokemonBattleUpdateText04::
@@ -2406,7 +2406,7 @@ gTVPokemonBattleUpdateText06::
 
 gTVPokemonBattleUpdateText07::
 	.string "O {STR_VAR_3} do time de\n"
-	.string "{STR_VAR_2} nao foi bem, e isso\l"
+	.string "{STR_VAR_2} não foi bem, e isso\l"
 	.string "pesou. Parabéns pela vitória do\l"
 	.string "seu time, {STR_VAR_1}! Pro time\l"
 	.string "de {STR_VAR_2}, fica a torcida\l"
@@ -2427,7 +2427,7 @@ GabbyAndTy_Text_GabbyIntro:
 	.string "entrevista!$"
 
 GabbyAndTy_Text_GabbyDefeatFirstTime:
-	.string "GABBY: Meus olhos nao me\n"
+	.string "GABBY: Meus olhos não me\n"
 	.string "enganaram! Encontrei um treinador\l"
 	.string "incrível!$"
 
@@ -2453,7 +2453,7 @@ GabbyAndTy_Text_YouStompedUsInterviewAgain:
 	.string "dar outra entrevista?$"
 
 GabbyAndTy_Text_YouThrewABallAtUsInterviewAgain:
-	.string "Na última batalha, você nao jogou\n"
+	.string "Na última batalha, você não jogou\n"
 	.string "uma Poké Ball na gente? Ficamos em\l"
 	.string "choque! Contamos pra todo mundo!\l"
 	.string "Enfim, oque acha? Quer dar outra\l"
@@ -2631,7 +2631,7 @@ ContestLadyShow_Text_Won::
 	.string "Parabéns pela vitória! Qual foi o\l"
 	.string "segredo? BEAUTY: Eu e meu\l"
 	.string "{STR_VAR_2} demos nosso\l"
-	.string "melhor! Mas nao conseguiríamos sem\l"
+	.string "melhor! Mas não conseguiríamos sem\l"
 	.string "toda a ajuda que recebemos antes\l"
 	.string "do Contest! APRESENTADOR: Tem\l"
 	.string "alguém especial com quem quer\l"
@@ -2663,7 +2663,7 @@ ContestLadyShow_Text_LostBadly::
 	.string "Obrigado por participar ao vivo!\l"
 	.string "Como foi sua apresentaçao? BEAUTY:\l"
 	.string "Nada deu certo... Meu\l"
-	.string "{STR_VAR_2} nao conseguiu\l"
+	.string "{STR_VAR_2} não conseguiu\l"
 	.string "conquistar o público.\l"
 	.string "APRESENTADOR: Sinto dizer, mas\l"
 	.string "faltou um pouco de cor no\l"

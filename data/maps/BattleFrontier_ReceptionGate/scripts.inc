@@ -321,7 +321,7 @@ BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier:
 	.string "a BATTLE FRONTIER oferece!$"
 
 BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame:
-	.string "???: Ora, se nao é {PLAYER}{KUN}! Você\n"
+	.string "???: Ora, se não é {PLAYER}{KUN}! Você\n"
 	.string "veio mesmo!$"
 
 BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay:
@@ -430,7 +430,7 @@ BattleFrontier_ReceptionGate_Text_Level50Info:
 	.string "Recomendamos começar por ela.$"
 
 BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
-	.string "O Nível Livre nao limita o nível\n"
+	.string "O Nível Livre não limita o nível\n"
 	.string "dos Pokémon que entram no desafio.\p"
 	.string "Os níveis dos adversários sao\n"
 	.string "ajustados para acompanhar os dos\l"
@@ -446,12 +446,12 @@ BattleFrontier_ReceptionGate_Text_MonEntryInfo:
 	.string "sao permitidos.\p"
 	.string "A quantidade de Pokémon exigida\n"
 	.string "depende da instalaçao.\p"
-	.string "Em todas elas, sua equipe nao pode\n"
+	.string "Em todas elas, sua equipe não pode\n"
 	.string "ter dois Pokémon da mesma espécie.$"
 
 BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
 	.string "Ao entrar num desafio da BATTLE\n"
-	.string "FRONTIER, seus Pokémon nao podem\l"
+	.string "FRONTIER, seus Pokémon não podem\l"
 	.string "estar segurando itens iguais.\p"
 	.string "Confira se todos estao segurando\n"
 	.string "itens diferentes.$"

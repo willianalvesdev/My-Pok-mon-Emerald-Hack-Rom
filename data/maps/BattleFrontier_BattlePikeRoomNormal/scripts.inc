@@ -754,7 +754,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen:
 	.string "Vamos. Venha...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck:
-	.string "Sua sorte... Espero que nao tenha\n"
+	.string "Sua sorte... Espero que não tenha\n"
 	.string "gastado toda ela aqui...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass:
@@ -791,7 +791,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine:
 	.string "brilho dourado!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_IWontForget:
-	.string "...De você, eu nao vou esquecer...\n"
+	.string "...De você, eu não vou esquecer...\n"
 	.string "...Nunca...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal:

@@ -424,7 +424,7 @@ EventScript_FailSweetScent::
 	end
 
 Text_FailSweetScent:
-	.string "Parece que nao tem nada aqui...$"
+	.string "Parece que não tem nada aqui...$"
 
 EventScript_UseDefog::
 	lockall

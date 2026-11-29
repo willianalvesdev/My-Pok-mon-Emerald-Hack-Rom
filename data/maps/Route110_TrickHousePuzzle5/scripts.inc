@@ -909,17 +909,17 @@ Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
 	.string "PERGUNTA DO MECHADOLL 1.\p"
-	.string "Qual destes Pokémon nao aparece\n"
+	.string "Qual destes Pokémon não aparece\n"
 	.string "na Route 110?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2:
 	.string "PERGUNTA DO MECHADOLL 1.\p"
-	.string "Qual destes Pokémon nao é do tipo\n"
+	.string "Qual destes Pokémon não é do tipo\n"
 	.string "Water?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
 	.string "PERGUNTA DO MECHADOLL 1.\p"
-	.string "Qual destes Pokémon nao usa Leech\n"
+	.string "Qual destes Pokémon não usa Leech\n"
 	.string "Life?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:

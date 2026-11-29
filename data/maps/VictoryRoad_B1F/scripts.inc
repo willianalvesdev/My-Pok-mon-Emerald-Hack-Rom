@@ -52,7 +52,7 @@ VictoryRoad_B1F_Text_ShannonPostBattle:
 	.string "entre Pokémon e treinador cresce.$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-	.string "Este nao é o objetivo final. É só\n"
+	.string "Este não é o objetivo final. É só\n"
 	.string "o caminho até a Liga Pokémon.$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
@@ -75,7 +75,7 @@ VictoryRoad_B1F_Text_MitchellPostBattle:
 	.string "Pokémon.$"
 
 VictoryRoad_B1F_Text_HalleIntro:
-	.string "Calma, nao precisa ficar na\n"
+	.string "Calma, não precisa ficar na\n"
 	.string "defensiva! Vamos relaxar um pouco!$"
 
 VictoryRoad_B1F_Text_HalleDefeat:
@@ -83,7 +83,7 @@ VictoryRoad_B1F_Text_HalleDefeat:
 
 VictoryRoad_B1F_Text_HallePostBattle:
 	.string "É, esta é a Victory Road.\p"
-	.string "Mas nao é tao diferente dos\n"
+	.string "Mas não é tao diferente dos\n"
 	.string "caminhos que você já passou.\p"
 	.string "Tente aproveitar o resto da\n"
 	.string "viagem!$"

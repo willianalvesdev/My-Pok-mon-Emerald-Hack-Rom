@@ -16,7 +16,7 @@ gText_Birch_MainSpeech::
 	.string "brinca, trabalha e também batalha.\l"
 	.string "Mas, mesmo com toda essa\l"
 	.string "convivência, ainda tem muita coisa\l"
-	.string "que nao sabemos sobre eles. É por\l"
+	.string "que não sabemos sobre eles. É por\l"
 	.string "isso que estudo os Pokémon: pra\l"
 	.string "descobrir esses mistérios. Esse é\l"
 	.string "meu trabalho.\p"

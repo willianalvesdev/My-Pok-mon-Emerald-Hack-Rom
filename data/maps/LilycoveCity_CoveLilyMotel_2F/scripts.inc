@@ -70,7 +70,7 @@ LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
 	.string "jogo.\p"
 	.string "Ah, você ta completando uma\n"
 	.string "Pokédex?\p"
-	.string "Dá trabalho, mas nao desiste.\p"
+	.string "Dá trabalho, mas não desiste.\p"
 	.string "Quando completar, vem me mostrar!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis:

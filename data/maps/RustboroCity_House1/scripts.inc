@@ -43,11 +43,11 @@ RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
 	.string "Pokémon, por favor.$"
 
 RustboroCity_House1_Text_DoesntLookLikeMonToMe:
-	.string "Hein? Isso nao parece um\n"
+	.string "Hein? Isso não parece um\n"
 	.string "{STR_VAR_1}.$"
 
 RustboroCity_House1_Text_YouDontWantToThatsOkay:
-	.string "Se nao quiser, tudo bem. Mas meu\n"
+	.string "Se não quiser, tudo bem. Mas meu\n"
 	.string "Pokémon é fofo, viu...$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:

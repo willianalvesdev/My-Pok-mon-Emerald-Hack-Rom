@@ -16,7 +16,7 @@ MtPyre_5F_Text_AtsushiDefeat:
 	.string "Mestre... Me perdoe!$"
 
 MtPyre_5F_Text_AtsushiPostBattle:
-	.string "Enquanto eu nao melhorar, meu\n"
+	.string "Enquanto eu não melhorar, meu\n"
 	.string "mestre que descansa aqui nunca vai\l"
 	.string "encontrar a paz...$"
 

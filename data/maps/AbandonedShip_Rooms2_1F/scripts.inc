@@ -54,16 +54,16 @@ AbandonedShip_Rooms2_1F_Text_DanIntro:
 	.string "tesouros, achamos um Treinador!$"
 
 AbandonedShip_Rooms2_1F_Text_DanDefeat:
-	.string "DAN: Nao conseguíamos ganhar,\n"
+	.string "DAN: Não conseguíamos ganhar,\n"
 	.string "mesmo tendo trabalho juntos...$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostBattle:
-	.string "DAN: Nao conseguimos encontrar\n"
+	.string "DAN: Não conseguimos encontrar\n"
 	.string "nenhum tesouro... será que alguém\l"
 	.string "já os achou?$"
 
 AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons:
-	.string "DAN: Você nao tem nem dois\n"
+	.string "DAN: Você não tem nem dois\n"
 	.string "POKÉMONS, como você acha que\l"
 	.string "venceria a gente?$"
 
@@ -103,7 +103,7 @@ AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
 	.string "sempre!$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostRematch:
-	.string "DAN: Nao encontramos nenhum\n"
+	.string "DAN: Não encontramos nenhum\n"
 	.string "tesouro, ainda perdemos a\l"
 	.string "batalha...\p"
 	.string "Quero ir para casa, mas se eu\n"
@@ -111,14 +111,14 @@ AbandonedShip_Rooms2_1F_Text_DanPostRematch:
 	.string "furiosa comigo.$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons:
-	.string "DAN: Você nao tem nem dois\n"
+	.string "DAN: Você não tem nem dois\n"
 	.string "POKÉMONS, como você acha que\l"
 	.string "venceria a gente?$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchIntro:
 	.string "KIRA: Oh! Nos estrosamos denovo\p"
-	.string "Parece que você ainda nao desistiu\n"
-	.string "de procurar os tesouros nao é\l"
+	.string "Parece que você ainda não desistiu\n"
+	.string "de procurar os tesouros não é\l"
 	.string "mesmo?\p"
 	.string "Que tal uma luta? o perdedor\n"
 	.string "betinha desiste de procurar o\l"
@@ -129,7 +129,7 @@ AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat:
 	.string "novamente...$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostRematch:
-	.string "KIRA: Nao vamos embora até\n"
+	.string "KIRA: Não vamos embora até\n"
 	.string "uparmos os nossos POKéMONS e\l"
 	.string "encontrarmos os tesouros!$"
 
@@ -139,7 +139,7 @@ AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons:
 	.string "poderia vencer a gente?$"
 
 AbandonedShip_Rooms2_1F_Text_JaniIntro:
-	.string "Nadar eu posso até nao saber, mas\n"
+	.string "Nadar eu posso até não saber, mas\n"
 	.string "pra x1 eu sou fera!$"
 
 AbandonedShip_Rooms2_1F_Text_JaniDefeat:

@@ -120,12 +120,12 @@ VictoryRoad_1F_EventScript_Katelynn::
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
 	.string "WALLY: Oi, {PLAYER}!\p"
-	.string "Aposto que nao esperava me ver\n"
+	.string "Aposto que não esperava me ver\n"
 	.string "aqui!\p"
 	.string "Cheguei até aqui graças a você.\n"
 	.string "Perder aquela batalha me fez ficar\l"
 	.string "mais forte, {PLAYER}!\p"
-	.string "Mas nao vou perder de novo!\p"
+	.string "Mas não vou perder de novo!\p"
 	.string "Vou vencer pelos Pokémon que me\n"
 	.string "deram coragem e força!\p"
 	.string "Ta bom... Lá vou eu!$"
@@ -135,7 +135,7 @@ VictoryRoad_1F_Text_WallyEntranceDefeat:
 	.string "{PLAYER}!$"
 
 VictoryRoad_1F_Text_WallyPostEntranceBattle:
-	.string "WALLY: Nao consegui vencer hoje,\n"
+	.string "WALLY: Não consegui vencer hoje,\n"
 	.string "{PLAYER}, mas um dia vou alcançar\l"
 	.string "você!$"
 
@@ -151,7 +151,7 @@ VictoryRoad_1F_Text_WallyDefeat:
 	.string "{PLAYER}!$"
 
 VictoryRoad_1F_Text_WallyPostBattle:
-	.string "WALLY: Nao consegui vencer desta\n"
+	.string "WALLY: Não consegui vencer desta\n"
 	.string "vez também... Mas um dia vou\l"
 	.string "alcançar você, {PLAYER}...\p"
 	.string "E desafiar a Liga Pokémon!$"
@@ -178,7 +178,7 @@ VictoryRoad_1F_Text_AlbertDefeat:
 
 VictoryRoad_1F_Text_AlbertPostBattle:
 	.string "Perdi aqui...\p"
-	.string "Isso quer dizer que ainda nao tô\n"
+	.string "Isso quer dizer que ainda não tô\n"
 	.string "pronto pra ser campeao...$"
 
 VictoryRoad_1F_Text_HopeIntro:

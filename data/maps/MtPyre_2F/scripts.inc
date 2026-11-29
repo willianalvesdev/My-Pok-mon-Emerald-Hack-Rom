@@ -83,7 +83,7 @@ MtPyre_2F_Text_LukePostBattle:
 MtPyre_2F_Text_LukeNotEnoughMons:
 	.string "LUKE: Se quiser enfrentar a gente,\n"
 	.string "traga mais Pokémon.\p"
-	.string "Senao nao vou conseguir mostrar\n"
+	.string "Senao não vou conseguir mostrar\n"
 	.string "pra minha garota como sou bom!$"
 
 MtPyre_2F_Text_DezIntro:

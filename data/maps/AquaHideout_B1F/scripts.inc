@@ -112,7 +112,7 @@ AquaHideout_B1F_Text_Grunt2Intro:
 	.string "PASSAR POR CIMA DO MEU CADÁVER!$"
 
 AquaHideout_B1F_Text_Grunt2Defeat:
-	.string "Eu nao acredito que perdi pra\n"
+	.string "Eu não acredito que perdi pra\n"
 	.string "você...$"
 
 AquaHideout_B1F_Text_Grunt2PostBattle:
@@ -160,4 +160,4 @@ AquaHideout_B1F_Text_Grunt7Defeat:
 AquaHideout_B1F_Text_Grunt7PostBattle:
 	.string "Com um uniforme maneiro desse,\n"
 	.string "continuo maneiro mesmo depois de\l"
-	.string "uma derrota, nao acha?$"
+	.string "uma derrota, não acha?$"

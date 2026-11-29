@@ -26,14 +26,14 @@ MoveRelearner_Text_ChoosePkmn:
 	.string "Escolha seu Pokémon.$"
 
 MoveRelearner_Text_HaveNoPkmn:
-	.string "Você nao tem Pokémon.$"
+	.string "Você não tem Pokémon.$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
-	.string "Desculpa... Mas ovo nao aprende\n"
+	.string "Desculpa... Mas ovo não aprende\n"
 	.string "golpes.$"
 
 MoveRelearner_Text_CantTeachMoveToPkmn:
-	.string "Desculpa... Nao tenho nenhum golpe\n"
+	.string "Desculpa... Não tenho nenhum golpe\n"
 	.string "que esse Pokémon possa aprender.$"
 
 MoveRelearner_Text_LevelUpMoveLWR::

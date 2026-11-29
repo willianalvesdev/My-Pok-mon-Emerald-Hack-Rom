@@ -282,7 +282,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner:
 	.string "parceria.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner:
-	.string "{PLAYER}, você ainda nao encontrou\n"
+	.string "{PLAYER}, você ainda não encontrou\n"
 	.string "ninguém para formar uma parceria.\p"
 	.string "Quer parar de procurar e voltar ao\n"
 	.string "balcao?$"
@@ -370,7 +370,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept::
 	.string "Uhuu!\p"
 	.string "Ah... Desculpa... Agora estou\n"
 	.string "chorando de alegria...\p"
-	.string "Vou fazer a inscriçao! Nao sai\n"
+	.string "Vou fazer a inscriçao! Não sai\n"
 	.string "daqui!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Reject::
@@ -448,12 +448,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon2Ask::
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Accept::
 	.string "Sério? Nem acredito! Você vai\n"
 	.string "mesmo fazer uma parceria comigo!\l"
-	.string "Eu... Nao vou te decepcionar!\p"
+	.string "Eu... Não vou te decepcionar!\p"
 	.string "É... Se estiver tudo bem mesmo,\n"
 	.string "vou fazer a inscriçao agora!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Reject::
-	.string "Ah... Eu já achava que nao era bom\n"
+	.string "Ah... Eu já achava que não era bom\n"
 	.string "o bastante...$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Intro::
@@ -589,7 +589,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Accept::
 	.string "inscriçao agora!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Reject::
-	.string "Buaaa! Você nao tem dó? Mas isso\n"
+	.string "Buaaa! Você não tem dó? Mas isso\n"
 	.string "te deixa ainda mais legal...$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Intro::
@@ -606,7 +606,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon2Ask::
 	.string "e um {STR_VAR_2} que domina\n"
 	.string "{STR_VAR_1}.\p"
 	.string "Bom, né? Você vai fazer uma\n"
-	.string "parceria comigo, nao vai?$"
+	.string "parceria comigo, não vai?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Accept::
 	.string "Beleza, ótimo! Vou fazer a\n"
@@ -650,7 +650,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject::
 	.string "Ah, que frieza! Vou ter que\n"
 	.string "derrubar a BATTLE TOWER por causa\l"
 	.string "disso!\p"
-	.string "Claro que nao vou!$"
+	.string "Claro que não vou!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro::
 	.string "Ei, estou no ritmo, pronto pra\n"
@@ -685,7 +685,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Reject::
 	.string "você me deixa na tristeza!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Intro::
-	.string "Uhuu! Ei, nao corre! Eu só estava\n"
+	.string "Uhuu! Ei, não corre! Eu só estava\n"
 	.string "brincando!\p"
 	.string "Oi! Sou {STR_VAR_3}! Sou o\n"
 	.string "aprendiz número {STR_VAR_2} de\l"
@@ -743,7 +743,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Accept::
 	.string "Espera enquanto faço a inscriçao.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Reject::
-	.string "Ah, nao quer? {PLAYER}, acho que a\n"
+	.string "Ah, não quer? {PLAYER}, acho que a\n"
 	.string "gente formaria uma boa equipe.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Intro::
@@ -770,7 +770,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Accept::
 	.string "Vou fazer a inscriçao.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Reject::
-	.string "Ah, por favor, nao diga nao! Já\n"
+	.string "Ah, por favor, não diga nao! Já\n"
 	.string "estou sem jeito o bastante...$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Intro::
@@ -793,7 +793,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon2Ask::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Accept::
 	.string "Você aceita mesmo? Seria horrível\n"
-	.string "se nao aceitasse.\p"
+	.string "se não aceitasse.\p"
 	.string "Mas, já que aceitou, está tudo\n"
 	.string "certo. Vou fazer nossa inscriçao.$"
 
@@ -935,7 +935,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyReject::
 	.string "Tenho certeza de que vai se\n"
-	.string "arrepender de nao fazer uma\l"
+	.string "arrepender de não fazer uma\l"
 	.string "parceria comigo.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro::
@@ -980,7 +980,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherReject::
 	.string "Ah, meus Pokémon sao ótimos.\n"
-	.string "Espero que nao se arrependa!$"
+	.string "Espero que não se arrependa!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro::
 	.string "Bom dia! Sou o estudante\n"
@@ -1230,7 +1230,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMReject::
 	.string "Meus Pokémon sao fortes de\n"
-	.string "verdade... Que pena que nao quer\l"
+	.string "verdade... Que pena que não quer\l"
 	.string "se juntar a mim.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristIntro::
@@ -1299,7 +1299,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMReject::
 	.string "Meus Pokémon sao de primeira...\n"
-	.string "Pena que você nao percebe isso.$"
+	.string "Pena que você não percebe isso.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro::
 	.string "Hum! Sou {STR_VAR_1}, um\n"
@@ -1409,7 +1409,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyAccept::
 	.string "Oba! Vou fazer a inscriçao!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyReject::
-	.string "Você vai se arrepender de nao ter\n"
+	.string "Você vai se arrepender de não ter\n"
 	.string "meus Pokémon fortes ao seu lado!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyIntro::
@@ -1457,7 +1457,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacReject::
 	.string "Com os Pokémon que encontrei, a\n"
-	.string "gente nao perderia...$"
+	.string "gente não perderia...$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorIntro::
 	.string "Ei, marujo! Sou o marinheiro\n"
@@ -1471,7 +1471,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon1::
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon2Ask::
 	.string "um {STR_VAR_2} com\n"
 	.string "{STR_VAR_1}!\p"
-	.string "Você nao vai me recusar, claro.\n"
+	.string "Você não vai me recusar, claro.\n"
 	.string "Vamos formar uma parceria, né?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorAccept::
@@ -1503,7 +1503,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept::
 	.string "inscriçao.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorReject::
-	.string "Poxa, que chato. Você nao dá valor\n"
+	.string "Poxa, que chato. Você não dá valor\n"
 	.string "aos meus Pokémon.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro::
@@ -1665,7 +1665,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacReject::
 	.string "Meus Pokémon sao ferozes! Depois\n"
-	.string "nao diga que eu nao avisei!$"
+	.string "nao diga que eu não avisei!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro::
 	.string "Ei! Sou {STR_VAR_1}, o\n"

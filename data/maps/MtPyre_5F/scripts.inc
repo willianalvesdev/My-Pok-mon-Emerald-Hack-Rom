@@ -14,10 +14,10 @@ MtPyre_4F_Text_TashaIntro:
 	.string "Quando tô aqui, tremo de medo...$"
 
 MtPyre_4F_Text_TashaDefeat:
-	.string "Perder... Eu nao gosto...$"
+	.string "Perder... Eu não gosto...$"
 
 MtPyre_4F_Text_TashaPostBattle:
 	.string "Quero ver coisas assustadoras...\n"
 	.string "Nao consigo ir embora...\p"
-	.string "Fica... Você nao quer ficar comigo?$"
+	.string "Fica... Você não quer ficar comigo?$"
 

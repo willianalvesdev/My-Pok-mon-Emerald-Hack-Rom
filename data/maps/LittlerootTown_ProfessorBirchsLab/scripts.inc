@@ -666,12 +666,12 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork:
 	.string "Pesquisa de campo é quando você\n"
 	.string "estuda os Pokémon onde eles vivem,\l"
 	.string "no mato ou nas montanhas.\p"
-	.string "O professor nao gosta de ficar\n"
+	.string "O professor não gosta de ficar\n"
 	.string "preso numa mesa. Prefere ver as\l"
 	.string "coisas de perto a ler sobre elas.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchIsntOneForDeskWork:
-	.string "O professor nao gosta de ficar\n"
+	.string "O professor não gosta de ficar\n"
 	.string "preso numa mesa.\p"
 	.string "Prefere ver as coisas de perto a\n"
 	.string "ler sobre elas.$"
@@ -685,7 +685,7 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
 	.string "PROF. BIRCH: Entao, {PLAYER}{KUN}...\p"
 	.string "Seu pai já me falou muito de você.\p"
-	.string "Sei que ainda nao tinha seu próprio\n"
+	.string "Sei que ainda não tinha seu próprio\n"
 	.string "Pokémon, mas mandou muito bem\l"
 	.string "naquela batalha!\p"
 	.string "Puxou seu pai mesmo!\p"
@@ -703,7 +703,7 @@ LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:
 	.string "ótimo treinador.\p"
 	.string "{RIVAL} também estuda Pokémon e\n"
 	.string "me ajuda nas pesquisas.\p"
-	.string "{PLAYER}{KUN}, nao acha uma boa ir\n"
+	.string "{PLAYER}{KUN}, não acha uma boa ir\n"
 	.string "conhecer {RIVAL}?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou:
@@ -713,7 +713,7 @@ LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou:
 	.string "é ser um treinador.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay:
-	.string "PROF. BIRCH: Ah, nao fala assim.\n"
+	.string "PROF. BIRCH: Ah, não fala assim.\n"
 	.string "Vai conhecer meu filho.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome:
@@ -803,7 +803,7 @@ LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine:
 
 LittlerootTown_ProfessorBirchsLab_Text_PCUsedForResearch:
 	.string "É um PC usado nas pesquisas.\n"
-	.string "Melhor nao mexer.$"
+	.string "Melhor não mexer.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CrammedWithBooksOnPokemon:
 	.string "Está cheio de livros sobre\n"
@@ -853,7 +853,7 @@ LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
 	.string "PROF. BIRCH: Você chegou ao posto\n"
 	.string "de campeao, mas sua jornada ainda\l"
 	.string "nao acabou.\p"
-	.string "O caminho dos Pokémon nao tem fim.\p"
+	.string "O caminho dos Pokémon não tem fim.\p"
 	.string "Em algum lugar, tem um pedaço de\n"
 	.string "mato esperando por você!$"
 
@@ -927,8 +927,8 @@ LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter:
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting:
 	.string "PROF. BIRCH: Escuta, {PLAYER}{KUN}. Você\n"
 	.string "completou a Pokédex de Hoenn, mas\l"
-	.string "sua jornada ainda nao acabou.\p"
-	.string "O caminho dos Pokémon nao tem fim.\p"
+	.string "sua jornada ainda não acabou.\p"
+	.string "O caminho dos Pokémon não tem fim.\p"
 	.string "Em algum lugar, tem um pedaço de\n"
 	.string "mato esperando por você!$"
 

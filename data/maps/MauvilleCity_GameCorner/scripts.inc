@@ -597,14 +597,14 @@ MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
 	.string "moedas!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
-	.string "Hum... Parece que você nao tem\n"
+	.string "Hum... Parece que você não tem\n"
 	.string "dinheiro suficiente...$"
 
 MauvilleCity_GameCorner_Text_CoinCaseIsFull:
 	.string "Opa, sua Coin Case ta cheia.$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-	.string "Ah, entao nao precisa de moedas?\n"
+	.string "Ah, entao não precisa de moedas?\n"
 	.string "Boa sorte na aventura!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
@@ -648,7 +648,7 @@ MauvilleCity_GameCorner_Text_SendToYourHomePC:
 	.string "sua casa.$"
 
 MauvilleCity_GameCorner_Text_NotEnoughCoins:
-	.string "Você nao tem moedas suficientes.$"
+	.string "Você não tem moedas suficientes.$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
@@ -668,7 +668,7 @@ MauvilleCity_GameCorner_Text_HereYouGo:
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
-	.string "Ah, você nao consegue carregar\n"
+	.string "Ah, você não consegue carregar\n"
 	.string "mais que isso.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
@@ -680,10 +680,10 @@ MauvilleCity_GameCorner_Text_HereYouGo2:
 	.string "Aqui está!$"
 
 MauvilleCity_GameCorner_Text_YouWantItButNotNow:
-	.string "Hein? Você quer, mas nao agora?$"
+	.string "Hein? Você quer, mas não agora?$"
 
 MauvilleCity_GameCorner_Text_DontBeNegative:
-	.string "Ah, nao precisa recusar! Pode\n"
+	.string "Ah, não precisa recusar! Pode\n"
 	.string "ficar com isto!$"
 
 MauvilleCity_GameCorner_Text_CantWinJackpot:
@@ -697,7 +697,7 @@ MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor:
 	.string "tem uma. Vai falar com ela!$"
 
 MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:
-	.string "Minha sorte nao vai durar pra\n"
+	.string "Minha sorte não vai durar pra\n"
 	.string "sempre. Já deu pra mim.\p"
 	.string "Toma umas moedas!$"
 
@@ -723,7 +723,7 @@ MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
 	.string "no cassino.$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-	.string "Essa roleta nao é fácil...\p"
+	.string "Essa roleta não é fácil...\p"
 	.string "Ganhar ou perder depende só da\n"
 	.string "sorte.$"
 
@@ -747,6 +747,6 @@ MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
 	.string "bem difícil conseguir.$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-	.string "Você nao pode jogar sem uma Coin\n"
+	.string "Você não pode jogar sem uma Coin\n"
 	.string "Case.$"
 

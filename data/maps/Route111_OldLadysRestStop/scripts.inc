@@ -29,7 +29,7 @@ Route111_OldLadysRestStop_EventScript_DeclineRest::
 	end
 
 Route111_OldLadysRestStop_Text_RestUpHere:
-	.string "Ah, meu bem, seus Pokémon nao tao\n"
+	.string "Ah, meu bem, seus Pokémon não tao\n"
 	.string "exaustos?\p"
 	.string "Se quiser, descanse aqui. É uma\n"
 	.string "boa ideia!$"
@@ -45,6 +45,6 @@ Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest:
 	.string "fazer bem.$"
 
 Route111_OldLadysRestStop_Text_DontNeedToBeShy:
-	.string "Ah, é? Nao precisa ficar com\n"
+	.string "Ah, é? Não precisa ficar com\n"
 	.string "vergonha.$"
 

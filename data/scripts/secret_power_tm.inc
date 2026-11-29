@@ -14,7 +14,7 @@ Route111_Text_ExplainSecretPower:
 	.string "Lá dentro tem espaço pra colocar\n"
 	.string "suas coisas favoritas. Vai ser seu\l"
 	.string "quarto secreto, uma base secreta!\p"
-	.string "Faça uma também. Nao precisa ser\n"
+	.string "Faça uma também. Não precisa ser\n"
 	.string "numa árvore. Experimente usar\l"
 	.string "Secret Power em pequenas marcas\l"
 	.string "nas paredes de pedra.\p"
@@ -22,11 +22,11 @@ Route111_Text_ExplainSecretPower:
 	.string "mais!$"
 
 Route111_Text_DontWantThis:
-	.string "Ah, nao quer? Se mudar de ideia,\n"
+	.string "Ah, não quer? Se mudar de ideia,\n"
 	.string "me avise, ta?$"
 
 Route111_Text_DontHaveAnyRoom:
-	.string "Você nao tem espaço pra isto.\p"
+	.string "Você não tem espaço pra isto.\p"
 	.string "Vou guardar aqui. Volte depois pra\n"
 	.string "pegar, ta?$"
 

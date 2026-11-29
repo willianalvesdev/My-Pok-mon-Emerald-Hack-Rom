@@ -37,7 +37,7 @@ DewfordTown_House2_Text_WantYouToHaveSilkScarf:
 
 DewfordTown_House2_Text_NoRoom:
 	.string "Ah, ta sem espaço?\p"
-	.string "Escuta bem, esse SCARF nao pode\n"
+	.string "Escuta bem, esse SCARF não pode\n"
 	.string "faltar! Eu venderia todos os meus\l"
 	.string "itens pra conseguir um!$"
 

@@ -144,7 +144,7 @@ Route121_SafariZoneEntrance_Text_PlayAnotherTime:
 	.string "hora!$"
 
 Route121_SafariZoneEntrance_Text_NotEnoughMoney:
-	.string "Desculpa, você nao tem dinheiro\n"
+	.string "Desculpa, você não tem dinheiro\n"
 	.string "suficiente.$"
 
 Route121_SafariZoneEntrance_Text_ThatWillBe500Please:
@@ -167,7 +167,7 @@ Route121_SafariZoneEntrance_Text_PCIsFull:
 	.string "cheia.$"
 
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
-	.string "Com licença! Você nao tem uma\n"
+	.string "Com licença! Você não tem uma\n"
 	.string "caixa de {POKEBLOCK}.\p"
 	.string "Seu passeio rende mais usando\n"
 	.string "{POKEBLOCK}S.\p"
@@ -253,7 +253,7 @@ SafariZone_RestHouse_Text_PsychicM:
 	.string "Com {POKEBLOCK}S, os Pokémon\n"
 	.string "selvagens demoram mais pra fugir.\p"
 	.string "Nao adianta muito dar {POKEBLOCK}S\n"
-	.string "pros que já nao fogem fácil.$"
+	.string "pros que já não fogem fácil.$"
 
 SafariZone_RestHouse_Text_FatMan:
 	.string "Se colocar um {POKEBLOCK} no\n"
@@ -298,6 +298,6 @@ SafariZone_Northeast_Text_Woman:
 	.string "Onde será?$"
 
 SafariZone_Northeast_Text_Girl:
-	.string "Ah, nao consigo capturar nada!\p"
+	.string "Ah, não consigo capturar nada!\p"
 	.string "Se continuar assim, vou desperdiçar\n"
 	.string "o dinheiro da entrada!$"

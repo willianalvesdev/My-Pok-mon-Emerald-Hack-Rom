@@ -250,7 +250,7 @@ BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
 	.string "do Desafio de Trocas.\p"
 	.string "Você está no caminho certo, mas\n"
 	.string "ainda precisa abrir a cabeça!\p"
-	.string "Escuta só: conhecimento nao vem\n"
+	.string "Escuta só: conhecimento não vem\n"
 	.string "só dos livros ou dos estudos.\p"
 	.string "Só ficar nisso... Pode até nao\n"
 	.string "servir pra nada!\p"

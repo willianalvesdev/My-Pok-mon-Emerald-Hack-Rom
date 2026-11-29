@@ -355,7 +355,7 @@ TrainerHill_Entrance_Text_ExplainTrainerHill:
 	.string "Os melhores tempos ficam no\n"
 	.string "quadro. Tente competir com seus\l"
 	.string "amigos.\p"
-	.string "As batalhas do caminho nao dao\n"
+	.string "As batalhas do caminho não dao\n"
 	.string "experiência nem dinheiro.$"
 
 @ Unused
@@ -366,12 +366,12 @@ TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
 	.string "Hum! Hum! Finalmente chegou!\p"
-	.string "Espera, nao fala! Sei por que veio\n"
+	.string "Espera, não fala! Sei por que veio\n"
 	.string "até aqui sozinho!\p"
 	.string "Você queria conhecer o dono de\n"
 	.string "Trainer Hill porque quer formar uma\l"
 	.string "dupla comigo! Uhuu!\p"
-	.string "Hein? Nao era isso?\p"
+	.string "Hein? Não era isso?\p"
 	.string "Bom, vi suas batalhas na subida.\n"
 	.string "Foram maravilhosas! Bravo!$"
 
@@ -385,7 +385,7 @@ TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
 
 TrainerHill_Roof_Text_GotHereMarvelouslyQuickly:
 	.string "Espera! Você chegou muito rápido!\p"
-	.string "Que ótimo! Nao precisava correr\n"
+	.string "Que ótimo! Não precisava correr\n"
 	.string "tanto pra me ver!\p"
 	.string "Fico feliz demais. Vou pedir pra\n"
 	.string "atualizarem o quadro de tempos!$"

@@ -65,7 +65,7 @@ SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep:
 	.string "Você combina com a Team Magma.\p"
 	.string "Falando neles, ouviram dizer que\n"
 	.string "apareceram perto de Mossdeep.\l"
-	.string "Aquele bando nao combina nada com\l"
+	.string "Aquele bando não combina nada com\l"
 	.string "o mar!$"
 
 SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort:
@@ -75,6 +75,6 @@ SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort:
 	.string "Você combina com a Team Magma.\p"
 	.string "Falando neles, ouviram dizer que\n"
 	.string "apareceram perto de Mossdeep.\l"
-	.string "Aquele bando nao combina nada com\l"
+	.string "Aquele bando não combina nada com\l"
 	.string "o mar!$"
 

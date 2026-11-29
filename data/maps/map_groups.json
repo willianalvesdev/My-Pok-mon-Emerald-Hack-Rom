@@ -630,7 +630,9 @@
     "NavelRock_Bottom",
     "TrainerHill_Elevator",
     "DreamIsland_Shore",
-    "DreamIsland_Forest"
+    "DreamIsland_Forest",
+    "FlowerParadise",
+    "FullMoon_Shore"
   ],
   "gMapGroup_IndoorRoute104Prototype": [
     "Route104_Prototype",

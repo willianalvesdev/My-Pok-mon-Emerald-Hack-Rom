@@ -273,11 +273,11 @@ SlateportCity_BattleTentLobby_EventScript_ExitRules::
 	end
 
 SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe:
-	.string "Cara, nao achei nenhum Pokémon que\n"
+	.string "Cara, não achei nenhum Pokémon que\n"
 	.string "combinasse comigo.\p"
 	.string "Fui reclamar com o sujeito ali e\n"
 	.string "ele nem me ouviu! Que droga!\p"
-	.string "Ei, você! Nao fala nada. Só pega\n"
+	.string "Ei, você! Não fala nada. Só pega\n"
 	.string "isto!$"
 
 SlateportCity_BattleTentLobby_Text_ExplainTorment:
@@ -285,7 +285,7 @@ SlateportCity_BattleTentLobby_Text_ExplainTorment:
 	.string "Ta me ouvindo?\p"
 	.string "Ela impede o outro de usar o mesmo\n"
 	.string "golpe duas vezes seguidas.\p"
-	.string "E nao tô tentando atormentar\n"
+	.string "E não tô tentando atormentar\n"
 	.string "você, ta?$"
 
 SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons:

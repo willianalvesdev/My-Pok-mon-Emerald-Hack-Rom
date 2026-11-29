@@ -149,7 +149,7 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "STEVEN: {PLAYER}{KUN}...\p"
-	.string "Como pode ver, nao tem muita coisa\n"
+	.string "Como pode ver, não tem muita coisa\n"
 	.string "aqui, mas é minha casa.\p"
 	.string "Obrigado por tudo. Quero dar a\n"
 	.string "você a HM Dive.\p"
@@ -162,7 +162,7 @@ MossdeepCity_StevensHouse_Text_ExplainDive:
 	.string "Use Dive nessas partes profundas\n"
 	.string "pra descer até o fundo do mar.\p"
 	.string "Pra voltar, use Dive de novo.\p"
-	.string "Mas tem lugares onde nao é\n"
+	.string "Mas tem lugares onde não é\n"
 	.string "possível subir.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
