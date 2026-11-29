@@ -99,8 +99,7 @@ static u16 TryDoPokedexScroll(u16, u16);
 static void UpdateSelectedMonSpriteId(void);
 static bool8 TryDoInfoScreenScroll(void);
 static u8 ClearMonSprites(void);
-static u16 GetPokemonSpriteToDisplay(u16);
-static u32 CreatePokedexMonSprite(u16, s16, s16);
+static void CreatePokedexListMonSprite(u16 index, s16 x, s16 yOffset);
 static void CreateInterfaceSprites(u8);
 static void SpriteCB_Scrollbar(struct Sprite *sprite);
 static void SpriteCB_ScrollArrow(struct Sprite *sprite);
@@ -2415,8 +2414,6 @@ void ClearMonListEntry(u8 x, u8 y, u16 unused)
 void CreateMonSpritesAtPos(u16 selectedMon, u16 ignored)
 {
     u8 i;
-    u16 dexNum;
-    u8 spriteId;
     u32 scrollingMonX = 0x60;
     if (POKEDEX_PLUS_HGSS)
         scrollingMonX = 0x92;
@@ -2427,32 +2424,9 @@ void CreateMonSpritesAtPos(u16 selectedMon, u16 ignored)
         sPokedexView->monSpriteIds[i] = 0xFFFF;
     sPokedexView->selectedMonSpriteId = 0xFFFF;
 
-    // Create top mon sprite
-    dexNum = GetPokemonSpriteToDisplay(selectedMon - 1);
-    if (dexNum != 0xFFFF)
-    {
-        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
-        gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
-        gSprites[spriteId].data[5] = -32;
-    }
-
-    // Create mid mon sprite
-    dexNum = GetPokemonSpriteToDisplay(selectedMon);
-    if (dexNum != 0xFFFF)
-    {
-        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
-        gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
-        gSprites[spriteId].data[5] = 0;
-    }
-
-    // Create bottom mon sprite
-    dexNum = GetPokemonSpriteToDisplay(selectedMon + 1);
-    if (dexNum != 0xFFFF)
-    {
-        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
-        gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
-        gSprites[spriteId].data[5] = 32;
-    }
+    CreatePokedexListMonSprite(selectedMon - 1, scrollingMonX, -32);
+    CreatePokedexListMonSprite(selectedMon, scrollingMonX, 0);
+    CreatePokedexListMonSprite(selectedMon + 1, scrollingMonX, 32);
 
     CreateMonListEntry(0, selectedMon, ignored);
     SetGpuReg(REG_OFFSET_BG2VOFS, sPokedexView->initialVOffset);
@@ -2505,8 +2479,6 @@ static bool8 UpdateDexListScroll(u8 direction, u8 monMoveIncrement, u8 scrollTim
 
 static void CreateScrollingPokemonSprite(u8 direction, u16 selectedMon)
 {
-    u16 dexNum;
-    u8 spriteId;
     u32 scrollingMonX = 0x60;
     if (POKEDEX_PLUS_HGSS)
         scrollingMonX = 0x92;
@@ -2515,26 +2487,14 @@ static void CreateScrollingPokemonSprite(u8 direction, u16 selectedMon)
     switch (direction)
     {
     case 1: // up
-        dexNum = GetPokemonSpriteToDisplay(selectedMon - 1);
-        if (dexNum != 0xFFFF)
-        {
-            spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
-            gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
-            gSprites[spriteId].data[5] = -64;
-        }
+        CreatePokedexListMonSprite(selectedMon - 1, scrollingMonX, -64);
         if (sPokedexView->listVOffset > 0)
             sPokedexView->listVOffset--;
         else
             sPokedexView->listVOffset = LIST_SCROLL_STEP - 1;
         break;
     case 2: // down
-        dexNum = GetPokemonSpriteToDisplay(selectedMon + 1);
-        if (dexNum != 0xFFFF)
-        {
-            spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
-            gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
-            gSprites[spriteId].data[5] = 64;
-        }
+        CreatePokedexListMonSprite(selectedMon + 1, scrollingMonX, 64);
         if (sPokedexView->listVOffset < LIST_SCROLL_STEP - 1)
             sPokedexView->listVOffset++;
         else
@@ -2703,36 +2663,37 @@ static u8 ClearMonSprites(void)
     return FALSE;
 }
 
-static u16 GetPokemonSpriteToDisplay(u16 index)
+static void CreatePokedexListMonSprite(u16 index, s16 x, s16 yOffset)
 {
-    if (index >= NATIONAL_DEX_COUNT || sPokedexView->pokedexList[index].dexNum == 0xFFFF)
-        return 0xFFFF;
-    else if (sPokedexView->pokedexList[index].seen)
-        return sPokedexView->pokedexList[index].dexNum;
-    else
-        return 0;
-}
+    if (index >= NATIONAL_DEX_COUNT)
+        return;
 
-static u32 CreatePokedexMonSprite(u16 num, s16 x, s16 y)
-{
-    u8 i;
+    const struct PokedexListItem *entry = &sPokedexView->pokedexList[index];
+    if (entry->dexNum == 0xFFFF)
+        return;
 
-    for (i = 0; i < MAX_MONS_ON_SCREEN; i++)
+    for (u8 i = 0; i < MAX_MONS_ON_SCREEN; i++)
     {
         if (sPokedexView->monSpriteIds[i] == 0xFFFF)
         {
-            u8 spriteId = CreateMonSpriteFromNationalDexNumber(num, x, y, i);
+            u16 spriteId = CreateMonSpriteFromNationalDexNumber(entry->dexNum, x, 0x50, i);
+            if (spriteId >= MAX_SPRITES)
+                return;
 
-            gSprites[spriteId].oam.affineMode = ST_OAM_AFFINE_NORMAL;
-            gSprites[spriteId].oam.priority = 3;
-            gSprites[spriteId].data[0] = 0;
-            gSprites[spriteId].data[1] = i;
-            gSprites[spriteId].data[2] = NationalPokedexNumToSpeciesForm(num);
+            struct Sprite *sprite = &gSprites[spriteId];
+            sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
+            sprite->oam.priority = 3;
+            sprite->data[0] = 0;
+            sprite->data[1] = i;
+            sprite->data[2] = NationalPokedexNumToSpeciesForm(entry->dexNum);
+            sprite->data[5] = yOffset;
+            sprite->callback = SpriteCB_PokedexListMonSprite;
             sPokedexView->monSpriteIds[i] = spriteId;
-            return spriteId;
+            if (!entry->seen)
+                LoadSpriteSilhouettePalette(spriteId);
+            return;
         }
     }
-    return 0xFFFF;
 }
 
 #define sIsDownArrow data[1]
