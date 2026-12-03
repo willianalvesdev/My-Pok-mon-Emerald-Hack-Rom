@@ -72,10 +72,10 @@ static const u8 sText_EmptyString4[] = _("");
 const u8 gText_PkmnShroudedInMist[] = _("{B_ATK_NAME_WITH_PREFIX} se cobriu com uma névoa protetora!");
 const u8 gText_PkmnGettingPumped[] = _("{B_DEF_NAME_WITH_PREFIX} está se preparando!");
 const u8 gText_PkmnsXPreventsSwitching[] = _("{B_BUFF1} impede a troca com a habilidade {B_LAST_ABILITY}!\p");
-const u8 gText_StatSharply[] = _(" Veja só");
+const u8 gText_StatSharply[] = _(" muito");
 const u8 gText_StatRose[] = _("sobe!");
 const u8 gText_StatFell[] = _("cai!");
-const u8 gText_DefendersStatRose[] = _("O atributo {B_BUFF1} de {B_DEF_NAME_WITH_PREFIX} aumentou{B_BUFF2}!");
+const u8 gText_DefendersStatRose[] = _("{B_BUFF1} de {B_DEF_NAME}\naumentou{B_BUFF2}!");
 static const u8 sText_GotAwaySafely[] = _("{PLAY_SE SE_FLEE}Você escapou em segurança!\p");
 static const u8 sText_PlayerDefeatedLinkTrainer[] = _("Você venceu {B_LINK_OPPONENT1_NAME}!");
 static const u8 sText_TwoLinkTrainersDefeated[] = _("Você venceu {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME}!");
@@ -186,7 +186,7 @@ static const u8 sText_TwoInGameTrainersDefeated[] = _("Você venceu {B_TRAINER1_
 
 // New battle strings.
 const u8 gText_drastically[] = _(" extremamente");
-const u8 gText_severely[] = _("muito ");
+const u8 gText_severely[] = _(" drasticamente");
 static const u8 sText_TerrainReturnedToNormal[] = _("O terreno voltou ao normal!"); // Unused
 
 const u8 *const gBattleStringsTable[STRINGID_COUNT] =
@@ -237,8 +237,8 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_PKMNISPARALYZED]                      = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} não conseguiu se mover por causa da paralisia!"),
     [STRINGID_PKMNISALREADYPARALYZED]               = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} já está paralisado!"),
     [STRINGID_PKMNHEALEDPARALYSIS]                  = COMPOUND_STRING("{B_DEF_NAME_WITH_PREFIX} se recuperou da paralisia!"),
-    [STRINGID_STATSWONTINCREASE]                    = COMPOUND_STRING("O atributo {B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} não pode subir mais!"),
-    [STRINGID_STATSWONTDECREASE]                    = COMPOUND_STRING("O atributo {B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} não pode cair mais!"),
+    [STRINGID_STATSWONTINCREASE]                    = COMPOUND_STRING("{B_BUFF1} de {B_SCR_NAME}\nnão pode subir mais!"),
+    [STRINGID_STATSWONTDECREASE]                    = COMPOUND_STRING("{B_BUFF1} de {B_SCR_NAME}\nnão pode cair mais!"),
     [STRINGID_PKMNISCONFUSED]                       = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} está confuso!"),
     [STRINGID_PKMNHEALEDCONFUSION]                  = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} saiu da confusão!"),
     [STRINGID_PKMNWASCONFUSED]                      = COMPOUND_STRING("{B_EFF_NAME_WITH_PREFIX} ficou confuso!"),
@@ -373,13 +373,13 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_PKMNPREVENTSCONFUSIONWITH]            = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} não pode ficar confuso!"),
     [STRINGID_PKMNRAISEDFIREPOWERWITH]              = COMPOUND_STRING("Os golpes de Fogo de {B_SCR_NAME_WITH_PREFIX} ficaram mais fortes!"),
     [STRINGID_PKMNANCHORSITSELFWITH]                = COMPOUND_STRING("{B_EFF_NAME_WITH_PREFIX} está preso no lugar pelas ventosas!"),
-    [STRINGID_PKMNPREVENTSSTATLOSSWITH]             = COMPOUND_STRING("Os atributos de {B_SCR_NAME_WITH_PREFIX} não caíram!"),
+    [STRINGID_PKMNPREVENTSSTATLOSSWITH]             = COMPOUND_STRING("Os atributos de {B_SCR_NAME}\nnão caíram!"),
     [STRINGID_PKMNHURTSWITH]                        = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} sofreu dano de {B_BUFF1} de {B_DEF_NAME_WITH_PREFIX2}!"),
     [STRINGID_PKMNTRACED]                           = COMPOUND_STRING("Copiou {B_BUFF2} de {B_BUFF1} com Trace!"),
     [STRINGID_STATSHARPLY]                          = gText_StatSharply,
-    [STRINGID_STATHARSHLY]                          = COMPOUND_STRING("Naooooo "),
-    [STRINGID_STATROSE]                             = COMPOUND_STRING("O atributo {B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} aumentou{B_BUFF2}!"),
-    [STRINGID_STATFELL]                             = COMPOUND_STRING("O atributo {B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} {B_BUFF2}caiu!"),
+    [STRINGID_STATHARSHLY]                          = COMPOUND_STRING(" muito"),
+    [STRINGID_STATROSE]                             = COMPOUND_STRING("{B_BUFF1} de {B_SCR_NAME}\naumentou{B_BUFF2}!"),
+    [STRINGID_STATFELL]                             = COMPOUND_STRING("{B_BUFF1} de {B_SCR_NAME}\ncaiu{B_BUFF2}!"),
     [STRINGID_CRITICALHIT]                          = COMPOUND_STRING("Acerto crítico!"),
     [STRINGID_ONEHITKO]                             = COMPOUND_STRING("Nocaute em um golpe!"),
     [STRINGID_123POOF]                              = COMPOUND_STRING("Um...{PAUSE 10}dois...{PAUSE 10}e...{PAUSE 10}{PAUSE 20}{PLAY_SE SE_BALL_BOUNCE_1}pronto!\p"),
@@ -463,7 +463,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_EMPTYSTRING3]                         = gText_EmptyString3,
     [STRINGID_PKMNSXRESTOREDHPALITTLE2]             = COMPOUND_STRING("O HP de {B_ATK_NAME_WITH_PREFIX} foi recuperado."),
     [STRINGID_PKMNSXWHIPPEDUPSANDSTORM]             = COMPOUND_STRING("{B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} criou uma tempestade de areia!"), //not in gen 5+, ability popup
-    [STRINGID_PKMNSXPREVENTSYLOSS]                  = COMPOUND_STRING("O atributo {B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} não caiu!"),
+    [STRINGID_PKMNSXPREVENTSYLOSS]                  = COMPOUND_STRING("{B_BUFF1} de {B_SCR_NAME}\nnão caiu!"),
     [STRINGID_PKMNSXINFATUATEDY]                    = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} se apaixonou!"),
     [STRINGID_PKMNSXMADEYINEFFECTIVE]               = COMPOUND_STRING("O item de {B_SCR_NAME_WITH_PREFIX} não pode ser removido!"),
     [STRINGID_ITSUCKEDLIQUIDOOZE]                   = COMPOUND_STRING("{B_EFF_NAME_WITH_PREFIX} sugou o líquido tóxico!"),
@@ -610,7 +610,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_CURSEDBODYDISABLED]                   = COMPOUND_STRING("O golpe {B_BUFF1} de {B_ATK_NAME_WITH_PREFIX} foi desativado!"),
     [STRINGID_ATTACKERACQUIREDABILITY]              = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} adquiriu {B_ATK_ABILITY}!"), // Not in Gen 5+
     [STRINGID_TARGETABILITYSTATLOWER]               = COMPOUND_STRING("{B_DEF_ABILITY} de {B_DEF_NAME_WITH_PREFIX} {B_BUFF2}reduziu seu atributo {B_BUFF1}!"), // Not in Gen 5+
-    [STRINGID_TARGETSTATWONTGOHIGHER]               = COMPOUND_STRING("O atributo {B_BUFF1} de {B_DEF_NAME_WITH_PREFIX} não pode subir mais!"),
+    [STRINGID_TARGETSTATWONTGOHIGHER]               = COMPOUND_STRING("{B_BUFF1} de {B_DEF_NAME}\nnão pode subir mais!"),
     [STRINGID_PKMNMOVEBOUNCEDABILITY]               = COMPOUND_STRING("O golpe {B_CURRENT_MOVE} de {B_DEF_NAME_WITH_PREFIX} foi refletido!"),
     [STRINGID_IMPOSTERTRANSFORM]                    = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} se transformou em {B_DEF_NAME_WITH_PREFIX2}!"),
     [STRINGID_ASSAULTVESTDOESNTALLOW]               = COMPOUND_STRING("O efeito de {B_LAST_ITEM} impede o uso de golpes de estado!\p"),
@@ -757,7 +757,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_SUNLIGHTACTIVATEDABILITY]             = COMPOUND_STRING("O sol forte ativou Protosynthesis de {B_SCR_NAME_WITH_PREFIX2}!"),
     [STRINGID_ORICHALCUMPULSEACTIVATES]             = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} intensificou o sol e despertou seu pulso ancestral!"),
     [STRINGID_ORICHALCUMPULSEACTIVATESINSUN]        = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} aproveitou o sol e despertou seu pulso ancestral!"),
-    [STRINGID_STATWASHEIGHTENED]                    = COMPOUND_STRING("O atributo {B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} aumentou!"),
+    [STRINGID_STATWASHEIGHTENED]                    = COMPOUND_STRING("{B_BUFF1} de {B_SCR_NAME}\naumentou!"),
     [STRINGID_ELECTRICTERRAINACTIVATEDABILITY]      = COMPOUND_STRING("O Electric Terrain ativou Quark Drive de {B_SCR_NAME_WITH_PREFIX2}!"),
     [STRINGID_HADRONENGINEACTIVATES]                = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} criou Electric Terrain e energizou seu motor futurista!"),
     [STRINGID_HADRONENGINEACTIVATESINTERRAIN]       = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} usou Electric Terrain para energizar seu motor futurista!"),
@@ -3191,7 +3191,9 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst, u32 dstSize)
                 GetBattlerNick(GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT), text);
                 toCpy = text;
                 break;
-            case B_TXT_ATK_NAME_WITH_PREFIX_MON1: // Unused, to change into sth else.
+            case B_TXT_SCR_NAME:
+                GetBattlerNick(gBattleScripting.battler, text);
+                toCpy = text;
                 break;
             case B_TXT_ATK_PARTNER_NAME: // attacker partner name
                 GetBattlerNick(GetPartnerBattler(gBattlerAttacker), text);

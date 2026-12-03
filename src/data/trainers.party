@@ -5190,45 +5190,59 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Luvdisc
-Level: 41
+Sharpedo @ Focus Sash
+Level: 45
+Ability: ABILITY_ROUGH_SKIN
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Water Pulse
-- Attract
-- Sweet Kiss
-- Flail
-
-Whiscash
-Level: 42
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rain Dance
-- Water Pulse
-- Amnesia
-- Earthquake
-
-Sealeo
-Level: 43
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Encore
-- Body Slam
-- Aurora Beam
-- Water Pulse
-
-Crawdaunt
-Level: 43
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Water Pulse
-- Crabhammer
-- Taunt
-- Leer
-
-Kingdra @ Chesto Berry
-Level: 48
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Water Pulse
-- Double Team
+- Hydro Pump
+- Dark Pulse
 - Ice Beam
-- Rest
+- Aqua Jet
+
+Swampert
+Level: 45
+Ability: ABILITY_TORRENT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Stealth Rock
+- Earthquake
+- Waterfall
+- Ice Punch
+
+Walrein
+Level: 47
+Ability: ABILITY_ICE_BODY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Protect
+- Substitute
+- Toxic
+- Surf
+
+Crawdaunt @ Life Orb
+Level: 47
+Ability: ABILITY_HYPER_CUTTER
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Dragon Dance
+- Crabhammer
+- Crunch
+- Superpower
+
+Kingdra @ Choice Specs
+Level: 48
+Ability: ABILITY_SWIFT_SWIM
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Hydro Pump
+- Surf
+- Draco Meteor
+- Ice Beam
+
+Milotic @ Leftovers
+Level: 50
+Ability: ABILITY_MARVEL_SCALE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- Surf
+- Ice Beam
+- Recover
 
 === TRAINER_JERRY_1 ===
 Name: JERRY

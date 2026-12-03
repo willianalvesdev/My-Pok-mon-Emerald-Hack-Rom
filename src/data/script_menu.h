@@ -17,9 +17,9 @@ static const struct MenuAction MultichoiceList_EnterInfo[] =
 
 static const struct MenuAction MultichoiceList_ContestInfo[] =
 {
-    {COMPOUND_STRING("Oque é um")},
+    {COMPOUND_STRING("O que é um Contest?")},
     {COMPOUND_STRING("Tipos de Contest")},
-    {COMPOUND_STRING("Categori")},
+    {COMPOUND_STRING("Níveis do Contest")},
     {gText_Cancel2},
 };
 
@@ -265,16 +265,16 @@ static const struct MenuAction MultichoiceList_UnusedAshVendor[] =
 
 static const struct MenuAction MultichoiceList_GameCornerDolls[] =
 {
-    {COMPOUND_STRING("Treecko Doll 1.000 fichas")},
-    {COMPOUND_STRING("Torchic Doll 1.000 fichas")},
-    {COMPOUND_STRING("Mudkip Doll 1.000 fichas")},
+    {COMPOUND_STRING("Treecko Doll 1.000 moedas")},
+    {COMPOUND_STRING("Torchic Doll 1.000 moedas")},
+    {COMPOUND_STRING("Mudkip Doll 1.000 moedas")},
     {gText_Exit},
 };
 
 static const struct MenuAction MultichoiceList_GameCornerCoins[] =
 {
-    {COMPOUND_STRING(" 50 fichas ¥1.000")},
-    {COMPOUND_STRING("550 fichas")},
+    {COMPOUND_STRING("50 fichas{CLEAR_TO 60}¥1.000")},
+    {COMPOUND_STRING("500 fichas{CLEAR_TO 60}¥10.000")},
     {gText_Exit},
 };
 
@@ -536,10 +536,10 @@ static const struct MenuAction MultichoiceList_LinkLeader[] =
 
 static const struct MenuAction MultichoiceList_ContestRank[] =
 {
-    {COMPOUND_STRING("NÍVEL")},
+    {COMPOUND_STRING("NÍVEL NORMAL")},
     {COMPOUND_STRING("NÍVEL SUPER")},
     {COMPOUND_STRING("NÍVEL HYPER")},
-    {COMPOUND_STRING("NÍVEL")},
+    {COMPOUND_STRING("NÍVEL MASTER")},
     {gText_Exit},
 };
 
@@ -553,8 +553,8 @@ static const struct MenuAction MultichoiceList_FrontierItemChoose[] =
 static const struct MenuAction MultichoiceList_LinkContestInfo[] =
 {
     {COMPOUND_STRING("Link Contest")},
-    {COMPOUND_STRING("Sobre o")},
-    {COMPOUND_STRING("Sobre o")},
+    {COMPOUND_STRING("Sobre o E-Mode")},
+    {COMPOUND_STRING("Sobre o G-Mode")},
     {gText_Cancel2},
 };
 

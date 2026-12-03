@@ -14,7 +14,7 @@ void PrintCoinsString(u32 coinAmount)
 {
     u32 xAlign;
 
-    FillWindowPixelBuffer(sCoinsWindowId, PIXEL_FILL(0));
+    FillWindowPixelBuffer(sCoinsWindowId, PIXEL_FILL(1));
     ConvertIntToDecimalStringN(gStringVar1, coinAmount, STR_CONV_MODE_RIGHT_ALIGN, MAX_COIN_DIGITS);
     StringExpandPlaceholders(gStringVar4, gText_Coins);
 

@@ -769,7 +769,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
     [CONTEST_CATEGORY_SMART] =
     {
         .name = COMPOUND_STRING("SMART"),
-        .condition = COMPOUND_STRING("INTELIGÊN"),
+        .condition = COMPOUND_STRING("ESPERTEZA"),
         .generic = COMPOUND_STRING("Golpe"),
         .negativeTrait = COMPOUND_STRING("hesitação"),
         .ribbon = MON_DATA_SMART_RIBBON,

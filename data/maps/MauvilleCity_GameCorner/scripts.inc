@@ -13,7 +13,7 @@ MauvilleCity_GameCorner_MapScripts::
 	.set DOLL_COINS, 1000
 
 	.set COINS_PRICE_50,  1000
-	.set COINS_PRICE_550, 10000
+	.set COINS_PRICE_500, 10000
 
 MauvilleCity_GameCorner_EventScript_CoinsClerk::
 	lock
@@ -31,16 +31,16 @@ MauvilleCity_GameCorner_EventScript_ChooseCoinsDefault50::
 	multichoicedefault 15, 0, MULTI_GAME_CORNER_COINS, 0, FALSE
 	switch VAR_RESULT
 	case 0, MauvilleCity_GameCorner_EventScript_Buy50Coins
-	case 1, MauvilleCity_GameCorner_EventScript_Buy550Coins
+	case 1, MauvilleCity_GameCorner_EventScript_Buy500Coins
 	goto MauvilleCity_GameCorner_EventScript_CancelBuyCoins
 	end
 
 @ Unused
-MauvilleCity_GameCorner_EventScript_ChooseCoinsDefault550::
+MauvilleCity_GameCorner_EventScript_ChooseCoinsDefault500::
 	multichoicedefault 15, 0, MULTI_GAME_CORNER_COINS, 1, FALSE
 	switch VAR_RESULT
 	case 0, MauvilleCity_GameCorner_EventScript_Buy50Coins
-	case 1, MauvilleCity_GameCorner_EventScript_Buy550Coins
+	case 1, MauvilleCity_GameCorner_EventScript_Buy500Coins
 	goto MauvilleCity_GameCorner_EventScript_CancelBuyCoins
 	end
 
@@ -60,13 +60,13 @@ MauvilleCity_GameCorner_EventScript_Buy50Coins::
 	release
 	end
 
-MauvilleCity_GameCorner_EventScript_Buy550Coins::
+MauvilleCity_GameCorner_EventScript_Buy500Coins::
 	checkcoins VAR_TEMP_1
-	goto_if_ge VAR_TEMP_1, (MAX_COINS + 1 - 550), MauvilleCity_GameCorner_EventScript_NoRoomForCoins
-	checkmoney COINS_PRICE_550
+	goto_if_ge VAR_TEMP_1, (MAX_COINS + 1 - 500), MauvilleCity_GameCorner_EventScript_NoRoomForCoins
+	checkmoney COINS_PRICE_500
 	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NotEnoughMoney
-	addcoins 550
-	removemoney COINS_PRICE_550
+	addcoins 500
+	removemoney COINS_PRICE_500
 	updatemoneybox
 	updatecoinsbox
 	playse SE_SHOP
@@ -588,9 +588,7 @@ MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
 	.string "guardar elas.$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
-	.string "Quer comprar moedas?\p"
-	.string "São ¥1.000 por 50 moedas. Vai\n"
-	.string "querer?$"
+	.string "Quantas fichas você quer comprar?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
 	.string "Muito obrigado! Aqui estão suas\n"
@@ -616,28 +614,28 @@ MauvilleCity_GameCorner_Text_WhichPrize:
 	.string "Qual prêmio você quer?$"
 
 MauvilleCity_GameCorner_Text_MenuTMDoubleTeam:
-	.string "TM32{CLEAR_TO 72}1.500 moedas$"
+	.string "TM32{CLEAR_TO 48}1.500 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMPsychic:
-	.string "TM29{CLEAR_TO 72}3.500 moedas$"
+	.string "TM29{CLEAR_TO 48}3.500 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMFlamethrower:
-	.string "TM35{CLEAR_TO 72}4.000 moedas$"
+	.string "TM35{CLEAR_TO 48}4.000 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMThunderbolt:
-	.string "TM24{CLEAR_TO 72}4.000 moedas$"
+	.string "TM24{CLEAR_TO 48}4.000 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMIceBeam:
-	.string "TM13{CLEAR_TO 72}4.000 moedas$"
+	.string "TM13{CLEAR_TO 48}4.000 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMShadowBall:
-	.string "TM30{CLEAR_TO 72}4.000 moedas$"
+	.string "TM30{CLEAR_TO 48}4.000 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMSludgeBomb:
-	.string "TM36{CLEAR_TO 72}5.000 moedas$"
+	.string "TM36{CLEAR_TO 48}5.000 moedas$"
 
 MauvilleCity_GameCorner_Text_MenuTMEarthquake:
-	.string "TM26{CLEAR_TO 72}7,000 COINS$"
+	.string "TM26{CLEAR_TO 48}7.000 moedas$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
 	.string "Então você escolheu\n"
