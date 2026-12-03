@@ -23,7 +23,7 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 - O vendedor de Slateport oferece Ganlon, Salac, Petaya, Apicot e Enigma Berry por 20.000 cada.
 - O cientista da Devon revive sete fósseis. Claw produz Anorith, Root produz Lileep, Helix produz Omanyte, Dome produz Kabuto, Old Amber produz Aerodactyl, Skull produz Cranidos e Armor produz Shieldon. Todos saem no nível 20.
 - Presentes de ovos de iniciais e alterações em mapas e eventos de Hoenn, incluindo Littleroot, Rustboro, Fortree, Mossdeep, Pacifidlog, Sootopolis e a Rota 123.
-- Birth Island tem tempestade. Os meteoritos da Rota 113 mudam Deoxys entre as formas Normal, Ataque, Defesa e Velocidade. A captura na ilha entrega a forma Normal.
+- Os meteoritos da Rota 113 mudam Deoxys entre as formas Normal, Ataque, Defesa e Velocidade. A captura em Birth Island entrega a forma Normal.
 - Mew em Faraway Island e Shaymin em Flower Paradise estão no nível 50. Flower Paradise usa os tiles de Ever Grande e tem o encontro de Shaymin.
 - Após a quinta insígnia, Uxie pode aparecer em cavernas, Mesprit em gramados e Azelf durante Surf ou Dive. Cada um é de nível 30, tem chance de 1% por encontro elegível e deixa de aparecer depois de ser capturado.
 - Evento de Darkrai após a Liga. A bruxa em Sootopolis pede Cubone, Banette e Spiritomb e entrega a Dream Orb. A cama leva à ilha, que usa tiles de Faraway Island. A floresta tem tempestade e Darkrai no nível 50. A saída devolve o jogador ao lado da cama. Fugir permite tentar novamente. Capturar ou derrotar Darkrai encerra o encontro e faz a bruxa desaparecer.
