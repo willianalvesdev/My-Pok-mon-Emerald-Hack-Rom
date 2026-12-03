@@ -17245,3 +17245,71 @@ EVs: 6 Atk / 252 SpA / 252 Spe
 - Thunder Wave
 - Bite
 - Charge
+
+=== TRAINER_CYNTHIA ===
+Name: CYNTHIA
+Class: Champion
+Pic: Cynthia
+Gender: Female
+Music: Female
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+
+Spiritomb @ Sitrus Berry
+Ability: Pressure
+Level: 76
+EVs: 252 HP / 252 Def / 4 SpA
+Nature: Bold
+- Dark Pulse
+- Psychic
+- Silver Wind
+- Embargo
+
+SPECIES_GASTRODON_EAST
+Ability: Sticky Hold
+Level: 76
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Muddy Water
+- Earthquake
+- Sludge Bomb
+- Stone Edge
+
+Roserade
+Ability: Natural Cure
+Level: 76
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- Energy Ball
+- Sludge Bomb
+- Shadow Ball
+- Extrasensory
+
+Lucario
+Ability: Inner Focus
+Level: 78
+EVs: 4 Atk / 252 SpA / 252 Spe
+Nature: Rash
+- Aura Sphere
+- Dragon Pulse
+- Psychic
+- Earthquake
+
+Milotic
+Ability: Marvel Scale
+Level: 78
+EVs: 252 HP / 252 Def / 4 SpA
+Nature: Bold
+- Surf
+- Ice Beam
+- Mirror Coat
+- Aqua Ring
+
+Garchomp @ Sitrus Berry
+Ability: Sand Veil
+Level: 80
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- Earthquake
+- Dragon Rush
+- Brick Break
+- Giga Impact

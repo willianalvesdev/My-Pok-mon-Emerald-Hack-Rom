@@ -3050,6 +3050,8 @@ static const u8 *BattleStringGetTrainerName(u8 *text, u8 multiplayerId, enum Bat
         return BattleStringGetOpponentName(text, multiplayerId, battler);
 }
 
+static const u8 sText_ChampionFemale[] = _("CAMPEÃ");
+
 static const u8 *BattleStringGetOpponentClassByTrainerId(u16 trainerId)
 {
     const u8 *toCpy;
@@ -3071,7 +3073,14 @@ static const u8 *BattleStringGetOpponentClassByTrainerId(u16 trainerId)
     else if (trainerId == TRAINER_LINK_OPPONENT)
         toCpy = gTrainerClasses[TRAINER_NONE].name;
     else
-        toCpy = gTrainerClasses[GetTrainerClassFromId(trainerId)].name;
+    {
+        const struct Trainer *trainer = GetTrainerStructFromId(trainerId);
+
+        if (trainer->trainerClass == TRAINER_CLASS_CHAMPION && trainer->gender == TRAINER_GENDER_FEMALE)
+            toCpy = sText_ChampionFemale;
+        else
+            toCpy = gTrainerClasses[trainer->trainerClass].name;
+    }
 
     return toCpy;
 }

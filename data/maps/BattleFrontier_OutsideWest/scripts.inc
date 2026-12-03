@@ -7,18 +7,19 @@ BattleFrontier_OutsideWest_OnTransition:
 	setflag FLAG_HIDE_BATTLE_TOWER_REPORTER
 	end
 
+@ Red previously occupied (38, 57) with OBJ_EVENT_GFX_RED, facing south, on manual interaction.
 BattleFrontier_OutsideWest_EventScript_Red::
-	trainerbattle_single TRAINER_RED, BattleFrontier_OutsideWest_Text_Red, BattleFrontier_OutsideWest_Text_Red, BattleFrontier_OutsideWest_EventScript_RedReward
+	trainerbattle_single TRAINER_RED, BattleFrontier_OutsideWest_Text_Red, BattleFrontier_OutsideWest_Text_Red, BattleFrontier_OutsideWest_EventScript_OldSeaMapReward
 	msgbox BattleFrontier_OutsideWest_Text_Red, MSGBOX_DEFAULT
 
-BattleFrontier_OutsideWest_EventScript_RedReward::
-	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, BattleFrontier_OutsideWest_EventScript_RedEnd
+BattleFrontier_OutsideWest_EventScript_OldSeaMapReward::
+	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, BattleFrontier_OutsideWest_EventScript_EndReward
 	giveitem ITEM_OLD_SEA_MAP
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_ENABLE_SHIP_FARAWAY_ISLAND
 	setflag FLAG_RECEIVED_OLD_SEA_MAP
 
-BattleFrontier_OutsideWest_EventScript_RedEnd::
+BattleFrontier_OutsideWest_EventScript_EndReward::
 	release
 	end
 
