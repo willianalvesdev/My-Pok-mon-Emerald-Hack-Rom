@@ -40,7 +40,7 @@ extern const u8 EventScript_SprayWoreOff[];
 #define LAKE_TRIO_LEVEL 30
 #define LAKE_TRIO_ENCOUNTER_PERCENT 1
 
-#define NUM_FEEBAS_SPOTS 24
+#define NUM_FEEBAS_SPOTS 6
 
 // Number of accessible fishing spots in each section of Route 119
 // Each section is an area of the route between the y coordinates in sRoute119WaterTileData

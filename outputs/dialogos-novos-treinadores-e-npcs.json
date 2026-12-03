@@ -1,0 +1,985 @@
+{
+  "base_comparada": "5953fb6cbe",
+  "escopo": "Treinadores e NPCs adicionados pelo hack, com posição, script e falas acessíveis. Os comandos de texto \\p e \\l e os marcadores entre chaves foram preservados. Mensagens genéricas reutilizadas pelo jogo ficam fora da exportação. O campo texto preserva \\p como mudança de página e \\l como avanço de linha na caixa de diálogo.",
+  "personagens_adicionados": [
+    {
+      "mapa": "AlteringCave",
+      "script": "AlteringCave_EventScript_Willian",
+      "x": 26,
+      "y": 11,
+      "ids_treinadores": [
+        "TRAINER_WILLIAN"
+      ],
+      "dialogos": [
+        {
+          "rotulo": "AlteringCave_Text_WillianIntro",
+          "arquivo": "data/maps/AlteringCave/scripts.inc",
+          "texto": "Ora, ora, ora, um jogador mediocre\nousa desafiar o ADM SUPREMO? É\\loque veremos.. Boa sorte, você irá\\lprecisar."
+        },
+        {
+          "rotulo": "AlteringCave_Text_WillianDefeat",
+          "arquivo": "data/maps/AlteringCave/scripts.inc",
+          "texto": "AHAHAHA, você só me venceu pois\nusei 100% do meu 1% do meu poder.\\lTome isto"
+        }
+      ],
+      "personagem": "Willian"
+    },
+    {
+      "mapa": "ArtisanCave_B1F",
+      "script": "ArtisanCave_B1F_EventScript_Cynthia",
+      "x": 8,
+      "y": 44,
+      "ids_treinadores": [
+        "TRAINER_CYNTHIA"
+      ],
+      "dialogos": [
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaGreeting",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Ah, você chegou!\nEstava te esperando."
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaChallenge",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Eu sou Cynthia. Vim de Sinnoh pra\nconhecer a Fronteira de Batalha.\\pOuvi falar de você desde que cheguei.\nQue tal uma batalha?"
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaDefeated",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Foi uma ótima batalha!"
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaAfterBattle",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Gostei de batalhar com você.\nEspero que a gente se veja de novo!"
+        }
+      ],
+      "personagem": "Cynthia"
+    },
+    {
+      "mapa": "FallarborTown",
+      "script": "ApricornShop_EventScript_Yellow",
+      "x": 0,
+      "y": 13,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    },
+    {
+      "mapa": "FallarborTown_PokemonCenter_1F",
+      "script": "StarterEggs_EventScript_KantoFallarbor",
+      "x": 5,
+      "y": 7,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial de Sinnoh"
+    },
+    {
+      "mapa": "FortreeCity",
+      "script": "StarterEggs_EventScript_JohtoFortree",
+      "x": 3,
+      "y": 7,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_JohtoLocked",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta depois de completar a\nPokédex de Hoenn e escolher um\\linicial de Johto com o Professor\\lBirch."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial"
+    },
+    {
+      "mapa": "FortreeCity_House5",
+      "script": "ApricornShop_EventScript_Green",
+      "x": 2,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    },
+    {
+      "mapa": "LavaridgeTown_House",
+      "script": "ApricornShop_EventScript_Red",
+      "x": 2,
+      "y": 3,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    },
+    {
+      "mapa": "MossdeepCity",
+      "script": "StarterEggs_EventScript_JohtoMossdeep",
+      "x": 30,
+      "y": 17,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_JohtoLocked",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta depois de completar a\nPokédex de Hoenn e escolher um\\linicial de Johto com o Professor\\lBirch."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial"
+    },
+    {
+      "mapa": "MossdeepCity_House4",
+      "script": "ApricornShop_EventScript_Blue",
+      "x": 2,
+      "y": 3,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    },
+    {
+      "mapa": "MossdeepCity_SpaceCenter_2F",
+      "script": "MossdeepCity_SpaceCenter_2F_EventScript_TMRepair",
+      "x": 8,
+      "y": 8,
+      "dialogos": [
+        {
+          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairOffer",
+          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
+          "texto": "Eu restauro TMs danificadas.\nCobro ¥2.000 por TM. Quer consertar?"
+        },
+        {
+          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairWrongItem",
+          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
+          "texto": "Escolha uma TM danificada."
+        },
+        {
+          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairDone",
+          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
+          "texto": "Pronto! Pode usar essa TM de novo."
+        },
+        {
+          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairNoMoney",
+          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
+          "texto": "Você precisa de ¥2.000 pra pagar\npelo conserto."
+        },
+        {
+          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairNoRoom",
+          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
+          "texto": "Abra espaço no bolso de TMs\ne volte pra gente consertar."
+        }
+      ],
+      "personagem": "Cientista que restaura TMs"
+    },
+    {
+      "mapa": "PacifidlogTown",
+      "script": "StarterEggs_EventScript_HoennPacifidlog",
+      "x": 2,
+      "y": 14,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial"
+    },
+    {
+      "mapa": "Route123",
+      "script": "StarterEggs_EventScript_KantoRoute123",
+      "x": 24,
+      "y": 7,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial de Sinnoh"
+    },
+    {
+      "mapa": "Route124",
+      "script": "Route124_EventScript_FeebasFisherman",
+      "x": 55,
+      "y": 33,
+      "dialogos": [
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_Thanks",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Tô cuidando bem do meu Feebas.\nValeu por realizar meu sonho!"
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_Story",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Pesco há anos atrás de um Feebas.\nNunca vi nem a cauda!"
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_Offer",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Pera, você tem um Feebas? Me dá\num em troca de cinco Pamtre\\lBerries?"
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_NeedsPartner",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Você precisa deixar outro Pokémon\nque possa batalhar no time."
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_HasItem",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Tira o item que ele segura antes\nde fazer a troca."
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_BagFull",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Libera espaço na bolsa pras cinco\nPamtre Berries."
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_Invalid",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Escolha um Feebas do seu time."
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_Confirm",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Quer me entregar {STR_VAR_1}?\nVou ficar com ele de vez."
+        },
+        {
+          "rotulo": "Route124_Text_FeebasFisherman_Reward",
+          "arquivo": "data/maps/Route124/scripts.inc",
+          "texto": "Valeu! Toma, cinco Pamtre Berries.\nSão raras! Dizem que, se usar pra\\lfazer Pokéblocks, ajudam Feebas a\\levoluir."
+        }
+      ],
+      "personagem": "Pescador de Feebas"
+    },
+    {
+      "mapa": "Route124",
+      "script": "StarterEggs_EventScript_KantoRoute124",
+      "x": 71,
+      "y": 50,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial de Sinnoh"
+    },
+    {
+      "mapa": "Route124_EVResetHouse",
+      "script": "Route124_EVResetHouse_EventScript_Scientist",
+      "x": 5,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "Route124_EVResetHouse_Text_NoPokemon",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Traga um Pokémon do seu time."
+        },
+        {
+          "rotulo": "Route124_EVResetHouse_Text_Offer",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Posso zerar todos os EVs de um\nPokémon do seu time. Quer fazer\\lisso agora?"
+        },
+        {
+          "rotulo": "Route124_EVResetHouse_Text_Cancel",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Pode voltar quando quiser."
+        },
+        {
+          "rotulo": "Route124_EVResetHouse_Text_Choose",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Escolha um Pokémon do seu time."
+        },
+        {
+          "rotulo": "Route124_EVResetHouse_Text_Egg",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Ovo ainda não pode treinar."
+        },
+        {
+          "rotulo": "Route124_EVResetHouse_Text_Confirm",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Quer zerar todos os EVs de\n{STR_VAR_1}?"
+        },
+        {
+          "rotulo": "Route124_EVResetHouse_Text_Done",
+          "arquivo": "data/maps/Route124_EVResetHouse/scripts.inc",
+          "texto": "Pronto! Zerei os EVs dos seis\natributos de {STR_VAR_1}."
+        }
+      ],
+      "personagem": "Cientista que zera EVs"
+    },
+    {
+      "mapa": "Route124_GoldsmithHouse",
+      "script": "Route124_GoldsmithHouse_EventScript_Goldsmith",
+      "x": 5,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_NoNugget",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Pago ¥10.000 por um Nugget e\n¥20.000 por um Big Nugget."
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_Offer",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Sou ourives. Pago ¥10.000 por um\nNugget. Quer vender?"
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_WalletFull",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Sua carteira ta quase cheia. Volta\nquando tiver espaço pra receber\\ltudo."
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_Sold",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Aqui está seu pagamento. Valeu!"
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_OfferBigNugget",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Pago ¥20.000 por um Big Nugget.\nQuer vender?"
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_Choose",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Qual você quer vender?"
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_MenuNugget",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Nugget"
+        },
+        {
+          "rotulo": "Route124_GoldsmithHouse_Text_MenuBigNugget",
+          "arquivo": "data/maps/Route124_GoldsmithHouse/scripts.inc",
+          "texto": "Big Nugget"
+        }
+      ],
+      "personagem": "Ourives"
+    },
+    {
+      "mapa": "Route124_PokemonBuyerHouse",
+      "script": "Route124_PokemonBuyerHouse_EventScript_Buyer",
+      "x": 5,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_Invalid",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Só compro Pokémon do seu time.\nOvos não valem."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_Offer",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Compro Pokémon. Se o dinheiro\nnão couber todo na carteira,\\lpago parte em ouro.\\pQuer escolher um do seu time?"
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_HasItem",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Tira o item que ele está\nsegurando antes de vender."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_NeedsPartner",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Deixa no time outro Pokémon\nque possa batalhar."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_BagFull",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Libera espaço na Bolsa pra\nreceber o ouro."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_WalletFull",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Ainda falta espaço na carteira\npra pagar a parte em dinheiro."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_Confirm",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Pago ¥{STR_VAR_2} por {STR_VAR_1}.\\pQuer vender? Depois da venda,\nele fica comigo."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_PaidGold",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Seu pagamento ficou assim:\n¥{STR_VAR_1} em dinheiro\\lBig Nugget ×{STR_VAR_2}\\lNugget ×{STR_VAR_3}."
+        },
+        {
+          "rotulo": "Route124_PokemonBuyerHouse_Text_PaidCash",
+          "arquivo": "data/maps/Route124_PokemonBuyerHouse/scripts.inc",
+          "texto": "Pronto! Aqui estão seus ¥{STR_VAR_1}."
+        }
+      ],
+      "personagem": "Comprador de Pokémon"
+    },
+    {
+      "mapa": "Route124_ShinyCollectorHouse",
+      "script": "Route124_ShinyCollectorHouse_EventScript_Collector",
+      "x": 5,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_AlreadyRewarded",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Você já tem uma Shiny Charm!"
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_Offer",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Coleciono Pokémon shiny! Dou uma\nShiny Charm em troca de um. Quer\\lescolher um do seu time?"
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_NeedsPartner",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Você precisa deixar outro Pokémon\nque possa batalhar no time."
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_HasItem",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Tira o item que ele segura antes\nde fazer a troca."
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_BagFull",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Libera espaço na bolsa pra receber\na Shiny Charm."
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_Invalid",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Só aceito Pokémon shiny. Ovo não\nvale."
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_Confirm",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Quer me entregar {STR_VAR_1}\nem troca da Shiny Charm? Você não\\lvai poder pegar ele de volta. Tem\\lcerteza?"
+        },
+        {
+          "rotulo": "Route124_ShinyCollectorHouse_Text_Reward",
+          "arquivo": "data/maps/Route124_ShinyCollectorHouse/scripts.inc",
+          "texto": "Valeu! Aqui ta sua Shiny Charm.\nDeixa ela na bolsa que sua chance\\lbase de encontrar shiny dobra!"
+        }
+      ],
+      "personagem": "Colecionador de Shinies"
+    },
+    {
+      "mapa": "Route131_ApricornWorkshop",
+      "script": "Route131_ApricornWorkshop_EventScript_Crafter",
+      "x": 4,
+      "y": 2,
+      "dialogos": [
+        {
+          "rotulo": "ApricornWorkshop_Text_ChooseBall",
+          "arquivo": "data/maps/Route131_ApricornWorkshop/scripts.inc",
+          "texto": "Faço Poké Balls com Apricorns!\nPreciso de dez da mesma cor pra\\lcada Ball. Qual você quer?"
+        },
+        {
+          "rotulo": "ApricornWorkshop_Text_NotEnough",
+          "arquivo": "data/maps/Route131_ApricornWorkshop/scripts.inc",
+          "texto": "Pra essa Ball, preciso de dez\n{STR_VAR_1}."
+        },
+        {
+          "rotulo": "ApricornWorkshop_Text_Confirm",
+          "arquivo": "data/maps/Route131_ApricornWorkshop/scripts.inc",
+          "texto": "Usar dez {STR_VAR_1} pra fazer\numa {STR_VAR_2}?"
+        },
+        {
+          "rotulo": "ApricornWorkshop_Text_Done",
+          "arquivo": "data/maps/Route131_ApricornWorkshop/scripts.inc",
+          "texto": "Pronto! Aqui ta sua\n{STR_VAR_2}."
+        }
+      ],
+      "personagem": "Artesão de Apricorns"
+    },
+    {
+      "mapa": "Route131_LaprasTradeHouse",
+      "script": "Route131_LaprasTradeHouse_EventScript_Boy",
+      "x": 6,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "Route131_LaprasTradeHouse_Text_AlreadyTraded",
+          "arquivo": "data/maps/Route131_LaprasTradeHouse/scripts.inc",
+          "texto": "Meu Psyduck adora morar aqui!"
+        },
+        {
+          "rotulo": "Route131_LaprasTradeHouse_Text_Offer",
+          "arquivo": "data/maps/Route131_LaprasTradeHouse/scripts.inc",
+          "texto": "Sempre quis ter um Psyduck! Troca\num pelo meu Lapras de nível 30?"
+        },
+        {
+          "rotulo": "Route131_LaprasTradeHouse_Text_WrongPokemon",
+          "arquivo": "data/maps/Route131_LaprasTradeHouse/scripts.inc",
+          "texto": "Mas eu queria um Psyduck!"
+        },
+        {
+          "rotulo": "Route131_LaprasTradeHouse_Text_Thanks",
+          "arquivo": "data/maps/Route131_LaprasTradeHouse/scripts.inc",
+          "texto": "Valeu pelo Psyduck! Cuida bem do\nLapras!"
+        }
+      ],
+      "personagem": "Menino que troca Lapras"
+    },
+    {
+      "mapa": "Route131_MintShop",
+      "script": "Route131_MintShop_EventScript_Clerk",
+      "x": 4,
+      "y": 2,
+      "dialogos": [
+        {
+          "rotulo": "Route131_MintShop_Text_Welcome",
+          "arquivo": "data/maps/Route131_MintShop/scripts.inc",
+          "texto": "Oi! Vendo Mints por ¥20.000 cada."
+        },
+        {
+          "rotulo": "gText_PleaseComeAgain",
+          "arquivo": "data/scripts/mart_clerk.inc",
+          "texto": "Volte sempre!"
+        }
+      ],
+      "personagem": "Vendedor de Mints"
+    },
+    {
+      "mapa": "RustboroCity",
+      "script": "StarterEggs_EventScript_HoennRustboro",
+      "x": 14,
+      "y": 39,
+      "dialogos": [
+        {
+          "rotulo": "StarterEggs_Text_AlreadyGiven",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Cuida bem do ovo que te dei!"
+        },
+        {
+          "rotulo": "StarterEggs_Text_Offer",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Tenho um ovo de Pokémon pra você.\nQuer levar?"
+        },
+        {
+          "rotulo": "StarterEggs_Text_NoRoom",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "Volta com um espaço livre no time."
+        },
+        {
+          "rotulo": "StarterEggs_Text_Received",
+          "arquivo": "data/scripts/starter_egg_gifts.inc",
+          "texto": "{PLAYER} recebeu um ovo de\nPokémon!"
+        }
+      ],
+      "personagem": "NPC que dá um ovo de inicial"
+    },
+    {
+      "mapa": "RustboroCity_Flat2_2F",
+      "script": "ApricornShop_EventScript_Black",
+      "x": 11,
+      "y": 4,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    },
+    {
+      "mapa": "SlateportCity",
+      "script": "SlateportCity_EventScript_BerryElder",
+      "x": 11,
+      "y": 51,
+      "dialogos": [
+        {
+          "rotulo": "SlateportCity_Text_BerryElderWelcome",
+          "arquivo": "data/maps/SlateportCity/scripts.inc",
+          "texto": "Bem-vindo! Tenho Berries raras por\n¥20.000 cada."
+        },
+        {
+          "rotulo": "SlateportCity_Text_BerryElderFarewell",
+          "arquivo": "data/maps/SlateportCity/scripts.inc",
+          "texto": "Volta quando quiser."
+        }
+      ],
+      "personagem": "Vendedor de Berries raras"
+    },
+    {
+      "mapa": "SootopolisCity_ApricornHouse",
+      "script": "ApricornShop_EventScript_White",
+      "x": 5,
+      "y": 3,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    },
+    {
+      "mapa": "SootopolisCity_DreamHouse",
+      "script": "SootopolisCity_DreamHouse_EventScript_Witch",
+      "x": 5,
+      "y": 3,
+      "dialogos": [
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_Request",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Preciso de um {STR_VAR_1}. Quer\nme entregar um do seu time?"
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_NeedsPartner",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Antes de entregar, deixe outro\nPokémon que possa batalhar no seu\\ltime."
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_HasItem",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Tire o item que ele segura antes\nde entregar."
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_Invalid",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Esse não é o Pokémon que eu pedi."
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_Confirm",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Tem certeza de que quer me\nentregar {STR_VAR_1}? Não vai\\lpoder pegar ele de volta."
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_Reward",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Agora sim. Pegue esta Dream Orb.\nDeite na cama e descanse um\\lpouco. Deixe a esfera guiar seu\\lsono."
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_Thanks",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Obrigada. Ainda preciso de mais um\najudante. Fale comigo de novo."
+        },
+        {
+          "rotulo": "SootopolisCity_DreamHouse_Text_Rest",
+          "arquivo": "data/maps/SootopolisCity_DreamHouse/scripts.inc",
+          "texto": "Descanse um pouco na minha cama.\nA esfera vai guiar seu sono."
+        }
+      ],
+      "personagem": "Bruxa da Dream Orb"
+    },
+    {
+      "mapa": "SootopolisCity_MysteryEventsHouse_B1F",
+      "script": "SootopolisCity_MysteryEventsHouse_B1F_EventScript_Gustavo",
+      "x": 7,
+      "y": 5,
+      "ids_treinadores": [
+        "TRAINER_GUSTAVO"
+      ],
+      "dialogos": [
+        {
+          "rotulo": "SootopolisCity_MysteryEventsHouse_B1F_Text_GustavoLocked",
+          "arquivo": "data/maps/SootopolisCity_MysteryEventsHouse_B1F/scripts.inc",
+          "texto": "Volte depois de vencer a Liga."
+        },
+        {
+          "rotulo": "SootopolisCity_MysteryEventsHouse_B1F_Text_GustavoIntro",
+          "arquivo": "data/maps/SootopolisCity_MysteryEventsHouse_B1F/scripts.inc",
+          "texto": "Como ousa desafiar o rei do\nEmerald? Vou te mostrar meu poder\\lmáximo!"
+        },
+        {
+          "rotulo": "SootopolisCity_MysteryEventsHouse_B1F_Text_GustavoDefeat",
+          "arquivo": "data/maps/SootopolisCity_MysteryEventsHouse_B1F/scripts.inc",
+          "texto": "Uuh, nunca me senti tão humilhado\ndesde que fui molestado pelo\\lsuicune..."
+        }
+      ],
+      "personagem": "Gustavo"
+    },
+    {
+      "mapa": "VerdanturfTown",
+      "script": "ApricornShop_EventScript_Pink",
+      "x": 15,
+      "y": 17,
+      "dialogos": [
+        {
+          "rotulo": "ApricornShop_Text_Welcome",
+          "arquivo": "data/scripts/apricorn_shops.inc",
+          "texto": "Tenho Apricorns por ¥50 cada. Pode\ncomprar quantas quiser!"
+        }
+      ],
+      "personagem": "Vendedor de Apricorns"
+    }
+  ],
+  "personagens_existentes_com_eventos_personalizados": [
+    {
+      "mapa": "MeteorFalls_StevensCave",
+      "script": "MeteorFalls_StevensCave_EventScript_Steven",
+      "ids_treinadores": [
+        "TRAINER_STEVEN"
+      ],
+      "dialogos": [
+        {
+          "rotulo": "MeteorFalls_StevensCave_Text_Reward",
+          "arquivo": "data/maps/MeteorFalls_StevensCave/scripts.inc",
+          "texto": "STEVEN: Quero que fique com isto.\nVocê merece."
+        },
+        {
+          "rotulo": "MeteorFalls_StevensCave_Text_RewardBagFull",
+          "arquivo": "data/maps/MeteorFalls_StevensCave/scripts.inc",
+          "texto": "Sua Bolsa está cheia. Abra espaço\ne volte pra buscar seu prêmio."
+        },
+        {
+          "rotulo": "MeteorFalls_StevensCave_Text_MyPredictionCameTrue",
+          "arquivo": "data/maps/MeteorFalls_StevensCave/scripts.inc",
+          "texto": "STEVEN: Desde nosso primeiro\nencontro na Granite Cave, em\\lDewford, eu já sentia isso.\\pAchei que você um dia chegaria ao\nposto de campeão.\\pMinhas previsões costumam dar\ncerto.\\pE agora, pra onde você vai?\\p...\\pFufufu, nem eu consigo dizer."
+        },
+        {
+          "rotulo": "MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst",
+          "arquivo": "data/maps/MeteorFalls_StevensCave/scripts.inc",
+          "texto": "STEVEN: Nossa, {PLAYER}{KUN}. Me\nsurpreende que tenha descoberto\\londe me encontrar.\\pVocê acha que eu sou só um maluco\npor pedras? Não pode ser.\\pBatalhamos lado a lado no centro\nespacial de Sootopolis. Você sabe\\ldo que sou capaz.\\pEntão, {PLAYER}{KUN}, se veio me\ndesafiar pra valer, prepare-se pra\\ldar tudo de si!"
+        },
+        {
+          "rotulo": "MeteorFalls_StevensCave_Text_StevenDefeat",
+          "arquivo": "data/maps/MeteorFalls_StevensCave/scripts.inc",
+          "texto": "Você... Não imaginava que tinha\nficado tão forte..."
+        }
+      ],
+      "personagem": "Steven"
+    },
+    {
+      "mapa": "RustboroCity_DevonCorp_2F",
+      "script": "RustboroCity_DevonCorp_2F_EventScript_FossilScientist",
+      "dialogos": [
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Obrigado por esperar!\\pSeu Pokémon voltou à vida!\\pO fóssil era de um Pokémon antigo:\n{STR_VAR_2}!"
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "{PLAYER} recebeu {STR_VAR_2} do\npesquisador da Devon."
+        },
+        {
+          "rotulo": "gText_NicknameThisPokemon",
+          "arquivo": "data/text/pc_transfer.inc",
+          "texto": "Quer dar um apelido a esse\n{STR_VAR_1}?"
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Meu aparelho de reviver fósseis é\nincrível.\\pMas tem um problema: demora pra\nfuncionar.\\pQue tal dar uma volta enquanto\nespera?"
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Tô criando um aparelho pra reviver\nPokémon a partir de fósseis...\\pE ta funcionando!"
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Espera! Isso que você tem é um\nfóssil de Pokémon?\\pQuer trazer esse Pokémon de volta\nà vida?\\pPosso fazer isso com o aparelho\nque acabei de criar."
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_OhIsThatSo",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Ah, é?\\pA tecnologia da Devon é incrível,\npode acreditar."
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Escolha o fóssil que quer reviver.\nSó posso reviver um de cada vez."
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_MissingFossil",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Você não tem esse fóssil na Bolsa."
+        },
+        {
+          "rotulo": "RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher",
+          "arquivo": "data/maps/RustboroCity_DevonCorp_2F/scripts.inc",
+          "texto": "Ótimo! Vamos começar agora.\\p{PLAYER} entregou {STR_VAR_1}\nao pesquisador da Devon."
+        }
+      ],
+      "personagem": "Cientista dos fósseis"
+    },
+    {
+      "mapa": "LilycoveCity_ContestLobby",
+      "script": "ContestHall_EventScript_ClaimPikachu",
+      "personagem": "Recepcionista dos Concursos (prêmio de Pikachu)",
+      "dialogos": [
+        {
+          "rotulo": "ContestHall_Text_PikachuParty",
+          "arquivo": "data/scripts/contest_hall.inc",
+          "texto": "Você ganhou um Pikachu com roupa\nde prêmio pelo Contest!"
+        },
+        {
+          "rotulo": "ContestHall_Text_PikachuPC",
+          "arquivo": "data/scripts/contest_hall.inc",
+          "texto": "Seu Pikachu com roupa foi enviado\npro PC!"
+        },
+        {
+          "rotulo": "ContestHall_Text_PikachuNoRoom",
+          "arquivo": "data/scripts/contest_hall.inc",
+          "texto": "Seu Pikachu ficou guardado.\nAbra espaço no time ou no PC\\le busque o prêmio no balcão."
+        }
+      ],
+      "x": 14,
+      "y": 2
+    }
+  ],
+  "encontros_especiais": [
+    {
+      "mapa": "DreamIsland_Forest",
+      "script": "DreamIsland_Forest_EventScript_Darkrai",
+      "x": 11,
+      "y": 11,
+      "dialogos": [],
+      "personagem": "Darkrai",
+      "observacao": "Encontro sem fala própria no script."
+    },
+    {
+      "mapa": "FlowerParadise",
+      "script": "FlowerParadise_EventScript_Shaymin",
+      "x": 15,
+      "y": 10,
+      "dialogos": [],
+      "personagem": "Shaymin",
+      "observacao": "Encontro sem fala própria no script."
+    }
+  ],
+  "encontros_arquivados": [
+    {
+      "mapa": "BattleFrontier_OutsideWest",
+      "script": "BattleFrontier_OutsideWest_EventScript_Red",
+      "x": 38,
+      "y": 57,
+      "ids_treinadores": [
+        "TRAINER_RED"
+      ],
+      "dialogos": [
+        {
+          "rotulo": "BattleFrontier_OutsideWest_Text_Red",
+          "arquivo": "data/maps/BattleFrontier_OutsideWest/scripts.inc",
+          "texto": "..."
+        }
+      ],
+      "personagem": "Red",
+      "observacao": "O evento do Red ficou guardado no código e está fora do mapa."
+    }
+  ]
+}
