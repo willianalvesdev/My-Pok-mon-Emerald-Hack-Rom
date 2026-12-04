@@ -61,49 +61,45 @@ LavenderTown_House2_EventScript_ChoseNewNickname::
 	end
 
 LavenderTown_House2_Text_WantMeToRateNicknames::
-	.string "Hello, hello!\n"
-	.string "I am the official NAME RATER!\p"
-	.string "Want me to rate the nicknames of\n"
-	.string "your POKéMON?$"
+	.string "Oi, oi! Sou o avaliador oficial de\n"
+	.string "apelidos!\p"
+	.string "Quer que eu avalie os apelidos dos\n"
+	.string "seus Pokémon?$"
 
 LavenderTown_House2_Text_CritiqueWhichMonsNickname::
-	.string "Which POKéMON's nickname should\n"
-	.string "I critique?$"
+	.string "Qual Pokémon vai ter o apelido\n"
+	.string "avaliado?$"
 
 LavenderTown_House2_Text_GiveItANicerName::
-	.string "{STR_VAR_1}, is it?\n"
-	.string "That is a decent nickname!\p"
-	.string "But, would you like me to give it\n"
-	.string "a nicer name?\p"
-	.string "How about it?$"
+	.string "{STR_VAR_1}, é? É um apelido bom!\p"
+	.string "Mas que tal dar um nome melhor?\p"
+	.string "O que acha?$"
 
 LavenderTown_House2_Text_WhatShallNewNicknameBe::
-	.string "Ah, good. Then, what shall the new\n"
-	.string "nickname be?$"
+	.string "Ah, ótimo. Qual vai ser o novo apelido?$"
 
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsName::
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It is a better name than before!\n"
-	.string "How fortunate for you!$"
+	.string "Pronto! De agora em diante, este\n"
+	.string "Pokémon vai se chamar\l"
+	.string "{STR_VAR_1}!\p"
+	.string "Ficou melhor que antes! Que sorte a\n"
+	.string "sua!$"
 
 LavenderTown_House2_Text_ISeeComeVisitAgain::
-	.string "I see.\n"
-	.string "Do come visit again.$"
+	.string "Entendo. Volte outra hora.$"
 
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsSameName::
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It looks no different from before,\n"
-	.string "and yet, this is vastly superior!\p"
-	.string "How fortunate for you!$"
+	.string "Pronto! De agora em diante, este\n"
+	.string "Pokémon vai se chamar\l"
+	.string "{STR_VAR_1}!\p"
+	.string "Parece igual, mas ficou muito melhor!\p"
+	.string "Que sorte a sua!$"
 
 LavenderTown_House2_Text_TrulyImpeccableName::
-	.string "{STR_VAR_1}, is it?\n"
-	.string "That is a truly impeccable name!\p"
-	.string "Take good care of {STR_VAR_1}!$"
+	.string "{STR_VAR_1}, é? Que nome\n"
+	.string "perfeito!\p"
+	.string "Cuide bem de {STR_VAR_1}!$"
 
 LavenderTown_House2_Text_ThatIsMerelyAnEgg::
-	.string "Now, now.\n"
-	.string "That is merely an EGG!$"
+	.string "Calma aí. Isso é só um ovo!$"
 

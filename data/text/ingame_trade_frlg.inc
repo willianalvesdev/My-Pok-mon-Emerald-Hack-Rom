@@ -1,60 +1,56 @@
 Trade_Text_LookingForMonWannaTradeForMon::
-	.string "I'm looking for the POKéMON\n"
+	.string "Tô procurando o Pokémon\n"
 	.string "{STR_VAR_1}!\p"
-	.string "Wanna trade one for my\n"
+	.string "Quer trocar um pelo meu\n"
 	.string "{STR_VAR_2}?$"
 
 Trade_Text_AwwOhWell::
-	.string "Awww!\n"
-	.string "Oh, well…$"
+	.string "Ahhh! Tudo bem…$"
 
 Trade_Text_WhatThatsNoMon::
-	.string "What?\n"
-	.string "That's no {STR_VAR_1}!$"
+	.string "O quê? Isso não é {STR_VAR_1}!$"
 
 Trade_Text_HeyThanks::
-	.string "Hey, thanks!$"
+	.string "Ei, valeu!$"
 
 Trade_Text_IsntMyOldMonGreat::
-	.string "Isn't my old {STR_VAR_2} great?$"
+	.string "Meu antigo {STR_VAR_2} é demais,\n"
+	.string "né?$"
 
 Trade_Text_DoYouHaveMonWouldYouTradeForMon::
-	.string "Hello, there! Do you happen to\n"
-	.string "have a {STR_VAR_1}?\p"
-	.string "Would you agree to a trade for\n"
-	.string "my {STR_VAR_2}?$"
-
-Trade_Text_WellIfYouDontWantTo::
-	.string "Well, if you don't want to…$"
-
-Trade_Text_ThisIsntMon::
-	.string "Hmmm?\n"
-	.string "This isn't a {STR_VAR_1}.\p"
-	.string "Think of me if you get one.$"
-
-Trade_Text_Thanks::
-	.string "Thanks!$"
-
-Trade_Text_HasTradedMonGrownStronger::
-	.string "The {STR_VAR_2} that I traded you,\n"
-	.string "has it grown stronger?$"
-
-Trade_Text_DoYouHaveMonWantToTradeForMon::
-	.string "Hi!\n"
-	.string "Do you have a {STR_VAR_1}?\p"
-	.string "Want to trade it for my\n"
+	.string "Oi! Você tem {STR_VAR_1}, por\n"
+	.string "acaso?\p"
+	.string "Aceita trocar pelo meu\n"
 	.string "{STR_VAR_2}?$"
 
+Trade_Text_WellIfYouDontWantTo::
+	.string "Bem, se você não quer…$"
+
+Trade_Text_ThisIsntMon::
+	.string "Hm? Isso não é {STR_VAR_1}.\p"
+	.string "Lembre de mim se conseguir um.$"
+
+Trade_Text_Thanks::
+	.string "Valeu!$"
+
+Trade_Text_HasTradedMonGrownStronger::
+	.string "O {STR_VAR_2} que troquei com\n"
+	.string "você ficou mais forte?$"
+
+Trade_Text_DoYouHaveMonWantToTradeForMon::
+	.string "Oi! Tem um {STR_VAR_1}?\p"
+	.string "Quer trocar pelo meu {STR_VAR_2}?$"
+
 Trade_Text_ThatsTooBad::
-	.string "That's too bad.$"
+	.string "Que pena.$"
 
 Trade_Text_ThisIsNoMon::
-	.string "…This is no {STR_VAR_1}.\p"
-	.string "If you get one, trade it with me.$"
+	.string "…Isso não é {STR_VAR_1}.\p"
+	.string "Se conseguir um, troque comigo.$"
 
 Trade_Text_ThanksYoureAPal::
-	.string "Thanks, you're a pal!$"
+	.string "Valeu, você é um amigo!$"
 
 Trade_Text_HowIsMyOldMon::
-	.string "How is my old {STR_VAR_2}?\n"
-	.string "My {STR_VAR_1} is doing great!$"
+	.string "Como tá meu antigo {STR_VAR_2}?\n"
+	.string "Meu {STR_VAR_1} tá ótimo!$"

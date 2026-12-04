@@ -189,89 +189,84 @@ PewterCity_Museum_1F_EventScript_KabutopsFossil::
 	end
 
 PewterCity_Museum_1F_Text_Its50YForChildsTicket::
-	.string "Yes, yes.\n"
-	.string "It's ¥50 for a child's ticket.\p"
-	.string "Would you like to come in?$"
+	.string "Sim, sim. A entrada pra criança custa\n"
+	.string "¥50.\p"
+	.string "Quer entrar?$"
 
 PewterCity_Museum_1F_Text_ComeAgain::
-	.string "Come again!$"
+	.string "Volte sempre!$"
 
 PewterCity_Museum_1F_Text_Right50YThankYou::
-	.string "Right, ¥50!\n"
-	.string "Thank you!$"
+	.string "Certo, ¥50! Valeu!$"
 
 PewterCity_Museum_1F_Text_DontHaveEnoughMoney::
-	.string "You don't have enough money.$"
+	.string "Você não tem dinheiro suficiente.$"
 
 PewterCity_Museum_1F_Text_PleaseEnjoyYourself::
-	.string "Please enjoy yourself.$"
+	.string "Aproveite a visita.$"
 
 PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
-	.string "You can't sneak in the back way!\n"
-	.string "Nice try, kid, but no.\p"
-	.string "Oh, whatever!\n"
-	.string "Do you know what AMBER is?$"
+	.string "Não dá pra entrar escondido pelos\n"
+	.string "fundos! Boa tentativa, mas não.\p"
+	.string "Ah, tanto faz! Você sabe o que é\n"
+	.string "âmbar?$"
 
 PewterCity_Museum_1F_Text_AmberContainsGeneticMatter::
-	.string "AMBER contains the genetic matter\n"
-	.string "of ancient POKéMON.\p"
-	.string "There's a LAB somewhere trying to\n"
-	.string "resurrect POKéMON from AMBER.$"
+	.string "O âmbar guarda material genético de\n"
+	.string "Pokémon antigos.\p"
+	.string "Em algum lugar, tem um laboratório\n"
+	.string "tentando reviver Pokémon usando\l"
+	.string "âmbar.$"
 
 PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
-	.string "AMBER is actually sap, that gooey\n"
-	.string "stuff that oozes from trees.\p"
-	.string "The ancient sap fossilized over\n"
-	.string "time to become rock-hard AMBER.$"
+	.string "Âmbar é feito daquela resina pegajosa\n"
+	.string "que sai das árvores.\p"
+	.string "Com o tempo, ela endurece até virar\n"
+	.string "uma pedra.$"
 
 @ Unused
 PewterCity_Museum_1F_Text_PleaseGoAround::
 	.string "あちらへ　おまわりください$"
 
 PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife::
-	.string "I should be grateful for my long\n"
-	.string "life.\p"
-	.string "Never did I think I would get to\n"
-	.string "see the bones of a dragon!$"
+	.string "Devo agradecer por ter vivido tanto.\p"
+	.string "Nunca imaginei que fosse ver os ossos\n"
+	.string "de um dragão!$"
 
 PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
-	.string "Ssh! Listen, I need to share a\n"
-	.string "secret with someone.\p"
-	.string "I think that this chunk of AMBER\n"
-	.string "contains POKéMON DNA!\p"
-	.string "It would be a shattering scientific\n"
-	.string "breakthrough if POKéMON could be\l"
-	.string "resurrected from it.\p"
-	.string "But, my colleagues just ignore\n"
-	.string "what I have to say.\p"
-	.string "So, I have a favor to ask!\p"
-	.string "I want you to get this examined at\n"
-	.string "a POKéMON LAB somewhere.$"
+	.string "Psiu! Preciso contar um segredo pra\n"
+	.string "alguém.\p"
+	.string "Acho que este pedaço de âmbar tem DNA\n"
+	.string "de Pokémon!\p"
+	.string "Se der pra reviver Pokémon com ele, vai\n"
+	.string "ser uma descoberta e tanto.\p"
+	.string "Mas meus colegas nem dão ouvidos.\p"
+	.string "Então tenho um favor pra pedir!\p"
+	.string "Quero que leve isto a um laboratório\n"
+	.string "Pokémon pra analisarem.$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
-	.string "{PLAYER} received the OLD AMBER\n"
-	.string "from the man.$"
+	.string "{PLAYER} recebeu o Old Amber do homem.$"
 
 PewterCity_Museum_1F_Text_GetOldAmberChecked::
-	.string "Ssh!\n"
-	.string "Get the OLD AMBER checked!$"
+	.string "Psiu! Leve o Old Amber pra analisarem!$"
 
 PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
-	.string "You don't have space for this.$"
+	.string "Você não tem espaço pra isso.$"
 
 PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
-	.string "We have two fossils of rare,\n"
-	.string "prehistoric POKéMON on exhibit.$"
+	.string "Temos dois fósseis de Pokémon\n"
+	.string "pré-históricos raros em exposição.$"
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
-	.string "There is a beautiful piece of\n"
-	.string "AMBER in a clear gold color.$"
+	.string "Tem um belo pedaço de âmbar dourado e\n"
+	.string "transparente.$"
 
 PewterCity_Museum_1F_Text_AerodactylFossil::
-	.string "AERODACTYL Fossil\n"
-	.string "A primitive and rare POKéMON.$"
+	.string "Fóssil de Aerodactyl\n"
+	.string "Um Pokémon antigo e raro.$"
 
 PewterCity_Museum_1F_Text_KabutopsFossil::
-	.string "KABUTOPS Fossil\n"
-	.string "A primitive and rare POKéMON.$"
+	.string "Fóssil de Kabutops\n"
+	.string "Um Pokémon antigo e raro.$"
 

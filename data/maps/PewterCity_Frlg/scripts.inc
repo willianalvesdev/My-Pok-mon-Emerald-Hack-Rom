@@ -843,134 +843,127 @@ PewterCity_Movement_WalkInPlaceLeft::
 	step_end
 
 Text_DreamEaterTeach::
-	.string "Yawn!\n"
-	.string "I must have dozed off in the sun.\p"
-	.string "I had this weird dream about\n"
-	.string "a DROWZEE eating my dream.\p"
-	.string "And…\n"
-	.string "I learned how to eat dreams…\p"
-	.string "Oogh, this is too spooky!\p"
-	.string "Let me teach it to a POKéMON so\n"
-	.string "I can forget about it!$"
+	.string "Aaah! Acho que cochilei no sol.\p"
+	.string "Tive um sonho estranho em que um\n"
+	.string "Drowzee comeu meu sonho.\p"
+	.string "Daí eu… aprendi a comer sonhos…\p"
+	.string "Ai, que coisa assustadora!\p"
+	.string "Vou ensinar a um Pokémon pra esquecer\n"
+	.string "isso!$"
 
 Text_DreamEaterDeclined::
-	.string "…Snore…$"
+	.string "…Ronco…$"
 
 Text_DreamEaterWhichMon::
-	.string "Which POKéMON wants to learn\n"
-	.string "DREAM EATER?$"
+	.string "Qual Pokémon quer aprender Dream\n"
+	.string "Eater?$"
 
 Text_DreamEaterTaught::
-	.string "…ZZZ…\n"
-	.string "I…can't eat…anymore…$"
+	.string "…ZZZ… Eu… não aguento comer mais…$"
 
 PewterCity_Text_ClefairyCameFromMoon::
-	.string "CLEFAIRY came from the moon.\n"
-	.string "That's what the rumor is.\p"
-	.string "They appeared after MOON STONES\n"
-	.string "fell on MT. MOON.$"
+	.string "Dizem que Clefairy veio da lua.\p"
+	.string "Apareceram depois que algumas Moon\n"
+	.string "Stones caíram no Mt. Moon.$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-	.string "There aren't many serious POKéMON\n"
-	.string "TRAINERS here.\p"
-	.string "They're all like BUG CATCHERS,\n"
-	.string "you know, just hobbyists.\p"
-	.string "But PEWTER GYM's BROCK isn't like\n"
-	.string "that, not one bit.$"
+	.string "Não tem muitos treinadores que levem\n"
+	.string "Pokémon a sério aqui.\p"
+	.string "A maioria só pega insetos por\n"
+	.string "diversão.\p"
+	.string "Mas o Brock do Ginásio de Pewter é bem\n"
+	.string "diferente.$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
-	.string "Did you check out the MUSEUM?$"
+	.string "Já foi ao museu?$"
 
 PewterCity_Text_WerentThoseFossilsAmazing::
-	.string "Weren't those fossils from MT. MOON\n"
-	.string "amazing?$"
+	.string "Aqueles fósseis do Mt. Moon são\n"
+	.string "incríveis, né?$"
 
 PewterCity_Text_ReallyYouHaveToGo::
-	.string "Really?\n"
-	.string "You absolutely have to go!$"
+	.string "É mesmo? Você tem que ir!$"
 
 PewterCity_Text_ThisIsTheMuseum::
-	.string "This is it, the MUSEUM.\p"
-	.string "You have to pay to get in, but it's\n"
-	.string "worth it. See you around!$"
+	.string "É aqui, o museu.\p"
+	.string "Tem que pagar pra entrar, mas vale a\n"
+	.string "pena. Até!$"
 
 PewterCity_Text_DoYouKnowWhatImDoing::
-	.string "Psssst!\n"
-	.string "Do you know what I'm doing?$"
+	.string "Psiu! Sabe o que tô fazendo?$"
 
 PewterCity_Text_ThatsRightItsHardWork::
-	.string "That's right!\n"
-	.string "It's hard work!$"
+	.string "Isso mesmo! Dá um trabalhão!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-	.string "I'm spraying REPEL to keep wild\n"
-	.string "POKéMON out of my garden!$"
+	.string "Tô passando Repel pra afastar os\n"
+	.string "Pokémon selvagens do meu jardim!$"
 
 PewterCity_Text_BrocksLookingForChallengersFollowMe::
-	.string "You're a TRAINER, right?\p"
-	.string "BROCK's looking for new\n"
-	.string "challengers. Follow me!$"
+	.string "Você treina Pokémon, né?\p"
+	.string "O Brock tá procurando novos\n"
+	.string "desafiantes. Me segue!$"
 
 PewterCity_Text_GoTakeOnBrock::
-	.string "If you have the right stuff,\n"
-	.string "go take on BROCK!$"
+	.string "Se achar que dá conta, vá desafiar o\n"
+	.string "Brock!$"
 
 PewterCity_Text_TrainerTipsEarningEXP::
-	.string "TRAINER TIPS\p"
-	.string "All POKéMON that appear in battle,\n"
-	.string "however briefly, earn EXP Points.$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Todo Pokémon que participa da batalha\n"
+	.string "recebe EXP, mesmo que só por um\l"
+	.string "instante.$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
-	.string "NOTICE!\p"
-	.string "Thieves have been stealing POKéMON\n"
-	.string "fossils from MT. MOON.\p"
-	.string "Please call the PEWTER POLICE if\n"
-	.string "you have any information.$"
+	.string "AVISO!\p"
+	.string "Ladrões estão roubando fósseis de\n"
+	.string "Pokémon no Mt. Moon.\p"
+	.string "Se tiver informações, ligue pra\n"
+	.string "polícia de Pewter.$"
 
 PewterCity_Text_MuseumOfScience::
-	.string "PEWTER MUSEUM OF SCIENCE$"
+	.string "MUSEU DE CIÊNCIAS DE PEWTER$"
 
 PewterCity_Text_GymSign::
-	.string "PEWTER CITY POKéMON GYM\n"
-	.string "LEADER: BROCK\l"
-	.string "The Rock-Solid POKéMON TRAINER!$"
+	.string "GINÁSIO DE PEWTER CITY\n"
+	.string "LÍDER: BROCK\p"
+	.string "O treinador firme como uma rocha!$"
 
 PewterCity_Text_CitySign::
 	.string "PEWTER CITY\n"
-	.string "A Stone Gray City$"
+	.string "Uma cidade cinza como pedra$"
 
 PewterCity_Text_OhPlayer::
-	.string "Oh, {PLAYER}{KUN}!$"
+	.string "Ah, {PLAYER}{KUN}!$"
 
 PewterCity_Text_AskedToDeliverThis::
-	.string "I'm glad I caught up to you.\n"
-	.string "I'm PROF. OAK's AIDE.\p"
-	.string "I've been asked to deliver this,\n"
-	.string "so here you go.$"
+	.string "Que bom que te alcancei. Sou ajudante\n"
+	.string "do Prof. Carvalho.\p"
+	.string "Pediram pra eu entregar isso. Aqui\n"
+	.string "está.$"
 
 PewterCity_Text_ReceivedRunningShoesFromAide::
-	.string "{PLAYER} received the\n"
-	.string "RUNNING SHOES from the AIDE.$"
+	.string "{PLAYER} recebeu os Running Shoes do\n"
+	.string "ajudante.$"
 
 PewterCity_Text_SwitchedShoesWithRunningShoes::
-	.string "{PLAYER} switched shoes with the\n"
-	.string "RUNNING SHOES.$"
+	.string "{PLAYER} trocou seus sapatos pelos\n"
+	.string "Running Shoes.$"
 
 PewterCity_Text_ExplainRunningShoes::
-	.string "Press the B Button to run.\n"
-	.string "But only where there's room to run!$"
+	.string "Aperte B pra correr. Mas só onde tem\n"
+	.string "espaço pra isso!$"
 
 PewterCity_Text_MustBeGoingBackToLab::
-	.string "Well, I must be going back to\n"
-	.string "the LAB.\p"
-	.string "Bye-bye!$"
+	.string "Bem, preciso voltar pro laboratório.\p"
+	.string "Tchauzinho!$"
 
 PewterCity_Text_RunningShoesLetterFromMom::
-	.string "There's a letter attached…\p"
-	.string "Dear {PLAYER},\p"
-	.string "Here is a pair of RUNNING SHOES\n"
-	.string "for my beloved challenger.\p"
-	.string "Remember, I'll always cheer for\n"
-	.string "you! Don't ever give up!\p"
-	.string "From Mom$"
+	.string "Tem uma carta junto…\p"
+	.string "{PLAYER},\p"
+	.string "Aqui vai um par de Running Shoes pra\n"
+	.string "quem eu mais amo ver encarar desafios.\p"
+	.string "Lembre que eu sempre vou torcer por\n"
+	.string "você! Nunca desista!\p"
+	.string "Da mamãe$"
 

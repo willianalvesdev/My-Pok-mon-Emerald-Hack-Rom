@@ -45,75 +45,65 @@ SaffronCity_CopycatsHouse_2F_EventScript_Game::
 	end
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
-	.string "{PLAYER}: Hi!\n"
-	.string "Do you like POKéMON?\p"
-	.string "{PLAYER}: Uh, no, I just asked you.\p"
-	.string "{PLAYER}: Huh?\n"
-	.string "You're strange!\p"
-	.string "COPYCAT: Hmm? Quit mimicking?\n"
-	.string "But, that's my favorite hobby!$"
+	.string "{PLAYER}: Oi! Você gosta de Pokémon?\p"
+	.string "{PLAYER}: Ah, não, eu perguntei pra\n"
+	.string "você.\p"
+	.string "{PLAYER}: Hã? Que estranha!\p"
+	.string "IMITADORA: Hm? Parar de imitar? Mas é\n"
+	.string "meu passatempo preferido!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
-	.string "{PLAYER}: Hi.\n"
-	.string "You must like POKéMON.\p"
-	.string "{PLAYER}: No, not me.\n"
-	.string "I asked you.\p"
-	.string "{PLAYER}: Pardon?\n"
-	.string "You're weird!\l"
-	.string " \l"
-	.string "COPYCAT: Hmm? Quit mimicking?\l"
-	.string "But that's my favorite hobby!$"
+	.string "{PLAYER}: Oi. Você deve gostar de\n"
+	.string "Pokémon.\p"
+	.string "{PLAYER}: Não eu. Perguntei pra você.\p"
+	.string "{PLAYER}: Como é? Que esquisita!\p"
+	.string "IMITADORA: Hm? Parar de imitar? Mas é\n"
+	.string "meu passatempo preferido!$"
 
 Text_MimicTeach::
-	.string "Oh wow!\n"
-	.string "A POKé DOLL!\p"
-	.string "For me?\n"
-	.string "Thank you!\p"
-	.string "You know what?\n"
-	.string "I can teach the move MIMIC.$"
+	.string "Nossa! Uma Poké Doll!\p"
+	.string "É pra mim? Valeu!\p"
+	.string "Sabe de uma coisa? Posso ensinar o\n"
+	.string "golpe Mimic.$"
 
 Text_MimicDeclined::
-	.string "Don't you like MIMIC?$"
+	.string "Você não gosta de Mimic?$"
 
 Text_MimicWhichMon::
-	.string "I really love MIMIC!\n"
-	.string "Who's going to learn it?$"
+	.string "Eu adoro Mimic! Quem vai aprender?$"
 
 Text_MimicTaughtMale::
-	.string "{PLAYER}: Hi!\n"
-	.string "Thanks for earlier!\p"
-	.string "{PLAYER}: Pardon?\p"
-	.string "{PLAYER}: Is it that fun to mimic my\n"
-	.string "every move?\p"
-	.string "COPYCAT: You bet!\n"
-	.string "It's a scream!$"
+	.string "{PLAYER}: Oi! Valeu pela ajuda de\n"
+	.string "antes!\p"
+	.string "{PLAYER}: Como é?\p"
+	.string "{PLAYER}: É tão divertido imitar cada\n"
+	.string "coisa que eu faço?\p"
+	.string "IMITADORA: Claro! É de morrer de rir!$"
 
 Text_MimicTaughtFemale::
-	.string "{PLAYER}: Hi!\n"
-	.string "Thanks for what you did for us.\p"
-	.string "{PLAYER}: Pardon?\p"
-	.string "{PLAYER}: Is it really that fun to\n"
-	.string "copy what I say and do?\p"
-	.string "COPYCAT: You bet!\n"
-	.string "It's a scream!$"
+	.string "{PLAYER}: Oi! Valeu pelo que fez pela\n"
+	.string "gente.\p"
+	.string "{PLAYER}: Como é?\p"
+	.string "{PLAYER}: É tão divertido copiar o que\n"
+	.string "eu falo e faço?\p"
+	.string "IMITADORA: Claro! É de morrer de rir!$"
 
 SaffronCity_CopycatsHouse_2F_Text_Doduo::
-	.string "DODUO: Giiih!\p"
-	.string "PRETTY MIRROR LOOK AT ME,\n"
-	.string "SEE HOW PRETTY I CAN BE?$"
+	.string "Doduo: Giiih!\p"
+	.string "ESPELHO, ESPELHO MEU,\n"
+	.string "TEM ALGUÉM MAIS BONITA QUE EU?$"
 
 SaffronCity_CopycatsHouse_2F_Text_RareMonOnlyDoll::
-	.string "This is a rare POKéMON!\n"
-	.string "Huh? It's only a doll!$"
+	.string "É um Pokémon raro! Hã? É só um boneco!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MarioWearingABucket::
-	.string "A game with MARIO wearing a bucket\n"
-	.string "on his head!$"
+	.string "Um jogo com o Mario usando um balde na\n"
+	.string "cabeça!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MySecrets::
 	.string "…\p"
-	.string "My Secrets!\p"
-	.string "Skill: Mimicry!\n"
-	.string "Hobby: Collecting dolls!\l"
-	.string "Favorite POKéMON: CLEFAIRY!$"
+	.string "Meus segredos!\p"
+	.string "Talento: imitar! Passatempo:\n"
+	.string "colecionar bonecos! Pokémon\l"
+	.string "preferido: Clefairy!$"
 

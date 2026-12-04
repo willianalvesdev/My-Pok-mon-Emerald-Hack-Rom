@@ -40,39 +40,36 @@ CeladonCity_Restaurant_EventScript_FatMan::
 	end
 
 CeladonCity_Restaurant_Text_TakingBreakRightNow::
-	.string "Hi!\p"
-	.string "Sorry, but we're taking a break\n"
-	.string "right now.$"
+	.string "Oi!\p"
+	.string "Desculpa, agora estamos no intervalo.$"
 
 CeladonCity_Restaurant_Text_OftenGoToDrugstore::
-	.string "My POKéMON are weak, so I often\n"
-	.string "have to go to the DRUGSTORE.$"
+	.string "Meus Pokémon são fraquinhos, então\n"
+	.string "eu sempre passo na farmácia.$"
 
 CeladonCity_Restaurant_Text_PsstBasementUnderGameCorner::
-	.string "Psst! There's a basement under the\n"
-	.string "GAME CORNER, I hear.$"
+	.string "Psiu! Ouvi dizer que tem um porão\n"
+	.string "embaixo do cassino.$"
 
 CeladonCity_Restaurant_Text_ManLostItAllAtSlots::
-	.string "Munch…\p"
-	.string "The man at that table lost it all\n"
-	.string "at the slots.$"
+	.string "Nhac…\p"
+	.string "O homem naquela mesa perdeu tudo nas\n"
+	.string "máquinas.$"
 
 CeladonCity_Restaurant_Text_TakeThisImBusted::
-	.string "Go ahead! Laugh!\n"
-	.string "I'm flat-out busted!\p"
-	.string "No more slots for me!\n"
-	.string "I'm going straight!\p"
-	.string "Here!\n"
-	.string "I won't be needing this anymore!$"
+	.string "Pode rir! Tô sem um tostão!\p"
+	.string "Nunca mais jogo nessas máquinas! Vou\n"
+	.string "tomar jeito!\p"
+	.string "Toma! Isso aqui já não serve pra mim.$"
 
 CeladonCity_Restaurant_Text_ReceivedCoinCaseFromMan::
-	.string "{PLAYER} received a COIN CASE\n"
-	.string "from the man.$"
+	.string "{PLAYER} recebeu uma Coin Case do\n"
+	.string "homem.$"
 
 CeladonCity_Restaurant_Text_MakeRoomForThis::
-	.string "Make room for this!$"
+	.string "Abra espaço pra isso!$"
 
 CeladonCity_Restaurant_Text_ThoughtIdWinItBack::
-	.string "I always thought I was going to\n"
-	.string "win it back…$"
+	.string "Eu sempre achava que ia conseguir\n"
+	.string "recuperar o que perdi…$"
 

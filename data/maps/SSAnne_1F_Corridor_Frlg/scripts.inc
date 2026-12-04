@@ -10,16 +10,12 @@ SSAnne_1F_Corridor_EventScript_Sailor::
 	end
 
 SSAnne_1F_Corridor_Text_LeStrongSilentType::
-	.string "Bonjour!\n"
-	.string "I am le waiter on this ship!\p"
-	.string "I will be happy to serve you\n"
-	.string "anything you please!\p"
-	.string "… … …\n"
-	.string "Ah! Le strong silent type!$"
+	.string "Bonjour! Sou le garçom deste navio!\p"
+	.string "Vou adorar servir o que você pedir!\p"
+	.string "… … … Ah! De poucas palavras!$"
 
 SSAnne_1F_Corridor_Text_PassengersAreRestless::
-	.string "The passengers are restless from\n"
-	.string "this long voyage.\p"
-	.string "You might be challenged by the\n"
-	.string "more bored ones!$"
+	.string "Os passageiros tão inquietos com essa\n"
+	.string "viagem longa.\p"
+	.string "Os mais entediados podem te desafiar!$"
 

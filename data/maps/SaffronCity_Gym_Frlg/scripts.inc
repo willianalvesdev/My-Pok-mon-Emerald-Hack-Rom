@@ -96,162 +96,154 @@ SaffronCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 SaffronCity_Gym_Text_SabrinaIntro::
-	.string "I had a vision of your arrival.\p"
-	.string "I have had psychic powers since\n"
-	.string "I was a child.\p"
-	.string "It started when a spoon I\n"
-	.string "carelessly tossed, bent.\p"
-	.string "I dislike battling, but if you wish,\n"
-	.string "I will show you my powers!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Tive uma visão de que você viria.\p"
+	.string "Tenho poderes psíquicos desde\n"
+	.string "criança.\p"
+	.string "Tudo começou quando joguei uma\n"
+	.string "colher sem pensar, e ela entortou.\p"
+	.string "Não gosto de batalhar, mas, se quiser,\n"
+	.string "vou mostrar meus poderes!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 SaffronCity_Gym_Text_SabrinaDefeat::
-	.string "This loss shocks me!\n"
-	.string "But, a loss is a loss.\p"
-	.string "I admit, I didn't work hard enough\n"
-	.string "to win.\p"
-	.string "Your victory has earned you the\n"
-	.string "MARSHBADGE.$"
+	.string "Que choque! Mas eu perdi, fazer o quê?\p"
+	.string "Admito que não me esforcei o\n"
+	.string "bastante.\p"
+	.string "Você ganhou a Insígnia Pântano.$"
 
 SaffronCity_Gym_Text_SabrinaPostBattle::
-	.string "Psychic power isn't something that\n"
-	.string "only a few people have.\p"
-	.string "Everyone has psychic power.\n"
-	.string "People just don't realize it.$"
+	.string "Poder psíquico não é coisa de pouca\n"
+	.string "gente.\p"
+	.string "Todo mundo tem. Só que nem todo mundo\n"
+	.string "percebe.$"
 
 SaffronCity_Gym_Text_ExplainMarshBadgeTakeThis::
-	.string "The MARSHBADGE makes POKéMON up\n"
-	.string "to Lv. 70 obey you.\p"
-	.string "Stronger POKéMON will become wild,\n"
-	.string "ignoring your orders in battle.\p"
-	.string "Just don't raise your POKéMON too\n"
-	.string "much to avoid that problem.\p"
-	.string "Wait, please take this TM with you.$"
+	.string "Com a Insígnia Pântano, Pokémon até o\n"
+	.string "Nv. 70 vão obedecer.\p"
+	.string "Pokémon de nível mais alto podem\n"
+	.string "ignorar suas ordens na batalha.\p"
+	.string "Pra evitar isso, tome cuidado pra não\n"
+	.string "treinar demais.\p"
+	.string "Espere, leve esta TM.$"
 
 SaffronCity_Gym_Text_ReceivedTM04FromSabrina::
-	.string "{PLAYER} received TM04 from\n"
-	.string "SABRINA.$"
+	.string "{PLAYER} recebeu a TM04 da Sabrina.$"
 
 SaffronCity_Gym_Text_ExplainTM04::
-	.string "TM04 is CALM MIND.\p"
-	.string "It makes the POKéMON concentrate\n"
-	.string "to raise both SP. ATK and SP. DEF.$"
+	.string "A TM04 ensina Calm Mind.\p"
+	.string "O Pokémon se concentra e aumenta o\n"
+	.string "SP.ATQ e a SP.DEF.$"
 
 SaffronCity_Gym_Text_BagFullOfOtherItems::
-	.string "Your BAG is full of other items.$"
+	.string "Sua bolsa já tá cheia de outros itens.$"
 
 SaffronCity_Gym_Text_AmandaIntro::
-	.string "SABRINA is far younger than I,\n"
-	.string "but she has earned my respect.$"
+	.string "Sabrina é bem mais nova que eu, mas\n"
+	.string "conquistou meu respeito.$"
 
 SaffronCity_Gym_Text_AmandaDefeat::
-	.string "Not good enough!$"
+	.string "Não foi bom o bastante!$"
 
 SaffronCity_Gym_Text_AmandaPostBattle::
-	.string "In a battle of equals, the one\n"
-	.string "with the stronger will wins.\p"
-	.string "If you wish to beat SABRINA, focus\n"
-	.string "and will yourself to victory.$"
+	.string "Quando os dois lados são iguais, vence\n"
+	.string "quem tem mais vontade.\p"
+	.string "Se quer vencer a Sabrina, se\n"
+	.string "concentre e acredite que pode.$"
 
 SaffronCity_Gym_Text_JohanIntro::
-	.string "Does our unseen power scare you?$"
+	.string "Nosso poder invisível te assusta?$"
 
 SaffronCity_Gym_Text_JohanDefeat::
-	.string "I never foresaw this!$"
+	.string "Nunca previ isso!$"
 
 SaffronCity_Gym_Text_JohanPostBattle::
-	.string "PSYCHIC POKéMON fear only ghosts\n"
-	.string "and bugs!$"
+	.string "Pokémon Psíquicos só têm medo de\n"
+	.string "fantasmas e insetos!$"
 
 SaffronCity_Gym_Text_StacyIntro::
-	.string "POKéMON take on the appearance of\n"
-	.string "their TRAINERS.\p"
-	.string "Your POKéMON must be tough, then!$"
+	.string "Pokémon ficam parecidos com quem\n"
+	.string "treina eles.\p"
+	.string "Então seus Pokémon devem ser durões!$"
 
 SaffronCity_Gym_Text_StacyDefeat::
-	.string "I knew it!$"
+	.string "Eu sabia!$"
 
 SaffronCity_Gym_Text_StacyPostBattle::
-	.string "I have much to learn still…\p"
-	.string "I must master PSYCHIC and teach it\n"
-	.string "to my POKéMON…$"
+	.string "Ainda tenho muito a aprender…\p"
+	.string "Preciso dominar Psychic e ensinar aos\n"
+	.string "meus Pokémon…$"
 
 SaffronCity_Gym_Text_TyronIntro::
-	.string "You understand, don't you?\p"
-	.string "That power alone isn't enough to\n"
-	.string "win in the world of POKéMON?$"
+	.string "Você entende, né?\p"
+	.string "Só força não basta pra vencer no\n"
+	.string "mundo dos Pokémon.$"
 
 SaffronCity_Gym_Text_TyronDefeat::
-	.string "I don't believe this!$"
+	.string "Não acredito!$"
 
 SaffronCity_Gym_Text_TyronPostBattle::
-	.string "SABRINA just wiped out the KARATE\n"
-	.string "MASTER next door.$"
+	.string "Sabrina acabou de acabar com o mestre\n"
+	.string "do caratê aqui do lado.$"
 
 SaffronCity_Gym_Text_TashaIntro::
-	.string "You and I, our POKéMON shall\n"
-	.string "battle!$"
+	.string "Eu e você, nossos Pokémon vão\n"
+	.string "batalhar!$"
 
 SaffronCity_Gym_Text_TashaDefeat::
-	.string "I lost after all!$"
+	.string "Perdi mesmo!$"
 
 SaffronCity_Gym_Text_TashaPostBattle::
-	.string "I knew that this was going to take\n"
-	.string "place.$"
+	.string "Eu sabia que isto ia acontecer.$"
 
 SaffronCity_Gym_Text_CameronIntro::
-	.string "SABRINA is young, but she's also\n"
-	.string "our highly skilled LEADER.\p"
-	.string "You won't reach her easily!$"
+	.string "Sabrina é jovem, mas é uma líder muito\n"
+	.string "talentosa.\p"
+	.string "Não vai chegar até ela fácil!$"
 
 SaffronCity_Gym_Text_CameronDefeat::
-	.string "Ow!\n"
-	.string "Down and out!$"
+	.string "Ai! Já era!$"
 
 SaffronCity_Gym_Text_CameronPostBattle::
-	.string "There used to be two POKéMON GYMS\n"
-	.string "in SAFFRON.\p"
-	.string "The FIGHTING DOJO next door lost\n"
-	.string "its GYM status, though.\p"
-	.string "We simply creamed them when we\n"
-	.string "decided to have just one GYM.$"
+	.string "Saffron já teve dois Ginásios\n"
+	.string "Pokémon.\p"
+	.string "O Dojo de Luta aqui do lado deixou de\n"
+	.string "ser ginásio.\p"
+	.string "A gente venceu de lavada quando só\n"
+	.string "podia ficar um.$"
 
 SaffronCity_Gym_Text_PrestonIntro::
-	.string "SAFFRON POKéMON GYM is famous for\n"
-	.string "training psychics.\p"
-	.string "You want to see SABRINA, don't\n"
-	.string "you? I can tell!$"
+	.string "O Ginásio Pokémon de Saffron é famoso\n"
+	.string "por treinar pessoas com poderes\l"
+	.string "psíquicos.\p"
+	.string "Quer ver a Sabrina, né? Eu sei!$"
 
 SaffronCity_Gym_Text_PrestonDefeat::
 	.string "Arrrgh!$"
 
 SaffronCity_Gym_Text_PrestonPostBattle::
-	.string "That's right! I used telepathy to\n"
-	.string "read your mind!$"
+	.string "Isso mesmo! Usei telepatia pra ler sua\n"
+	.string "mente!$"
 
 SaffronCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Champ in the making!\p"
-	.string "SABRINA's POKéMON use psychic\n"
-	.string "power instead of force.\p"
-	.string "FIGHTING POKéMON are especially\n"
-	.string "weak against PSYCHIC POKéMON.\p"
-	.string "They'll get destroyed before they\n"
-	.string "can even aim a punch!$"
+	.string "E aí, futuro campeão!\p"
+	.string "Os Pokémon da Sabrina usam poder\n"
+	.string "psíquico no lugar da força.\p"
+	.string "Pokémon Lutadores são bem fracos\n"
+	.string "contra Psíquicos.\p"
+	.string "Eles vão cair antes mesmo de poder dar\n"
+	.string "um soco!$"
 
 SaffronCity_Gym_Text_GymGuyPostVictory::
-	.string "Psychic power, huh?\p"
-	.string "If I had that, I'd make a bundle\n"
-	.string "at the slots!$"
+	.string "Poder psíquico, hein?\p"
+	.string "Com isso, eu ganharia uma bolada nas\n"
+	.string "máquinas!$"
 
 SaffronCity_Gym_Text_GymStatue::
-	.string "SAFFRON POKéMON GYM\n"
-	.string "LEADER: SABRINA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+	.string "GINÁSIO DE SAFFRON\n"
+	.string "LÍDER: SABRINA\p"
+	.string "VENCEDORES: {RIVAL}$"
 
 SaffronCity_Gym_Text_GymStatuePlayerWon::
-	.string "SAFFRON POKéMON GYM\n"
-	.string "LEADER: SABRINA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+	.string "GINÁSIO DE SAFFRON\n"
+	.string "LÍDER: SABRINA\p"
+	.string "VENCEDORES: {RIVAL}, {PLAYER}$"
 

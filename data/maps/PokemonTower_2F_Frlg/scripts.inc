@@ -101,32 +101,28 @@ PokemonTower_2F_Movement_RivalExitDown::
 	step_end
 
 PokemonTower_2F_Text_RivalIntro::
-	.string "{RIVAL}: Hey, {PLAYER}!\n"
-	.string "What brings you here?\l"
-	.string "Is your POKéMON dead?\p"
-	.string "Hey! It's alive!\p"
-	.string "I can at least make them faint!\n"
-	.string "Let's go!$"
+	.string "{RIVAL}: Ei, {PLAYER}! O que veio fazer\n"
+	.string "aqui? Seu Pokémon morreu?\p"
+	.string "Ei! Tá vivo!\p"
+	.string "Pelo menos posso fazer seus Pokémon\n"
+	.string "desmaiarem! Vamos lá!$"
 
 PokemonTower_2F_Text_RivalDefeat::
-	.string "What?\n"
-	.string "You stinker!\p"
-	.string "I took it easy on you, too!$"
+	.string "O quê? Seu fedido!\p"
+	.string "E eu ainda peguei leve!$"
 
 PokemonTower_2F_Text_RivalPostBattle::
-	.string "How's your POKéDEX coming?\n"
-	.string "I just caught a CUBONE!\p"
-	.string "I can't find the bigger MAROWAK.\n"
-	.string "Where could they be?\p"
-	.string "I bet there aren't any left!\p"
-	.string "Well, I better get going.\n"
-	.string "I've got a lot to accomplish,\l"
-	.string "unlike you.\p"
-	.string "Smell ya later!$"
+	.string "Como anda a Pokédex? Acabei de pegar\n"
+	.string "um Cubone!\p"
+	.string "Não encontro um Marowak. Onde será\n"
+	.string "que se escondem?\p"
+	.string "Aposto que não sobrou nenhum!\p"
+	.string "Bem, vou nessa. Tenho muito pra fazer,\n"
+	.string "diferente de você.\p"
+	.string "Até mais!$"
 
 PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts::
-	.string "Even we could not identify the\n"
-	.string "wayward ghosts.\p"
-	.string "A SILPH SCOPE might be able to\n"
-	.string "unmask them.$"
+	.string "Nem nós conseguimos identificar\n"
+	.string "esses fantasmas inquietos.\p"
+	.string "Talvez um Silph Scope revele quem são.$"
 

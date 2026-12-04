@@ -233,136 +233,127 @@ SilphCo_7F_EventScript_Grunt3::
 	end
 
 SilphCo_7F_Text_HaveMonForSavingUs::
-	.string "Oh! Hi! You're not a ROCKET!\n"
-	.string "You came to save us?\l"
-	.string "Why, thank you!\p"
-	.string "I want you to have this POKéMON\n"
-	.string "for saving us.$"
+	.string "Ah, oi! Você não é da Equipe Rocket!\n"
+	.string "Veio salvar a gente? Valeu!\p"
+	.string "Quero que fique com este Pokémon por\n"
+	.string "ter nos salvado.$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
-	.string "{PLAYER} obtained a LAPRAS from\n"
-	.string "the SILPH employee!$"
+	.string "{PLAYER} recebeu um Lapras do\n"
+	.string "funcionário da Silph!$"
 
 SilphCo_7F_Text_ExplainLapras::
-	.string "It's a LAPRAS.\n"
-	.string "It's a very intelligent POKéMON.\p"
-	.string "We kept it in our lab, but it will\n"
-	.string "be much better off with you.\p"
-	.string "I think you will be a good TRAINER\n"
-	.string "for LAPRAS!\p"
-	.string "It's a good swimmer.\n"
-	.string "It'll give you a lift across water!$"
+	.string "É um Lapras. É um Pokémon muito\n"
+	.string "inteligente.\p"
+	.string "Ele vivia no nosso laboratório, mas vai\n"
+	.string "ficar melhor com você.\p"
+	.string "Acho que você vai cuidar bem dele!\p"
+	.string "Ele nada bem. Pode levar você pela\n"
+	.string "água!$"
 
 SilphCo_7F_Text_RocketBossWentToBoardroom::
-	.string "TEAM ROCKET's BOSS went to the\n"
-	.string "boardroom!\p"
-	.string "Is our PRESIDENT okay?\n"
-	.string "I'm worried.$"
+	.string "O chefe da Equipe Rocket foi pra sala\n"
+	.string "de reuniões!\p"
+	.string "Será que nosso presidente tá bem? Tô\n"
+	.string "preocupado.$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-	.string "TEAM ROCKET was after the MASTER\n"
-	.string "BALL, which catches any POKéMON.$"
+	.string "A Equipe Rocket queria a Master Ball,\n"
+	.string "que pega qualquer Pokémon.$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
-	.string "We canceled the MASTER BALL\n"
-	.string "project because of TEAM ROCKET.$"
+	.string "Cancelamos o projeto da Master Ball\n"
+	.string "por causa da Equipe Rocket.$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
-	.string "It would be bad if TEAM ROCKET\n"
-	.string "took over SILPH or our POKéMON.$"
+	.string "Seria ruim se a Equipe Rocket tomasse\n"
+	.string "a Silph ou nossos Pokémon.$"
 
 SilphCo_7F_Text_WowYouChasedOffTeamRocket::
-	.string "Wow!\p"
-	.string "You chased off TEAM ROCKET all by\n"
-	.string "yourself?$"
+	.string "Nossa!\p"
+	.string "Você expulsou a Equipe Rocket sem\n"
+	.string "ajuda?$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
-	.string "You!\n"
-	.string "It's really dangerous here!\p"
-	.string "You came to save me?\n"
-	.string "You can't!$"
+	.string "Você! Aqui é perigoso demais!\p"
+	.string "Veio me salvar? Não dá!$"
 
 SilphCo_7F_Text_ThankYouSoMuch::
-	.string "Thank you so much!$"
+	.string "Muito obrigado!$"
 
 SilphCo_7F_Text_Grunt3Intro::
-	.string "Uh-oh!\n"
-	.string "I smell a little mouse!$"
+	.string "Ih! Tô sentindo cheiro de ratinho!$"
 
 SilphCo_7F_Text_Grunt3Defeat::
-	.string "Lights out!$"
+	.string "Luz apagada!$"
 
 SilphCo_7F_Text_Grunt3PostBattle::
-	.string "You won't find my BOSS by just\n"
-	.string "scurrying around!$"
+	.string "Não vai achar meu chefe só correndo\n"
+	.string "sem rumo!$"
 
 SilphCo_7F_Text_JoshuaIntro::
-	.string "Heheh!\p"
-	.string "You mistook me for a SILPH worker?$"
+	.string "Hehe!\p"
+	.string "Me confundiu com um funcionário da\n"
+	.string "Silph?$"
 
 SilphCo_7F_Text_JoshuaDefeat::
-	.string "I'm done!$"
+	.string "Tô acabado!$"
 
 SilphCo_7F_Text_JoshuaPostBattle::
-	.string "Despite your age, you are a\n"
-	.string "skilled TRAINER!$"
+	.string "Apesar da idade, você batalha muito\n"
+	.string "bem!$"
 
 SilphCo_7F_Text_Grunt1Intro::
-	.string "I am one of the four ROCKET\n"
-	.string "BROTHERS!$"
+	.string "Sou um dos quatro irmãos da Equipe\n"
+	.string "Rocket!$"
 
 SilphCo_7F_Text_Grunt1Defeat::
-	.string "Aack!\n"
-	.string "Brothers, I lost!$"
+	.string "Aah! Irmãos, eu perdi!$"
 
 SilphCo_7F_Text_Grunt1PostBattle::
-	.string "Doesn't matter.\n"
-	.string "My brothers will repay the favor!$"
+	.string "Não importa. Meus irmãos vão dar o\n"
+	.string "troco!$"
 
 SilphCo_7F_Text_Grunt2Intro::
-	.string "A child intruder?\n"
-	.string "That must be you!$"
+	.string "Uma criança invadiu? Só pode ser você!$"
 
 SilphCo_7F_Text_Grunt2Defeat::
-	.string "Fine!\n"
-	.string "I lost!$"
+	.string "Tá bom! Perdi!$"
 
 SilphCo_7F_Text_Grunt2PostBattle::
-	.string "Go on home before my BOSS gets\n"
-	.string "ticked off!$"
+	.string "Vá pra casa antes que meu chefe fique\n"
+	.string "bravo!$"
 
 SilphCo_7F_Text_RivalWhatKeptYou::
-	.string "{RIVAL}: What kept you, {PLAYER}?$"
+	.string "{RIVAL}: Por que demorou tanto,\n"
+	.string "{PLAYER}?$"
 
 SilphCo_7F_Text_RivalIntro::
-	.string "{RIVAL}: Hahaha! I thought you'd\n"
-	.string "turn up if I waited here!\p"
-	.string "I guess TEAM ROCKET slowed you\n"
-	.string "down! Not that I care!\p"
-	.string "I saw you in SAFFRON, so I decided\n"
-	.string "to see if you got better!$"
+	.string "{RIVAL}: Hahaha! Imaginei que você ia\n"
+	.string "aparecer se eu esperasse aqui!\p"
+	.string "A Equipe Rocket te atrasou, né? Nem\n"
+	.string "ligo!\p"
+	.string "Te vi em Saffron e resolvi descobrir\n"
+	.string "se você melhorou!$"
 
 SilphCo_7F_Text_RivalDefeat::
-	.string "Oh, man!\n"
-	.string "So, you are ready for BOSS\l"
-	.string "ROCKET!$"
+	.string "Puxa! Você já tá pronto pra enfrentar\n"
+	.string "o chefe da Equipe Rocket!$"
 
 SilphCo_7F_Text_RivalPostBattle::
-	.string "Well, {PLAYER}!\n"
-	.string "I'm moving on up and ahead!\p"
-	.string "By checking my POKéDEX, I'm\n"
-	.string "starting to see what's strong and\l"
-	.string "how they evolve!\p"
-	.string "Am I a genius or what?\p"
-	.string "I'm going to the POKéMON LEAGUE to\n"
-	.string "boot out the ELITE FOUR.\p"
-	.string "I'll become the world's most\n"
-	.string "powerful TRAINER!\p"
-	.string "{PLAYER}, well, good luck to you!\n"
-	.string "Don't sweat it!\l"
-	.string "Smell ya!$"
+	.string "Bem, {PLAYER}! Eu só melhoro!\p"
+	.string "Olhando a Pokédex, tô descobrindo\n"
+	.string "quais Pokémon são fortes e como\l"
+	.string "evoluem!\p"
+	.string "Sou um gênio, né?\p"
+	.string "Vou à Liga Pokémon derrubar a Elite\n"
+	.string "Four.\p"
+	.string "Vou virar o treinador mais forte do\n"
+	.string "mundo!\p"
+	.string "{PLAYER}, boa sorte! Não se preocupe!\n"
+	.string "Até!$"
 
 SilphCo_7F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "7F$"
+	.string "SEDE DA SILPH CO.\n"
+	.string "7º ANDAR$"
 

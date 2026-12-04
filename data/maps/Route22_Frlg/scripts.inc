@@ -234,27 +234,21 @@ Route22_EventScript_LeagueGateSign::
 	end
 
 Route22_Text_EarlyRivalIntro::
-	.string "{RIVAL}: Hey! {PLAYER}!\p"
-	.string "You're off to the POKéMON LEAGUE?\n"
-	.string "Forget about it!\p"
-	.string "You probably don't have any\n"
-	.string "BADGES, do you?\p"
-	.string "The guard won't let you through\n"
-	.string "without them.\p"
-	.string "By the way, did your POKéMON get\n"
-	.string "any stronger?$"
+	.string "{RIVAL}: Ei! {PLAYER}!\p"
+	.string "Tá indo pra Liga Pokémon? Esquece!\p"
+	.string "Você nem deve ter insígnias, né?\p"
+	.string "O guarda não deixa passar sem elas.\p"
+	.string "A propósito, seus Pokémon ficaram\n"
+	.string "mais fortes?$"
 
 Route22_Text_EarlyRivalDefeat::
-	.string "Awww!\n"
-	.string "You just lucked out!$"
+	.string "Ahhh! Você só teve sorte!$"
 
 Route22_Text_EarlyRivalPostBattle::
-	.string "I heard the POKéMON LEAGUE is\n"
-	.string "crawling with tough TRAINERS.\p"
-	.string "I have to figure out how to get\n"
-	.string "past them.\p"
-	.string "You should quit dawdling and get a\n"
-	.string "move on!$"
+	.string "Ouvi dizer que a Liga Pokémon tá cheia\n"
+	.string "de treinadores fortes.\p"
+	.string "Preciso saber como passar por eles.\p"
+	.string "Pare de enrolar e vá logo!$"
 
 @ Translated in RB as "{RIVAL}: What? Why do I have 2 POKéMON? You should catch some more too!"
 Route22_Text_RivalShouldCatchSomeMons::
@@ -265,26 +259,23 @@ Route22_Text_RivalShouldCatchSomeMons::
 	.string "つかまえれば　いい　じゃん！$"
 
 Route22_Text_LateRivalIntro::
-	.string "{RIVAL}: What? {PLAYER}!\n"
-	.string "What a surprise to see you here!\p"
-	.string "So you're going to the POKéMON\n"
-	.string "LEAGUE?\p"
-	.string "You collected all the BADGES, too?\n"
-	.string "That's cool!\p"
-	.string "Then I'll whip you, {PLAYER}, as a\n"
-	.string "warm-up for the POKéMON LEAGUE!\p"
-	.string "Come on!$"
+	.string "{RIVAL}: Ué? {PLAYER}! Que surpresa te\n"
+	.string "ver aqui!\p"
+	.string "Então vai pra Liga Pokémon?\p"
+	.string "Também juntou todas as insígnias?\n"
+	.string "Legal!\p"
+	.string "Então vou te dar uma surra, {PLAYER},\n"
+	.string "pra aquecer pra Liga Pokémon!\p"
+	.string "Vamos lá!$"
 
 Route22_Text_LateRivalDefeat::
-	.string "What!?\p"
-	.string "I was just careless, you!$"
+	.string "O quê?!\p"
+	.string "Só perdi porque me descuidei!$"
 
 Route22_Text_LateRivalPostBattle::
-	.string "That loosened me up.\n"
-	.string "I'm ready for the POKéMON LEAGUE!\p"
-	.string "{PLAYER}, you need more practice.\p"
-	.string "But hey, you know that!\n"
-	.string "I'm out of here. Smell ya!$"
+	.string "Já aqueci. Tô pronto pra Liga Pokémon!\p"
+	.string "{PLAYER}, você precisa treinar mais.\p"
+	.string "Mas isso você já sabe! Tô indo. Até!$"
 
 @ Translated in RB as "{RIVAL}: Hahaha! {PLAYER}! That's your best? You're nowhere near as good as me, pal! Go train some more! You loser!"
 Route22_Text_LateRivalVictory::
@@ -296,6 +287,6 @@ Route22_Text_LateRivalVictory::
 	.string "あははーッ！$"
 
 Route22_Text_LeagueGateSign::
-	.string "POKéMON LEAGUE\n"
-	.string "Front Gate$"
+	.string "LIGA POKÉMON\n"
+	.string "Portão principal$"
 

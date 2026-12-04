@@ -35,29 +35,27 @@ CeruleanCity_PokemonCenter_1F_EventScript_Lass::
 	end
 
 CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons::
-	.string "That BILL!\p"
-	.string "I heard that he'll do whatever it\n"
-	.string "takes to get rare POKéMON.\p"
-	.string "He's not above doing all sorts\n"
-	.string "of things, I've heard.$"
+	.string "Esse Bill!\p"
+	.string "Ouvi que ele faz de tudo pra conseguir\n"
+	.string "Pokémon raros.\p"
+	.string "De tudo mesmo, pelo que dizem.$"
 
 CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac::
-	.string "Have you heard about BILL?\p"
-	.string "Everyone calls him a POKéMANIAC!\p"
-	.string "I think people are just jealous of\n"
-	.string "BILL, though.\p"
-	.string "Who wouldn't want to boast about\n"
-	.string "their POKéMON?$"
+	.string "Já ouviu falar do Bill?\p"
+	.string "Todo mundo diz que ele é louco por\n"
+	.string "Pokémon!\p"
+	.string "Acho que é só inveja.\p"
+	.string "Quem não gosta de mostrar os próprios\n"
+	.string "Pokémon?$"
 
 CeruleanCity_PokemonCenter_1F_Text_BillCollectsRareMons::
-	.string "BILL has lots of POKéMON!\n"
-	.string "He collects rare ones, too!$"
+	.string "O Bill tem um monte de Pokémon! Ele\n"
+	.string "coleciona os raros também!$"
 
 CeruleanCity_PokemonCenter_1F_Text_TryTradingUpstairs::
-	.string "Why don't you go upstairs and try\n"
-	.string "trading POKéMON with your friends?\p"
-	.string "You could get a lot more variety\n"
-	.string "by trading.\p"
-	.string "The POKéMON you get in trades grow\n"
-	.string "quickly, too.$"
+	.string "Que tal subir pra trocar Pokémon com\n"
+	.string "seus amigos?\p"
+	.string "Assim dá pra ter mais variedade.\p"
+	.string "E Pokémon recebidos em trocas\n"
+	.string "crescem mais rápido.$"
 

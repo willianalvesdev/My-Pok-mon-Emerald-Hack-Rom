@@ -50,50 +50,46 @@ SSAnne_Kitchen_EventScript_Chef7::
 	end
 
 SSAnne_Kitchen_Text_BusyOutOfTheWay::
-	.string "You, mon petit!\n"
-	.string "We're busy here!\l"
-	.string "Out of the way!$"
+	.string "Você, mon petit! Estamos ocupados!\n"
+	.string "Saia da frente!$"
 
 SSAnne_Kitchen_Text_SawOddBerryInTrash::
-	.string "I saw an odd BERRY in the trash.\n"
-	.string "I wonder what that was?$"
+	.string "Vi uma Berry estranha no lixo. O que\n"
+	.string "será que era?$"
 
 SSAnne_Kitchen_Text_SoBusyImDizzy::
-	.string "I'm so busy I'm getting dizzy!\n"
-	.string "You have to give me room here!$"
+	.string "De tão ocupado, tô ficando tonto! Me\n"
+	.string "dê espaço aqui!$"
 
 SSAnne_Kitchen_Text_PeelSpudsEveryDay::
-	.string "Hum-de-hum-de-ho…\p"
-	.string "I peel spuds every day!\n"
-	.string "Hum-hum…$"
+	.string "Lá-lá-lá…\p"
+	.string "Descasco batata todo dia! Lá-lá…$"
 
 SSAnne_Kitchen_Text_HearAboutSnorlaxItsAGlutton::
-	.string "Did you hear about SNORLAX?\n"
-	.string "It's a glutton.\p"
-	.string "No other POKéMON eats and sleeps\n"
-	.string "the way SNORLAX can and does!$"
+	.string "Já ouviu falar de Snorlax? É um\n"
+	.string "comilão.\p"
+	.string "Nenhum outro Pokémon come e dorme\n"
+	.string "tanto!$"
 
 SSAnne_Kitchen_Text_OnlyGetToPeelOnions::
-	.string "Snivel… Sniff…\p"
-	.string "I only get to peel onions…\n"
-	.string "Snivel…$"
+	.string "Snif… Snif…\p"
+	.string "Só me deixam descascar cebola… Snif…$"
 
 SSAnne_Kitchen_Text_IAmLeChefMainCourseIs::
-	.string "Er-hem!\n"
-	.string "Indeed I am le CHEF!\p"
-	.string "Le main course is$"
+	.string "Cof, cof! Eu sou le chef!\p"
+	.string "O prato principal é$"
 
 SSAnne_Kitchen_Text_SalmonDuSalad::
-	.string "Salmon du Salad!\p"
-	.string "Les guests may gripe it's fish\n"
-	.string "again, however!$"
+	.string "Salada de salmão!\p"
+	.string "Os convidados talvez reclamem de\n"
+	.string "comer peixe de novo!$"
 
 SSAnne_Kitchen_Text_EelsAuBarbecue::
-	.string "Eels au Barbecue!\p"
-	.string "Les guests will mutiny, I fear.$"
+	.string "Enguia na brasa!\p"
+	.string "Temo que os convidados façam uma\n"
+	.string "revolta.$"
 
 SSAnne_Kitchen_Text_PrimeBeefsteak::
-	.string "Prime Beefsteak!\p"
-	.string "But, have I enough fillets du\n"
-	.string "beef?$"
+	.string "Bife de primeira!\p"
+	.string "Mas será que tenho filé suficiente?$"
 

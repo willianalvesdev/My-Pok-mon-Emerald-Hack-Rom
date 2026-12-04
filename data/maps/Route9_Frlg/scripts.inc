@@ -6,108 +6,100 @@ Route9_EventScript_RouteSign::
 	end
 
 Route9_Text_AliciaIntro::
-	.string "You have POKéMON with you!\n"
-	.string "You're mine!$"
+	.string "Você tá com Pokémon! Agora é meu!$"
 
 Route9_Text_AliciaDefeat::
-	.string "You deceived me…$"
+	.string "Você me enganou…$"
 
 Route9_Text_AliciaPostBattle::
-	.string "The tunnel coming up is pitch-black\n"
-	.string "inside.\p"
-	.string "You'll need FLASH to get through\n"
-	.string "there.$"
+	.string "O túnel mais à frente é escuro como\n"
+	.string "breu.\p"
+	.string "Vai precisar de Flash pra atravessar.$"
 
 Route9_Text_ChrisIntro::
-	.string "Who's that walking there with those\n"
-	.string "good-looking POKéMON?$"
+	.string "Quem vem andando aí com esses\n"
+	.string "Pokémon bonitos?$"
 
 Route9_Text_ChrisDefeat::
-	.string "Out like a light!$"
+	.string "Apaguei!$"
 
 Route9_Text_ChrisPostBattle::
-	.string "Keep walking!$"
+	.string "Continue andando!$"
 
 Route9_Text_DrewIntro::
-	.string "I'm taking the ROCK TUNNEL to\n"
-	.string "go to LAVENDER…$"
+	.string "Tô indo pro Túnel Rochoso pra chegar a\n"
+	.string "Lavender…$"
 
 Route9_Text_DrewDefeat::
-	.string "Can't measure up…$"
+	.string "Não dei conta…$"
 
 Route9_Text_DrewPostBattle::
-	.string "Are you off to ROCK TUNNEL, too?$"
+	.string "Tá indo pro Túnel Rochoso também?$"
 
 Route9_Text_CaitlinIntro::
-	.string "Don't you dare patronize me!$"
+	.string "Não ouse falar comigo como se eu não\n"
+	.string "soubesse nada!$"
 
 Route9_Text_CaitlinDefeat::
-	.string "No!\n"
-	.string "You're too much.$"
+	.string "Não! Você é demais.$"
 
 Route9_Text_CaitlinPostBattle::
-	.string "You're obviously talented.\n"
-	.string "Good luck to you!$"
+	.string "Você leva jeito mesmo. Boa sorte!$"
 
 Route9_Text_JeremyIntro::
-	.string "Bwahaha!\n"
-	.string "Great! I was bored, eh!$"
+	.string "Bwahaha! Ótimo! Eu já tava entediado!$"
 
 Route9_Text_JeremyDefeat::
-	.string "Keep it coming, eh!\p"
-	.string "Oh wait.\n"
-	.string "I'm out of POKéMON!$"
+	.string "Pode continuar!\p"
+	.string "Ah, espera. Acabaram meus Pokémon!$"
 
 Route9_Text_JeremyPostBattle::
-	.string "You sure had guts standing up to\n"
-	.string "me there, eh?$"
+	.string "Você teve coragem de me encarar,\n"
+	.string "hein?$"
 
 Route9_Text_BriceIntro::
-	.string "Hahaha!\n"
-	.string "Aren't you a little toughie!$"
+	.string "Hahaha! Você é bem durão, hein?$"
 
 Route9_Text_BriceDefeat::
-	.string "What's that?$"
+	.string "O que foi isso?$"
 
 Route9_Text_BricePostBattle::
-	.string "Hahaha!\n"
-	.string "Kids should be tough!$"
+	.string "Hahaha! Criança tem que ser forte!$"
 
 Route9_Text_BrentIntro::
-	.string "I got up early every day to raise\n"
-	.string "my POKéMON from cocoons!$"
+	.string "Acordei cedo todo dia pra treinar meus\n"
+	.string "Pokémon desde que saíram do casulo!$"
 
 Route9_Text_BrentDefeat::
-	.string "WHAT?\p"
-	.string "What a total waste of time!$"
+	.string "O QUÊ?\p"
+	.string "Que perda de tempo!$"
 
 Route9_Text_BrentPostBattle::
-	.string "I have to collect more than bugs\n"
-	.string "to get stronger…$"
+	.string "Pra ficar mais forte, vou ter que\n"
+	.string "pegar mais que insetos…$"
 
 Route9_Text_AlanIntro::
-	.string "Hahahaha!\n"
-	.string "Bring it on!$"
+	.string "Hahahaha! Pode vir!$"
 
 Route9_Text_AlanDefeat::
-	.string "Hahahaha!\n"
-	.string "You beat me fair!$"
+	.string "Hahahaha! Você me venceu numa boa!$"
 
 Route9_Text_AlanPostBattle::
-	.string "Hahahaha!\n"
-	.string "Us hearty guys always laugh!$"
+	.string "Hahahaha! A gente de bem com a vida\n"
+	.string "sempre ri!$"
 
 Route9_Text_ConnerIntro::
-	.string "Go, my super BUG POKéMON!$"
+	.string "Vamos, meus super Pokémon do tipo\n"
+	.string "Inseto!$"
 
 Route9_Text_ConnerDefeat::
-	.string "My bugs…$"
+	.string "Meus insetos…$"
 
 Route9_Text_ConnerPostBattle::
-	.string "If you don't like BUG POKéMON,\n"
-	.string "you bug me!$"
+	.string "Se você não gosta de Pokémon Inseto,\n"
+	.string "vou pegar no seu pé!$"
 
 Route9_Text_RouteSign::
-	.string "ROUTE 9\n"
-	.string "CERULEAN CITY - ROCK TUNNEL$"
+	.string "ROTA 9\n"
+	.string "CERULEAN CITY - TÚNEL ROCHOSO$"
 

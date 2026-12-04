@@ -6,6 +6,6 @@ Route5_EventScript_UndergroundPathSign::
 	end
 
 Route5_Text_UndergroundPathSign::
-	.string "UNDERGROUND PATH\n"
+	.string "PASSAGEM SUBTERRÂNEA\n"
 	.string "CERULEAN CITY - VERMILION CITY$"
 

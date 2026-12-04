@@ -133,96 +133,86 @@ SilphCo_11F_EventScript_Grunt2::
 	end
 
 SilphCo_11F_Text_ThanksForSavingMeDearBoy::
-	.string "PRESIDENT: Oh, dear boy!\n"
-	.string "Thank you for saving SILPH.\p"
-	.string "I will never forget you saved us in\n"
-	.string "our moment of peril.\p"
-	.string "I have to thank you in some way.\p"
-	.string "Because I am rich, I can give you\n"
-	.string "anything.\p"
-	.string "Here, maybe this will do.$"
+	.string "PRESIDENTE: Ah, meu rapaz! Obrigado\n"
+	.string "por salvar a Silph.\p"
+	.string "Nunca vou esquecer que nos salvou\n"
+	.string "quando estávamos em perigo.\p"
+	.string "Preciso agradecer de algum jeito.\p"
+	.string "Sou rico, posso dar qualquer coisa.\p"
+	.string "Aqui, talvez isto sirva.$"
 
 SilphCo_11F_Text_ThanksForSavingMeDearGirl::
-	.string "PRESIDENT: Oh, dear girl!\n"
-	.string "Thank you for saving SILPH.\p"
-	.string "I will never forget you saved us in\n"
-	.string "our moment of peril.\p"
-	.string "I have to thank you in some way.\p"
-	.string "Because I am rich, I can give you\n"
-	.string "anything.\p"
-	.string "Here, maybe this will do.$"
+	.string "PRESIDENTE: Ah, minha jovem! Obrigado\n"
+	.string "por salvar a Silph.\p"
+	.string "Nunca vou esquecer que nos salvou\n"
+	.string "quando estávamos em perigo.\p"
+	.string "Preciso agradecer de algum jeito.\p"
+	.string "Sou rico, posso dar qualquer coisa.\p"
+	.string "Aqui, talvez isto sirva.$"
 
 SilphCo_11F_Text_ObtainedMasterBallFromPresident::
-	.string "{PLAYER} obtained a MASTER BALL\n"
-	.string "from the PRESIDENT!$"
+	.string "{PLAYER} recebeu uma Master Ball do\n"
+	.string "presidente!$"
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
-	.string "PRESIDENT: You can't buy that\n"
-	.string "anywhere.\p"
-	.string "It's our secret prototype MASTER\n"
-	.string "BALL.\p"
-	.string "It will catch any POKéMON without\n"
-	.string "fail!\p"
-	.string "You should be quiet about using it,\n"
-	.string "though.$"
+	.string "PRESIDENTE: Isso não está à venda em\n"
+	.string "lugar nenhum.\p"
+	.string "É nossa Master Ball secreta.\p"
+	.string "Ela pega qualquer Pokémon sem falhar!\p"
+	.string "Mas procure manter segredo sobre ela.$"
 
 SilphCo_11F_Text_YouHaveNoRoomForThis::
-	.string "You have no room for this.$"
+	.string "Você não tem espaço pra isso.$"
 
 SilphCo_11F_Text_ThanksForRescuingUs::
-	.string "SECRETARY: Thank you for rescuing\n"
-	.string "all of us.\p"
-	.string "We, from the PRESIDENT down,\n"
-	.string "are indebted to you.$"
+	.string "SECRETÁRIA: Obrigada por salvar todos\n"
+	.string "nós.\p"
+	.string "Do presidente até o resto da equipe,\n"
+	.string "todo mundo te deve uma.$"
 
 SilphCo_11F_Text_GiovanniIntro::
-	.string "Ah, {PLAYER}!\n"
-	.string "So we meet again!\p"
-	.string "The PRESIDENT and I are discussing\n"
-	.string "a vital business proposition.\p"
-	.string "Keep your nose out of grown-up\n"
-	.string "matters…\p"
-	.string "Or, experience a world of pain!$"
+	.string "Ah, {PLAYER}! Nos encontramos de novo!\p"
+	.string "O presidente e eu estamos tratando de\n"
+	.string "um negócio muito importante.\p"
+	.string "Não se meta em assunto de adulto…\p"
+	.string "Ou vai sofrer as consequências!$"
 
 SilphCo_11F_Text_GiovanniDefeat::
-	.string "Arrgh!!\n"
-	.string "I lost again!?$"
+	.string "Argh! Perdi de novo?!$"
 
 SilphCo_11F_Text_GiovanniPostBattle::
-	.string "Blast it all!\n"
-	.string "You ruined our plans for SILPH!\p"
-	.string "But, TEAM ROCKET will never fall!\p"
-	.string "{PLAYER}! Never forget that all\n"
-	.string "POKéMON exist for TEAM ROCKET!\p"
-	.string "I must go, but I shall return!$"
+	.string "Maldição! Você estragou nossos\n"
+	.string "planos pra Silph!\p"
+	.string "Mas a Equipe Rocket nunca vai cair!\p"
+	.string "{PLAYER}! Nunca esqueça que todo\n"
+	.string "Pokémon existe pra servir à Equipe\l"
+	.string "Rocket!\p"
+	.string "Preciso ir, mas voltarei!$"
 
 SilphCo_11F_Text_Grunt2Intro::
-	.string "Stop right there!\n"
-	.string "Don't you move!$"
+	.string "Pare aí! Não se mexa!$"
 
 SilphCo_11F_Text_Grunt2Defeat::
-	.string "Don't…\n"
-	.string "Please!$"
+	.string "Não… Por favor!$"
 
 SilphCo_11F_Text_Grunt2PostBattle::
-	.string "So, you want to see my BOSS?$"
+	.string "Então quer ver meu chefe?$"
 
 SilphCo_11F_Text_Grunt1Intro::
-	.string "Halt! Do you have an appointment\n"
-	.string "with my BOSS?$"
+	.string "Alto lá! Tem hora marcada com meu\n"
+	.string "chefe?$"
 
 SilphCo_11F_Text_Grunt1Defeat::
-	.string "Gaah!\n"
-	.string "Demolished!$"
+	.string "Gaaah! Fui destruído!$"
 
 SilphCo_11F_Text_Grunt1PostBattle::
-	.string "Watch your step…\n"
-	.string "My BOSS likes his POKéMON tough!$"
+	.string "Cuidado por onde anda… Meu chefe\n"
+	.string "gosta de Pokémon fortes!$"
 
 SilphCo_11F_Text_MonitorHasMonsOnIt::
-	.string "The monitor has POKéMON on it!$"
+	.string "Tem Pokémon na tela do computador!$"
 
 SilphCo_11F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "11F$"
+	.string "SEDE DA SILPH CO.\n"
+	.string "11º ANDAR$"
 

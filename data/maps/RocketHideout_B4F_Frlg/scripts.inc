@@ -121,58 +121,55 @@ RocketHideout_B4F_EventScript_RemoveBarrier::
 	return
 
 RocketHideout_B4F_Text_GiovanniIntro::
-	.string "So! I must say, I am impressed you\n"
-	.string "got here.\p"
-	.string "TEAM ROCKET captures POKéMON from\n"
-	.string "around the world.\p"
-	.string "They're important tools for keeping\n"
-	.string "our criminal enterprise going.\p"
-	.string "I am the leader, GIOVANNI!\p"
-	.string "For your insolence, you will feel a\n"
-	.string "world of pain!$"
+	.string "Ora! Fiquei impressionado por você ter\n"
+	.string "chegado até aqui.\p"
+	.string "A Equipe Rocket captura Pokémon no\n"
+	.string "mundo todo.\p"
+	.string "São ferramentas importantes pro\n"
+	.string "nosso negócio.\p"
+	.string "Sou Giovanni, o líder!\p"
+	.string "Você vai pagar caro por essa ousadia!$"
 
 RocketHideout_B4F_Text_GiovanniDefeat::
-	.string "WHAT!\n"
-	.string "This can't be!$"
+	.string "O QUÊ?! Não pode ser!$"
 
 RocketHideout_B4F_Text_GiovanniPostBattle::
-	.string "I see that you raise POKéMON with\n"
-	.string "utmost care.\p"
-	.string "A child like you would never\n"
-	.string "understand what I hope to achieve.\p"
-	.string "I shall step aside this time!\p"
-	.string "I hope we meet again…$"
+	.string "Vejo que cuida muito bem dos seus\n"
+	.string "Pokémon.\p"
+	.string "Uma criança como você nunca\n"
+	.string "entenderia o que quero fazer.\p"
+	.string "Desta vez vou sair do caminho.\p"
+	.string "Espero que a gente se encontre de\n"
+	.string "novo…$"
 
 RocketHideout_B4F_Text_Grunt2Intro::
-	.string "I know you!\n"
-	.string "You ruined our plans at MT. MOON!$"
+	.string "Conheço você! Estragou nossos planos\n"
+	.string "no Mt. Moon!$"
 
 RocketHideout_B4F_Text_Grunt2Defeat::
-	.string "Burned again!$"
+	.string "Me dei mal de novo!$"
 
 RocketHideout_B4F_Text_Grunt2PostBattle::
-	.string "Do you have something against TEAM\n"
-	.string "ROCKET?$"
+	.string "Tem alguma coisa contra a Equipe\n"
+	.string "Rocket?$"
 
 RocketHideout_B4F_Text_Grunt3Intro::
-	.string "How can you not see the beauty of\n"
-	.string "our evil?$"
+	.string "Como não enxerga a beleza da nossa\n"
+	.string "maldade?$"
 
 RocketHideout_B4F_Text_Grunt3Defeat::
-	.string "Ayaya!$"
+	.string "Ai, ai, ai!$"
 
 RocketHideout_B4F_Text_Grunt3PostBattle::
-	.string "BOSS!\n"
-	.string "I'm sorry I failed you!$"
+	.string "CHEFE! Desculpa por ter falhado!$"
 
 RocketHideout_B4F_Text_Grunt1Intro::
-	.string "The elevator doesn't work?\n"
-	.string "Who has the LIFT KEY?$"
+	.string "O elevador não funciona? Quem tá com\n"
+	.string "a Lift Key?$"
 
 RocketHideout_B4F_Text_Grunt1Defeat::
-	.string "No!$"
+	.string "Não!$"
 
 RocketHideout_B4F_Text_Grunt1PostBattle::
-	.string "Oh, no!\n"
-	.string "I dropped the LIFT KEY!$"
+	.string "Ah, não! Deixei cair a Lift Key!$"
 

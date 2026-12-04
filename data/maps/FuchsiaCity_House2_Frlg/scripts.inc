@@ -32,39 +32,37 @@ FuchsiaCity_House2_EventScript_NoRoomForGoodRod::
 	end
 
 FuchsiaCity_House2_Text_DoYouLikeToFish::
-	.string "I'm the FISHING GURU's older\n"
-	.string "brother.\p"
-	.string "I simply looove fishing!\n"
-	.string "I can't bear to go without.\p"
-	.string "Tell me, do you like to fish?$"
+	.string "Sou o irmão mais velho do mestre da\n"
+	.string "pesca.\p"
+	.string "Eu aaamo pescar! Não fico sem.\p"
+	.string "Me conta, você gosta de pescar?$"
 
 FuchsiaCity_House2_Text_LikeYourStyleTakeThis::
-	.string "Grand! I like your style.\n"
-	.string "I think we can be friends.\p"
-	.string "Take this and fish, young friend!$"
+	.string "Ótimo! Gostei de você. Acho que a\n"
+	.string "gente vai se dar bem.\p"
+	.string "Pegue isto e vá pescar, jovem!$"
 
 FuchsiaCity_House2_Text_ReceivedGoodRod::
-	.string "{PLAYER} received a GOOD ROD from\n"
-	.string "the FISHING GURU's brother.$"
+	.string "{PLAYER} recebeu uma Good Rod do irmão\n"
+	.string "do mestre da pesca.$"
 
 FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons::
-	.string "Fishing is a way of life!\n"
-	.string "It is like the finest poetry.\p"
-	.string "A crummy OLD ROD could only catch\n"
-	.string "MAGIKARP, yes?\p"
-	.string "But with a GOOD ROD, you can\n"
-	.string "catch much better POKéMON.$"
+	.string "Pescar é um jeito de viver! É pura\n"
+	.string "poesia.\p"
+	.string "Uma Old Rod velha só pega Magikarp,\n"
+	.string "né?\p"
+	.string "Com uma Good Rod, dá pra pegar\n"
+	.string "Pokémon bem melhores.$"
 
 FuchsiaCity_House2_Text_OhThatsDisappointing::
-	.string "Oh…\n"
-	.string "That's so disappointing…$"
+	.string "Ah… Que decepção…$"
 
 FuchsiaCity_House2_Text_HowAreTheFishBiting::
-	.string "Hello there, {PLAYER}!\p"
-	.string "How are the fish biting?$"
+	.string "Oi, {PLAYER}!\p"
+	.string "Os peixes tão mordendo a isca?$"
 
 FuchsiaCity_House2_Text_YouHaveNoRoomForGift::
-	.string "Oh, no!\p"
-	.string "I had a gift for you, but you have\n"
-	.string "no room for it!$"
+	.string "Ah, não!\p"
+	.string "Tinha um presente pra você, mas não\n"
+	.string "tem espaço!$"
 

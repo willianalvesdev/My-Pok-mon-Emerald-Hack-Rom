@@ -32,12 +32,11 @@ SaffronCity_Mart_Items::
 	end
 
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
-	.string "MAX REPEL keeps weaker POKéMON\n"
-	.string "from appearing.\p"
-	.string "MAX REPEL stays effective longer\n"
-	.string "than SUPER REPEL.$"
+	.string "Max Repel impede que Pokémon mais\n"
+	.string "fracos apareçam.\p"
+	.string "Max Repel dura mais que Super Repel.$"
 
 SaffronCity_Mart_Text_ReviveIsCostly::
-	.string "REVIVE is costly, but it revives\n"
-	.string "fainted POKéMON!$"
+	.string "Revive custa caro, mas reanima\n"
+	.string "Pokémon desmaiados!$"
 

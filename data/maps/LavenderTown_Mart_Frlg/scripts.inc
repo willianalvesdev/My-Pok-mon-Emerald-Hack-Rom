@@ -39,24 +39,23 @@ LavenderTown_Mart_Items::
 	end
 
 LavenderTown_Mart_Text_SearchingForStatRaiseItems::
-	.string "I'm searching for items that raise\n"
-	.string "the stats of POKéMON.\p"
-	.string "They're effective over the course\n"
-	.string "of a single battle.\p"
-	.string "X ATTACK, X DEFEND, X SPEED, \n"
-	.string "and X SPECIAL are what I'm after.\p"
-	.string "Do you know where I can get them?$"
+	.string "Tô procurando itens que aumentem os\n"
+	.string "atributos dos Pokémon.\p"
+	.string "Eles funcionam até o fim da batalha.\p"
+	.string "Quero X Attack, X Defense, X Speed e X\n"
+	.string "Sp. Atk.\p"
+	.string "Sabe onde encontro?$"
 
 LavenderTown_Mart_Text_DidYouBuyRevives::
-	.string "Did you buy some REVIVES?\n"
-	.string "They revive any fainted POKéMON!$"
+	.string "Comprou Revive? Serve pra acordar\n"
+	.string "Pokémon desmaiados!$"
 
 LavenderTown_Mart_Text_TrainerDuosCanChallengeYou::
-	.string "Sometimes, a TRAINER duo will\n"
-	.string "challenge you with two POKéMON\l"
-	.string "at the same time.\p"
-	.string "If that happens, you have to send\n"
-	.string "out two POKéMON to battle, too.$"
+	.string "Às vezes, uma dupla de treinadores te\n"
+	.string "desafia com dois Pokémon ao mesmo\l"
+	.string "tempo.\p"
+	.string "Aí você também precisa mandar dois\n"
+	.string "pra batalha.$"
 
 LavenderTown_Mart_Text_SoldNuggetFromMountainsFor5000::
 	.string "この　あいだ　やまおくで\n"

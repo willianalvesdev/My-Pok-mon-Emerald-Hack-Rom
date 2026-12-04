@@ -45,29 +45,26 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 	end
 
 PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
-	.string "What!?\p"
-	.string "TEAM ROCKET is at MT. MOON?\n"
-	.string "Huh?\p"
-	.string "I'm on the phone!\n"
-	.string "Scram!$"
+	.string "O quê?!\p"
+	.string "A Equipe Rocket tá no Mt. Moon? Hã?\p"
+	.string "Tô no telefone! Cai fora!$"
 
 PewterCity_PokemonCenter_1F_Text_Jigglypuff::
-	.string "JIGGLYPUFF: Puu pupuu!$"
+	.string "Jigglypuff: Puu pupuu!$"
 
 PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy::
-	.string "Yawn!\p"
-	.string "When JIGGLYPUFF sings, POKéMON get\n"
-	.string "drowsy…\p"
-	.string "…Me, too…\n"
-	.string "Snore…$"
+	.string "Aaah!\p"
+	.string "Quando Jigglypuff canta, os Pokémon\n"
+	.string "ficam com sono…\p"
+	.string "…Eu também… Zzz…$"
 
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
-	.string "I really want a PIKACHU, so I'm\n"
-	.string "trading my CLEFAIRY for one.$"
+	.string "Quero muito um Pikachu. Vou trocar meu\n"
+	.string "Clefairy por um.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
-	.string "I'm trading POKéMON with that kid\n"
-	.string "there.\p"
-	.string "I had two PIKACHU, so I figured\n"
-	.string "I might as well trade one.$"
+	.string "Tô trocando Pokémon com aquela\n"
+	.string "criança ali.\p"
+	.string "Eu tinha dois Pikachu, então resolvi\n"
+	.string "trocar um.$"
 

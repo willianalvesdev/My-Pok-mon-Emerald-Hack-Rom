@@ -17,81 +17,73 @@ Route4_EventScript_RouteSign::
 	end
 
 Route4_Text_TrippedOverGeodude::
-	.string "Ouch! I tripped over a rocky\n"
-	.string "POKéMON, GEODUDE!$"
+	.string "Ai! Tropecei num Geodude, um Pokémon\n"
+	.string "de pedra!$"
 
 Route4_Text_CrissyIntro::
-	.string "I came to MT. MOON in search of\n"
-	.string "mushroom POKéMON.$"
+	.string "Vim ao Mt. Moon procurar Pokémon\n"
+	.string "cogumelos.$"
 
 Route4_Text_CrissyDefeat::
-	.string "After all I did to catch them!$"
+	.string "Depois de todo o trabalho pra pegar\n"
+	.string "eles!$"
 
 Route4_Text_CrissyPostBattle::
-	.string "There might not be any more\n"
-	.string "mushrooms here.\p"
-	.string "I think I got them all.$"
+	.string "Talvez não tenha mais cogumelos aqui.\p"
+	.string "Acho que já peguei todos.$"
 
 Route4_Text_MtMoonEntrance::
 	.string "MT. MOON\n"
-	.string "Tunnel Entrance$"
+	.string "Entrada do túnel$"
 
 Route4_Text_RouteSign::
-	.string "ROUTE 4\n"
+	.string "ROTA 4\n"
 	.string "MT. MOON - CERULEAN CITY$"
 
 Text_MegaPunchTeach::
-	.string "A punch of roaring ferocity!\p"
-	.string "Packed with destructive power!\p"
-	.string "When the chips are down,\n"
-	.string "MEGA PUNCH is the ultimate attack!\l"
-	.string "You agree, yes?\p"
-	.string "Now!\n"
-	.string "Let me teach it to your POKéMON!$"
+	.string "Um soco feroz!\p"
+	.string "Cheio de poder destrutivo!\p"
+	.string "Quando a coisa aperta, Mega Punch é o\n"
+	.string "golpe perfeito! Concorda?\p"
+	.string "Agora me deixe ensinar ao seu\n"
+	.string "Pokémon!$"
 
 Text_MegaPunchDeclined::
-	.string "You'll be back when you understand\n"
-	.string "the worth of MEGA PUNCH.$"
+	.string "Você vai voltar quando entender o\n"
+	.string "valor de Mega Punch.$"
 
 Text_MegaPunchWhichMon::
-	.string "Fine!\n"
-	.string "Which POKéMON will learn it?$"
+	.string "Beleza! Qual Pokémon vai aprender?$"
 
 Text_MegaPunchTaught::
-	.string "Now, we are comrades in the way of\n"
-	.string "punching!\p"
-	.string "You should go before you're seen\n"
-	.string "by the misguided fool who trains\l"
-	.string "only his silly kicking over there.$"
+	.string "Agora somos parceiros na arte do\n"
+	.string "soco!\p"
+	.string "Melhor ir antes que aquele tolo que só\n"
+	.string "treina chutes te veja.$"
 
 Text_MegaKickTeach::
-	.string "A kick of brutal ferocity!\p"
-	.string "Packed with destructive power!\p"
-	.string "When you get right down to it,\n"
-	.string "MEGA KICK is the ultimate attack!\l"
-	.string "Don't you agree?\p"
-	.string "Okay!\n"
-	.string "I'll teach it to your POKéMON!$"
+	.string "Um chute brutal!\p"
+	.string "Cheio de poder destrutivo!\p"
+	.string "Pensando bem, Mega Kick é o golpe\n"
+	.string "perfeito! Concorda?\p"
+	.string "Certo! Vou ensinar ao seu Pokémon!$"
 
 Text_MegaKickDeclined::
-	.string "You'll come crawling back when you\n"
-	.string "realize the value of MEGA KICK.$"
+	.string "Você vai rastejar de volta quando\n"
+	.string "perceber o valor de Mega Kick.$"
 
 Text_MegaKickWhichMon::
-	.string "All right!\n"
-	.string "Which POKéMON wants to learn it?$"
+	.string "Beleza! Qual Pokémon vai aprender?$"
 
 Text_MegaKickTaught::
-	.string "Now, we are soul mates in the way\n"
-	.string "of kicking!\p"
-	.string "You should run before you're seen\n"
-	.string "by the deluded nitwit who trains\l"
-	.string "only simple punching over there.$"
+	.string "Agora somos parceiros na arte do\n"
+	.string "chute!\p"
+	.string "Corra antes que aquele idiota que só\n"
+	.string "treina socos te veja.$"
 
 Route4_Text_PeopleLikeAndRespectBrock::
-	.string "Oh, wow, that's the BOULDERBADGE!\n"
-	.string "You got it from BROCK, didn't you?\p"
-	.string "BROCK is cool. He's not just tough.\n"
-	.string "People like and respect him.\p"
-	.string "I want to become a GYM LEADER\n"
-	.string "like him.$"
+	.string "Nossa, é a Insígnia Rocha! Ganhou do\n"
+	.string "Brock, né?\p"
+	.string "O Brock é legal. Além de forte, todo\n"
+	.string "mundo gosta e respeita ele.\p"
+	.string "Quero ser líder de ginásio como ele.$"

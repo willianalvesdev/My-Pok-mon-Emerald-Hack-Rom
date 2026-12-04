@@ -58,83 +58,81 @@ SilphCo_5F_EventScript_Dalton::
 	end
 
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-	.string "TEAM ROCKET is in an uproar over\n"
-	.string "some intruder.\p"
-	.string "That's you, right?$"
+	.string "A Equipe Rocket tá em alvoroço por\n"
+	.string "causa de um invasor.\p"
+	.string "É você, né?$"
 
 SilphCo_5F_Text_YoureOurHeroThankYou::
-	.string "TEAM ROCKET took off!\n"
-	.string "You're our hero! Thank you!$"
+	.string "A Equipe Rocket fugiu! Você salvou\n"
+	.string "todo mundo! Valeu!$"
 
 SilphCo_5F_Text_Grunt1Intro::
-	.string "I heard a kid was wandering\n"
-	.string "around.$"
+	.string "Ouvi dizer que uma criança tava\n"
+	.string "andando por aqui.$"
 
 SilphCo_5F_Text_Grunt1Defeat::
-	.string "Boom!$"
+	.string "Bum!$"
 
 SilphCo_5F_Text_Grunt1PostBattle::
-	.string "It's not smart to pick a fight with\n"
-	.string "TEAM ROCKET!$"
+	.string "Não é boa ideia comprar briga com a\n"
+	.string "Equipe Rocket!$"
 
 SilphCo_5F_Text_BeauIntro::
-	.string "We study POKé BALL technology on\n"
-	.string "this floor.$"
+	.string "Neste andar estudamos tecnologia de\n"
+	.string "Poké Balls.$"
 
 SilphCo_5F_Text_BeauDefeat::
-	.string "Dang!\n"
-	.string "Blast it!$"
+	.string "Droga! Maldição!$"
 
 SilphCo_5F_Text_BeauPostBattle::
-	.string "We worked on the ultimate POKé\n"
-	.string "BALL which would catch anything.$"
+	.string "A gente trabalhava na Poké Ball\n"
+	.string "perfeita, que pegaria qualquer coisa.$"
 
 SilphCo_5F_Text_DaltonIntro::
-	.string "Whaaat?\p"
-	.string "There shouldn't be any children\n"
-	.string "here!$"
+	.string "O quêêê?\p"
+	.string "Não devia ter criança aqui!$"
 
 SilphCo_5F_Text_DaltonDefeat::
-	.string "Oh, goodness!$"
+	.string "Nossa!$"
 
 SilphCo_5F_Text_DaltonPostBattle::
-	.string "You're only on 5F.\n"
-	.string "It's a long way to my BOSS!$"
+	.string "Você só tá no 5º andar. Ainda falta\n"
+	.string "muito até o meu chefe!$"
 
 SilphCo_5F_Text_Grunt2Intro::
-	.string "Show TEAM ROCKET a little respect!$"
+	.string "Mostre um pouco de respeito pela\n"
+	.string "Equipe Rocket!$"
 
 SilphCo_5F_Text_Grunt2Defeat::
-	.string "Cough…\n"
-	.string "Cough…$"
+	.string "Cof… Cof…$"
 
 SilphCo_5F_Text_Grunt2PostBattle::
-	.string "Which reminds me.\p"
-	.string "KOFFING evolves into WEEZING!$"
+	.string "Isso me lembra uma coisa.\p"
+	.string "Koffing evolui pra Weezing!$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
-	.string "It's a POKéMON REPORT!\p"
-	.string "POKéMON LAB created PORYGON,\n"
-	.string "the first virtual-reality POKéMON.$"
+	.string "É um relatório Pokémon!\p"
+	.string "O laboratório criou Porygon, o primeiro\n"
+	.string "Pokémon de realidade virtual.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Over 350 POKéMON techniques have\n"
-	.string "been confirmed.$"
+	.string "É um relatório Pokémon!\p"
+	.string "Confirmaram mais de 350 golpes de\n"
+	.string "Pokémon.$"
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Some POKéMON have been confirmed\n"
-	.string "to evolve when they are traded.$"
+	.string "É um relatório Pokémon!\p"
+	.string "Confirmaram que alguns Pokémon\n"
+	.string "evoluem ao serem trocados.$"
 
 SilphCo_5F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "5F$"
+	.string "SEDE DA SILPH CO.\n"
+	.string "5º ANDAR$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::
-	.string "Those thugs that took over our\n"
-	.string "building…\p"
-	.string "Their BOSS said he was looking for\n"
-	.string "strong POKéMON.\p"
-	.string "I hope our PRESIDENT managed to\n"
-	.string "avoid trouble…$"
+	.string "Aqueles bandidos que tomaram nosso\n"
+	.string "prédio…\p"
+	.string "O chefe deles disse que tava\n"
+	.string "procurando Pokémon fortes.\p"
+	.string "Tomara que nosso presidente tenha\n"
+	.string "escapado dos problemas…$"

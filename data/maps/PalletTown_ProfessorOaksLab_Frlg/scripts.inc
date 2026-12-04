@@ -1299,359 +1299,336 @@ PalletTown_ProfessorOaksLab_EventScript_RightSignAlt::
 	end
 
 PalletTown_ProfessorOaksLab_Text_RivalGrampsIsntAround::
-	.string "{RIVAL}: What, it's only {PLAYER}?\n"
-	.string "Gramps isn't around.$"
+	.string "{RIVAL}: Ué, é só você, {PLAYER}? O vô\n"
+	.string "não tá aqui.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalFedUpWithWaiting::
-	.string "{RIVAL}: Gramps!\n"
-	.string "I'm fed up with waiting!$"
+	.string "{RIVAL}: Vô! Cansei de esperar!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe::
-	.string "{RIVAL}: Hey! Gramps! No fair!\n"
-	.string "What about me?$"
+	.string "{RIVAL}: Ei, vô! Não é justo! E eu?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer::
-	.string "{RIVAL}: Heh, I don't need to be\n"
-	.string "greedy like you. I'm mature!\p"
-	.string "Go ahead and choose, {PLAYER}!$"
+	.string "{RIVAL}: Heh, eu sei esperar. Sou\n"
+	.string "muito mais maduro que você!\p"
+	.string "Vai lá, escolhe logo, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalIllTakeThisOneThen::
-	.string "{RIVAL}: I'll take this one, then!$"
+	.string "{RIVAL}: Então vou levar este aqui!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalReceivedMonFromOak::
-	.string "{RIVAL} received the {STR_VAR_1}\n"
-	.string "from PROF. OAK!$"
+	.string "{RIVAL} recebeu {STR_VAR_1} do\n"
+	.string "Prof. Carvalho!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalMyMonLooksTougher::
-	.string "{RIVAL}: My POKéMON looks a lot\n"
-	.string "tougher than yours.$"
+	.string "{RIVAL}: Meu Pokémon parece bem mais\n"
+	.string "forte que o seu.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::
-	.string "{RIVAL}: Wait, {PLAYER}!\n"
-	.string "Let's check out our POKéMON!\p"
-	.string "Come on, I'll take you on!$"
+	.string "{RIVAL}: Espera, {PLAYER}! Vamos\n"
+	.string "testar nossos Pokémon!\p"
+	.string "Vem, vou te enfrentar!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalDefeat::
-	.string "WHAT?\n"
-	.string "Unbelievable!\l"
-	.string "I picked the wrong POKéMON!$"
+	.string "O QUÊ? Não acredito! Escolhi o\n"
+	.string "Pokémon errado!$"
 
 @ Also used for early Route 22 battle
 Text_RivalVictory::
-	.string "{RIVAL}: Yeah!\n"
-	.string "Am I great or what?$"
+	.string "{RIVAL}: Isso! Eu sou demais, né?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoToughenMyMon::
-	.string "{RIVAL}: Okay! I'll make my\n"
-	.string "POKéMON battle to toughen it up!\p"
-	.string "{PLAYER}! Gramps!\n"
-	.string "Smell you later!$"
+	.string "{RIVAL}: Beleza! Vou batalhar pra\n"
+	.string "deixar meu Pokémon mais forte!\p"
+	.string "{PLAYER}! Vô! Até mais!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGramps::
-	.string "{RIVAL}: Gramps!$"
+	.string "{RIVAL}: Vô!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalWhatDidYouCallMeFor::
-	.string "{RIVAL}: I almost forgot!\n"
-	.string "What did you call me for?$"
+	.string "{RIVAL}: Quase esqueci! Por que me\n"
+	.string "chamou?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalLeaveItToMeGramps::
-	.string "{RIVAL}: All right, Gramps!\n"
-	.string "Leave it all to me!$"
+	.string "{RIVAL}: Beleza, vô! Deixa comigo!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalTellSisNotToGiveYouMap::
-	.string "{PLAYER}, I hate to say it, but you\n"
-	.string "won't be necessary for this.\p"
-	.string "I know! I'll borrow a TOWN MAP\n"
-	.string "from my sis!\p"
-	.string "I'll tell her not to lend you one,\n"
+	.string "{PLAYER}, sinto dizer, mas não vou\n"
+	.string "precisar de você.\p"
+	.string "Já sei! Vou pegar um Town Map\n"
+	.string "emprestado com a minha irmã!\p"
+	.string "Vou pedir pra ela não te emprestar um,\n"
 	.string "{PLAYER}! Hahaha!\p"
-	.string "Don't bother coming around to\n"
-	.string "my place after this!$"
+	.string "Nem adianta passar lá em casa depois!$"
 
 PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne::
-	.string "OAK: {RIVAL}?\n"
-	.string "Let me think…\p"
-	.string "Oh, that's right, I told you to\n"
-	.string "come! Just wait!\p"
-	.string "Here, {PLAYER}.\p"
-	.string "There are three POKéMON here.\p"
+	.string "CARVALHO: {RIVAL}? Deixe-me pensar…\p"
+	.string "Ah, é mesmo! Eu pedi que viesse. Espere\n"
+	.string "um pouco!\p"
+	.string "Aqui, {PLAYER}.\p"
+	.string "Temos três Pokémon.\p"
 	.string "Haha!\p"
-	.string "The POKéMON are held inside\n"
-	.string "these POKé BALLS.\p"
-	.string "When I was young, I was a serious\n"
-	.string "POKéMON TRAINER.\p"
-	.string "But now, in my old age, I have\n"
-	.string "only these three left.\p"
-	.string "You can have one.\n"
-	.string "Go on, choose!$"
+	.string "Eles estão dentro destas Poké Balls.\p"
+	.string "Quando era jovem, eu treinava Pokémon\n"
+	.string "a sério.\p"
+	.string "Agora que envelheci, só fiquei com\n"
+	.string "estes três.\p"
+	.string "Pode ficar com um. Vamos, escolha!$"
 
 PalletTown_ProfessorOaksLab_Text_OakBePatientRival::
-	.string "OAK: Be patient, {RIVAL}.\n"
-	.string "You can have one, too!$"
+	.string "CARVALHO: Tenha paciência, {RIVAL}.\n"
+	.string "Você também pode ficar com um!$"
 
 PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose::
-	.string "OAK: Now, {PLAYER}.\p"
-	.string "Inside those three POKé BALLS are\n"
-	.string "POKéMON.\p"
-	.string "Which one will you choose for\n"
-	.string "yourself?$"
+	.string "CARVALHO: Então, {PLAYER}.\p"
+	.string "Dentro dessas três Poké Balls há\n"
+	.string "Pokémon.\p"
+	.string "Qual você vai escolher?$"
 
 PalletTown_ProfessorOaksLab_Text_OakHeyDontGoAwayYet::
-	.string "OAK: Hey!\n"
-	.string "Don't go away yet!$"
+	.string "CARVALHO: Ei! Ainda não pode ir\n"
+	.string "embora!$"
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingCharmander::
-	.string "Ah! CHARMANDER is your choice.\n"
-	.string "You should raise it patiently.\p"
-	.string "So, {PLAYER}, you're claiming the\n"
-	.string "FIRE POKéMON CHARMANDER?$"
+	.string "Ah! Escolheu Charmander. Treine com\n"
+	.string "paciência.\p"
+	.string "Então, {PLAYER}, quer o Charmander, do\n"
+	.string "tipo Fogo?$"
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingSquirtle::
-	.string "Hm! SQUIRTLE is your choice.\n"
-	.string "It's one worth raising.\p"
-	.string "So, {PLAYER}, you've decided on the\n"
-	.string "WATER POKéMON SQUIRTLE?$"
+	.string "Hm! Escolheu Squirtle. Vale a pena\n"
+	.string "treinar.\p"
+	.string "Então, {PLAYER}, quer o Squirtle, do\n"
+	.string "tipo Água?$"
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur::
-	.string "I see! BULBASAUR is your choice.\n"
-	.string "It's very easy to raise.\p"
-	.string "So, {PLAYER}, you want to go with\n"
-	.string "the GRASS POKéMON BULBASAUR?$"
+	.string "Entendi! Escolheu Bulbasaur. É bem\n"
+	.string "fácil de treinar.\p"
+	.string "Então, {PLAYER}, quer o Bulbasaur, do\n"
+	.string "tipo Planta?$"
 
 PalletTown_ProfessorOaksLab_Text_OakThisMonIsEnergetic::
-	.string "This POKéMON is really quite\n"
-	.string "energetic!$"
+	.string "Esse Pokémon tem energia de sobra!$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak::
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from PROF. OAK!$"
+	.string "{PLAYER} recebeu {STR_VAR_1} do\n"
+	.string "Prof. Carvalho!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon::
-	.string "OAK: If a wild POKéMON appears,\n"
-	.string "your POKéMON can battle it.\p"
-	.string "With it at your side, you should be\n"
-	.string "able to reach the next town.$"
+	.string "CARVALHO: Se aparecer um Pokémon\n"
+	.string "selvagem, seu Pokémon pode batalhar.\p"
+	.string "Com ele do seu lado, já consegue\n"
+	.string "chegar à próxima cidade.$"
 
 PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow::
-	.string "OAK: {PLAYER}, raise your young\n"
-	.string "POKéMON by making it battle.\p"
-	.string "It has to battle for it to grow.$"
+	.string "CARVALHO: {PLAYER}, deixe seu Pokémon\n"
+	.string "batalhar pra ficar mais forte.\p"
+	.string "Ele precisa batalhar pra crescer.$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveSomethingForMe::
-	.string "OAK: Oh, {PLAYER}!\n"
-	.string "How is my old POKéMON?\p"
-	.string "Well, it seems to be growing more\n"
-	.string "attached to you.\p"
-	.string "You must be talented as a POKéMON\n"
-	.string "TRAINER.\p"
-	.string "What's that?\n"
-	.string "You have something for me?$"
+	.string "CARVALHO: Ah, {PLAYER}! Como vai meu\n"
+	.string "antigo Pokémon?\p"
+	.string "Pelo jeito, ele está cada vez mais\n"
+	.string "ligado a você.\p"
+	.string "Você leva jeito pra treinar Pokémon.\p"
+	.string "O que foi? Tem algo pra mim?$"
 
 PalletTown_ProfessorOaksLab_Text_DeliveredOaksParcel::
-	.string "{PLAYER} delivered OAK'S PARCEL.$"
+	.string "{PLAYER} entregou o Oak's Parcel.$"
 
 PalletTown_ProfessorOaksLab_Text_OakCustomBallIOrdered::
-	.string "Ah! \n"
-	.string "It's the custom POKé BALL!\p"
-	.string "I had it on order.\n"
-	.string "Thank you!$"
+	.string "Ah! A Poké Ball que encomendei!\p"
+	.string "Obrigado!$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveRequestForYouTwo::
-	.string "OAK: Oh, right!\n"
-	.string "I have a request for you two.$"
+	.string "CARVALHO: Ah, sim! Tenho um pedido pra\n"
+	.string "vocês dois.$"
 
 PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk::
-	.string "On the desk there is my invention,\n"
-	.string "the POKéDEX!\p"
-	.string "It automatically records data on\n"
-	.string "POKéMON you've seen or caught.\p"
-	.string "It's a high-tech encyclopedia!$"
+	.string "Na mesa está minha invenção, a\n"
+	.string "Pokédex!\p"
+	.string "Ela registra os Pokémon que você viu\n"
+	.string "ou pegou.\p"
+	.string "É uma enciclopédia de última geração!$"
 
 PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou::
-	.string "OAK: {PLAYER} and {RIVAL}.\n"
-	.string "Take these with you.$"
+	.string "CARVALHO: {PLAYER} e {RIVAL}, levem\n"
+	.string "isto com vocês.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedPokedexFromOak::
-	.string "{PLAYER} received the POKéDEX\n"
-	.string "from PROF. OAK.$"
+	.string "{PLAYER} recebeu a Pokédex do Prof.\n"
+	.string "Carvalho.$"
 
 PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese::
-	.string "OAK: You can't get detailed data\n"
-	.string "on POKéMON by just seeing them.\p"
-	.string "You must catch them to obtain\n"
-	.string "complete data.\p"
-	.string "So, here are some tools for\n"
-	.string "catching wild POKéMON.$"
+	.string "CARVALHO: Só olhar um Pokémon não\n"
+	.string "basta pra conhecer os detalhes.\p"
+	.string "É preciso pegá-lo pra ter todos os\n"
+	.string "dados.\p"
+	.string "Então, aqui estão algumas coisas pra\n"
+	.string "ajudar na captura.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls::
-	.string "{PLAYER} received five POKé BALLS.$"
+	.string "{PLAYER} recebeu cinco Poké Balls.$"
 
 PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
-	.string "When a wild POKéMON appears,\n"
-	.string "it's fair game.\p"
-	.string "Just throw a POKé BALL at it and\n"
-	.string "try to catch it!\p"
-	.string "This won't always work, however.\p"
-	.string "A healthy POKéMON can escape.\n"
-	.string "You have to be lucky!$"
+	.string "Quando aparecer um Pokémon selvagem,\n"
+	.string "é sua chance!\p"
+	.string "Jogue uma Poké Ball e tente pegar!\p"
+	.string "Mas nem sempre vai funcionar.\p"
+	.string "Um Pokémon saudável pode escapar. É\n"
+	.string "preciso sorte!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream::
-	.string "To make a complete guide on all\n"
-	.string "the POKéMON in the world…\p"
-	.string "That was my dream!\p"
-	.string "But, I'm too old.\n"
-	.string "I can't get the job done.\p"
-	.string "So, I want you two to fulfill my\n"
-	.string "dream for me.\p"
-	.string "Get moving, you two.\p"
-	.string "This is a great undertaking in\n"
-	.string "POKéMON history!$"
+	.string "Fazer um guia completo de todos os\n"
+	.string "Pokémon do mundo…\p"
+	.string "Esse era meu sonho!\p"
+	.string "Mas fiquei velho demais pra concluir o\n"
+	.string "trabalho.\p"
+	.string "Quero que vocês dois realizem esse\n"
+	.string "sonho por mim.\p"
+	.string "Vamos, mãos à obra!\p"
+	.string "Vocês podem fazer história no mundo\n"
+	.string "Pokémon!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMonsAroundWorldWait::
-	.string "POKéMON around the world wait for\n"
-	.string "you, {PLAYER}!$"
+	.string "Os Pokémon do mundo inteiro esperam\n"
+	.string "por você, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_OakAddedNothingToPokedex::
-	.string "Ah, {PLAYER}!\n"
-	.string "How is your POKéDEX shaping up?\p"
-	.string "{RIVAL} has already caught some\n"
-	.string "POKéMON and added to the data.\p"
-	.string "So, {PLAYER}, let's have a look at\n"
-	.string "your POKéDEX.\p"
-	.string "…What's the matter?\n"
-	.string "You've added no new data at all.\p"
-	.string "I'll give you these, so do try a\n"
-	.string "little harder.$"
+	.string "Ah, {PLAYER}! Como anda sua Pokédex?\p"
+	.string "{RIVAL} já pegou alguns Pokémon e\n"
+	.string "registrou os dados.\p"
+	.string "Então, {PLAYER}, vamos ver a sua\n"
+	.string "Pokédex.\p"
+	.string "…O que houve? Você ainda não\n"
+	.string "registrou nada novo.\p"
+	.string "Vou dar isto a você. Tente se esforçar\n"
+	.string "um pouco mais.$"
 
 PalletTown_ProfessorOaksLab_Text_OakComeSeeMeSometime::
-	.string "OAK: Come see me sometime.\p"
-	.string "After all, I want to know how your\n"
-	.string "POKéDEX is coming along.$"
+	.string "CARVALHO: Venha me visitar uma hora\n"
+	.string "dessas.\p"
+	.string "Quero saber como anda sua Pokédex,\n"
+	.string "afinal.$"
 
 PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia::
-	.string "It's like an encyclopedia, but the\n"
-	.string "pages are blank.$"
+	.string "Parece uma enciclopédia, mas as\n"
+	.string "páginas estão em branco.$"
 
 PalletTown_ProfessorOaksLab_Text_ThoseArePokeBalls::
-	.string "Those are POKé BALLS.\n"
-	.string "They contain POKéMON!$"
+	.string "São Poké Balls. Tem Pokémon dentro\n"
+	.string "delas!$"
 
 PalletTown_ProfessorOaksLab_Text_OaksLastMon::
-	.string "That's PROF. OAK's last POKéMON.$"
+	.string "É o último Pokémon do Prof. Carvalho.$"
 
 PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu::
-	.string "Press START to open the MENU!$"
+	.string "Aperte START pra abrir o menu!$"
 
 PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu::
-	.string "The SAVE option is on the MENU.\n"
-	.string "Use it regularly.$"
+	.string "A opção SALVAR fica no menu. Use com\n"
+	.string "frequência.$"
 
 PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints::
-	.string "All POKéMON types have strong and\n"
-	.string "weak points against others.$"
+	.string "Todo tipo Pokémon tem vantagens e\n"
+	.string "fraquezas contra outros.$"
 
 PalletTown_ProfessorOaksLab_Text_EmailMessage::
-	.string "There's an e-mail message here.\p"
+	.string "Tem um e-mail aqui.\p"
 	.string "…\p"
-	.string "Finally!\n"
-	.string "The ultimate TRAINERS of the\l"
-	.string "POKéMON LEAGUE are ready to\l"
-	.string "take on all comers!\p"
-	.string "Bring your best POKéMON and see\n"
-	.string "how you rate as a TRAINER!\p"
-	.string "POKéMON LEAGUE HQ\n"
-	.string "INDIGO PLATEAU\p"
-	.string "PROF. OAK, please visit us!\n"
-	.string "…$"
+	.string "Finalmente! Os melhores treinadores\n"
+	.string "da Liga Pokémon estão prontos pra\l"
+	.string "qualquer desafio!\p"
+	.string "Traga seus melhores Pokémon e\n"
+	.string "descubra como você se sai!\p"
+	.string "SEDE DA LIGA POKÉMON\n"
+	.string "PLANALTO ÍNDIGO\p"
+	.string "Prof. Carvalho, venha nos visitar! …$"
 
 PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide::
-	.string "I study POKéMON as PROF. OAK's\n"
-	.string "AIDE.$"
+	.string "Estudo Pokémon como ajudante do\n"
+	.string "Prof. Carvalho.$"
 
 PalletTown_ProfessorOaksLab_Text_DaisyWillGroomMons::
-	.string "Hi, {PLAYER}. I bet you've become\n"
-	.string "good friends with your POKéMON.\p"
-	.string "By the way, did you know about\n"
-	.string "DAISY?\p"
-	.string "If you show DAISY your POKéMON,\n"
-	.string "she can tell how much it likes you.\p"
-	.string "Occasionally, she will even groom\n"
-	.string "a POKéMON for you.\p"
-	.string "This is a secret, so please don't\n"
-	.string "tell anyone.$"
+	.string "Oi, {PLAYER}. Aposto que seus Pokémon\n"
+	.string "já gostam bastante de você.\p"
+	.string "Já ouviu falar da Daisy?\p"
+	.string "Se mostrar um Pokémon pra ela, ela\n"
+	.string "sabe dizer o quanto ele gosta de você.\p"
+	.string "Às vezes, ela até dá um trato no seu\n"
+	.string "Pokémon.\p"
+	.string "É segredo, então não conte a ninguém.$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsGoingToHaveRadioShow::
-	.string "PROF. OAK is going to have his own\n"
-	.string "radio show soon.\p"
-	.string "The program will be called PROF.\n"
-	.string "OAK's POKéMON SEMINAR.$"
+	.string "O Prof. Carvalho vai ter um programa\n"
+	.string "de rádio em breve.\p"
+	.string "Vai se chamar SEMINÁRIO POKÉMON DO\n"
+	.string "PROF. CARVALHO.$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons::
-	.string "PROF. OAK may not look like much,\n"
-	.string "but he's the authority on POKéMON.\p"
-	.string "Many POKéMON TRAINERS hold him in\n"
-	.string "high regard.$"
+	.string "Pode até não parecer, mas o Prof.\n"
+	.string "Carvalho entende de Pokémon como\l"
+	.string "ninguém.\p"
+	.string "Muitos treinadores Pokémon respeitam\n"
+	.string "muito ele.$"
 
 PalletTown_ProfessorOaksLab_Text_OakFavorToAskYouPlayer::
-	.string "Ah, now this is excellent!\p"
-	.string "{PLAYER}, I have another important\n"
-	.string "favor to ask of you.\p"
-	.string "I need you to listen closely.$"
+	.string "Ah, muito bem!\p"
+	.string "{PLAYER}, tenho outro favor\n"
+	.string "importante pra pedir.\p"
+	.string "Escute com atenção.$"
 
 PalletTown_ProfessorOaksLab_Text_OakSightingsOfRareMons::
-	.string "Recently, there have been sightings\n"
-	.string "of many rare POKéMON species.\p"
-	.string "I'm talking about POKéMON that\n"
-	.string "have never been seen in KANTO.\p"
-	.string "I would love to go see things for\n"
-	.string "myself, but I'm much too old.\p"
-	.string "Since I can't do it, {PLAYER}, I'd\n"
-	.string "like you to go in my place.$"
+	.string "Avistaram muitas espécies raras de\n"
+	.string "Pokémon ultimamente.\p"
+	.string "São Pokémon que nunca tinham sido\n"
+	.string "vistos em Kanto.\p"
+	.string "Eu adoraria ver com meus próprios\n"
+	.string "olhos, mas estou velho demais.\p"
+	.string "Como não posso ir, {PLAYER}, queria que\n"
+	.string "fosse no meu lugar.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalJustLetMeHandleEverything::
-	.string "{RIVAL}: Hey, I heard that!\p"
-	.string "Gramps, what's with favoring\n"
-	.string "{PLAYER} over me all the time?\p"
-	.string "I went and collected more POKéMON,\n"
-	.string "and faster, too.\p"
-	.string "You should just let me handle\n"
-	.string "everything.$"
+	.string "{RIVAL}: Ei, eu ouvi isso!\p"
+	.string "Vô, por que sempre prefere {PLAYER}?\p"
+	.string "Eu peguei mais Pokémon e ainda fui\n"
+	.string "mais rápido.\p"
+	.string "Devia deixar tudo comigo.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNeedYourHelpTooNeedToSeePokedexes::
-	.string "OAK: I know, I know.\n"
-	.string "Of course I need your help, too.\p"
-	.string "Now, I need to see both your\n"
-	.string "POKéDEXES.$"
+	.string "CARVALHO: Eu sei, eu sei. Claro que\n"
+	.string "preciso da sua ajuda também.\p"
+	.string "Agora preciso ver as Pokédex dos dois.$"
 
 PalletTown_ProfessorOaksLab_Text_OakTookBothPokedexUnits::
-	.string "PROF. OAK took both POKéDEX\n"
-	.string "units.$"
+	.string "O Prof. Carvalho pegou as duas\n"
+	.string "Pokédex.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNowTheseUnitsCanRecordMoreData::
-	.string "… … …  … … …\p"
-	.string "… … …  … … …\p"
-	.string "…And that's done!\p"
-	.string "Now these units can record data on\n"
-	.string "a lot more POKéMON.$"
+	.string "… … … … … …\p"
+	.string "… … … … … …\p"
+	.string "…Pronto!\p"
+	.string "Agora elas podem registrar muito mais\n"
+	.string "Pokémon.$"
 
 PalletTown_ProfessorOaksLab_Text_PlayersPokedexWasUpgraded::
-	.string "{PLAYER}'s POKéDEX was upgraded!$"
+	.string "A Pokédex de {PLAYER} foi atualizada!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMustReallyWorkToFillPokedex::
-	.string "Now, {PLAYER} and {RIVAL}!\p"
-	.string "This time, you really must work\n"
-	.string "towards filling your POKéDEXES.\p"
-	.string "I urge you to make them the best\n"
-	.string "and the most complete of all time!\p"
-	.string "Truly, this is a monumentally great\n"
-	.string "undertaking in POKéMON history!$"
+	.string "Agora, {PLAYER} e {RIVAL}!\p"
+	.string "Quero que trabalhem a sério pra\n"
+	.string "completar suas Pokédex.\p"
+	.string "Façam delas as melhores e mais\n"
+	.string "completas de todos os tempos!\p"
+	.string "Este é um grande passo na história\n"
+	.string "dos Pokémon!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
-	.string "{RIVAL}: Gramps, calm down.\n"
-	.string "Don't get so excited.\p"
-	.string "I'll get the POKéDEX completed,\n"
-	.string "don't you worry about a thing.\p"
-	.string "I think I'll try looking around\n"
-	.string "ONE ISLAND first…\p"
-	.string "Anyways, I'm outta here!$"
+	.string "{RIVAL}: Vô, calma. Não precisa ficar\n"
+	.string "tão animado.\p"
+	.string "Vou completar a Pokédex, pode ficar\n"
+	.string "tranquilo.\p"
+	.string "Acho que vou dar uma olhada em Uma\n"
+	.string "Ilha primeiro…\p"
+	.string "Enfim, tô indo!$"
 

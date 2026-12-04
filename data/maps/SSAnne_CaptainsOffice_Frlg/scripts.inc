@@ -47,55 +47,48 @@ SSAnne_CaptainsOffice_EventScript_Book::
 	end
 
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
-	.string "CAPTAIN: Ooargh…\n"
-	.string "I feel hideous…\l"
-	.string "Urrp! Seasick…$"
+	.string "CAPITÃO: Urgh… Tô péssimo… Urrp!\n"
+	.string "Enjoado…$"
 
 SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
-	.string "{PLAYER} rubbed the CAPTAIN's\n"
-	.string "back!\p"
-	.string "Rub-rub…\n"
-	.string "Rub-rub…$"
+	.string "{PLAYER} massageou as costas do\n"
+	.string "capitão!\p"
+	.string "Esfrega, esfrega…$"
 
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
-	.string "CAPTAIN: Whew! Thank you!\n"
-	.string "I'm feeling much better now.\p"
-	.string "You want to see my hidden CUT\n"
-	.string "technique?\p"
-	.string "I could show you my prized CUT\n"
-	.string "technique if I weren't so ill…\p"
-	.string "I know! You can have this!\n"
-	.string "This HIDDEN MACHINE!\p"
-	.string "Teach CUT to your POKéMON, and\n"
-	.string "you can see it CUT anytime!$"
+	.string "CAPITÃO: Ufa! Valeu! Já tô me sentindo\n"
+	.string "bem melhor.\p"
+	.string "Quer ver minha técnica secreta, Cut?\p"
+	.string "Até mostraria como uso Cut, se não\n"
+	.string "tivesse enjoado…\p"
+	.string "Já sei! Pode ficar com esta HM!\p"
+	.string "Ensine Cut a um Pokémon e poderá ver o\n"
+	.string "golpe quando quiser!$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
-	.string "{PLAYER} obtained HM01\n"
-	.string "from the CAPTAIN!$"
+	.string "{PLAYER} recebeu a HM01 do capitão!$"
 
 SSAnne_CaptainsOffice_Text_ExplainCut::
-	.string "Using CUT, you can chop down\n"
-	.string "small trees.\p"
-	.string "Why not try it with the trees\n"
-	.string "around VERMILION CITY?$"
+	.string "Com Cut, dá pra cortar árvores\n"
+	.string "pequenas.\p"
+	.string "Que tal experimentar nas árvores\n"
+	.string "perto de Vermilion City?$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
-	.string "CAPTAIN: …Whew!\p"
-	.string "Now that I'm not sick anymore,\n"
-	.string "I guess it's time.\p"
-	.string "The S.S. ANNE will set sail soon!\p"
-	.string "Farewell, until our return to\n"
-	.string "VERMILION CITY!$"
+	.string "CAPITÃO: …Ufa!\p"
+	.string "Agora que o enjoo passou, acho que tá\n"
+	.string "na hora.\p"
+	.string "O S.S. Anne vai zarpar logo!\p"
+	.string "Adeus! Até a gente voltar a Vermilion\n"
+	.string "City!$"
 
 SSAnne_CaptainsOffice_Text_YouHaveNoRoomForThis::
-	.string "Oh, no!\n"
-	.string "You have no room for this!$"
+	.string "Ah, não! Você tá sem espaço pra isso!$"
 
 SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked::
-	.string "Yuck!\n"
-	.string "Shouldn't have looked!$"
+	.string "Eca! Melhor não ter olhado!$"
 
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness::
-	.string "How to Conquer Seasickness…\n"
-	.string "The CAPTAIN's reading this!$"
+	.string "Como vencer o enjoo no mar… O capitão\n"
+	.string "tá lendo isso!$"
 

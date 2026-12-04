@@ -105,173 +105,156 @@ ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 ViridianCity_Gym_Text_GiovanniIntro::
-	.string "Fwahahaha!\n"
-	.string "Welcome to my hideout!\p"
-	.string "It shall be so until I can restore\n"
-	.string "TEAM ROCKET to its former glory.\p"
-	.string "But, you have found me again.\n"
-	.string "So be it.\l"
-	.string "This time, I'm not holding back!\p"
-	.string "Once more, you shall face\n"
-	.string "GIOVANNI, the greatest TRAINER!{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
+	.string "Fwahahaha! Bem-vindo ao meu\n"
+	.string "esconderijo!\p"
+	.string "Ficarei aqui até devolver a glória à\n"
+	.string "Equipe Rocket.\p"
+	.string "Mas você me achou de novo. Pois bem.\n"
+	.string "Desta vez, vou lutar com tudo!\p"
+	.string "Mais uma vez vai enfrentar Giovanni, o\n"
+	.string "melhor treinador!{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
 
 ViridianCity_Gym_Text_GiovanniDefeat::
-	.string "Ha!\n"
-	.string "That was a truly intense fight.\l"
-	.string "You have won!\p"
-	.string "As proof, here is the EARTHBADGE!\n"
-	.string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
+	.string "Ha! Foi uma batalha intensa. Você\n"
+	.string "venceu!\p"
+	.string "Como prova, aqui está a Insígnia\n"
+	.string "Terra! {PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
-	.string "Having lost in this fashion, \n"
-	.string "I can't face my followers.\l"
-	.string "I have betrayed their trust.\p"
-	.string "As of today, TEAM ROCKET is\n"
-	.string "finished forever!\p"
-	.string "As for myself, I shall dedicate\n"
-	.string "my life to training again.\p"
-	.string "Let us meet again someday!\n"
-	.string "Farewell!$"
+	.string "Depois de perder assim, não posso\n"
+	.string "encarar meus seguidores. Traí a\l"
+	.string "confiança deles.\p"
+	.string "A partir de hoje, a Equipe Rocket\n"
+	.string "acabou de vez!\p"
+	.string "Quanto a mim, vou voltar a dedicar\n"
+	.string "minha vida ao treino.\p"
+	.string "Vamos nos encontrar outro dia! Adeus!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-	.string "The EARTHBADGE makes POKéMON of\n"
-	.string "any level obey without question.\p"
-	.string "It is evidence of your mastery as\n"
-	.string "a POKéMON TRAINER.\p"
-	.string "With it, you can challenge the\n"
-	.string "POKéMON LEAGUE.\p"
-	.string "Also, take this TM.\p"
-	.string "Consider it a gift for your POKéMON\n"
-	.string "LEAGUE challenge.$"
+	.string "Com a Insígnia Terra, qualquer\n"
+	.string "Pokémon vai obedecer, seja qual for o\l"
+	.string "nível.\p"
+	.string "É a prova da sua habilidade como\n"
+	.string "treinador.\p"
+	.string "Com ela, pode desafiar a Liga Pokémon.\p"
+	.string "Leve também esta TM.\p"
+	.string "É um presente pro seu desafio na Liga.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
-	.string "{PLAYER} received TM26\n"
-	.string "from GIOVANNI.$"
+	.string "{PLAYER} recebeu a TM26 de Giovanni.$"
 
 ViridianCity_Gym_Text_ExplainTM26::
-	.string "TM26 contains EARTHQUAKE.\p"
-	.string "It is a powerful attack that causes\n"
-	.string "a massive tremor.\p"
-	.string "I made it when I ran the GYM here,\n"
-	.string "far too long ago… $"
+	.string "A TM26 ensina Earthquake.\p"
+	.string "É um ataque poderoso que causa um\n"
+	.string "tremor enorme.\p"
+	.string "Fiz essa TM quando comandava este\n"
+	.string "ginásio, há muito tempo…$"
 
 ViridianCity_Gym_Text_YouDoNotHaveSpace::
-	.string "You do not have space for this!$"
+	.string "Você não tem espaço pra isso!$"
 
 ViridianCity_Gym_Text_YujiIntro::
-	.string "Heh!\n"
-	.string "You must be running out of steam\l"
-	.string "by now!$"
+	.string "Heh! Já deve estar sem energia a esta\n"
+	.string "altura!$"
 
 ViridianCity_Gym_Text_YujiDefeat::
-	.string "I ran out of gas!$"
+	.string "Acabou meu gás!$"
 
 ViridianCity_Gym_Text_YujiPostBattle::
-	.string "You'll need power to keep up with\n"
-	.string "our GYM LEADER.$"
+	.string "Vai precisar de força pra acompanhar\n"
+	.string "nosso líder.$"
 
 ViridianCity_Gym_Text_AtsushiIntro::
-	.string "Rrrroar!\n"
-	.string "I'm working myself into a rage!$"
+	.string "Rrrroar! Tô ficando cheio de raiva!$"
 
 ViridianCity_Gym_Text_AtsushiDefeat::
 	.string "Wargh!$"
 
 ViridianCity_Gym_Text_AtsushiPostBattle::
-	.string "I'm still not worthy!$"
+	.string "Ainda não sou digno!$"
 
 ViridianCity_Gym_Text_JasonIntro::
-	.string "POKéMON and I, we make wonderful\n"
-	.string "music together!$"
+	.string "Eu e meus Pokémon fazemos uma bela\n"
+	.string "música juntos!$"
 
 ViridianCity_Gym_Text_JasonDefeat::
-	.string "You are in perfect harmony!$"
+	.string "Vocês tão em perfeita harmonia!$"
 
 ViridianCity_Gym_Text_JasonPostBattle::
-	.string "Do you know the identity of our\n"
-	.string "GYM LEADER?$"
+	.string "Sabe quem é nosso líder de ginásio?$"
 
 ViridianCity_Gym_Text_KiyoIntro::
-	.string "Karate is the ultimate form of\n"
-	.string "martial arts!$"
+	.string "Caratê é a melhor das artes marciais!$"
 
 ViridianCity_Gym_Text_KiyoDefeat::
 	.string "Aiyah!$"
 
 ViridianCity_Gym_Text_KiyoPostBattle::
-	.string "If my POKéMON were as good at\n"
-	.string "karate as I…$"
+	.string "Se meus Pokémon fossem tão bons no\n"
+	.string "caratê quanto eu…$"
 
 ViridianCity_Gym_Text_WarrenIntro::
-	.string "The truly talented win with style.$"
+	.string "Quem tem talento de verdade vence\n"
+	.string "com estilo.$"
 
 ViridianCity_Gym_Text_WarrenDefeat::
-	.string "I lost my grip!$"
+	.string "Perdi o controle!$"
 
 ViridianCity_Gym_Text_WarrenPostBattle::
-	.string "The LEADER will scold me for\n"
-	.string "losing this way…$"
+	.string "O líder vai me dar bronca por perder\n"
+	.string "assim…$"
 
 ViridianCity_Gym_Text_TakashiIntro::
-	.string "I'm the KARATE KING!\n"
-	.string "Your fate rests with me!$"
+	.string "Sou o rei do caratê! Seu destino tá\n"
+	.string "nas minhas mãos!$"
 
 ViridianCity_Gym_Text_TakashiDefeat::
-	.string "Ayah!$"
+	.string "Aaaai!$"
 
 ViridianCity_Gym_Text_TakashiPostBattle::
-	.string "The POKéMON LEAGUE?\n"
-	.string "You? Don't get cocky!$"
+	.string "A Liga Pokémon? Você? Não se ache!$"
 
 ViridianCity_Gym_Text_ColeIntro::
-	.string "Your POKéMON will cower at the\n"
-	.string "crack of my whip!$"
+	.string "Seus Pokémon vão tremer quando eu\n"
+	.string "estalar meu chicote!$"
 
 ViridianCity_Gym_Text_ColeDefeat::
-	.string "Yowch!\n"
-	.string "Whiplash!$"
+	.string "Ai! Levei uma chicotada!$"
 
 ViridianCity_Gym_Text_ColePostBattle::
-	.string "Wait!\n"
-	.string "I was just careless!$"
+	.string "Espere! Só perdi porque me descuidei!$"
 
 ViridianCity_Gym_Text_SamuelIntro::
-	.string "VIRIDIAN GYM was closed for a\n"
-	.string "long time.\p"
-	.string "But now, our LEADER is back!$"
+	.string "O Ginásio de Viridian ficou fechado\n"
+	.string "por muito tempo.\p"
+	.string "Mas agora nosso líder voltou!$"
 
 ViridianCity_Gym_Text_SamuelDefeat::
-	.string "I was beaten?$"
+	.string "Eu perdi?$"
 
 ViridianCity_Gym_Text_SamuelPostBattle::
-	.string "You can go on to the POKéMON\n"
-	.string "LEAGUE only by defeating our GYM\l"
-	.string "LEADER!$"
+	.string "Você só pode ir à Liga Pokémon depois\n"
+	.string "de vencer nosso líder!$"
 
 ViridianCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Champ in the making!\p"
-	.string "Even I don't know the VIRIDIAN\n"
-	.string "LEADER's identity.\p"
-	.string "But one thing's certain.\n"
-	.string "This will be the toughest of all\l"
-	.string "the GYM LEADERS.\p"
-	.string "Also, I heard that the TRAINERS\n"
-	.string "here like GROUND-type POKéMON.$"
+	.string "E aí, futuro campeão!\p"
+	.string "Nem eu sei quem é o líder de Viridian.\p"
+	.string "Mas uma coisa é certa. Vai ser o mais\n"
+	.string "difícil de todos.\p"
+	.string "Também ouvi que os treinadores daqui\n"
+	.string "gostam de Pokémon do tipo Terra.$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
-	.string "Blow me away! GIOVANNI was the\n"
-	.string "GYM LEADER of VIRIDIAN?$"
+	.string "Que surpresa! Giovanni era o líder do\n"
+	.string "Ginásio de Viridian?$"
 
 ViridianCity_Gym_Text_GymStatue::
-	.string "VIRIDIAN POKéMON GYM\n"
-	.string "LEADER: ?\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+	.string "GINÁSIO DE VIRIDIAN\n"
+	.string "LÍDER: ?\p"
+	.string "VENCEDORES: {RIVAL}$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
-	.string "VIRIDIAN POKéMON GYM\n"
-	.string "LEADER: GIOVANNI\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+	.string "GINÁSIO DE VIRIDIAN\n"
+	.string "LÍDER: GIOVANNI\p"
+	.string "VENCEDORES: {RIVAL}, {PLAYER}$"
 

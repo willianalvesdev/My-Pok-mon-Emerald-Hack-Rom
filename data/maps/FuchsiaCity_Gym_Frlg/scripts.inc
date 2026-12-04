@@ -91,157 +91,142 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 
 FuchsiaCity_Gym_Text_KogaIntro::
 	.string "KOGA: Fwahahaha!\p"
-	.string "A mere child like you dares to\n"
-	.string "challenge me?\p"
-	.string "The very idea makes me shiver\n"
-	.string "with mirth!\p"
-	.string "Very well, I shall show you true\n"
-	.string "terror as a ninja master.\p"
-	.string "Poison brings steady doom.\n"
-	.string "Sleep renders foes helpless.\p"
-	.string "Despair to the creeping horror of\n"
-	.string "POISON-type POKéMON!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Uma criança como você ousa me\n"
+	.string "desafiar?\p"
+	.string "Só de pensar nisso já começo a rir!\p"
+	.string "Muito bem. Vou mostrar o medo que um\n"
+	.string "mestre ninja pode causar.\p"
+	.string "O veneno derruba aos poucos. O sono\n"
+	.string "deixa o inimigo indefeso.\p"
+	.string "Tema meus Pokémon do tipo Veneno!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
-	.string "Humph!\n"
-	.string "You have proven your worth!\p"
-	.string "Here!\n"
-	.string "Take the SOULBADGE!$"
+	.string "Hum! Você mostrou seu valor!\p"
+	.string "Aqui! Pegue a Insígnia Alma!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-	.string "When afflicted by TOXIC, a POKéMON\n"
-	.string "suffers more and more.\p"
-	.string "It suffers worsening damage as the\n"
-	.string "battle wears on!\p"
-	.string "It will surely terrorize foes!$"
+	.string "Quando um Pokémon é atingido por\n"
+	.string "Toxic, ele sofre cada vez mais.\p"
+	.string "O dano só aumenta com o passar dos\n"
+	.string "turnos!\p"
+	.string "Seus adversários vão tremer!$"
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
-	.string "Now that you have the SOULBADGE,\n"
-	.string "the DEFENSE of your POKéMON rises.\p"
-	.string "It also lets you SURF outside of\n"
-	.string "battle.\p"
-	.string "Ah!\n"
-	.string "Take this, too!$"
+	.string "Agora que tem a Insígnia Alma, a\n"
+	.string "Defesa dos seus Pokémon aumenta.\p"
+	.string "Ela também permite usar Surf fora de\n"
+	.string "batalha.\p"
+	.string "Ah! Leve isto também!$"
 
 FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
-	.string "{PLAYER} received TM06\n"
-	.string "from KOGA.$"
+	.string "{PLAYER} recebeu a TM06 do Koga.$"
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
-	.string "Sealed within that TM06 lies\n"
-	.string "TOXIC!\p"
-	.string "It is a secret technique dating\n"
-	.string "back some four hundred years.$"
+	.string "A TM06 guarda o golpe Toxic!\p"
+	.string "É uma técnica secreta que existe há\n"
+	.string "uns quatrocentos anos.$"
 
 FuchsiaCity_Gym_Text_MakeSpaceForThis::
-	.string "Make space for this, child!$"
+	.string "Abra espaço pra isso, jovem!$"
 
 FuchsiaCity_Gym_Text_KaydenIntro::
-	.string "Strength isn't the key for POKéMON.\n"
-	.string "Do you understand this?\p"
-	.string "POKéMON is about strategy!\p"
-	.string "I'll show you how strategy can\n"
-	.string "beat brute strength.$"
+	.string "Ser forte não é tudo. Entendeu?\p"
+	.string "Batalhar com Pokémon é questão de\n"
+	.string "estratégia!\p"
+	.string "Vou te mostrar como a estratégia\n"
+	.string "vence a força bruta.$"
 
 FuchsiaCity_Gym_Text_KaydenDefeat::
-	.string "What?\n"
-	.string "Extraordinary!$"
+	.string "O quê? Impressionante!$"
 
 FuchsiaCity_Gym_Text_KaydenPostBattle::
-	.string "So, you mix brawn with brains?\n"
-	.string "Good strategy!\p"
-	.string "That's remarkable for a child\n"
-	.string "TRAINER.$"
+	.string "Então você usa a força e a cabeça?\n"
+	.string "Boa estratégia!\p"
+	.string "É de se admirar pra alguém tão jovem.$"
 
 FuchsiaCity_Gym_Text_KirkIntro::
-	.string "I was a magician once upon a time.\p"
-	.string "But I dreamt of becoming a ninja,\n"
-	.string "so I joined this GYM.$"
+	.string "Já fui mágico.\p"
+	.string "Mas sonhava em virar ninja, então\n"
+	.string "entrei pra este ginásio.$"
 
 FuchsiaCity_Gym_Text_KirkDefeat::
-	.string "I'm done for!$"
+	.string "Tô acabado!$"
 
 FuchsiaCity_Gym_Text_KirkPostBattle::
-	.string "Even though I've lost, I will keep\n"
-	.string "training according to the teachings\l"
-	.string "of KOGA, my ninja master.$"
+	.string "Mesmo depois de perder, vou continuar\n"
+	.string "treinando com os ensinamentos do meu\l"
+	.string "mestre ninja, Koga.$"
 
 FuchsiaCity_Gym_Text_NateIntro::
-	.string "Let's see you beat my special\n"
-	.string "techniques!$"
+	.string "Quero ver você vencer minhas técnicas\n"
+	.string "especiais!$"
 
 FuchsiaCity_Gym_Text_NateDefeat::
-	.string "You had me fooled!$"
+	.string "Você me enganou direitinho!$"
 
 FuchsiaCity_Gym_Text_NatePostBattle::
-	.string "I like poison and sleep techniques,\n"
-	.string "as they linger after battle!$"
+	.string "Gosto de golpes de veneno e sono\n"
+	.string "porque os efeitos duram até depois da\l"
+	.string "batalha!$"
 
 FuchsiaCity_Gym_Text_PhilIntro::
-	.string "Stop right there!\p"
-	.string "The famed invisible walls of\n"
-	.string "FUCHSIA GYM have you frustrated?$"
+	.string "Pare aí mesmo!\p"
+	.string "As famosas paredes invisíveis do\n"
+	.string "Ginásio de Fuchsia tão te\l"
+	.string "atrapalhando?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
-	.string "Whoa!\n"
-	.string "You've got it!$"
+	.string "Nossa! Você conseguiu!$"
 
 FuchsiaCity_Gym_Text_PhilPostBattle::
-	.string "You impressed me!\n"
-	.string "Here's a hint!\p"
-	.string "Look very closely for gaps in the\n"
-	.string "invisible walls!$"
+	.string "Você me impressionou! Vai uma dica.\p"
+	.string "Procure bem pelas passagens nas\n"
+	.string "paredes invisíveis!$"
 
 FuchsiaCity_Gym_Text_EdgarIntro::
-	.string "I also study the way of the ninja\n"
-	.string "with Master KOGA!\p"
-	.string "Ninja have a long history of using\n"
-	.string "animals!$"
+	.string "Também estudo a arte ninja com o\n"
+	.string "mestre Koga!\p"
+	.string "Os ninjas usam animais há muito tempo!$"
 
 FuchsiaCity_Gym_Text_EdgarDefeat::
-	.string "Awoo!$"
+	.string "Auuuu!$"
 
 FuchsiaCity_Gym_Text_EdgarPostBattle::
-	.string "I still have much to learn.$"
+	.string "Ainda tenho muito a aprender.$"
 
 FuchsiaCity_Gym_Text_ShawnIntro::
-	.string "Master KOGA comes from a long line\n"
-	.string "of ninjas.\p"
-	.string "What did you descend from?$"
+	.string "O mestre Koga vem de uma família de\n"
+	.string "ninjas.\p"
+	.string "E você, vem de onde?$"
 
 FuchsiaCity_Gym_Text_ShawnDefeat::
-	.string "You're more skilled than I'd\n"
-	.string "thought!$"
+	.string "Você é melhor do que eu pensava!$"
 
 FuchsiaCity_Gym_Text_ShawnPostBattle::
-	.string "Where there is light, there is\n"
-	.string "shadow!\p"
-	.string "Light and shadow!\n"
-	.string "Which do you choose?$"
+	.string "Onde há luz, há sombra!\p"
+	.string "Luz ou sombra! Qual você escolhe?$"
 
 FuchsiaCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Champ in the making!\p"
-	.string "FUCHSIA GYM is a tricked-up place.\n"
-	.string "It's riddled with invisible walls!\p"
-	.string "KOGA might appear close, but he's\n"
-	.string "blocked off.\p"
-	.string "You have to find gaps in the walls\n"
-	.string "to reach him.$"
+	.string "E aí, futuro campeão!\p"
+	.string "O Ginásio de Fuchsia é cheio de\n"
+	.string "truques. Tem parede invisível pra\l"
+	.string "todo lado!\p"
+	.string "O Koga parece estar perto, mas tem\n"
+	.string "uma parede no caminho.\p"
+	.string "Procure as passagens pra chegar até\n"
+	.string "ele.$"
 
 FuchsiaCity_Gym_Text_GymGuyPostVictory::
-	.string "It's amazing how ninja can terrify,\n"
-	.string "even now!$"
+	.string "É incrível como os ninjas ainda dão\n"
+	.string "medo!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
-	.string "FUCHSIA POKéMON GYM\n"
-	.string "LEADER: KOGA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+	.string "GINÁSIO DE FUCHSIA\n"
+	.string "LÍDER: KOGA\p"
+	.string "VENCEDORES: {RIVAL}$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-	.string "FUCHSIA POKéMON GYM\n"
-	.string "LEADER: KOGA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+	.string "GINÁSIO DE FUCHSIA\n"
+	.string "LÍDER: KOGA\p"
+	.string "VENCEDORES: {RIVAL}, {PLAYER}$"
 

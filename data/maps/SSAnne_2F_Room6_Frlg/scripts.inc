@@ -10,9 +10,10 @@ SSAnne_2F_Room6_EventScript_Woman2::
 	end
 
 SSAnne_2F_Room6_Text_CaptainIsAwfullySick::
-	.string "The CAPTAIN said he's awfully sick.\n"
-	.string "He was all pale.$"
+	.string "O capitão disse que tá passando muito\n"
+	.string "mal. Tava pálido.$"
 
 SSAnne_2F_Room6_Text_ManyPeopleGetSeasick::
-	.string "I hear many people get seasick.$"
+	.string "Ouvi dizer que muita gente fica\n"
+	.string "enjoada no mar.$"
 

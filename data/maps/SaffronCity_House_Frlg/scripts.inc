@@ -24,22 +24,20 @@ SaffronCity_House_EventScript_Letter::
 	end
 
 SaffronCity_House_Text_DontLookAtMyLetter::
-	.string "…Thank you for writing.\n"
-	.string "I hope to see you soon!\p"
-	.string "…Hey!\n"
-	.string "Don't look at my letter!$"
+	.string "…Valeu pela carta. Espero te ver logo!\p"
+	.string "…Ei! Não leia minha carta!$"
 
 SaffronCity_House_Text_Pidgey::
-	.string "PIDGEY: Kurukkoo!$"
+	.string "Pidgey: Kurukkoo!$"
 
 SaffronCity_House_Text_GettingCopycatPokeDoll::
-	.string "The COPYCAT is cute!\n"
-	.string "I'm getting her a POKé DOLL.$"
+	.string "A Imitadora é uma graça! Vou dar uma\n"
+	.string "Poké Doll pra ela.$"
 
 SaffronCity_House_Text_ExplainPPUp::
-	.string "I was given a PP UP as a gift.\p"
-	.string "It's used to increase the PP of\n"
-	.string "a POKéMON's move.\p"
-	.string "I should use it on a powerful move\n"
-	.string "with only a few PP.$"
+	.string "Ganhei um PP Up de presente.\p"
+	.string "Ele aumenta o PP de um golpe do\n"
+	.string "Pokémon.\p"
+	.string "Vou usar num golpe forte que tenha\n"
+	.string "pouco PP.$"
 

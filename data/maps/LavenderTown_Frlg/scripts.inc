@@ -47,42 +47,42 @@ LavenderTown_EventScript_PokemonTowerSign::
 	end
 
 LavenderTown_Text_DoYouBelieveInGhosts::
-	.string "Do you believe in ghosts?$"
+	.string "Você acredita em fantasmas?$"
 
 LavenderTown_Text_SoThereAreBelievers::
-	.string "Really?\n"
-	.string "So there are believers…$"
+	.string "É mesmo? Tem gente que acredita,\n"
+	.string "então…$"
 
 LavenderTown_Text_JustImaginingWhiteHand::
-	.string "Hahaha, I guess not.\p"
-	.string "That white hand on your shoulder…\n"
-	.string "I'm just imagining it.$"
+	.string "Hahaha, imaginei.\p"
+	.string "Aquela mão branca no seu ombro… Deve\n"
+	.string "ser impressão minha.$"
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
-	.string "This town is known as the grave\n"
-	.string "site of POKéMON.\p"
-	.string "Memorial services are held in\n"
-	.string "POKéMON TOWER.$"
+	.string "Esta cidade é conhecida por ser onde\n"
+	.string "enterram os Pokémon.\p"
+	.string "As homenagens acontecem na Torre\n"
+	.string "Pokémon.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-	.string "Ghosts appeared in POKéMON TOWER.\p"
-	.string "I think they're the spirits of\n"
-	.string "POKéMON that the ROCKETS killed.$"
+	.string "Apareceram fantasmas na Torre\n"
+	.string "Pokémon.\p"
+	.string "Acho que são os espíritos dos\n"
+	.string "Pokémon que a Equipe Rocket matou.$"
 
 LavenderTown_Text_TownSign::
 	.string "LAVENDER TOWN\n"
-	.string "The Noble Purple Town$"
+	.string "A nobre cidade roxa$"
 
 LavenderTown_Text_SilphScopeNotice::
-	.string "New SILPH SCOPE!\n"
-	.string "Make the Invisible Plain to See!\p"
+	.string "Novo Silph Scope! Veja o que ninguém\n"
+	.string "consegue ver!\p"
 	.string "SILPH CO.$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-	.string "LAVENDER VOLUNTEER\n"
-	.string "POKéMON HOUSE$"
+	.string "CASA DOS VOLUNTÁRIOS DE LAVENDER$"
 
 LavenderTown_Text_PokemonTowerSign::
-	.string "POKéMON TOWER\n"
-	.string "Becalm the Spirits of POKéMON$"
+	.string "TORRE POKÉMON\n"
+	.string "Dê paz aos espíritos dos Pokémon$"
 

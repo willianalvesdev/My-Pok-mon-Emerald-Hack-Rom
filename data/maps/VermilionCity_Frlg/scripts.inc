@@ -264,133 +264,123 @@ VermilionCity_EventScript_HarborSign::
 	end
 
 VermilionCity_Text_GrimerMultipliesInSludge::
-	.string "We're careful about pollution here.\p"
-	.string "We've heard GRIMER multiplies in\n"
-	.string "toxic sludge.$"
+	.string "A gente toma cuidado com a poluição\n"
+	.string "por aqui.\p"
+	.string "Ouvi dizer que Grimer se multiplica em\n"
+	.string "lama tóxica.$"
 
 VermilionCity_Text_DidYouSeeSSAnneInHarbor::
-	.string "Did you see the S.S. ANNE moored\n"
-	.string "in the harbor?$"
+	.string "Viu o S.S. Anne ancorado no porto?$"
 
 VermilionCity_Text_SSAnneHasDepartedForYear::
-	.string "So, the S.S. ANNE has departed?\p"
-	.string "She'll be back in VERMILION about\n"
-	.string "this time next year.$"
+	.string "Então o S.S. Anne já partiu?\p"
+	.string "Ele volta a Vermilion mais ou menos\n"
+	.string "nesta época no ano que vem.$"
 
 VermilionCity_Text_BuildingOnThisLand::
-	.string "I'm putting up a building on this\n"
-	.string "plot of land. I own it all.\p"
-	.string "My POKéMON is tamping the land\n"
-	.string "to lay the foundation.$"
+	.string "Vou construir um prédio neste\n"
+	.string "terreno. É todo meu.\p"
+	.string "Meu Pokémon tá batendo a terra pra\n"
+	.string "preparar a base.$"
 
 VermilionCity_Text_Machop::
-	.string "MACHOP: Guoh! Gogogoh!$"
+	.string "Machop: Guoh! Gogogoh!$"
 
 VermilionCity_Text_MachopStompingLandFlat::
-	.string "A MACHOP is stomping the land flat.$"
+	.string "Um Machop tá batendo a terra pra\n"
+	.string "deixar plana.$"
 
 VermilionCity_Text_SSAnneVisitsOnceAYear::
-	.string "The S.S. ANNE is a famous luxury\n"
-	.string "cruise ship.\p"
-	.string "It visits VERMILION once a year.$"
+	.string "O S.S. Anne é um navio de cruzeiro\n"
+	.string "luxuoso e famoso.\p"
+	.string "Ele visita Vermilion uma vez por ano.$"
 
 VermilionCity_Text_CitySign::
 	.string "VERMILION CITY\n"
-	.string "The Port of Exquisite Sunsets$"
+	.string "O porto dos pores do sol mais lindos$"
 
 VermilionCity_Text_SnorlaxBlockingRoute12::
-	.string "NOTICE!\p"
-	.string "ROUTE 12 may be blocked off by a\n"
-	.string "sleeping POKéMON.\p"
-	.string "Detour through ROCK TUNNEL to\n"
-	.string "LAVENDER TOWN.\p"
-	.string "VERMILION POLICE$"
+	.string "AVISO!\p"
+	.string "A Rota 12 pode estar bloqueada por um\n"
+	.string "Pokémon dormindo.\p"
+	.string "Passe pelo Túnel Rochoso pra chegar a\n"
+	.string "Lavender Town.\p"
+	.string "POLÍCIA DE VERMILION$"
 
 VermilionCity_Text_PokemonFanClubSign::
-	.string "POKéMON FAN CLUB\n"
-	.string "All POKéMON fans welcome!$"
+	.string "FÃ-CLUBE POKÉMON\n"
+	.string "Todo fã de Pokémon é bem-vindo!$"
 
 VermilionCity_Text_GymSign::
-	.string "VERMILION CITY POKéMON GYM\n"
-	.string "LEADER: LT. SURGE\l"
-	.string "The Lightning American!$"
+	.string "GINÁSIO DE VERMILION CITY\n"
+	.string "LÍDER: LT. SURGE\p"
+	.string "O Relâmpago Americano!$"
 
 VermilionCity_Text_VermilionHarbor::
-	.string "VERMILION HARBOR$"
+	.string "PORTO DE VERMILION$"
 
 VermilionCity_Text_WelcomeToTheSSAnne::
-	.string "Welcome to the S.S. ANNE!$"
+	.string "Bem-vindo ao S.S. Anne!$"
 
 VermilionCity_Text_DoYouHaveATicket::
-	.string "Welcome to the S.S. ANNE!\p"
-	.string "Excuse me, do you have a ticket?$"
+	.string "Bem-vindo ao S.S. Anne!\p"
+	.string "Com licença, tem passagem?$"
 
 VermilionCity_Text_FlashedSSTicket::
-	.string "{FONT_NORMAL}{PLAYER} flashed the S.S. TICKET!\p"
-	.string "{FONT_MALE}Great!\n"
-	.string "Welcome to the S.S. ANNE!$"
+	.string "{FONT_NORMAL}{PLAYER} mostrou o S.S. Ticket!\p"
+	.string "{FONT_MALE}Ótimo! Bem-vindo ao S.S. Anne!$"
 
 VermilionCity_Text_DontHaveNeededSSTicket::
-	.string "{FONT_NORMAL}{PLAYER} doesn't have the needed\n"
-	.string "S.S. TICKET.\p"
-	.string "{FONT_MALE}Sorry!\p"
-	.string "You need a ticket to get aboard.$"
+	.string "{FONT_NORMAL}{PLAYER} não tem o S.S. Ticket.\p"
+	.string "{FONT_MALE}Sinto muito!\p"
+	.string "Precisa de passagem pra embarcar.$"
 
 VermilionCity_Text_TheShipSetSail::
-	.string "The ship set sail.$"
+	.string "O navio zarpou.$"
 
 VermilionCity_Text_BoardSeagallopTriPass::
-	.string "Ah, you have a TRI-PASS.\p"
-	.string "Would you like to board\n"
-	.string "a SEAGALLOP ferry?$"
+	.string "Ah, você tem um Tri-Pass.\p"
+	.string "Quer embarcar no Seagallop?$"
 
 VermilionCity_Text_Seagallop7Departing::
-	.string "Okay, everything's in order.\p"
-	.string "SEAGALLOP HI-SPEED 7 will be\n"
-	.string "departing immediately.$"
+	.string "Certo, tudo em ordem.\p"
+	.string "O Seagallop 7 vai partir agora.$"
 
 VermilionCity_Text_BoardSeagallopRainbowPass::
-	.string "Ah, you have a RAINBOW PASS.\p"
-	.string "Would you like to board\n"
-	.string "a SEAGALLOP ferry?$"
+	.string "Ah, você tem um Rainbow Pass.\p"
+	.string "Quer embarcar no Seagallop?$"
 
 VermilionCity_Text_OhMysticTicketTakeYouToNavelRock::
-	.string "Oh! That's a MYSTICTICKET!\n"
-	.string "Now that is rare.\p"
-	.string "We'll be happy to take you to\n"
-	.string "NAVEL ROCK anytime.$"
+	.string "Ah! É um MysticTicket! Que raro.\p"
+	.string "Podemos levar você a Navel Rock\n"
+	.string "quando quiser.$"
 
 VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland::
-	.string "Oh! That's an AURORATICKET!\n"
-	.string "Now that is rare.\p"
-	.string "We'll be happy to take you to\n"
-	.string "BIRTH ISLAND anytime.$"
+	.string "Ah! É um AuroraTicket! Que raro.\p"
+	.string "Podemos levar você à Ilha Birth\n"
+	.string "quando quiser.$"
 
 VermilionCity_Text_BoardSeagallopFerry::
-	.string "Would you like to board\n"
-	.string "a SEAGALLOP ferry?$"
+	.string "Quer embarcar no Seagallop?$"
 
 VermilionCity_Text_Seagallop10Departing::
-	.string "Okay, everything's in order for you\n"
-	.string "to board a special ferry.\p"
-	.string "SEAGALLOP HI-SPEED 10 will be\n"
-	.string "departing immediately.$"
+	.string "Certo, tudo em ordem pra embarcar no\n"
+	.string "barco especial.\p"
+	.string "O Seagallop 10 vai partir agora.$"
 
 VermilionCity_Text_Seagallop12Departing::
-	.string "Okay, everything's in order for you\n"
-	.string "to board a special ferry.\p"
-	.string "SEAGALLOP HI-SPEED 12 will be\n"
-	.string "departing immediately.$"
+	.string "Certo, tudo em ordem pra embarcar no\n"
+	.string "barco especial.\p"
+	.string "O Seagallop 12 vai partir agora.$"
 
 VermilionCity_Text_Route2AideHasPackageForYou::
-	.string "Oh, hello, {PLAYER}!\n"
-	.string "How are you doing?\p"
-	.string "It's me, one of PROF. OAK's AIDES.\p"
-	.string "Did you meet the other AIDE?\p"
-	.string "He had a package from PROF. OAK\n"
-	.string "for you, {PLAYER}.\p"
-	.string "He said he'd look for you around\n"
-	.string "ROUTE 2, {PLAYER}.\p"
-	.string "If you're in the ROUTE 2 area,\n"
-	.string "please look for him.$"
+	.string "Ah, oi, {PLAYER}! Tudo bem?\p"
+	.string "Sou um dos ajudantes do Prof.\n"
+	.string "Carvalho.\p"
+	.string "Encontrou o outro ajudante?\p"
+	.string "Ele tava com um pacote do Prof.\n"
+	.string "Carvalho pra você, {PLAYER}.\p"
+	.string "Disse que ia te procurar perto da Rota\n"
+	.string "2, {PLAYER}.\p"
+	.string "Se passar pela Rota 2, procure por ele.$"
 

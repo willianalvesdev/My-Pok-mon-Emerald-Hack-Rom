@@ -445,9 +445,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Cherish Ball"),
         .price = 0,
-        .description = COMPOUND_STRING("A rare Ball crafted\n"
-        "to commemorate a\n"
-        "special occasion."),
+        .description = COMPOUND_STRING("Uma Poké Ball rara\n"
+        "feita para marcar\n"
+        "um dia especial."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,

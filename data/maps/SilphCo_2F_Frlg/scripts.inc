@@ -36,76 +36,71 @@ SilphCo_2F_EventScript_Grunt2::
 	end
 
 SilphCo_2F_Text_ConnorIntro::
-	.string "Help!\n"
-	.string "I'm a SILPH employee.$"
+	.string "Socorro! Trabalho na Silph.$"
 
 SilphCo_2F_Text_ConnorDefeat::
-	.string "How did you know\n"
-	.string "I was a ROCKET?$"
+	.string "Como soube que sou da Equipe Rocket?$"
 
 SilphCo_2F_Text_ConnorPostBattle::
-	.string "I work for both SILPH and TEAM\n"
-	.string "ROCKET.$"
+	.string "Trabalho pra Silph e pra Equipe\n"
+	.string "Rocket.$"
 
 SilphCo_2F_Text_JerryIntro::
-	.string "It's off-limits here!\n"
-	.string "Go home!$"
+	.string "A entrada é proibida! Vá pra casa!$"
 
 SilphCo_2F_Text_JerryDefeat::
-	.string "You're good.$"
+	.string "Você manda bem.$"
 
 SilphCo_2F_Text_JerryPostBattle::
-	.string "Can you solve the maze in here?\n"
-	.string "It's not easy, I tell you!$"
+	.string "Consegue passar pelo labirinto daqui?\n"
+	.string "Vou avisando que não é fácil!$"
 
 SilphCo_2F_Text_Grunt1Intro::
-	.string "No kids are allowed in here!$"
+	.string "Criança não entra aqui!$"
 
 SilphCo_2F_Text_Grunt1Defeat::
-	.string "Tough!$"
+	.string "Que dureza!$"
 
 SilphCo_2F_Text_Grunt1PostBattle::
-	.string "Diamond-shaped tiles are teleport\n"
-	.string "blocks.\p"
-	.string "They're transporters for this\n"
-	.string "high-tech building.$"
+	.string "Os pisos em forma de losango são\n"
+	.string "teletransportadores.\p"
+	.string "Eles levam você pra outras salas\n"
+	.string "deste prédio.$"
 
 SilphCo_2F_Text_Grunt2Intro::
-	.string "Hey, kid!\n"
-	.string "What are you wandering here for?$"
+	.string "Ei, criança! O que tá fazendo andando\n"
+	.string "por aqui?$"
 
 SilphCo_2F_Text_Grunt2Defeat::
-	.string "I goofed!$"
+	.string "Vacilei!$"
 
 SilphCo_2F_Text_Grunt2PostBattle::
-	.string "SILPH CO. will be associated with\n"
-	.string "TEAM ROCKET!$"
+	.string "A Silph Co. vai se juntar à Equipe\n"
+	.string "Rocket!$"
 
 Text_ThunderWaveTeach::
-	.string "Eeek!\n"
-	.string "No! Stop! Help!\p"
-	.string "Oh, you're not with TEAM ROCKET.\n"
-	.string "I'm sorry, I thought…\p"
-	.string "Will you forgive me if I teach\n"
-	.string "you the THUNDER WAVE technique?$"
+	.string "Ai! Não! Pare! Socorro!\p"
+	.string "Ah, você não é da Equipe Rocket. Foi\n"
+	.string "mal, achei que…\p"
+	.string "Me perdoa se eu te ensinar Thunder\n"
+	.string "Wave?$"
 
 Text_ThunderWaveDeclined::
-	.string "Oh…\n"
-	.string "But THUNDER WAVE is convenient…$"
+	.string "Ah… Mas Thunder Wave é tão útil…$"
 
 Text_ThunderWaveWhichMon::
-	.string "Which POKéMON should I teach\n"
-	.string "THUNDER WAVE?$"
+	.string "Qual Pokémon devo ensinar Thunder\n"
+	.string "Wave?$"
 
 Text_ThunderWaveTaught::
-	.string "THUNDER WAVE causes paralysis in\n"
-	.string "the target POKéMON.\p"
-	.string "A paralyzed POKéMON may be unable\n"
-	.string "to move in battle.\p"
-	.string "It's an ELECTRIC-type move, so it\n"
-	.string "won't work on some POKéMON.$"
+	.string "Thunder Wave paralisa o Pokémon\n"
+	.string "atingido.\p"
+	.string "Às vezes, um Pokémon paralisado não\n"
+	.string "consegue se mexer na batalha.\p"
+	.string "É um golpe Elétrico, então não\n"
+	.string "funciona em alguns Pokémon.$"
 
 SilphCo_2F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "2F$"
+	.string "SEDE DA SILPH CO.\n"
+	.string "2º ANDAR$"
 

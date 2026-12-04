@@ -35,30 +35,30 @@ Route1_EventScript_RouteSign::
 	end
 
 Route1_Text_WorkAtPokeMartTakeSample::
-	.string "Hi!\n"
-	.string "I work at a POKéMON MART.\p"
-	.string "It's part of a convenient chain\n"
-	.string "selling all sorts of items.\p"
-	.string "Please, visit us in VIRIDIAN CITY.\p"
-	.string "I know, I'll give you a sample.\n"
-	.string "Here you go!$"
+	.string "Oi! Trabalho numa loja Pokémon.\p"
+	.string "É uma rede de lojas que vende todo\n"
+	.string "tipo de item.\p"
+	.string "Venha visitar a de Viridian City.\p"
+	.string "Já sei! Vou te dar uma amostra. Aqui\n"
+	.string "está!$"
 
 Route1_Text_ComeSeeUsIfYouNeedPokeBalls::
-	.string "Please come see us if you need\n"
-	.string "POKé BALLS for catching POKéMON.$"
+	.string "Passe na loja se precisar de Poké\n"
+	.string "Balls pra pegar Pokémon.$"
 
 Route1_Text_PutPotionAway::
-	.string "{PLAYER} put the POTION away in\n"
-	.string "the BAG's ITEMS POCKET.$"
+	.string "{PLAYER} guardou a Potion no bolso de\n"
+	.string "itens da bolsa.$"
 
 Route1_Text_CanJumpFromLedges::
-	.string "See those ledges along the road?\p"
-	.string "It's a bit scary, but you can jump\n"
-	.string "from them.\p"
-	.string "You can get back to PALLET TOWN\n"
-	.string "quicker that way.$"
+	.string "Vê aqueles barrancos do lado da\n"
+	.string "estrada?\p"
+	.string "Dá um pouco de medo, mas você pode\n"
+	.string "pular.\p"
+	.string "Assim chega mais rápido de volta a\n"
+	.string "Pallet Town.$"
 
 Route1_Text_RouteSign::
-	.string "ROUTE 1\n"
+	.string "ROTA 1\n"
 	.string "PALLET TOWN - VIRIDIAN CITY$"
 

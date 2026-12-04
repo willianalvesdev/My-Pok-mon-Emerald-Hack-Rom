@@ -6,8 +6,8 @@ SSAnne_1F_Room1_EventScript_Gentleman::
 	end
 
 SSAnne_1F_Room1_Text_ImAGlobalPoliceAgent::
-	.string "Ssh…!\n"
-	.string "I'm a GLOBAL POLICE agent.\p"
-	.string "I'm on the trail of TEAM ROCKET.\n"
-	.string "They're up to nothing good!$"
+	.string "Psiu…! Sou agente da polícia\n"
+	.string "internacional.\p"
+	.string "Tô atrás da Equipe Rocket. Eles tão\n"
+	.string "aprontando alguma coisa!$"
 

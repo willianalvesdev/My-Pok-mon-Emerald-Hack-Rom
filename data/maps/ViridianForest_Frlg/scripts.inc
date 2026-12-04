@@ -64,107 +64,94 @@ ViridianForest_EventScript_Charlie::
 	end
 
 ViridianForest_Text_FriendsItchingToBattle::
-	.string "I came here with some friends to\n"
-	.string "catch us some BUG POKéMON!\p"
-	.string "They're all itching to get into\n"
-	.string "some POKéMON battles!$"
+	.string "Vim com uns amigos pegar Pokémon\n"
+	.string "Insetos!\p"
+	.string "Eles tão doidos pra entrar em batalha!$"
 
 ViridianForest_Text_RickIntro::
-	.string "Hey! You have POKéMON!\n"
-	.string "Come on!\l"
-	.string "Let's battle 'em!$"
+	.string "Ei! Você tem Pokémon! Vamos batalhar!$"
 
 ViridianForest_Text_RickDefeat::
-	.string "No!\nCATERPIE can't hack it!$"
+	.string "Não! Caterpie não deu conta!$"
 
 ViridianForest_Text_RickPostBattle::
-	.string "Ssh! You'll scare the bugs away.\n"
-	.string "Another time, okay?$"
+	.string "Psiu! Vai assustar os insetos. Outra\n"
+	.string "hora, tá?$"
 
 ViridianForest_Text_DougIntro::
-	.string "Yo!\n"
-	.string "You can't jam out if you're a\l"
-	.string "POKéMON TRAINER!$"
+	.string "Ei! Quem treina Pokémon não pode fugir\n"
+	.string "da batalha!$"
 
 ViridianForest_Text_DougDefeat::
-	.string "Huh?\n"
-	.string "I ran out of POKéMON!$"
+	.string "Hã? Fiquei sem Pokémon!$"
 
 ViridianForest_Text_DougPostBattle::
-	.string "That totally stinks! I'm going to\n"
-	.string "catch some stronger ones!$"
+	.string "Que droga! Vou pegar uns mais fortes!$"
 
 ViridianForest_Text_SammyIntro::
-	.string "Hey, wait up!\n"
-	.string "What's the hurry? Why the rush?$"
+	.string "Ei, espera! Qual é a pressa?$"
 
 ViridianForest_Text_SammyDefeat::
-	.string "I give!\n"
-	.string "You're good at this!$"
+	.string "Eu desisto! Você manda bem!$"
 
 ViridianForest_Text_SammyPostBattle::
-	.string "Sometimes, you can find stuff on\n"
-	.string "the ground.\p"
-	.string "I'm looking for the stuff I\n"
-	.string "dropped. Can you help me?$"
+	.string "Às vezes, dá pra achar coisas no chão.\p"
+	.string "Tô atrás do que deixei cair. Pode me\n"
+	.string "ajudar?$"
 
 ViridianForest_Text_AnthonyIntro::
-	.string "I might be little, but I won't like\n"
-	.string "it if you go easy on me!$"
+	.string "Posso até ser pequeno, mas não vou\n"
+	.string "gostar se você pegar leve!$"
 
 ViridianForest_Text_AnthonyDefeat::
-	.string "Oh, boo.\n"
-	.string "Nothing went right.$"
+	.string "Ah, que pena. Nada deu certo.$"
 
 ViridianForest_Text_AnthonyPostBattle::
-	.string "I lost some of my allowance…$"
+	.string "Perdi um pouco da minha mesada…$"
 
 ViridianForest_Text_CharlieIntro::
-	.string "Did you know that POKéMON evolve?$"
+	.string "Sabia que os Pokémon evoluem?$"
 
 ViridianForest_Text_CharlieDefeat::
-	.string "Oh!\n"
-	.string "I lost!$"
+	.string "Ah! Perdi!$"
 
 ViridianForest_Text_CharliePostBattle::
-	.string "BUG POKéMON evolve quickly.\n"
-	.string "They're a lot of fun!$"
+	.string "Pokémon do tipo Inseto evoluem\n"
+	.string "rápido. São bem divertidos!$"
 
 ViridianForest_Text_RanOutOfPokeBalls::
-	.string "I was throwing POKé BALLS to\n"
-	.string "catch POKéMON, and I ran out.\p"
-	.string "That's why you can never have too\n"
-	.string "many POKé BALLS.$"
+	.string "Eu tava jogando Poké Balls pra pegar\n"
+	.string "Pokémon e elas acabaram.\p"
+	.string "É por isso que sempre é bom levar mais.$"
 
 ViridianForest_Text_AvoidGrassyAreasWhenWeak::
-	.string "TRAINER TIPS\p"
-	.string "If your POKéMON are weak and you\n"
-	.string "want to avoid battles, stay away\l"
-	.string "from grassy areas!$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Se seus Pokémon estão fracos e quer\n"
+	.string "evitar batalhas, fique longe da grama\l"
+	.string "alta!$"
 
 ViridianForest_Text_UseAntidoteForPoison::
-	.string "For poison, use ANTIDOTE!\n"
-	.string "Get it at POKéMON MARTS!$"
+	.string "Pra veneno, use Antidote! Compre nas\n"
+	.string "lojas Pokémon!$"
 
 ViridianForest_Text_ContactOakViaPCToRatePokedex::
-	.string "TRAINER TIPS\p"
-	.string "Contact PROF. OAK via a PC to\n"
-	.string "get your POKéDEX evaluated!$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Fale com o Prof. Carvalho pelo PC pra\n"
+	.string "avaliar sua Pokédex!$"
 
 ViridianForest_Text_CantCatchOwnedMons::
-	.string "TRAINER TIPS\p"
-	.string "You can't catch a POKéMON that\n"
-	.string "belongs to someone else.\p"
-	.string "Throw POKé BALLS only at wild\n"
-	.string "POKéMON to catch them!$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Não dá pra pegar um Pokémon de outra\n"
+	.string "pessoa.\p"
+	.string "Jogue Poké Balls só nos selvagens!$"
 
 ViridianForest_Text_WeakenMonsBeforeCapture::
-	.string "TRAINER TIPS\p"
-	.string "Weaken POKéMON before attempting\n"
-	.string "capture!\p"
-	.string "When healthy, they may escape!$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Enfraqueça o Pokémon antes de tentar\n"
+	.string "pegar!\p"
+	.string "Se estiver saudável, pode escapar!$"
 
 ViridianForest_Text_LeavingViridianForest::
-	.string "LEAVING VIRIDIAN FOREST\n"
-	.string "PEWTER CITY AHEAD$"
+	.string "SAÍDA DA FLORESTA DE VIRIDIAN\n"
+	.string "PEWTER CITY À FRENTE$"
 

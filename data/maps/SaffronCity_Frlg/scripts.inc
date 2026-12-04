@@ -124,117 +124,113 @@ SaffronCity_EventScript_TrainerFanClubSign::
 	end
 
 SaffronCity_Text_WhatDoYouWantGetLost::
-	.string "What do you want?\n"
-	.string "Get lost!$"
+	.string "Quer o quê? Cai fora!$"
 
 SaffronCity_Text_BossTakeTownForTeamRocket::
-	.string "BOSS said he'll take this town\n"
-	.string "in the name of TEAM ROCKET!$"
+	.string "O chefe disse que vai tomar a cidade\n"
+	.string "em nome da Equipe Rocket!$"
 
 SaffronCity_Text_DontGetDefiantOrIllHurtYou::
-	.string "Don't get defiant!\n"
-	.string "Or I'll have to hurt you!$"
+	.string "Não me desafie! Ou vou ter que\n"
+	.string "machucar você!$"
 
 SaffronCity_Text_SaffronBelongsToTeamRocket::
-	.string "SAFFRON belongs to TEAM ROCKET!$"
+	.string "Saffron pertence à Equipe Rocket!$"
 
 SaffronCity_Text_CriminalLifeMakesMeFeelAlive::
-	.string "My life as a criminal makes me feel\n"
-	.string "so alive!$"
+	.string "Levar uma vida de criminoso me faz\n"
+	.string "sentir vivo!$"
 
 SaffronCity_Text_WatchWhereYoureWalking::
-	.string "Ow!\n"
-	.string "Watch where you're walking!$"
+	.string "Ai! Olhe por onde anda!$"
 
 SaffronCity_Text_WeCanExploitMonsAroundWorld::
-	.string "With SILPH under control, we can\n"
-	.string "exploit POKéMON around the world!\p"
-	.string "We'll get stinking rich, yeahah!$"
+	.string "Com a Silph sob nosso controle,\n"
+	.string "podemos explorar Pokémon do mundo\l"
+	.string "inteiro!\p"
+	.string "Vamos ficar podres de ricos, iuhuu!$"
 
 SaffronCity_Text_YouBeatTeamRocket::
-	.string "You beat TEAM ROCKET all alone?\n"
-	.string "That's amazing!$"
+	.string "Você venceu a Equipe Rocket sem\n"
+	.string "ajuda? Que incrível!$"
 
 SaffronCity_Text_SafeToGoOutAgain::
-	.string "Yeah! TEAM ROCKET is gone!\n"
-	.string "It's safe to go out again!$"
+	.string "Boa! A Equipe Rocket foi embora! Já dá\n"
+	.string "pra sair sem medo!$"
 
 SaffronCity_Text_PeopleComingBackToSaffron::
-	.string "People fled from here in droves\n"
-	.string "when those ROCKETS came.\p"
-	.string "They should be flocking back to\n"
-	.string "SAFFRON now.$"
+	.string "Muita gente fugiu quando os Rockets\n"
+	.string "chegaram.\p"
+	.string "Agora devem estar voltando pra\n"
+	.string "Saffron.$"
 
 SaffronCity_Text_FlewHereOnPidgeot::
-	.string "I flew here on my PIDGEOT when\n"
-	.string "I read about SILPH.\p"
-	.string "It's already over?\n"
-	.string "I missed the media action…$"
+	.string "Vim voando no meu Pidgeot quando li\n"
+	.string "sobre a Silph.\p"
+	.string "Já acabou? Perdi a chance de ver a\n"
+	.string "notícia acontecer…$"
 
 SaffronCity_Text_Pidgeot::
-	.string "PIDGEOT: Bi bibii!$"
+	.string "Pidgeot: Bi bibii!$"
 
 SaffronCity_Text_SawRocketBossEscaping::
-	.string "I saw the ROCKET BOSS escaping\n"
-	.string "SILPH's building.$"
+	.string "Vi o chefe da Equipe Rocket fugindo\n"
+	.string "do prédio da Silph.$"
 
 SaffronCity_Text_ImASecurityGuard::
-	.string "I'm a security guard.\p"
-	.string "Suspicious kids I don't allow in!$"
+	.string "Sou guarda.\p"
+	.string "Não deixo criança suspeita entrar!$"
 
 SaffronCity_Text_HesTakingASnooze::
-	.string "…\n"
-	.string "Snore…\p"
-	.string "Hah! He's taking a snooze!$"
+	.string "…Zzz…\p"
+	.string "Ha! Ele tá tirando um cochilo!$"
 
 SaffronCity_Text_CitySign::
 	.string "SAFFRON CITY\n"
-	.string "Shining, Golden Land of Commerce$"
+	.string "A cidade dourada do comércio$"
 
 SaffronCity_Text_FightingDojo::
-	.string "FIGHTING DOJO$"
+	.string "DOJO DE LUTA$"
 
 SaffronCity_Text_GymSign::
-	.string "SAFFRON CITY POKéMON GYM\n"
-	.string "LEADER: SABRINA\l"
-	.string "The Master of PSYCHIC POKéMON!$"
+	.string "GINÁSIO DE SAFFRON CITY\n"
+	.string "LÍDER: SABRINA\p"
+	.string "A mestra dos Pokémon Psíquicos!$"
 
 SaffronCity_Text_FullHealCuresStatus::
-	.string "TRAINER TIPS\p"
-	.string "FULL HEAL cures all ailments like\n"
-	.string "burns, paralysis, poisoning,\l"
-	.string "freezing, and sleep.\p"
-	.string "It costs a bit more, but it's more\n"
-	.string "convenient than buying other items.$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Full Heal cura queimadura, paralisia,\n"
+	.string "veneno, congelamento e sono.\p"
+	.string "Custa um pouco mais, mas poupa levar\n"
+	.string "vários itens.$"
 
 SaffronCity_Text_GreatBallImprovedCatchRate::
-	.string "TRAINER TIPS\p"
-	.string "The new GREAT BALL offers improved\n"
-	.string "catching rates.\p"
-	.string "Try it on those hard-to-catch\n"
-	.string "POKéMON.$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "A Great Ball aumenta a chance de\n"
+	.string "captura.\p"
+	.string "Experimente nos Pokémon mais\n"
+	.string "difíceis de pegar.$"
 
 SaffronCity_Text_SilphCoSign::
-	.string "SILPH CO. OFFICE BUILDING$"
+	.string "PRÉDIO DA SILPH CO.$"
 
 SaffronCity_Text_MrPsychicsHouse::
-	.string "MR. PSYCHIC'S HOUSE$"
+	.string "CASA DO SR. PSÍQUICO$"
 
 SaffronCity_Text_SilphsLatestProduct::
-	.string "SILPH's latest product!\n"
-	.string "Release to be determined…$"
+	.string "O novo produto da Silph! Ainda sem\n"
+	.string "data de lançamento…$"
 
 SaffronCity_Text_TrainerFanClubSign::
-	.string "POKéMON TRAINER FAN CLUB\p"
-	.string "Many TRAINERS have scribbled their\n"
-	.string "names on this sign.$"
+	.string "FÃ-CLUBE DE TREINADORES POKÉMON\p"
+	.string "Muitos treinadores rabiscam o nome\n"
+	.string "nesta placa.$"
 
 SaffronCity_Text_HowCanClubNotRecognizeLance::
-	.string "This FAN CLUB…\n"
-	.string "No one here has a clue!\p"
-	.string "How could they not recognize\n"
-	.string "the brilliance that is LANCE?\p"
-	.string "He stands for justice!\n"
-	.string "He's cool, and yet passionate!\l"
-	.string "He's the greatest, LANCE!$"
+	.string "Esse fã-clube… Aqui ninguém entende\n"
+	.string "nada!\p"
+	.string "Como não veem que Lance é incrível?\p"
+	.string "Ele defende a justiça! É incrível e\n"
+	.string "faz tudo com vontade! O Lance é o\l"
+	.string "melhor!$"
 

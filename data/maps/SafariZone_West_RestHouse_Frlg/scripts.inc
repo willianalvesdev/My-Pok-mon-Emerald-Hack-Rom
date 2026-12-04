@@ -14,24 +14,21 @@ SafariZone_West_RestHouse_EventScript_CooltrainerF::
 	end
 
 SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
-	.string "The SAFARI ZONE's huge, wouldn't\n"
-	.string "you say?\p"
-	.string "FUCHSIA's GYM LEADER, KOGA, \n"
-	.string "patrols the grounds every so often.\p"
-	.string "Thanks to him, we can play here\n"
-	.string "knowing that we're safe.$"
+	.string "A Zona Safári é enorme, não acha?\p"
+	.string "Koga, o líder de Fuchsia, dá uma olhada\n"
+	.string "no parque de vez em quando.\p"
+	.string "Graças a ele, a gente pode jogar aqui\n"
+	.string "sem medo.$"
 
 SafariZone_West_Text_RocksMakeMonRunButEasierCatch::
-	.string "Tossing ROCKS at POKéMON might\n"
-	.string "make them run, but they'll be\l"
-	.string "easier to catch.$"
+	.string "Jogar pedras nos Pokémon pode\n"
+	.string "assustar eles, mas facilita a captura.$"
 
 SafariZone_West_Text_BaitMakesMonStickAround::
-	.string "Using BAIT will make POKéMON more\n"
-	.string "likely to stick around if they get\l"
-	.string "busy eating.$"
+	.string "Se ficarem ocupados comendo isca, os\n"
+	.string "Pokémon têm mais chance de ficar.$"
 
 SafariZone_West_Text_HikedLotsDidntSeeMonIWanted::
-	.string "I hiked a lot, but I didn't see any\n"
-	.string "POKéMON I wanted.$"
+	.string "Andei um monte, mas não vi nenhum\n"
+	.string "Pokémon que eu queria.$"
 

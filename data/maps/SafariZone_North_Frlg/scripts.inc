@@ -22,23 +22,22 @@ SafariZone_North_EventScript_TrainerTips3::
 	end
 
 SafariZone_North_Text_RestHouse::
-	.string "REST HOUSE$"
+	.string "CASA DE DESCANSO$"
 
 SafariZone_North_Text_SecretHouseStillAhead::
-	.string "TRAINER TIPS\p"
-	.string "The SECRET HOUSE is still ahead.$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "A casa secreta fica mais adiante.$"
 
 SafariZone_North_Text_Area2::
-	.string "AREA 2$"
+	.string "ÁREA 2$"
 
 SafariZone_North_Text_ZigzagThroughTallGrass::
-	.string "TRAINER TIPS\p"
-	.string "POKéMON hide in tall grass.\p"
-	.string "Zigzag through grassy areas to\n"
-	.string "flush them out.$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Pokémon se escondem na grama alta.\p"
+	.string "Ande em zigue-zague na grama pra\n"
+	.string "fazer eles aparecerem.$"
 
 SafariZone_North_Text_WinFreeHMFindSecretHouse::
-	.string "TRAINER TIPS\p"
-	.string "Win a free HM for finding the\n"
-	.string "SECRET HOUSE.$"
+	.string "DICAS PARA TREINADORES\p"
+	.string "Ache a casa secreta e ganhe uma HM.$"
 

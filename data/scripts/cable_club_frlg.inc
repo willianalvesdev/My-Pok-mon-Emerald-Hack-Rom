@@ -1219,56 +1219,55 @@ TwoIsland_JoyfulGameCorner_EventScript_ShowDodrioBerryPickingRecords::
 	end
 
 CableClub_Text_WelcomeWhichCableClubService_Frlg::
-	.string "Welcome to the POKéMON CABLE\n"
-	.string "CLUB.\p"
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+	.string "Bem-vindo ao Pokémon Cable Club.\p"
+	.string "Qual serviço quer usar?$"
 
 CableClub_Text_WhichService_Frlg::
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+	.string "Qual serviço quer usar?$"
 
 CableClub_Text_TradeMonsUsingLinkCable_Frlg::
-	.string "Trade POKéMON with another player\n"
-	.string "using a GBA Game Link cable.$"
+	.string "Troque Pokémon com outro jogador\n"
+	.string "usando um cabo GBA Game Link.$"
 
 CableClub_Text_BattleUsingLinkCable_Frlg::
-	.string "You may battle another TRAINER\n"
-	.string "using a GBA Game Link cable.$"
+	.string "Batalhe com outro treinador usando um\n"
+	.string "cabo GBA Game Link.$"
 
 @ Unused, translated in Emerald
 CableClub_Text_CloseThisMenu_Frlg::
 	.string "おわります$"
 
 CableClub_Text_NeedTwoMonsForDoubleBattle_Frlg::
-	.string "For a DOUBLE BATTLE, you must\n"
-	.string "have at least two POKéMON.$"
+	.string "Pra batalhar em dupla, você precisa de\n"
+	.string "pelo menos dois Pokémon.$"
 
 CableClub_Text_NeedTwoMonsToTrade_Frlg::
-	.string "For trading, you must have at\n"
-	.string "least two POKéMON with you.$"
+	.string "Pra trocar, você precisa carregar pelo\n"
+	.string "menos dois Pokémon.$"
 
 CableClub_Text_CantTradeEnigmaBerry_Frlg::
-	.string "A POKéMON holding the {STR_VAR_1}\n"
-	.string "BERRY can't be traded.$"
+	.string "Não dá pra trocar um Pokémon\n"
+	.string "segurando {STR_VAR_1} Berry.$"
 
 CableClub_Text_PleaseWaitBCancel_Frlg::
-	.string "Please wait.\n"
-	.string "… … B Button: Cancel$"
+	.string "Aguarde…\n"
+	.string "… …\n"
+	.string "Botão B: Cancelar$"
 
 CableClub_Text_WhenAllPlayersReadyAConfirmBCancel_Frlg::
-	.string "When all players are ready…\n"
-	.string "A Button: Confirm\l"
-	.string "B Button: Cancel$"
+	.string "Quando todos estiverem prontos…\n"
+	.string "Botão A: Confirmar\n"
+	.string "Botão B: Cancelar$"
 
 CableClub_Text_StartLinkWithXPlayersAConfirmBCancel_Frlg::
-	.string "Start link with {STR_VAR_1} players.\n"
-	.string "A Button: Confirm\l"
-	.string "B Button: Cancel$"
+	.string "Conectar {STR_VAR_1} jogadores.\n"
+	.string "Botão A: Confirmar\n"
+	.string "Botão B: Cancelar$"
 
 CableClub_Text_AwaitingLinkupBCancel_Frlg::
-	.string "Awaiting linkup…\n"
-	.string "… … B Button: Cancel$"
+	.string "Aguardando conexão…\n"
+	.string "… …\n"
+	.string "Botão B: Cancelar$"
 
 @ Unused, translated in Emerald
 CableClub_Text_OkayToSaveProgress_Frlg::
@@ -1276,108 +1275,105 @@ CableClub_Text_OkayToSaveProgress_Frlg::
 	.string "かきますが　よろしいですか？$"
 
 CableClub_Text_PleaseEnter_Frlg::
-	.string "Please enter.$"
+	.string "Pode entrar.$"
 
 CableClub_Text_DirectYouToYourRoom_Frlg::
-	.string "I'll direct you to your room now.$"
+	.string "Vou levar você à sua sala.$"
 
 CableClub_Text_SomeoneIsNotReadyToLink_Frlg::
-	.string "Someone is not ready to link.\p"
-	.string "Please come back after everyone\n"
-	.string "has made preparations.$"
+	.string "Alguém ainda não tá pronto pra\n"
+	.string "conectar.\p"
+	.string "Voltem quando todos estiverem\n"
+	.string "preparados.$"
 
 CableClub_Text_LinkErrorPleaseReset_Frlg::
-	.string "Sorry, we have a link error…\n"
-	.string "Please reset and try again.$"
+	.string "Desculpa, houve um erro de conexão…\n"
+	.string "Reinicie e tente de novo.$"
 
 CableClub_Text_PlayersMadeDifferentSelections_Frlg::
-	.string "The link partners appear to have\n"
-	.string "made different selections.$"
+	.string "Os jogadores parecem ter feito\n"
+	.string "escolhas diferentes.$"
 
 CableClub_Text_PleaseVisitAgain_Frlg::
-	.string "Please do visit again.$"
+	.string "Volte sempre.$"
 
 CableClub_Text_IncorrectNumberOfParticipants_Frlg::
-	.string "The number of participants is\n"
-	.string "incorrect.$"
+	.string "O número de participantes tá errado.$"
 
 CableClub_Text_CantSingleBattleWithXPlayers_Frlg::
-	.string "The SINGLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+	.string "O modo de batalha individual não\n"
+	.string "aceita {STR_VAR_1} jogadores.$"
 
 CableClub_Text_CantDoubleBattleWithXPlayers_Frlg::
-	.string "The DOUBLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+	.string "O modo de batalha em dupla não aceita\n"
+	.string "{STR_VAR_1} jogadores.$"
 
 CableClub_Text_NeedFourPlayers_Frlg::
-	.string "There must be four players to play\n"
-	.string "this Battle Mode.$"
+	.string "Este modo precisa de quatro\n"
+	.string "jogadores.$"
 
 CableClub_Text_PleaseConfirmNumberAndRestart_Frlg::
-	.string "Please confirm the number of\n"
-	.string "players and start again.$"
+	.string "Confira o número de jogadores e\n"
+	.string "comece de novo.$"
 
 Text_TerminateLinkIfYouLeaveRoom_Frlg::
-	.string "The link will be terminated if you\n"
-	.string "leave the room. Is that okay?$"
+	.string "A conexão vai terminar se você sair da\n"
+	.string "sala. Tudo bem?$"
 
 Text_TerminateLinkConfirmation_Frlg::
-	.string "Terminating link…\n"
-	.string "You will be escorted out of\l"
-	.string "the room. Please wait.$"
+	.string "Encerrando a conexão… Você será\n"
+	.string "levado pra fora da sala. Aguarde.$"
 
 Text_TrainerTooBusyToNotice_Frlg::
-	.string "This TRAINER is too busy to\n"
-	.string "notice…$"
+	.string "Este treinador tá ocupado demais pra\n"
+	.string "perceber…$"
 
 Text_LookedAtPlayersTrainerCard_Frlg::
-	.string "Score! Got to look at {STR_VAR_1}'s\n"
-	.string "TRAINER CARD!$"
+	.string "Legal! Você viu o cartão de treinador\n"
+	.string "de {STR_VAR_1}!$"
 
 Text_LookedAtPlayersTrainerCardColored_Frlg::
-	.string "Score! Got to look at {STR_VAR_1}'s\n"
-	.string "TRAINER CARD!\p"
-	.string "It's a {STR_VAR_2} card!$"
+	.string "Legal! Você viu o cartão de treinador\n"
+	.string "de {STR_VAR_1}!\p"
+	.string "É um cartão {STR_VAR_2}!$"
 
 Text_TakeSeatStartBattle_Frlg::
-	.string "Please take your seat and start\n"
-	.string "your battle.$"
+	.string "Sente no seu lugar e comece a batalha.$"
 
 Text_TakeSeatStartTrade_Frlg::
-	.string "Please take your seat and start\n"
-	.string "your trade.$"
+	.string "Sente no seu lugar e comece a troca.$"
 
 @ Unused, leftover from RS
 RecordCorner_Text_ThanksForComing_Frlg::
 	.string "ごりよう　ありがとう　ございました$"
 
 CableClub_Text_TrainerCardDataOverwritten_Frlg::
-	.string "The TRAINER CARD data will\n"
-	.string "be overwritten.$"
+	.string "Os dados do cartão de treinador serão\n"
+	.string "substituídos.$"
 
 CableClub_Text_HopeToSeeYouAgain_Frlg::
-	.string "I hope to see you again!$"
+	.string "Espero ver você de novo!$"
 
 CableClub_Text_NotSetUpForFarAwayRegion_Frlg::
-	.string "I'm awfully sorry.\p"
-	.string "We're not set up to conduct trades\n"
-	.string "with TRAINERS far away in another\l"
-	.string "region yet…$"
+	.string "Desculpa.\p"
+	.string "Ainda não estamos preparados pra\n"
+	.string "trocar com treinadores de outra\l"
+	.string "região distante…$"
 
 CableClub_Text_OtherTrainerNotReady_Frlg::
-	.string "The other TRAINER is not ready.$"
+	.string "O outro treinador ainda não tá pronto.$"
 
 CableClub_Text_YouHaveAMonThatCantBeTaken_Frlg::
-	.string "You have at least one POKéMON\n"
-	.string "that can't be taken.$"
+	.string "Você tem pelo menos um Pokémon que\n"
+	.string "não pode levar.$"
 
 CableClub_Text_AdapterNotConnected_Frlg::
-	.string "The Wireless Adapter is not\n"
-	.string "connected properly.$"
+	.string "O Wireless Adapter não tá conectado\n"
+	.string "direito.$"
 
 CableClub_Text_ParticipantsStepUpToCounter_Frlg::
-	.string "Participants are asked to step up\n"
-	.string "to the reception counter.$"
+	.string "Os participantes devem ir ao balcão de\n"
+	.string "atendimento.$"
 
 @ Unused, translated in Emerald
 CableClub_Text_Hello_Frlg::
@@ -1388,16 +1384,16 @@ CableClub_Text_PleaseWait_Frlg::
 	.string "しょうしょう　おまちください$"
 
 CableClub_Text_YouMayTradeHere_Frlg::
-	.string "You may trade your POKéMON here\n"
-	.string "with another TRAINER.$"
+	.string "Aqui você pode trocar Pokémon com\n"
+	.string "outro treinador.$"
 
 CableClub_Text_YouMayBattleHere_Frlg::
-	.string "You may battle with your friends\n"
-	.string "here.$"
+	.string "Aqui você pode batalhar com seus\n"
+	.string "amigos.$"
 
 CableClub_Text_CanMakeBerryPowder_Frlg::
-	.string "Two to five TRAINERS can make\n"
-	.string "BERRY POWDER together.$"
+	.string "De dois a cinco treinadores podem\n"
+	.string "fazer Berry Powder juntos.$"
 
 @ Unused, Record Mix nopped
 CableClub_Text_CanMixRecords_Frlg::
@@ -1405,7 +1401,7 @@ CableClub_Text_CanMixRecords_Frlg::
 	.string "あそびかたを　せつめいします$"
 
 CableClub_Text_CancelSelectedItem_Frlg::
-	.string "Cancels the selected MENU item.$"
+	.string "Cancela a opção escolhida no menu.$"
 
 @ Unused, translated in Emerald
 CableClub_Text_WhichBattleMode_Frlg::
@@ -1416,85 +1412,77 @@ CableClub_Text_ReturnsToPreviousStep_Frlg::
 	.string "ひとつ　まえに　もどります$"
 
 CableClub_Text_NeedBerryForBerryCrush_Frlg::
-	.string "To use the BERRY CRUSH service,\n"
-	.string "you must have at least one BERRY.$"
+	.string "Você precisa de pelo menos uma Berry\n"
+	.string "pra usar Berry Crush.$"
 
 CableClub_Text_NeedTwoMonsForUnionRoom_Frlg::
-	.string "To enter the UNION ROOM, you must\n"
-	.string "have at least two POKéMON.$"
+	.string "Precisa de pelo menos dois Pokémon\n"
+	.string "pra entrar na Union Room.$"
 
 CableClub_Text_NoEnigmaBerryInUnionRoom_Frlg::
-	.string "No POKéMON holding the {STR_VAR_1}\n"
-	.string "BERRY may enter the UNION ROOM.$"
+	.string "Pokémon segurando {STR_VAR_1}\n"
+	.string "Berry não podem entrar na Union Room.$"
 
 CableClub_Text_UnionRoomAdapterNotConnected_Frlg::
-	.string "This is the POKéMON WIRELESS CLUB\n"
-	.string "UNION ROOM.\p"
-	.string "Unfortunately, your Wireless\n"
-	.string "Adapter is not connected properly.\p"
-	.string "Please do come again.$"
+	.string "Esta é a Union Room do Pokémon\n"
+	.string "Wireless Club.\p"
+	.string "Seu Wireless Adapter não tá\n"
+	.string "conectado direito.\p"
+	.string "Volte outra hora.$"
 
 Text_PlayerIsPlayingRightNowGoForIt_Frlg::
-	.string "It appears as if {STR_VAR_1} is playing\n"
-	.string "right now.\l"
-	.string "Go for it!$"
+	.string "Parece que {STR_VAR_1} tá\n"
+	.string "jogando agora. Manda ver!$"
 
 Text_DescribeWhichGame_Frlg::
-	.string "I can explain game rules to you,\n"
-	.string "if you'd like.\p"
-	.string "Which game should I describe?$"
+	.string "Posso explicar as regras dos jogos.\p"
+	.string "Qual você quer conhecer?$"
 
 Text_PokemonJumpInfo_Frlg::
-	.string "“POKéMON JUMP”\p"
-	.string "Make your POKéMON skip the\n"
-	.string "VINE WHIP rope with the A Button.\p"
-	.string "Only mini POKéMON around 28 inches\n"
-	.string "or less may participate.\p"
-	.string "POKéMON that only swim, burrow, or\n"
-	.string "fly are not good at jumping.\p"
-	.string "As a result, those POKéMON may not\n"
-	.string "participate.\p"
-	.string "Good things happen if everyone\n"
-	.string "jumps in time.$"
+	.string "“POKÉMON JUMP”\p"
+	.string "Aperte A pra seu Pokémon pular a\n"
+	.string "corda de Vine Whip.\p"
+	.string "Só participam Pokémon pequenos, de\n"
+	.string "até cerca de 70 centímetros.\p"
+	.string "Os que só nadam, cavam ou voam não\n"
+	.string "sabem pular bem e não podem\l"
+	.string "participar.\p"
+	.string "Se todos pularem no tempo certo,\n"
+	.string "coisas boas acontecem.$"
 
 Text_DodrioBerryPickingInfo_Frlg::
 	.string "“DODRIO BERRY-PICKING”\p"
-	.string "Command DODRIO's three heads to\n"
-	.string "catch falling BERRIES.\p"
-	.string "Press right, up, or left on the\n"
-	.string "{PLUS} Control Pad to move the heads.\p"
-	.string "To play this game, you must have\n"
-	.string "a DODRIO.$"
+	.string "Use as três cabeças de Dodrio pra\n"
+	.string "pegar as Berries que caem.\p"
+	.string "Aperte direita, cima ou esquerda no\n"
+	.string "direcional {PLUS} pra mover as cabeças.\p"
+	.string "Você precisa de um Dodrio pra jogar.$"
 
 Text_TalkToManToPlay_Frlg::
-	.string "If you want to play a game,\n"
-	.string "please tell the man beside me.$"
+	.string "Se quiser jogar, fale com o homem do\n"
+	.string "meu lado.$"
 
 Text_WelcomeCanYouWait_Frlg::
-	.string "Hi, welcome!\n"
-	.string "You can play games over the\l"
-	.string "Wireless Communication System.\p"
-	.string "Can you wait just a little bit?$"
+	.string "Oi! Bem-vindo. Dá pra jogar sem fio por\n"
+	.string "aqui.\p"
+	.string "Pode esperar só um pouquinho?$"
 
 CableClub_Text_ComeAgain_Frlg::
-	.string "All right, come again!$"
+	.string "Muito bem, volte sempre!$"
 
 Text_AdapterNotConnectedMinigame_Frlg::
-	.string "The Wireless Adapter isn't\n"
-	.string "connected.\p"
-	.string "Come back when it's hooked up!$"
+	.string "O Wireless Adapter não tá conectado.\p"
+	.string "Volte quando conectar!$"
 
 Text_PlayWhichGame_Frlg::
-	.string "All right, which game did you want\n"
-	.string "to play?$"
+	.string "Certo, qual jogo você quer?$"
 
 Text_EnterWhichPokemon_Frlg::
-	.string "Which POKéMON would you like to\n"
-	.string "enter?$"
+	.string "Qual Pokémon quer inscrever?$"
 
 Text_AllGoodToGo_Frlg::
-	.string "Okay, you're all good to go.\n"
-	.string "Don't let the others beat you!$"
+	.string "Tudo pronto! Não deixe os outros\n"
+	.string "vencerem você!$"
 
 @ Unused, translated in Emerald
 Text_LeavingDoComeAgain_Frlg::
@@ -1502,25 +1490,23 @@ Text_LeavingDoComeAgain_Frlg::
 	.string "またこいよ！$"
 
 EventScript_ExplainPokemonJumpRequirements_Frlg::
-	.string "It doesn't look like you have any\n"
-	.string "POKéMON that you can enter…\p"
-	.string "Would you like me to explain what\n"
-	.string "kinds of POKéMON can enter?$"
+	.string "Parece que você não tem Pokémon que\n"
+	.string "possam participar…\p"
+	.string "Quer que eu explique quais podem\n"
+	.string "entrar?$"
 
 Text_ShortJumpingPokemonAllowed_Frlg::
-	.string "“POKéMON JUMP” is open to POKéMON\n"
-	.string "around 28 inches or less.\p"
-	.string "What you can't enter are those\n"
-	.string "POKéMON that can't jump.\p"
-	.string "You know, like POKéMON that only\n"
-	.string "swim, burrow, or fly.\p"
-	.string "That's all you need to know.$"
+	.string "Pokémon Jump aceita Pokémon de até\n"
+	.string "cerca de 70 centímetros.\p"
+	.string "Os que não sabem pular não podem\n"
+	.string "entrar.\p"
+	.string "São os que só nadam, cavam ou voam.\p"
+	.string "É só isso.$"
 
 Text_OnlyDodrioAllowed_Frlg::
-	.string "“DODRIO BERRY-PICKING”…\n"
-	.string "Well, the name says it all.\p"
-	.string "You have to have a DODRIO to play\n"
-	.string "this game.$"
+	.string "“DODRIO BERRY-PICKING”… O nome já\n"
+	.string "diz tudo.\p"
+	.string "Você precisa de um Dodrio pra jogar.$"
 
 @ Unused, translated in Emerald
 Text_RetryFromStartPlease_Frlg::
@@ -1528,161 +1514,132 @@ Text_RetryFromStartPlease_Frlg::
 	.string "やりなおして　みて　くれ$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom_Frlg::
-	.string "Welcome to the POKéMON WIRELESS\n"
-	.string "CLUB DIRECT CORNER.\p"
-	.string "You may interact directly with\n"
-	.string "your friends here.\p"
-	.string "Which room would you like to\n"
-	.string "enter?$"
+	.string "Bem-vindo ao Direct Corner do Pokémon\n"
+	.string "Wireless Club.\p"
+	.string "Aqui você se conecta com seus amigos.\p"
+	.string "Em qual sala quer entrar?$"
 
 CableClub_Text_TradePokemon_Frlg::
-	.string "Would you like to trade POKéMON?$"
+	.string "Quer trocar Pokémon?$"
 
 CableClub_Text_PlayWhichBattleMode_Frlg::
-	.string "Which Battle Mode would you like\n"
-	.string "to play?$"
+	.string "Qual modo de batalha quer jogar?$"
 
 CableClub_Text_UseBerryCrush_Frlg::
-	.string "Would you like to use the\n"
-	.string "BERRY CRUSH System?$"
+	.string "Quer usar o sistema Berry Crush?$"
 
 CableClub_Text_ExplainBattleModes_Frlg::
-	.string "There are three Battle Modes.\p"
-	.string "SINGLE BATTLE is for two TRAINERS\n"
-	.string "with one or more POKéMON each.\p"
-	.string "Each TRAINER can have one POKéMON\n"
-	.string "in battle at a time.\p"
-	.string "DOUBLE BATTLE is for two TRAINERS\n"
-	.string "with two or more POKéMON each.\p"
-	.string "Each TRAINER will send out two\n"
-	.string "POKéMON in battle at a time.\p"
-	.string "MULTI BATTLE is for four TRAINERS\n"
-	.string "with one or more POKéMON each.\p"
-	.string "Each TRAINER can have one POKéMON\n"
-	.string "in battle at a time.$"
+	.string "Existem três modos de batalha.\p"
+	.string "A individual é pra dois treinadores\n"
+	.string "com pelo menos um Pokémon cada.\p"
+	.string "Cada um usa um por vez.\p"
+	.string "A de dupla é pra dois treinadores com\n"
+	.string "pelo menos dois Pokémon cada.\p"
+	.string "Cada um usa dois por vez.\p"
+	.string "A de grupo é pra quatro treinadores\n"
+	.string "com pelo menos um Pokémon cada.\p"
+	.string "Cada treinador usa um por vez.$"
 
 CableClub_Text_ChooseGroupLeaderOfTwo_Frlg::
-	.string "Please decide which of you two\n"
-	.string "will become the LEADER.\p"
-	.string "The other player must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "Escolham qual dos dois será o líder.\p"
+	.string "O outro deve escolher “ENTRAR NO\n"
+	.string "GRUPO”.$"
 
 CableClub_Text_ChooseGroupLeaderOfFour_Frlg::
-	.string "Please decide which of you four\n"
-	.string "will become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "Escolham qual dos quatro será o líder\n"
+	.string "do grupo.\p"
+	.string "Os outros devem escolher “ENTRAR NO\n"
+	.string "GRUPO”.$"
 
 CableClub_Text_ChooseGroupLeader_Frlg::
-	.string "Please decide which of you will\n"
-	.string "become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "Escolham quem vai liderar o grupo.\p"
+	.string "Os outros devem escolher “ENTRAR NO\n"
+	.string "GRUPO”.$"
 
 CableClub_Text_WelcomeUnionRoomEnter_Frlg::
-	.string "Welcome to the POKéMON WIRELESS\n"
-	.string "CLUB UNION ROOM.\p"
-	.string "You may interact directly with\n"
-	.string "other TRAINERS here, some of\l"
-	.string "whom you may not even know.\p"
-	.string "Would you like to enter the ROOM?$"
+	.string "Bem-vindo à Union Room do Pokémon\n"
+	.string "Wireless Club.\p"
+	.string "Aqui você pode conhecer outros\n"
+	.string "treinadores, até pessoas com quem\l"
+	.string "nunca falou.\p"
+	.string "Quer entrar?$"
 
 CableClub_Text_UnionRoomInfo_Frlg::
-	.string "The TRAINERS in the UNION ROOM\n"
-	.string "will be those players around you\l"
-	.string "who have also entered the ROOM.\p"
-	.string "You may do all sorts of things\n"
-	.string "here, such as exchanging greetings.\p"
-	.string "You may enter two POKéMON up to\n"
-	.string "Lv. 30 for a one-on-one battle.\p"
-	.string "You may take part in a chat with\n"
-	.string "two to five people.\p"
-	.string "Or, you may register a POKéMON for\n"
-	.string "trade.\p"
-	.string "Would you like to enter the ROOM?$"
+	.string "Na Union Room, você encontra\n"
+	.string "jogadores próximos que também\l"
+	.string "entraram na sala.\p"
+	.string "Pode conversar e fazer outras\n"
+	.string "atividades.\p"
+	.string "Dá pra inscrever dois Pokémon de até\n"
+	.string "Nv. 30 pra uma batalha individual.\p"
+	.string "Dá pra conversar num grupo de duas a\n"
+	.string "cinco pessoas.\p"
+	.string "Ou registrar um Pokémon pra troca.\p"
+	.string "Quer entrar?$"
 
 CableClub_Text_EnjoyUnionRoom_Frlg::
-	.string "I hope you enjoy your time in\n"
-	.string "the UNION ROOM.$"
+	.string "Espero que aproveite a Union Room.$"
 
 CableClub_Text_FirstTimeRightThisWay_Frlg::
-	.string "Hello!\n"
-	.string "My name is TEALA.\p"
-	.string "This must be your first time\n"
-	.string "up here.\p"
-	.string "I'll show you how the Wireless\n"
-	.string "Communication System works.\p"
-	.string "First, I need to show you this\n"
-	.string "floor of our POKéMON CENTER.\p"
-	.string "Right this way, please.$"
+	.string "Oi! Sou Teala.\p"
+	.string "Deve ser sua primeira vez aqui em cima.\p"
+	.string "Vou mostrar como funciona a\n"
+	.string "comunicação sem fio.\p"
+	.string "Primeiro vou apresentar este andar do\n"
+	.string "Centro Pokémon.\p"
+	.string "Por aqui, por favor.$"
 
 CableClub_Text_ExplainWirelessClubFirstTime_Frlg::
-	.string "On the top floor, there are two\n"
-	.string "rooms.\p"
-	.string "First, the room on the left.\n"
-	.string "It's the UNION ROOM.\p"
-	.string "You may link up with TRAINERS\n"
-	.string "around you who have also entered\l"
-	.string "the UNION ROOM.\p"
-	.string "With them, you may do things like\n"
-	.string "chat, battle, and trade.\p"
-	.string "Second, the room on the right is\n"
-	.string "the DIRECT CORNER.\p"
-	.string "You may trade or battle POKéMON\n"
-	.string "with your friends in this room.\p"
-	.string "If the Wireless Adapter isn't\n"
-	.string "connected, you may still link up\l"
-	.string "using a GBA Game Link cable.\p"
-	.string "If that is the case, you must go\n"
-	.string "to the DIRECT CORNER.\p"
-	.string "I hope you enjoy the Wireless \n"
-	.string "Communication System.$"
+	.string "Aqui em cima temos duas salas.\p"
+	.string "À esquerda fica a Union Room.\p"
+	.string "Você encontra treinadores próximos\n"
+	.string "que também entraram.\p"
+	.string "Dá pra conversar, batalhar e fazer\n"
+	.string "trocas.\p"
+	.string "À direita fica o Direct Corner.\p"
+	.string "Lá você pode trocar Pokémon ou\n"
+	.string "batalhar com amigos.\p"
+	.string "Sem Wireless Adapter, ainda pode se\n"
+	.string "conectar com um cabo GBA Game Link.\p"
+	.string "Pra usar o cabo, vá ao Direct Corner.\p"
+	.string "Espero que aproveite a comunicação\n"
+	.string "sem fio.$"
 
 CableClub_Text_AskAboutLinking_Frlg::
-	.string "Hello, {PLAYER}!\p"
-	.string "It's me, TEALA, the POKéMON\n"
-	.string "CENTER 2F attendant.\p"
-	.string "Is there something you needed to\n"
-	.string "ask me about linking?$"
+	.string "Oi, {PLAYER}!\p"
+	.string "Sou Teala, atendente do segundo\n"
+	.string "andar do Centro Pokémon.\p"
+	.string "Quer perguntar alguma coisa sobre as\n"
+	.string "conexões?$"
 
 CableClub_Text_ExplainWirelessClub_Frlg::
-	.string "Let me explain how the POKéMON\n"
-	.string "WIRELESS CLUB works.\p"
-	.string "On this, the top floor, there are\n"
-	.string "two rooms.\p"
-	.string "First, the room on the left.\n"
-	.string "It's the UNION ROOM.\p"
-	.string "You may link up with TRAINERS\n"
-	.string "around you who have also entered\l"
-	.string "the UNION ROOM.\p"
-	.string "With them, you may do things like\n"
-	.string "chat, battle, and trade.\p"
-	.string "Second, the room on the right is\n"
-	.string "the DIRECT CORNER.\p"
-	.string "You may trade or battle POKéMON\n"
-	.string "with your friends in this room.\p"
-	.string "Sometimes, you may not be able to\n"
-	.string "find your friends in the UNION ROOM\l"
-	.string "or the DIRECT CORNER.\p"
-	.string "In that case, please move closer\n"
-	.string "to your friends.\p"
-	.string "If the Wireless Adapter isn't\n"
-	.string "connected, you may still link up\l"
-	.string "using a GBA Game Link cable.\p"
-	.string "If that is the case, you must go\n"
-	.string "to the DIRECT CORNER.\p"
-	.string "I hope you enjoy the Wireless \n"
-	.string "Communication System.$"
+	.string "Vou explicar como funciona o Pokémon\n"
+	.string "Wireless Club.\p"
+	.string "Aqui em cima temos duas salas.\p"
+	.string "À esquerda fica a Union Room.\p"
+	.string "Você encontra treinadores próximos\n"
+	.string "que também entraram.\p"
+	.string "Pode conversar, batalhar e trocar\n"
+	.string "Pokémon.\p"
+	.string "À direita fica o Direct Corner.\p"
+	.string "Lá você pode trocar Pokémon ou\n"
+	.string "batalhar com amigos.\p"
+	.string "Se não achar seus amigos numa das\n"
+	.string "salas,\p"
+	.string "tente ficar mais perto deles.\p"
+	.string "Sem Wireless Adapter, ainda pode usar\n"
+	.string "um cabo GBA Game Link.\p"
+	.string "Pra usar o cabo, vá ao Direct Corner.\p"
+	.string "Espero que aproveite a comunicação\n"
+	.string "sem fio.$"
 
 CableClub_Text_HopeYouEnjoyWirelessSystem_Frlg::
-	.string "I hope you enjoy the Wireless\n"
-	.string "Communication System.$"
+	.string "Espero que aproveite a comunicação\n"
+	.string "sem fio.$"
 
 Text_WirelessClubUndergoingAdjustments::
-	.string "I'm terribly sorry.\n"
-	.string "The POKéMON WIRELESS CLUB is\l"
-	.string "undergoing adjustments now.$"
+	.string "Desculpa, o Pokémon Wireless Club\n"
+	.string "está passando por ajustes.$"
 
 Text_AppearsToBeUndergoingAdjustments::
-	.string "It appears to be undergoing\n"
-	.string "adjustments…$"
+	.string "Parece que estão fazendo ajustes…$"

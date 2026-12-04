@@ -10,121 +10,116 @@ Route25_EventScript_Man::
 	end
 
 Route25_Text_JoeyIntro::
-	.string "Local TRAINERS come here to\n"
-	.string "practice.$"
+	.string "Os treinadores daqui vêm praticar.$"
 
 Route25_Text_JoeyDefeat::
-	.string "You're decent.$"
+	.string "Você é bom.$"
 
 Route25_Text_JoeyPostBattle::
-	.string "All POKéMON have weaknesses.\n"
-	.string "Even the strongest ones.\p"
-	.string "That's why it's best to raise\n"
-	.string "POKéMON of different types.$"
+	.string "Todo Pokémon tem fraquezas. Até os\n"
+	.string "mais fortes.\p"
+	.string "Por isso é melhor treinar Pokémon de\n"
+	.string "vários tipos.$"
 
 Route25_Text_DanIntro::
-	.string "Dad took me to a great party on\n"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+	.string "Meu pai me levou a uma festa ótima no\n"
+	.string "S.S. Anne, em Vermilion City.$"
 
 Route25_Text_DanDefeat::
-	.string "I'm not mad!$"
+	.string "Não tô bravo!$"
 
 Route25_Text_DanPostBattle::
-	.string "On the S.S. ANNE, I saw TRAINERS\n"
-	.string "from around the world.$"
+	.string "No S.S. Anne vi treinadores do mundo\n"
+	.string "inteiro.$"
 
 Route25_Text_FlintIntro::
-	.string "I'm a cool guy.\n"
-	.string "I've got a girlfriend!$"
+	.string "Eu sou um cara legal. Tenho namorada!$"
 
 Route25_Text_FlintDefeat::
-	.string "Aww, darn…$"
+	.string "Ah, droga…$"
 
 Route25_Text_FlintPostBattle::
-	.string "Oh, well.\n"
-	.string "My girlfriend will cheer me up.$"
+	.string "Tudo bem. Minha namorada vai me\n"
+	.string "animar.$"
 
 Route25_Text_KelseyIntro::
-	.string "Hi!\n"
-	.string "My boyfriend is cool!$"
+	.string "Oi! Meu namorado é demais!$"
 
 Route25_Text_KelseyDefeat::
-	.string "My conditioning isn't the best…$"
+	.string "Não tô na minha melhor forma…$"
 
 Route25_Text_KelseyPostBattle::
-	.string "I wish my boyfriend was as good\n"
-	.string "as you.$"
+	.string "Queria que meu namorado batalhasse\n"
+	.string "tão bem quanto você.$"
 
 Route25_Text_ChadIntro::
-	.string "I had this feeling…\n"
-	.string "I knew I had to battle you!$"
+	.string "Eu tava com um pressentimento… Sabia\n"
+	.string "que precisava batalhar com você!$"
 
 Route25_Text_ChadDefeat::
-	.string "I knew I'd lose, too!$"
+	.string "Eu também sabia que ia perder!$"
 
 Route25_Text_ChadPostBattle::
-	.string "If your POKéMON gets confused,\n"
-	.string "switch it out.\p"
-	.string "That's a good tactic.$"
+	.string "Se seu Pokémon ficar confuso, troque\n"
+	.string "por outro.\p"
+	.string "É uma boa tática.$"
 
 Route25_Text_HaleyIntro::
-	.string "My friend has many cute POKéMON.\n"
-	.string "I'm so jealous!$"
+	.string "Minha amiga tem vários Pokémon fofos.\n"
+	.string "Que inveja!$"
 
 Route25_Text_HaleyDefeat::
-	.string "I'm not so jealous!$"
+	.string "Nem tenho tanta inveja!$"
 
 Route25_Text_HaleyPostBattle::
-	.string "You came from MT. MOON?\n"
-	.string "May I have a CLEFAIRY?$"
+	.string "Veio do Mt. Moon? Pode me dar um\n"
+	.string "Clefairy?$"
 
 Route25_Text_FranklinIntro::
-	.string "I just got down from MT. MOON,\n"
-	.string "but I've still got gas in the tank!$"
+	.string "Acabei de descer do Mt. Moon e ainda\n"
+	.string "tenho energia de sobra!$"
 
 Route25_Text_FranklinDefeat::
-	.string "You worked hard!$"
+	.string "Você se esforçou!$"
 
 Route25_Text_FranklinPostBattle::
-	.string "Drat!\n"
-	.string "A ZUBAT bit me back in that cave.$"
+	.string "Droga! Um Zubat me mordeu naquela\n"
+	.string "caverna.$"
 
 Route25_Text_NobIntro::
-	.string "I'm off to see a POKéMANIAC's\n"
-	.string "collection at the cape.$"
+	.string "Vou ver a coleção de um fã de Pokémon\n"
+	.string "lá no cabo.$"
 
 Route25_Text_NobDefeat::
-	.string "You done got me, and real good,\n"
-	.string "too!$"
+	.string "Você me pegou de jeito!$"
 
 Route25_Text_NobPostBattle::
-	.string "The POKéMANIAC sure lives up to\n"
-	.string "his name.\p"
-	.string "His collection includes many rare\n"
-	.string "species of POKéMON.$"
+	.string "Aquele fã é mesmo louco por Pokémon.\p"
+	.string "A coleção dele tem um monte de\n"
+	.string "espécies raras.$"
 
 Route25_Text_WayneIntro::
-	.string "You're going to see BILL?\n"
-	.string "First, we battle!$"
+	.string "Vai ver o Bill? Primeiro, vamos\n"
+	.string "batalhar!$"
 
 Route25_Text_WayneDefeat::
-	.string "You're something.$"
+	.string "Você é bom mesmo.$"
 
 Route25_Text_WaynePostBattle::
-	.string "The trail below is a shortcut to\n"
-	.string "CERULEAN CITY.$"
+	.string "A trilha ali embaixo é um atalho pra\n"
+	.string "Cerulean City.$"
 
 Route25_Text_SeaCottageSign::
-	.string "SEA COTTAGE\n"
-	.string "BILL lives here!$"
+	.string "CASA À BEIRA-MAR\n"
+	.string "O Bill mora aqui!$"
 
 Route25_Text_MistyHighHopesAboutThisPlace::
-	.string "This cape is a famous date spot.\p"
-	.string "MISTY, the GYM LEADER, has high\n"
-	.string "hopes about this place.$"
+	.string "Este cabo é famoso entre os casais.\p"
+	.string "A líder Misty tem muitas expectativas\n"
+	.string "sobre este lugar.$"
 
 Route25_Text_AreYouHereAlone::
-	.string "Hello, are you here alone?\p"
-	.string "If you're out at CERULEAN's cape…\n"
-	.string "Well, it should be as a couple.$"
+	.string "Oi, veio só?\p"
+	.string "O cabo de Cerulean… Bem, é melhor\n"
+	.string "visitar em casal.$"
 

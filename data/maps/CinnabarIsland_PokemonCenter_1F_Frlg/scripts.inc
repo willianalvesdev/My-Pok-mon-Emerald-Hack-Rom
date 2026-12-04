@@ -140,40 +140,35 @@ CinnabarIsland_PokemonCenter_1F_Movement_PlayerExitWest::
 	step_end
 
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-	.string "I came to visit the CINNABAR GYM,\n"
-	.string "but the door is locked tight.\p"
-	.string "There should be a key for it\n"
-	.string "somewhere.\p"
-	.string "Could it be in that burned-out\n"
-	.string "mansion?\p"
-	.string "The GYM LEADER's friend used to\n"
-	.string "live there, they say.$"
+	.string "Vim visitar o Ginásio de Cinnabar, mas\n"
+	.string "a porta tá trancada.\p"
+	.string "A chave deve estar em algum lugar.\p"
+	.string "Será que tá naquela mansão que pegou\n"
+	.string "fogo?\p"
+	.string "Dizem que um amigo do líder morava lá.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
-	.string "Do you have lots of friends?\p"
-	.string "Linking up with the usual friends\n"
-	.string "is fun, of course.\p"
-	.string "But how about visiting the\n"
-	.string "UNION ROOM every so often?\p"
-	.string "Who knows, you may end up making\n"
-	.string "new friends.\p"
-	.string "I think it would be worth your time\n"
-	.string "to check the UNION ROOM.$"
+	.string "Tem muitos amigos?\p"
+	.string "Se conectar com a turma de sempre é\n"
+	.string "divertido.\p"
+	.string "Mas que tal visitar a Union Room de\n"
+	.string "vez em quando?\p"
+	.string "Vai que você faz novas amizades.\p"
+	.string "Acho que vale a visita.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
-	.string "POKéMON can still learn techniques\n"
-	.string "after canceling evolution.\p"
-	.string "Evolution can wait until new moves\n"
-	.string "have been learned.$"
+	.string "Pokémon ainda aprendem golpes quando\n"
+	.string "você cancela a evolução.\p"
+	.string "Dá pra evoluir depois de aprender os\n"
+	.string "golpes novos.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
-	.string "BILL: Hey, you kept me waiting!\n"
-	.string "Ready to set sail to ONE ISLAND?$"
+	.string "BILL: Ei, demorou! Tudo pronto pra\n"
+	.string "zarpar pra Uma Ilha?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
-	.string "Oh, you're still not done yet?$"
+	.string "Ah, ainda não terminou?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
-	.string "Well, that's it.\n"
-	.string "Let's go!$"
+	.string "Pronto. Vamos nessa!$"
 

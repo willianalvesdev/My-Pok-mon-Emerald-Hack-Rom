@@ -10,16 +10,15 @@ PewterCity_House2_EventScript_LittleBoy::
 	end
 
 PewterCity_House2_Text_MonsLearnTechniquesAsTheyGrow::
-	.string "POKéMON learn new techniques as\n"
-	.string "they grow.\p"
-	.string "But some moves must be taught to\n"
-	.string "them by people.$"
+	.string "Pokémon aprendem golpes novos\n"
+	.string "conforme crescem.\p"
+	.string "Mas alguns golpes só aprendem quando\n"
+	.string "alguém ensina.$"
 
 PewterCity_House2_Text_MonsEasierCatchIfStatused::
-	.string "A POKéMON becomes easier to \n"
-	.string "catch if it has a status problem.\p"
-	.string "Sleep, poison, burn, or paralysis…\n"
-	.string "Those are all effective.\p"
-	.string "But catching POKéMON is never\n"
-	.string "a sure thing!$"
+	.string "É mais fácil pegar um Pokémon que tem\n"
+	.string "algum problema de status.\p"
+	.string "Sono, veneno, queimadura, paralisia…\n"
+	.string "Tudo isso ajuda.\p"
+	.string "Mas pegar Pokémon nunca é garantido!$"
 
