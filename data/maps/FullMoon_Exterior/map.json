@@ -2,7 +2,7 @@
   "id": "MAP_FULL_MOON_EXTERIOR",
   "name": "FullMoon_Exterior",
   "layout": "LAYOUT_FULL_MOON_EXTERIOR",
-  "music": "MUS_MT_PYRE",
+  "music": "MUS_DP_ETERNA_FOREST",
   "region_map_section": "MAPSEC_FULL_MOON_ISLAND",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

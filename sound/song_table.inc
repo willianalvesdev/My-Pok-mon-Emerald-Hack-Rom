@@ -620,6 +620,9 @@ gSongTable::
 	song mus_dp_vs_legend, MUSIC_PLAYER_BGM, 0
 	song mus_dp_encounter_champion, MUSIC_PLAYER_BGM, 0
 	song mus_dp_vs_champion, MUSIC_PLAYER_BGM, 0
+	song mus_dp_eterna_forest, MUSIC_PLAYER_BGM, 0
+	song mus_dp_floaroma_town, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_wild, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:

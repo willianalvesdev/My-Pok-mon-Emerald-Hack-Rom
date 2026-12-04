@@ -551,6 +551,9 @@
 #define MUS_DP_VS_LEGEND            611
 #define MUS_DP_ENCOUNTER_CHAMPION   612
 #define MUS_DP_VS_CHAMPION          613
+#define MUS_DP_ETERNA_FOREST        614
+#define MUS_DP_FLOAROMA_TOWN        615
+#define MUS_DP_VS_WILD              616
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 
