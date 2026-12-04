@@ -475,7 +475,12 @@
     "TerraCave_Entrance",
     "TerraCave_End",
     "AlteringCave",
-    "MeteorFalls_StevensCave"
+    "MeteorFalls_StevensCave",
+    "ScorchedSlab_Down01",
+    "ScorchedSlab_Down02",
+    "ScorchedSlab_Down03",
+    "ScorchedSlab_Down04",
+    "ScorchedSlab_Bottom"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

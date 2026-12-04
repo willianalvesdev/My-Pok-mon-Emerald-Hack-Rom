@@ -9488,6 +9488,61 @@
       "border_filepath": "data/layouts/FullMoon_Interior/border.bin",
       "blockdata_filepath": "data/layouts/FullMoon_Interior/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_DOWN01",
+      "name": "ScorchedSlab_Down01_Layout",
+      "width": 9,
+      "height": 8,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Down01/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Down01/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_DOWN02",
+      "name": "ScorchedSlab_Down02_Layout",
+      "width": 9,
+      "height": 8,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Down02/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Down02/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_DOWN03",
+      "name": "ScorchedSlab_Down03_Layout",
+      "width": 9,
+      "height": 8,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Down03/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Down03/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_DOWN04",
+      "name": "ScorchedSlab_Down04_Layout",
+      "width": 9,
+      "height": 8,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Down04/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Down04/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_BOTTOM",
+      "name": "ScorchedSlab_Bottom_Layout",
+      "width": 45,
+      "height": 27,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Bottom/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Bottom/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
