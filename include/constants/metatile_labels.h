@@ -223,6 +223,8 @@
 // gTileset_Fortree
 #define METATILE_Fortree_DreamForestExit_Left              0x318
 #define METATILE_Fortree_DreamForestExit_Right             0x319
+#define METATILE_Fortree_MoonForestExit_BottomLeft         0x31A
+#define METATILE_Fortree_MoonForestExit_BottomRight        0x31B
 #define METATILE_Fortree_BridgeOverGrass_Lowered           0x24F
 #define METATILE_Fortree_BridgeOverGrass_Raised            0x24E
 #define METATILE_Fortree_BridgeOverTrees_Lowered           0x257

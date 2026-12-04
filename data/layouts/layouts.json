@@ -9413,25 +9413,25 @@
       "layout_version": "emerald"
     },
     {
-      "id": "LAYOUT_DREAM_ISLAND_SHORE",
-      "name": "DreamIsland_Shore_Layout",
+      "id": "LAYOUT_NEW_MOON_EXTERIOR",
+      "name": "NewMoon_Exterior_Layout",
       "width": 33,
       "height": 28,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Rustboro",
-      "border_filepath": "data/layouts/DreamIsland_Shore/border.bin",
-      "blockdata_filepath": "data/layouts/DreamIsland_Shore/map.bin",
+      "border_filepath": "data/layouts/NewMoon_Exterior/border.bin",
+      "blockdata_filepath": "data/layouts/NewMoon_Exterior/map.bin",
       "layout_version": "emerald"
     },
     {
-      "id": "LAYOUT_DREAM_ISLAND_FOREST",
-      "name": "DreamIsland_Forest_Layout",
-      "width": 23,
-      "height": 22,
+      "id": "LAYOUT_NEW_MOON_INTERIOR",
+      "name": "NewMoon_Interior_Layout",
+      "width": 27,
+      "height": 26,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Fortree",
-      "border_filepath": "data/layouts/DreamIsland_Forest/border.bin",
-      "blockdata_filepath": "data/layouts/DreamIsland_Forest/map.bin",
+      "border_filepath": "data/layouts/NewMoon_Interior/border.bin",
+      "blockdata_filepath": "data/layouts/NewMoon_Interior/map.bin",
       "layout_version": "emerald"
     },
     {
@@ -9446,14 +9446,14 @@
       "layout_version": "emerald"
     },
     {
-      "id": "LAYOUT_FULL_MOON_SHORE",
-      "name": "FullMoon_Shore_Layout",
+      "id": "LAYOUT_FULL_MOON_EXTERIOR",
+      "name": "FullMoon_Exterior_Layout",
       "width": 33,
       "height": 28,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Rustboro",
-      "border_filepath": "data/layouts/FullMoon_Shore/border.bin",
-      "blockdata_filepath": "data/layouts/FullMoon_Shore/map.bin",
+      "border_filepath": "data/layouts/FullMoon_Exterior/border.bin",
+      "blockdata_filepath": "data/layouts/FullMoon_Exterior/map.bin",
       "layout_version": "emerald"
     },
     {
@@ -9476,6 +9476,17 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route124_PokemonBuyerHouse/border.bin",
       "blockdata_filepath": "data/layouts/Route124_PokemonBuyerHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FULL_MOON_INTERIOR",
+      "name": "FullMoon_Interior_Layout",
+      "width": 19,
+      "height": 18,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/FullMoon_Interior/border.bin",
+      "blockdata_filepath": "data/layouts/FullMoon_Interior/map.bin",
       "layout_version": "emerald"
     }
   ]

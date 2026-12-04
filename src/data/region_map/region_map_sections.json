@@ -1628,12 +1628,16 @@
       "height": 1
     },
     {
-      "id": "MAPSEC_DREAM_ISLAND",
-      "name": "NEWMOON ILHA"
+      "id": "MAPSEC_NEW_MOON_ISLAND",
+      "name": "ILHA NEWMOON"
     },
     {
       "id": "MAPSEC_FLOWER_PARADISE",
       "name": "FLOWER PARADISE"
+    },
+    {
+      "id": "MAPSEC_FULL_MOON_ISLAND",
+      "name": "ILHA FULLMOON"
     }
   ]
 }

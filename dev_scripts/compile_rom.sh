@@ -15,6 +15,10 @@ rsync -rc \
     --exclude='*.ss[0-9]' \
     ./ "$build_dir/"
 
+# Make discovers maps by filename, so discard stale map definitions after a rename.
+rsync -rc --delete --include='*/' --include='map.json' --exclude='*' \
+    data/maps/ "$build_dir/data/maps/"
+
 cd "$build_dir"
 touch .histignore
 make -j"$(nproc)"

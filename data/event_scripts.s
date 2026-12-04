@@ -551,8 +551,8 @@ gStdScripts_End::
 	.include "data/maps/BattleFrontier_PokemonCenter_2F/scripts.inc"
 	.include "data/maps/BattleFrontier_Mart/scripts.inc"
 	.include "data/maps/FarawayIsland_Entrance/scripts.inc"
-	.include "data/maps/DreamIsland_Shore/scripts.inc"
-	.include "data/maps/DreamIsland_Forest/scripts.inc"
+	.include "data/maps/NewMoon_Exterior/scripts.inc"
+	.include "data/maps/NewMoon_Interior/scripts.inc"
 	.include "data/maps/FlowerParadise/scripts.inc"
 
 	.include "data/maps/FarawayIsland_Interior/scripts.inc"
@@ -1756,4 +1756,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/apricorn_shops.inc"
 	.include "data/scripts/wild_encounter.inc"
 
-	.include "data/maps/FullMoon_Shore/scripts.inc"
+	.include "data/maps/FullMoon_Exterior/scripts.inc"
+	.include "data/maps/FullMoon_Interior/scripts.inc"

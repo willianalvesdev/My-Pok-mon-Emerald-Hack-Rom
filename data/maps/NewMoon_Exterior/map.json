@@ -1,11 +1,11 @@
 {
-  "id": "MAP_FULL_MOON_SHORE",
-  "name": "FullMoon_Shore",
-  "layout": "LAYOUT_FULL_MOON_SHORE",
-  "music": "MUS_MT_PYRE",
-  "region_map_section": "MAPSEC_DREAM_ISLAND",
+  "id": "MAP_NEW_MOON_EXTERIOR",
+  "name": "NewMoon_Exterior",
+  "layout": "LAYOUT_NEW_MOON_EXTERIOR",
+  "music": "MUS_DP_OLD_CHATEAU",
+  "region_map_section": "MAPSEC_NEW_MOON_ISLAND",
   "requires_flash": false,
-  "weather": "WEATHER_NONE",
+  "weather": "WEATHER_RAIN_THUNDERSTORM",
   "map_type": "MAP_TYPE_INDOOR",
   "allow_cycling": false,
   "allow_escaping": false,
@@ -17,16 +17,16 @@
   "warp_events": [
     {
       "x": 9,
-      "y": -18,
+      "y": 10,
       "elevation": 0,
-      "dest_map": "MAP_DREAM_ISLAND_FOREST",
+      "dest_map": "MAP_NEW_MOON_INTERIOR",
       "dest_warp_id": "0"
     },
     {
       "x": 10,
-      "y": -18,
+      "y": 10,
       "elevation": 0,
-      "dest_map": "MAP_DREAM_ISLAND_FOREST",
+      "dest_map": "MAP_NEW_MOON_INTERIOR",
       "dest_warp_id": "1"
     }
   ],

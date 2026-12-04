@@ -1,11 +1,11 @@
 {
-  "id": "MAP_DREAM_ISLAND_SHORE",
-  "name": "DreamIsland_Shore",
-  "layout": "LAYOUT_DREAM_ISLAND_SHORE",
+  "id": "MAP_FULL_MOON_EXTERIOR",
+  "name": "FullMoon_Exterior",
+  "layout": "LAYOUT_FULL_MOON_EXTERIOR",
   "music": "MUS_MT_PYRE",
-  "region_map_section": "MAPSEC_DREAM_ISLAND",
+  "region_map_section": "MAPSEC_FULL_MOON_ISLAND",
   "requires_flash": false,
-  "weather": "WEATHER_RAIN_THUNDERSTORM",
+  "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
   "allow_cycling": false,
   "allow_escaping": false,
@@ -16,17 +16,17 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 9,
-      "y": 10,
+      "x": 22,
+      "y": 9,
       "elevation": 0,
-      "dest_map": "MAP_DREAM_ISLAND_FOREST",
+      "dest_map": "MAP_FULL_MOON_INTERIOR",
       "dest_warp_id": "0"
     },
     {
-      "x": 10,
-      "y": 10,
+      "x": 23,
+      "y": 9,
       "elevation": 0,
-      "dest_map": "MAP_DREAM_ISLAND_FOREST",
+      "dest_map": "MAP_FULL_MOON_INTERIOR",
       "dest_warp_id": "1"
     }
   ],

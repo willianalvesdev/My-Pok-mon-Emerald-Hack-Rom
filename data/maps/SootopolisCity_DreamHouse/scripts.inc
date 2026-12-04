@@ -83,7 +83,7 @@ SootopolisCity_DreamHouse_EventScript_Bed::
 	closemessage
 	fadescreen FADE_TO_BLACK
 	delay 40
-	warpsilent MAP_DREAM_ISLAND_SHORE, 27, 18
+	warpsilent MAP_NEW_MOON_EXTERIOR, 27, 18
 	waitstate
 	end
 

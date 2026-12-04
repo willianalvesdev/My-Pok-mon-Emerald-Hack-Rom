@@ -1,9 +1,9 @@
 {
-  "id": "MAP_DREAM_ISLAND_FOREST",
-  "name": "DreamIsland_Forest",
-  "layout": "LAYOUT_DREAM_ISLAND_FOREST",
-  "music": "MUS_MT_PYRE",
-  "region_map_section": "MAPSEC_DREAM_ISLAND",
+  "id": "MAP_NEW_MOON_INTERIOR",
+  "name": "NewMoon_Interior",
+  "layout": "LAYOUT_NEW_MOON_INTERIOR",
+  "music": "MUS_DP_OLD_CHATEAU",
+  "region_map_section": "MAPSEC_NEW_MOON_ISLAND",
   "requires_flash": false,
   "weather": "WEATHER_RAIN_THUNDERSTORM",
   "map_type": "MAP_TYPE_INDOOR",
@@ -16,31 +16,31 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(DARKRAI)",
-      "x": 11,
-      "y": 11,
+      "x": 13,
+      "y": 13,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "DreamIsland_Forest_EventScript_Darkrai",
+      "script": "NewMoon_Interior_EventScript_Darkrai",
       "flag": "FLAG_FINISHED_DREAM_DARKRAI"
     }
   ],
   "warp_events": [
     {
-      "x": 11,
-      "y": 20,
+      "x": 13,
+      "y": 23,
       "elevation": 0,
-      "dest_map": "MAP_DREAM_ISLAND_SHORE",
+      "dest_map": "MAP_NEW_MOON_EXTERIOR",
       "dest_warp_id": "0"
     },
     {
-      "x": 12,
-      "y": 20,
+      "x": 14,
+      "y": 23,
       "elevation": 0,
-      "dest_map": "MAP_DREAM_ISLAND_SHORE",
+      "dest_map": "MAP_NEW_MOON_EXTERIOR",
       "dest_warp_id": "1"
     }
   ],

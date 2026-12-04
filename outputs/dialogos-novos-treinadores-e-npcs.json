@@ -944,10 +944,10 @@
   ],
   "encontros_especiais": [
     {
-      "mapa": "DreamIsland_Forest",
-      "script": "DreamIsland_Forest_EventScript_Darkrai",
-      "x": 11,
-      "y": 11,
+      "mapa": "NewMoon_Interior",
+      "script": "NewMoon_Interior_EventScript_Darkrai",
+      "x": 13,
+      "y": 13,
       "dialogos": [],
       "personagem": "Darkrai",
       "observacao": "Encontro sem fala própria no script."
@@ -959,6 +959,15 @@
       "y": 10,
       "dialogos": [],
       "personagem": "Shaymin",
+      "observacao": "Encontro sem fala própria no script."
+    },
+    {
+      "mapa": "FullMoon_Interior",
+      "script": "FullMoon_Interior_EventScript_Cresselia",
+      "x": 7,
+      "y": 8,
+      "dialogos": [],
+      "personagem": "Cresselia",
       "observacao": "Encontro sem fala própria no script."
     }
   ],
