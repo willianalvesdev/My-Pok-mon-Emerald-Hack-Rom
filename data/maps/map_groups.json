@@ -480,7 +480,9 @@
     "ScorchedSlab_Down02",
     "ScorchedSlab_Down03",
     "ScorchedSlab_Down04",
-    "ScorchedSlab_Bottom"
+    "ScorchedSlab_Bottom",
+    "ScorchedSlab_Bottom_02",
+    "ScorchedSlab_Bottom_Interior"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

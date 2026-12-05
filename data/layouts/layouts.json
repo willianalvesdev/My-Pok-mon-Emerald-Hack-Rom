@@ -9543,6 +9543,28 @@
       "border_filepath": "data/layouts/ScorchedSlab_Bottom/border.bin",
       "blockdata_filepath": "data/layouts/ScorchedSlab_Bottom/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_BOTTOM_02",
+      "name": "ScorchedSlab_Bottom_02_Layout",
+      "width": 98,
+      "height": 76,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Bottom_02/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Bottom_02/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB_BOTTOM_INTERIOR",
+      "name": "ScorchedSlab_Bottom_Interior_Layout",
+      "width": 17,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ScorchedSlab_Bottom_Interior/border.bin",
+      "blockdata_filepath": "data/layouts/ScorchedSlab_Bottom_Interior/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

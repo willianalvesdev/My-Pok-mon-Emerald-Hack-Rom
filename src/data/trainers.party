@@ -17313,3 +17313,199 @@ Nature: Jolly
 - Dragon Rush
 - Brick Break
 - Giga Impact
+
+=== TRAINER_SCORCHED_SLAB_01 ===
+Name: RAUL
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Graveler
+Level: 61
+
+Aggron
+Level: 63
+
+=== TRAINER_SCORCHED_SLAB_02 ===
+Name: LIA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Rapidash
+Level: 62
+
+Ninetales
+Level: 64
+
+=== TRAINER_SCORCHED_SLAB_03 ===
+Name: NOA
+Class: Ruin Maniac
+Pic: Ruin Maniac
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Claydol
+Level: 63
+
+Armaldo
+Level: 65
+
+=== TRAINER_SCORCHED_SLAB_04 ===
+Name: MAYA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Crobat
+Level: 64
+
+Mismagius
+Level: 66
+
+=== TRAINER_SCORCHED_SLAB_05 ===
+Name: IVO
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Hariyama
+Level: 65
+
+Hitmontop
+Level: 67
+
+=== TRAINER_SCORCHED_SLAB_06 ===
+Name: BENTO
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Golem
+Level: 66
+
+Steelix
+Level: 68
+
+=== TRAINER_SCORCHED_SLAB_07 ===
+Name: ANA
+Class: Expert
+Pic: Expert F
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Absol
+Level: 60
+
+Medicham
+Level: 62
+
+=== TRAINER_SCORCHED_SLAB_08 ===
+Name: RUI
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Breloom
+Level: 61
+
+Slowbro
+Level: 63
+
+=== TRAINER_SCORCHED_SLAB_09 ===
+Name: NINA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Mawile
+Level: 62
+
+Skarmory
+Level: 64
+
+=== TRAINER_SCORCHED_SLAB_10 ===
+Name: LEO
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Manectric
+Level: 63
+
+Magneton
+Level: 65
+
+=== TRAINER_SCORCHED_SLAB_11 ===
+Name: DAVI
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Primeape
+Level: 64
+
+Machamp
+Level: 66
+
+=== TRAINER_SCORCHED_SLAB_12 ===
+Name: CAIO
+Class: Ruin Maniac
+Pic: Ruin Maniac
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Cradily
+Level: 65
+
+Relicanth
+Level: 67
+
+=== TRAINER_SCORCHED_SLAB_13 ===
+Name: LUNA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Umbreon
+Level: 66
+
+Houndoom
+Level: 68
+
+=== TRAINER_SCORCHED_SLAB_14 ===
+Name: VICTOR
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Camerupt
+Level: 60
+
+Magmar
+Level: 62

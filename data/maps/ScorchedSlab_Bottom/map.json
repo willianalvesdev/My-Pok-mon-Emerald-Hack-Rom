@@ -165,6 +165,13 @@
       "elevation": 3,
       "dest_map": "MAP_SCORCHED_SLAB_DOWN04",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 18,
+      "y": 3,
+      "elevation": 3,
+      "dest_map": "MAP_SCORCHED_SLAB_BOTTOM_02",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

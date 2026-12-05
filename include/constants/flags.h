@@ -1283,30 +1283,23 @@
 #define FLAG_UNUSED_0x4CD                                           0x4CD // Unused Flag
 #define FLAG_UNUSED_0x4CE                                           0x4CE // Unused Flag
 #define FLAG_UNUSED_0x4CF                                           0x4CF // Unused Flag
-#define FLAG_UNUSED_0x4D0                                           0x4D0 // Unused Flag
-#define FLAG_UNUSED_0x4D1                                           0x4D1 // Unused Flag
-#define FLAG_UNUSED_0x4D2                                           0x4D2 // Unused Flag
-#define FLAG_UNUSED_0x4D3                                           0x4D3 // Unused Flag
-#define FLAG_UNUSED_0x4D4                                           0x4D4 // Unused Flag
-#define FLAG_UNUSED_0x4D5                                           0x4D5 // Unused Flag
-#define FLAG_UNUSED_0x4D6                                           0x4D6 // Unused Flag
-#define FLAG_UNUSED_0x4D7                                           0x4D7 // Unused Flag
-#define FLAG_UNUSED_0x4D8                                           0x4D8 // Unused Flag
-#define FLAG_UNUSED_0x4D9                                           0x4D9 // Unused Flag
-#define FLAG_UNUSED_0x4DA                                           0x4DA // Unused Flag
+#define FLAG_ITEM_SCORCHED_SLAB_02_CALCIUM 0x4D0
+#define FLAG_ITEM_SCORCHED_SLAB_02_ULTRA_BALL 0x4D1
+#define FLAG_ITEM_SCORCHED_SLAB_02_RARE_CANDY 0x4D2
+#define FLAG_ITEM_SCORCHED_SLAB_02_MAX_REVIVE 0x4D3
+#define FLAG_ITEM_SCORCHED_SLAB_02_MAX_ELIXIR 0x4D4
+#define FLAG_ITEM_SCORCHED_SLAB_02_STAR_PIECE 0x4D5
+#define FLAG_ITEM_SCORCHED_SLAB_02_STARDUST 0x4D6
+#define FLAG_ITEM_SCORCHED_SLAB_02_NUGGET 0x4D7
+#define FLAG_ITEM_SCORCHED_SLAB_02_MAX_REVIVE_2 0x4D8
+#define FLAG_ITEM_SCORCHED_SLAB_02_IRON_BALL 0x4D9
+#define FLAG_FINISHED_SCORCHED_SLAB_HEATRAN 0x4DA
 #define FLAG_UNUSED_0x4DB                                           0x4DB // Unused Flag
 #define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag
 #define FLAG_UNUSED_0x4DD                                           0x4DD // Unused Flag
 #define FLAG_UNUSED_0x4DE                                           0x4DE // Unused Flag
 #define FLAG_UNUSED_0x4DF                                           0x4DF // Unused Flag
-#define FLAG_UNUSED_0x4E0                                           0x4E0 // Unused Flag
-#define FLAG_UNUSED_0x4E1                                           0x4E1 // Unused Flag
-#define FLAG_UNUSED_0x4E2                                           0x4E2 // Unused Flag
-#define FLAG_UNUSED_0x4E3                                           0x4E3 // Unused Flag
-#define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
-#define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
-#define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
-#define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
+#define TRAINER_EXTRA_FLAGS_START                                   0x4E0 // 0x4E0-0x4E7
 #define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
 #define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
 #define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag
@@ -1341,7 +1334,7 @@
 // See constants/opponents.h. The values there + FLAG_TRAINER_FLAG_START are the flag IDs
 
 #define TRAINER_FLAGS_START                                         0x500
-#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x85F
+#define TRAINER_FLAGS_END                                           0x85F
 
 // System Flags
 

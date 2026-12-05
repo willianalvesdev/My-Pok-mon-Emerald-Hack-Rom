@@ -1768,3 +1768,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/ScorchedSlab_Down04/scripts.inc"
 
 	.include "data/maps/ScorchedSlab_Bottom/scripts.inc"
+
+	.include "data/maps/ScorchedSlab_Bottom_02/scripts.inc"
+
+	.include "data/maps/ScorchedSlab_Bottom_Interior/scripts.inc"

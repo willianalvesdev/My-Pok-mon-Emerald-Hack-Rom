@@ -863,12 +863,23 @@
 #define TRAINER_GUSTAVO                     856
 #define TRAINER_CYNTHIA                     857
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
-//       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
-//       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+#define TRAINER_SCORCHED_SLAB_01             858
+#define TRAINER_SCORCHED_SLAB_02             859
+#define TRAINER_SCORCHED_SLAB_03             860
+#define TRAINER_SCORCHED_SLAB_04             861
+#define TRAINER_SCORCHED_SLAB_05             862
+#define TRAINER_SCORCHED_SLAB_06             863
+#define TRAINER_SCORCHED_SLAB_07             864
+#define TRAINER_SCORCHED_SLAB_08             865
+#define TRAINER_SCORCHED_SLAB_09             866
+#define TRAINER_SCORCHED_SLAB_10             867
+#define TRAINER_SCORCHED_SLAB_11             868
+#define TRAINER_SCORCHED_SLAB_12             869
+#define TRAINER_SCORCHED_SLAB_13             870
+#define TRAINER_SCORCHED_SLAB_14             871
 
-#define TRAINERS_COUNT_EMERALD     858
-#define MAX_TRAINERS_COUNT_EMERALD 864
+#define TRAINERS_COUNT_EMERALD     872
+#define MAX_TRAINERS_COUNT_EMERALD 872
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
