@@ -31,6 +31,7 @@
 	recorded_bgm mus_dp_eterna_forest, DpptEternaForest
 	recorded_bgm mus_dp_floaroma_town, DpptFloaromaTown
 	recorded_bgm mus_dp_vs_wild, DpptVsWild
+	recorded_bgm mus_dp_stark_mountain, DpptStarkMountain
 
 	.align 2
 DpptOldChateau:
@@ -53,3 +54,6 @@ DpptFloaromaTown:
 	.align 2
 DpptVsWild:
 	.incbin "sound/direct_sound_samples/dppt_recordings/vs_wild.bin"
+	.align 2
+DpptStarkMountain:
+	.incbin "sound/direct_sound_samples/dppt_recordings/stark_mountain.bin"

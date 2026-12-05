@@ -1,7 +1,7 @@
 #ifndef GUARD_CONSTANTS_TMS_HMS_H
 #define GUARD_CONSTANTS_TMS_HMS_H
 
-#define FOREACH_TM(F) \
+#define FOREACH_EMERALD_TM(F) \
     F(FOCUS_PUNCH) \
     F(DRAGON_CLAW) \
     F(WATER_PULSE) \
@@ -52,6 +52,10 @@
     F(SKILL_SWAP) \
     F(SNATCH) \
     F(OVERHEAT)
+
+#define FOREACH_TM(F) \
+    FOREACH_EMERALD_TM(F) \
+    F(WILL_O_WISP)
 
 #define FOREACH_HM(F) \
     F(CUT) \

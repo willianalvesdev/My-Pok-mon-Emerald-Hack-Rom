@@ -9547,8 +9547,8 @@
     {
       "id": "LAYOUT_SCORCHED_SLAB_BOTTOM_02",
       "name": "ScorchedSlab_Bottom_02_Layout",
-      "width": 98,
-      "height": 76,
+      "width": 74,
+      "height": 60,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/ScorchedSlab_Bottom_02/border.bin",

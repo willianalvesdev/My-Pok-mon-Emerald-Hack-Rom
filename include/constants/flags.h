@@ -1294,7 +1294,7 @@
 #define FLAG_ITEM_SCORCHED_SLAB_02_MAX_REVIVE_2 0x4D8
 #define FLAG_ITEM_SCORCHED_SLAB_02_IRON_BALL 0x4D9
 #define FLAG_FINISHED_SCORCHED_SLAB_HEATRAN 0x4DA
-#define FLAG_UNUSED_0x4DB                                           0x4DB // Unused Flag
+#define FLAG_ITEM_SCORCHED_SLAB_02_TM61 0x4DB
 #define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag
 #define FLAG_UNUSED_0x4DD                                           0x4DD // Unused Flag
 #define FLAG_UNUSED_0x4DE                                           0x4DE // Unused Flag
