@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "battle_setup.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
@@ -37,8 +38,6 @@
 extern const u8 EventScript_SprayWoreOff[];
 
 #define MAX_ENCOUNTER_RATE 2880
-#define LAKE_TRIO_LEVEL 30
-#define LAKE_TRIO_ENCOUNTER_PERCENT 1
 
 #define NUM_FEEBAS_SPOTS 6
 
@@ -564,6 +563,13 @@ void CreateWildMon(enum Species species, u8 level)
     RandomlyGiveWildMonPokerus(mon);
 }
 
+static u8 GetFieldEncounterLevel(u8 level)
+{
+    if (INCLUDE_KANTO && IsKantoField())
+        return min(MAX_LEVEL, 30 + level / 2);
+    return level;
+}
+
 #ifdef BUGFIX
 #define TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildPokemon, type, ability, ptr, count) TryGetAbilityInfluencedWildMonIndex(wildPokemon, type, ability, ptr, count)
 #else
@@ -634,6 +640,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     {
         level = LURE_STEP_COUNT ? pokemon->maxLevel + 1 : ChooseWildMonLevel(pokemon, 0, area);
     }
+    level = GetFieldEncounterLevel(level);
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
         return FALSE;
     if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && flags & WILD_CHECK_KEEN_EYE && !IsAbilityAllowingEncounter(level))
@@ -659,7 +666,7 @@ static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 
     }
 
     UpdateChainFishingStreak();
-    CreateWildMon(pokemon->species, level);
+    CreateWildMon(pokemon->species, GetFieldEncounterLevel(level));
     return pokemon->species;
 }
 
@@ -750,44 +757,6 @@ void RecordLakeTrioCapture(enum Species species)
         FlagSet(flag);
 }
 
-static bool8 TryStartLakeTrioEncounter(enum WildPokemonArea area, u16 metatileBehavior, u8 checks)
-{
-    if (!FlagGet(FLAG_BADGE05_GET) || FlagGet(WE_FLAG_NO_CATCHING))
-        return FALSE;
-
-    enum Species species;
-    if (area == WILD_AREA_WATER)
-    {
-        if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER))
-            return FALSE;
-        species = SPECIES_AZELF;
-    }
-    else if (gMapHeader.mapType == MAP_TYPE_UNDERGROUND)
-    {
-        species = SPECIES_UXIE;
-    }
-    else if (MetatileBehavior_IsPokeGrass(metatileBehavior) || MetatileBehavior_IsAshGrass(metatileBehavior))
-    {
-        species = SPECIES_MESPRIT;
-    }
-    else
-    {
-        return FALSE;
-    }
-
-    if (FlagGet(GetLakeTrioCaptureFlag(species)) || !RandomPercentage(RNG_NONE, LAKE_TRIO_ENCOUNTER_PERCENT))
-        return FALSE;
-    if ((checks & WILD_CHECK_REPEL) && !IsWildLevelAllowedByRepel(LAKE_TRIO_LEVEL))
-        return FALSE;
-    if ((checks & WILD_CHECK_KEEN_EYE) && !IsAbilityAllowingEncounter(LAKE_TRIO_LEVEL))
-        return FALSE;
-
-    CreateWildMon(species, LAKE_TRIO_LEVEL);
-    gIsSurfingEncounter = (area == WILD_AREA_WATER);
-    BattleSetup_StartWildBattle();
-    return TRUE;
-}
-
 bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
 {
     u32 headerId;
@@ -836,7 +805,16 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
     }
     else
     {
-        if (MetatileBehavior_IsLandWildEncounter(curMetatileBehavior) == TRUE)
+        bool32 useNativeEncounters = HAS_FRLG_MAPS && gMapHeader.mapLayout->isFrlg;
+        u32 encounterType = TILE_ENCOUNTER_NONE;
+        if (useNativeEncounters)
+        {
+            s16 x, y;
+            PlayerGetDestCoords(&x, &y);
+            encounterType = MapGridGetMetatileAttributeAt(x, y, METATILE_ATTRIBUTE_ENCOUNTER_TYPE);
+        }
+
+        if (useNativeEncounters ? encounterType == TILE_ENCOUNTER_LAND : MetatileBehavior_IsLandWildEncounter(curMetatileBehavior))
         {
             timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
             const struct WildPokemonInfo *landMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
@@ -849,9 +827,6 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
                 return FALSE;
             else if (WildEncounterCheck(landMonsInfo->encounterRate, FALSE, halveRate) != TRUE)
                 return FALSE;
-
-            if (TryStartLakeTrioEncounter(WILD_AREA_LAND, curMetatileBehavior, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE))
-                return TRUE;
 
             if (TryStartRoamerEncounter())
             {
@@ -890,7 +865,7 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
                 return FALSE;
             }
         }
-        else if (MetatileBehavior_IsWaterWildEncounter(curMetatileBehavior) == TRUE
+        else if ((useNativeEncounters ? encounterType == TILE_ENCOUNTER_WATER : MetatileBehavior_IsWaterWildEncounter(curMetatileBehavior))
                  || (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) && MetatileBehavior_IsBridgeOverWater(curMetatileBehavior) == TRUE))
         {
             timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_WATER);
@@ -899,16 +874,13 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
             if (AreLegendariesInSootopolisPreventingEncounters() == TRUE || waterMonsInfo == NULL)
                 return FALSE;
             // Ordinary Surf areas start at 4. Lower rates already apply in Sootopolis and Petalburg.
-            bool8 halveRate = TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
+            bool8 halveRate = !useNativeEncounters && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING)
                           && gMapHeader.mapType != MAP_TYPE_UNDERWATER
                           && waterMonsInfo->encounterRate >= 4;
             if (prevMetatileBehavior != curMetatileBehavior && !AllowWildCheckOnNewMetatile())
                 return FALSE;
             else if (WildEncounterCheck(waterMonsInfo->encounterRate, FALSE, halveRate) != TRUE)
                 return FALSE;
-
-            if (TryStartLakeTrioEncounter(WILD_AREA_WATER, curMetatileBehavior, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE))
-                return TRUE;
 
             if (TryStartRoamerEncounter())
             {
@@ -1026,15 +998,15 @@ bool8 SweetScentWildEncounter(void)
     }
     else
     {
-        if (MetatileBehavior_IsLandWildEncounter(metatileBehavior) == TRUE)
+        bool32 useNativeEncounters = HAS_FRLG_MAPS && gMapHeader.mapLayout->isFrlg;
+        u32 encounterType = useNativeEncounters ? MapGridGetMetatileAttributeAt(x, y, METATILE_ATTRIBUTE_ENCOUNTER_TYPE) : TILE_ENCOUNTER_NONE;
+
+        if (useNativeEncounters ? encounterType == TILE_ENCOUNTER_LAND : MetatileBehavior_IsLandWildEncounter(metatileBehavior))
         {
             timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
 
             if (gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo == NULL)
                 return FALSE;
-
-            if (TryStartLakeTrioEncounter(WILD_AREA_LAND, metatileBehavior, 0))
-                return TRUE;
 
             if (TryStartRoamerEncounter())
             {
@@ -1050,7 +1022,7 @@ bool8 SweetScentWildEncounter(void)
             BattleSetup_StartWildBattle();
             return TRUE;
         }
-        else if (MetatileBehavior_IsWaterWildEncounter(metatileBehavior) == TRUE)
+        else if (useNativeEncounters ? encounterType == TILE_ENCOUNTER_WATER : MetatileBehavior_IsWaterWildEncounter(metatileBehavior))
         {
             timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_WATER);
 
@@ -1058,9 +1030,6 @@ bool8 SweetScentWildEncounter(void)
                 return FALSE;
             if (gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo == NULL)
                 return FALSE;
-
-            if (TryStartLakeTrioEncounter(WILD_AREA_WATER, metatileBehavior, 0))
-                return TRUE;
 
             if (TryStartRoamerEncounter())
             {

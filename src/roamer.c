@@ -4,10 +4,7 @@
 #include "pokemon.h"
 #include "random.h"
 #include "roamer.h"
-
-// Despite having a variable to track it, the roamer is
-// hard-coded to only ever be in map group 0
-#define ROAMER_MAP_GROUP 0
+#include "script.h"
 
 enum
 {
@@ -34,34 +31,97 @@ EWRAM_DATA u8 gEncounteredRoamerIndex = 0;
 //         map in the location table there is not a location set that starts with
 //         that map then the roamer will be significantly less likely to move away
 //         from that map when it lands there.
-static const u8 sRoamerLocations[][6] =
+static const u8 sHoennRoamerLocations[][7] =
 {
-    { MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE118), MAP_NUM(MAP_ROUTE134), ___ },
-    { MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE118), ___, ___ },
-    { MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE118), ___, ___ },
-    { MAP_NUM(MAP_ROUTE118), MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE119), MAP_NUM(MAP_ROUTE123) },
-    { MAP_NUM(MAP_ROUTE119), MAP_NUM(MAP_ROUTE118), MAP_NUM(MAP_ROUTE120), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE120), MAP_NUM(MAP_ROUTE119), MAP_NUM(MAP_ROUTE121), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE121), MAP_NUM(MAP_ROUTE120), MAP_NUM(MAP_ROUTE122), MAP_NUM(MAP_ROUTE123), ___, ___ },
-    { MAP_NUM(MAP_ROUTE122), MAP_NUM(MAP_ROUTE121), MAP_NUM(MAP_ROUTE123), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE123), MAP_NUM(MAP_ROUTE122), MAP_NUM(MAP_ROUTE118), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE124), MAP_NUM(MAP_ROUTE121), MAP_NUM(MAP_ROUTE125), MAP_NUM(MAP_ROUTE126), ___, ___ },
-    { MAP_NUM(MAP_ROUTE125), MAP_NUM(MAP_ROUTE124), MAP_NUM(MAP_ROUTE127), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE126), MAP_NUM(MAP_ROUTE124), MAP_NUM(MAP_ROUTE127), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE127), MAP_NUM(MAP_ROUTE125), MAP_NUM(MAP_ROUTE126), MAP_NUM(MAP_ROUTE128), ___, ___ },
-    { MAP_NUM(MAP_ROUTE128), MAP_NUM(MAP_ROUTE127), MAP_NUM(MAP_ROUTE129), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE129), MAP_NUM(MAP_ROUTE128), MAP_NUM(MAP_ROUTE130), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE130), MAP_NUM(MAP_ROUTE129), MAP_NUM(MAP_ROUTE131), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE131), MAP_NUM(MAP_ROUTE130), MAP_NUM(MAP_ROUTE132), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE132), MAP_NUM(MAP_ROUTE131), MAP_NUM(MAP_ROUTE133), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE133), MAP_NUM(MAP_ROUTE132), MAP_NUM(MAP_ROUTE134), ___, ___, ___ },
-    { MAP_NUM(MAP_ROUTE134), MAP_NUM(MAP_ROUTE133), MAP_NUM(MAP_ROUTE110), ___, ___, ___ },
-    { ___, ___, ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE118), MAP_NUM(MAP_ROUTE134), ___, ___ },
+    { MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE118), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE118), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE118), MAP_NUM(MAP_ROUTE117), MAP_NUM(MAP_ROUTE110), MAP_NUM(MAP_ROUTE111), MAP_NUM(MAP_ROUTE119), MAP_NUM(MAP_ROUTE123), ___ },
+    { MAP_NUM(MAP_ROUTE119), MAP_NUM(MAP_ROUTE118), MAP_NUM(MAP_ROUTE120), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE120), MAP_NUM(MAP_ROUTE119), MAP_NUM(MAP_ROUTE121), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE121), MAP_NUM(MAP_ROUTE120), MAP_NUM(MAP_ROUTE122), MAP_NUM(MAP_ROUTE123), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE122), MAP_NUM(MAP_ROUTE121), MAP_NUM(MAP_ROUTE123), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE123), MAP_NUM(MAP_ROUTE122), MAP_NUM(MAP_ROUTE118), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE124), MAP_NUM(MAP_ROUTE121), MAP_NUM(MAP_ROUTE125), MAP_NUM(MAP_ROUTE126), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE125), MAP_NUM(MAP_ROUTE124), MAP_NUM(MAP_ROUTE127), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE126), MAP_NUM(MAP_ROUTE124), MAP_NUM(MAP_ROUTE127), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE127), MAP_NUM(MAP_ROUTE125), MAP_NUM(MAP_ROUTE126), MAP_NUM(MAP_ROUTE128), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE128), MAP_NUM(MAP_ROUTE127), MAP_NUM(MAP_ROUTE129), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE129), MAP_NUM(MAP_ROUTE128), MAP_NUM(MAP_ROUTE130), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE130), MAP_NUM(MAP_ROUTE129), MAP_NUM(MAP_ROUTE131), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE131), MAP_NUM(MAP_ROUTE130), MAP_NUM(MAP_ROUTE132), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE132), MAP_NUM(MAP_ROUTE131), MAP_NUM(MAP_ROUTE133), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE133), MAP_NUM(MAP_ROUTE132), MAP_NUM(MAP_ROUTE134), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE134), MAP_NUM(MAP_ROUTE133), MAP_NUM(MAP_ROUTE110), ___, ___, ___, ___ },
 };
 
+#if INCLUDE_KANTO
+static const u8 sKantoRoamerLocations[][7] =
+{
+    { MAP_NUM(MAP_ROUTE1), MAP_NUM(MAP_ROUTE2), MAP_NUM(MAP_ROUTE21_NORTH), MAP_NUM(MAP_ROUTE22), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE2), MAP_NUM(MAP_ROUTE1), MAP_NUM(MAP_ROUTE3), MAP_NUM(MAP_ROUTE22), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE3), MAP_NUM(MAP_ROUTE2), MAP_NUM(MAP_ROUTE4), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE4), MAP_NUM(MAP_ROUTE3), MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE9), MAP_NUM(MAP_ROUTE24), ___, ___ },
+    { MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE4), MAP_NUM(MAP_ROUTE6), MAP_NUM(MAP_ROUTE7), MAP_NUM(MAP_ROUTE8), MAP_NUM(MAP_ROUTE9), MAP_NUM(MAP_ROUTE24) },
+    { MAP_NUM(MAP_ROUTE6), MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE7), MAP_NUM(MAP_ROUTE8), MAP_NUM(MAP_ROUTE11), ___, ___ },
+    { MAP_NUM(MAP_ROUTE7), MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE6), MAP_NUM(MAP_ROUTE8), MAP_NUM(MAP_ROUTE16), ___, ___ },
+    { MAP_NUM(MAP_ROUTE8), MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE6), MAP_NUM(MAP_ROUTE7), MAP_NUM(MAP_ROUTE10), MAP_NUM(MAP_ROUTE12), ___ },
+    { MAP_NUM(MAP_ROUTE9), MAP_NUM(MAP_ROUTE4), MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE10), MAP_NUM(MAP_ROUTE24), ___, ___ },
+    { MAP_NUM(MAP_ROUTE10), MAP_NUM(MAP_ROUTE8), MAP_NUM(MAP_ROUTE9), MAP_NUM(MAP_ROUTE12), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE11), MAP_NUM(MAP_ROUTE6), MAP_NUM(MAP_ROUTE12), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE12), MAP_NUM(MAP_ROUTE10), MAP_NUM(MAP_ROUTE11), MAP_NUM(MAP_ROUTE13), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE13), MAP_NUM(MAP_ROUTE12), MAP_NUM(MAP_ROUTE14), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE14), MAP_NUM(MAP_ROUTE13), MAP_NUM(MAP_ROUTE15), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE15), MAP_NUM(MAP_ROUTE14), MAP_NUM(MAP_ROUTE18), MAP_NUM(MAP_ROUTE19), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE16), MAP_NUM(MAP_ROUTE7), MAP_NUM(MAP_ROUTE17), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE17), MAP_NUM(MAP_ROUTE16), MAP_NUM(MAP_ROUTE18), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE18), MAP_NUM(MAP_ROUTE15), MAP_NUM(MAP_ROUTE17), MAP_NUM(MAP_ROUTE19), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE19), MAP_NUM(MAP_ROUTE15), MAP_NUM(MAP_ROUTE18), MAP_NUM(MAP_ROUTE20), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE20), MAP_NUM(MAP_ROUTE19), MAP_NUM(MAP_ROUTE21_NORTH), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE21_NORTH), MAP_NUM(MAP_ROUTE1), MAP_NUM(MAP_ROUTE20), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE22), MAP_NUM(MAP_ROUTE1), MAP_NUM(MAP_ROUTE2), MAP_NUM(MAP_ROUTE23), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE23), MAP_NUM(MAP_ROUTE22), MAP_NUM(MAP_ROUTE2), ___, ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE24), MAP_NUM(MAP_ROUTE4), MAP_NUM(MAP_ROUTE5), MAP_NUM(MAP_ROUTE9), ___, ___, ___ },
+    { MAP_NUM(MAP_ROUTE25), MAP_NUM(MAP_ROUTE24), MAP_NUM(MAP_ROUTE9), ___, ___, ___, ___ },
+};
+#endif
+
 #undef ___
-#define NUM_LOCATION_SETS (ARRAY_COUNT(sRoamerLocations) - 1)
-#define NUM_LOCATIONS_PER_SET (ARRAY_COUNT(sRoamerLocations[0]))
+
+struct RoamerRoutes
+{
+    const u8 (*maps)[7];
+    u8 mapCount;
+    u8 choicesPerRoute;
+    u8 mapGroup;
+};
+
+static const struct RoamerRoutes sHoennRoamerRoutes =
+{
+    .maps = sHoennRoamerLocations,
+    .mapCount = ARRAY_COUNT(sHoennRoamerLocations),
+    .choicesPerRoute = 5,
+    .mapGroup = MAP_GROUP(MAP_ROUTE110),
+};
+
+#if INCLUDE_KANTO
+static const struct RoamerRoutes sKantoRoamerRoutes =
+{
+    .maps = sKantoRoamerLocations,
+    .mapCount = ARRAY_COUNT(sKantoRoamerLocations),
+    .choicesPerRoute = 6,
+    .mapGroup = MAP_GROUP(MAP_ROUTE1),
+};
+#endif
+
+static const struct RoamerRoutes *GetRoamerRoutes(enum Species species)
+{
+#if INCLUDE_KANTO
+    if (species == SPECIES_RAIKOU || species == SPECIES_ENTEI || species == SPECIES_SUICUNE)
+        return &sKantoRoamerRoutes;
+#endif
+    return &sHoennRoamerRoutes;
+}
 
 void DeactivateAllRoamers(void)
 {
@@ -121,27 +181,28 @@ static void CreateInitialRoamerMon(u8 index, enum Species species, u8 level)
     ROAMER(index)->tough = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_TOUGH);
     ROAMER(index)->shiny = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_IS_SHINY);
     ROAMER(index)->active = TRUE;
-    sRoamerLocation[index][MAP_GRP] = ROAMER_MAP_GROUP;
-    sRoamerLocation[index][MAP_NUM] = sRoamerLocations[Random() % NUM_LOCATION_SETS][0];
+    const struct RoamerRoutes *routes = GetRoamerRoutes(species);
+    sRoamerLocation[index][MAP_GRP] = routes->mapGroup;
+    sRoamerLocation[index][MAP_NUM] = routes->maps[Random() % routes->mapCount][0];
 }
 
 static u8 GetFirstInactiveRoamerIndex(void)
 {
     u32 i;
 
-    for (i = 0; i < ROAMER_COUNT; i++)
+    for (i = 0; i < BASE_ROAMER_COUNT; i++)
     {
         if (!ROAMER(i)->active)
             return i;
     }
-    return ROAMER_COUNT;
+    return BASE_ROAMER_COUNT;
 }
 
 bool8 TryAddRoamer(enum Species species, u8 level)
 {
     u8 index = GetFirstInactiveRoamerIndex();
 
-    if (index < ROAMER_COUNT)
+    if (index < BASE_ROAMER_COUNT)
     {
         // Create the roamer and stop searching
         CreateInitialRoamerMon(index, species, level);
@@ -161,9 +222,52 @@ void InitRoamer(void)
         TryAddRoamer(SPECIES_LATIOS, 40);
 }
 
+#if INCLUDE_KANTO
+void Script_InitKantoRoamers(struct ScriptContext *ctx)
+{
+    static const enum Species species[] = { SPECIES_RAIKOU, SPECIES_ENTEI, SPECIES_SUICUNE };
+    _Static_assert(ARRAY_COUNT(species) + 1 == BASE_ROAMER_COUNT, "Kanto roamers need three slots beside Latias or Latios");
+
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+    if (FlagGet(FLAG_KANTO_ROAMERS_INITIALIZED))
+        return;
+
+    // Slot zero is shared with the Hoenn roamer.
+    for (u32 i = 0; i < ARRAY_COUNT(species); i++)
+        CreateInitialRoamerMon(i + 1, species[i], 50);
+    FlagSet(FLAG_KANTO_ROAMERS_INITIALIZED);
+}
+#endif
+
+static void InitLakeTrioRoamers(void)
+{
+    static const struct
+    {
+        enum Species species;
+        u16 captureFlag;
+    } lakeTrio[LAKE_TRIO_ROAMER_COUNT] =
+    {
+        { SPECIES_UXIE, FLAG_CAUGHT_WILD_UXIE },
+        { SPECIES_MESPRIT, FLAG_CAUGHT_WILD_MESPRIT },
+        { SPECIES_AZELF, FLAG_CAUGHT_WILD_AZELF },
+    };
+
+    if (!FlagGet(FLAG_BADGE05_GET) || FlagGet(FLAG_LAKE_TRIO_ROAMERS_INITIALIZED))
+        return;
+
+    for (u32 i = 0; i < ARRAY_COUNT(lakeTrio); i++)
+    {
+        if (!FlagGet(lakeTrio[i].captureFlag))
+            CreateInitialRoamerMon(BASE_ROAMER_COUNT + i, lakeTrio[i].species, 30);
+    }
+    FlagSet(FLAG_LAKE_TRIO_ROAMERS_INITIALIZED);
+}
+
 void UpdateLocationHistoryForRoamer(void)
 {
     u32 i;
+
+    InitLakeTrioRoamers();
 
     for (i = 0; i < ROAMER_COUNT; i++)
     {
@@ -180,58 +284,47 @@ void UpdateLocationHistoryForRoamer(void)
 
 void RoamerMoveToOtherLocationSet(u32 roamerIndex)
 {
-    u8 mapNum = 0;
-
     if (!ROAMER(roamerIndex)->active)
         return;
 
-    sRoamerLocation[roamerIndex][MAP_GRP] = ROAMER_MAP_GROUP;
-
-    // Choose a location set that starts with a map
-    // different from the roamer's current map
+    const struct RoamerRoutes *routes = GetRoamerRoutes(ROAMER(roamerIndex)->species);
+    u8 mapNum;
     do
     {
-        mapNum = sRoamerLocations[Random() % NUM_LOCATION_SETS][0];
-        if (sRoamerLocation[roamerIndex][MAP_NUM] != mapNum)
-        {
-            sRoamerLocation[roamerIndex][MAP_NUM] = mapNum;
-            return;
-        }
-    } while (sRoamerLocation[roamerIndex][MAP_NUM] == mapNum);
+        mapNum = routes->maps[Random() % routes->mapCount][0];
+    } while (sRoamerLocation[roamerIndex][MAP_GRP] == routes->mapGroup
+          && sRoamerLocation[roamerIndex][MAP_NUM] == mapNum);
+
+    sRoamerLocation[roamerIndex][MAP_GRP] = routes->mapGroup;
     sRoamerLocation[roamerIndex][MAP_NUM] = mapNum;
 }
 
 void RoamerMove(u32 roamerIndex)
 {
-    u8 locSet = 0;
+    if (!ROAMER(roamerIndex)->active)
+        return;
 
     if ((Random() % 16) == 0)
     {
         RoamerMoveToOtherLocationSet(roamerIndex);
+        return;
     }
-    else
-    {
-        if (!ROAMER(roamerIndex)->active)
-            return;
 
-        while (locSet < NUM_LOCATION_SETS)
+    const struct RoamerRoutes *routes = GetRoamerRoutes(ROAMER(roamerIndex)->species);
+    for (u32 locSet = 0; locSet < routes->mapCount; locSet++)
+    {
+        if (sRoamerLocation[roamerIndex][MAP_NUM] == routes->maps[locSet][0])
         {
-            // Find the location set that starts with the roamer's current map
-            if (sRoamerLocation[roamerIndex][MAP_NUM] == sRoamerLocations[locSet][0])
+            u8 mapNum;
+            // Avoid the player's route from two transitions ago.
+            do
             {
-                u8 mapNum;
-                // Choose a new map (excluding the first) within this set
-                // Also exclude a map if the roamer was there 2 moves ago
-                do
-                {
-                    mapNum = sRoamerLocations[locSet][(Random() % (NUM_LOCATIONS_PER_SET - 1)) + 1];
-                } while ((sLocationHistory[roamerIndex][2][MAP_GRP] == ROAMER_MAP_GROUP
-                        && sLocationHistory[roamerIndex][2][MAP_NUM] == mapNum)
-                        || mapNum == MAP_NUM(MAP_UNDEFINED));
-                sRoamerLocation[roamerIndex][MAP_NUM] = mapNum;
-                return;
-            }
-            locSet++;
+                mapNum = routes->maps[locSet][(Random() % routes->choicesPerRoute) + 1];
+            } while ((sLocationHistory[roamerIndex][2][MAP_GRP] == routes->mapGroup
+                   && sLocationHistory[roamerIndex][2][MAP_NUM] == mapNum)
+                  || mapNum == MAP_NUM(MAP_UNDEFINED));
+            sRoamerLocation[roamerIndex][MAP_NUM] = mapNum;
+            return;
         }
     }
 }
@@ -266,6 +359,9 @@ bool8 TryStartRoamerEncounter(void)
 
     for (i = 0; i < ROAMER_COUNT; i++)
     {
+        if (i >= BASE_ROAMER_COUNT && FlagGet(WE_FLAG_NO_CATCHING))
+            continue;
+
         if (IsRoamerAt(i, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum) == TRUE && (Random() % 4) == 0)
         {
             CreateRoamerMonInstance(i);

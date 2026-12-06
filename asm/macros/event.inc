@@ -1,3 +1,13 @@
+#include "constants/kanto.h"
+
+#if INCLUDE_KANTO
+#define IS_KANTO_SCRIPT_VAR(id) ((id) >= KANTO_VAR_START && (id) < KANTO_VAR_START + KANTO_VAR_COUNT)
+#else
+#define IS_KANTO_SCRIPT_VAR(id) 0
+#endif
+
+#define IS_SCRIPT_VAR(id) (((id) >= VARS_START && (id) <= VARS_END) || ((id) >= SPECIAL_VARS_START && (id) <= SPECIAL_VARS_END) || IS_KANTO_SCRIPT_VAR(id))
+
 	.set ALLOCATE_SCRIPT_CMD_TABLE, 0
 	.include "data/script_cmd_table.inc"
 
@@ -153,7 +163,7 @@
 
 	@ Changes the value of destination to value.
 	.macro setvar destination:req, value:req, warn=TRUE
-	.if \warn && ((\value >= VARS_START && \value <= VARS_END) || (\value >= SPECIAL_VARS_START && \value <= SPECIAL_VARS_END))
+	.if \warn && IS_SCRIPT_VAR(\value)
 	.warning "setvar with a value that might be a VAR_ constant; did you mean copyvar instead?"
 	.endif
 	.byte SCR_OP_SETVAR
@@ -177,7 +187,7 @@
 
 	@ Copies the value of source into destination.
 	.macro copyvar destination:req, source:req, warn=TRUE
-	.if \warn && !((\source >= VARS_START && \source <= VARS_END) || (\source >= SPECIAL_VARS_START && \source <= SPECIAL_VARS_END))
+	.if \warn && !IS_SCRIPT_VAR(\source)
 	.warning "copyvar with a value that is not a VAR_ constant; did you mean setvar instead?"
 	.endif
 	.byte SCR_OP_COPYVAR
@@ -257,9 +267,8 @@
 	.endm
 
 	@ Generic compare macro which attempts to deduce argument types based on their values
-	@ Any values between VARS_START to VARS_END and SPECIAL_VARS_START to SPECIAL_VARS_END are considered event variable identifiers
 	.macro compare var:req, arg:req
-		.if ((\arg >= VARS_START && \arg <= VARS_END) || (\arg >= SPECIAL_VARS_START && \arg <= SPECIAL_VARS_END))
+		.if IS_SCRIPT_VAR(\arg)
 			compare_var_to_var \var, \arg
 		.else
 			compare_var_to_value \var, \arg

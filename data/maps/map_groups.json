@@ -482,7 +482,13 @@
     "ScorchedSlab_Down04",
     "ScorchedSlab_Bottom",
     "ScorchedSlab_Bottom_02",
-    "ScorchedSlab_Bottom_Interior"
+    "ScorchedSlab_Bottom_Interior",
+    "SnowTemple",
+    "SnowTemple_Down01",
+    "SnowTemple_Down02",
+    "SnowTemple_Down03",
+    "SnowTemple_Down04",
+    "SnowTemple_Bottom"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",
@@ -814,7 +820,8 @@
     "SixIsland_DottedHole_B4F_Frlg",
     "SixIsland_DottedHole_SapphireRoom_Frlg",
     "SixIsland_PatternBush_Frlg",
-    "SixIsland_AlteringCave_Frlg"
+    "SixIsland_AlteringCave_Frlg",
+    "MtSilver_Summit"
   ],
   "gMapGroup_SpecialArea_Frlg": [
     "NavelRock_Exterior_Frlg",

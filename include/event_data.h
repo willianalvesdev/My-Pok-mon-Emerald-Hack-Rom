@@ -20,6 +20,9 @@ u16 VarGetIfExist(u16 id);
 bool8 VarSet(u16 id, u16 value);
 u16 VarGetObjectEventGraphicsId(u8 id);
 u8 *GetFlagPointer(u16 id);
+#if INCLUDE_KANTO
+void ClearKantoEventData(void);
+#endif
 u8 FlagSet(u16 id);
 u8 FlagToggle(u16 id);
 u8 FlagClear(u16 id);

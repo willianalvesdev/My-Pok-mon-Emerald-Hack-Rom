@@ -153,6 +153,14 @@ class WildEncounterAssembler:
         self.WriteLine("},", 2)
         self.WriteLine("},", 1)
 
+    def WriteVersionGuard(self, label):
+        if "FireRed" in label:
+            self.WriteLine("#if defined(FIRERED) || INCLUDE_KANTO")
+        elif "LeafGreen" in label:
+            self.WriteLine("#ifdef LEAFGREEN")
+        else:
+            self.WriteLine("#ifdef EMERALD")
+
     def WritePokemonHeaders(self, headers):
         label = headers["label"]
         self.WriteLine(f"const struct WildPokemonHeader {label}[] =")
@@ -163,13 +171,7 @@ class WildEncounterAssembler:
             encounter_data = map_data
             map_group = map_data["mapGroup"]
             map_num = map_data["mapNum"]
-            version = "EMERALD"
-            if "FireRed" in shared_label:
-                version = "FIRERED"
-            elif "LeafGreen" in shared_label:
-                version = "LEAFGREEN"
-            
-            self.WriteLine(f"#ifdef {version}")
+            self.WriteVersionGuard(shared_label)
 
             self.WriteLine("{", 1)
             self.WriteLine(f".mapGroup = {map_group},", 2)
@@ -236,12 +238,7 @@ class WildEncounterAssembler:
                 headers["data"][shared_label]["mapGroup"] = map_group
                 headers["data"][shared_label]["mapNum"] = map_num
 
-                version = "EMERALD"
-                if "FireRed" in shared_label:
-                    version = "FIRERED"
-                elif "LeafGreen" in shared_label:
-                    version = "LEAFGREEN"
-                self.WriteLine(f"#ifdef {version}")
+                self.WriteVersionGuard(shared_label)
                 for mon_type in self.config.mon_types:
                     if mon_type not in map_encounters:
                         headers["data"][shared_label][mon_type] = "NULL"

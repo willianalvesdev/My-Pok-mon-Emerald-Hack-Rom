@@ -127,6 +127,11 @@
 #define METATILE_Cave_CrackedFloor_Hole                  0x206
 #define METATILE_Cave_Floor                               0x201
 #define METATILE_Cave_Ladder_Down                         0x23F
+#define METATILE_Cave_IceLadder_Down                      0x39F
+#define METATILE_Cave_IceExit_Left                        0x3A0
+#define METATILE_Cave_IceExit_Middle                      0x3A1
+#define METATILE_Cave_IceExit_Right                       0x3A2
+#define METATILE_Cave_IceBraille                          0x3A3
 #define METATILE_Cave_EntranceCover                      0x229
 #define METATILE_Cave_Floor_Ledge_Bottom                 0x2E1
 #define METATILE_Cave_Floor_Ledge_Top                    0x2D1

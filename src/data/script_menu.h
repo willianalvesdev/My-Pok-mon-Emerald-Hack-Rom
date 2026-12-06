@@ -900,6 +900,23 @@ static const struct MenuAction sMultichoiceList_SeagallopVermilion[] = {
     {gText_Exit}
 };
 
+#if INCLUDE_KANTO
+static const u8 sText_MtSilver[] = _("Mt. Silver");
+
+static const struct MenuAction sMultichoiceList_VermilionMtSilver[] = {
+    {gText_SlateportCity},
+    {sText_MtSilver},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_VermilionMtSilverSevii[] = {
+    {gText_SlateportCity},
+    {sText_MtSilver},
+    {COMPOUND_STRING("Ilhas Sevii")},
+    {gText_Exit},
+};
+#endif
+
 const u8 sText_NoThanks[] = _("Não,");
 
 static const struct MenuAction sMultichoiceList_GameCornerPokemonPrizes[] = {
@@ -1301,6 +1318,10 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_EGGS_VICTORIES_QUIT]                        = MULTICHOICE(sMultichoiceList_Eggs_Victories_Quit),
     [MULTI_HOF_EGGS_VICTORIES_QUIT]                    = MULTICHOICE(sMultichoiceList_HOF_Eggs_Victories_Quit),
     [MULTI_APRICORN_BALLS]                             = MULTICHOICE(sMultichoiceList_ApricornBalls),
+#if INCLUDE_KANTO
+    [MULTI_VERMILION_MT_SILVER]       = MULTICHOICE(sMultichoiceList_VermilionMtSilver),
+    [MULTI_VERMILION_MT_SILVER_SEVII] = MULTICHOICE(sMultichoiceList_VermilionMtSilverSevii),
+#endif
 };
 
 const u8 *const gStdStrings[] =

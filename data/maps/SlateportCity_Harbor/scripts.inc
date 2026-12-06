@@ -261,6 +261,10 @@ SlateportCity_Harbor_EventScript_Sailor::
 	lock
 	faceplayer
 	goto_if_unset FLAG_SYS_GAME_CLEAR, SlateportCity_Harbor_EventScript_SailorNoAbnormalWeather
+#if INCLUDE_KANTO
+	msgbox SlateportCity_Harbor_Text_KantoFerry, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, SlateportCity_Harbor_EventScript_SailToKanto
+#endif
 	setvar VAR_0x8004, 0
 	call_if_set FLAG_DEFEATED_KYOGRE, SlateportCity_Harbor_EventScript_CountDefeatedLegendary
 	call_if_set FLAG_DEFEATED_GROUDON, SlateportCity_Harbor_EventScript_CountDefeatedLegendary
@@ -273,6 +277,19 @@ SlateportCity_Harbor_EventScript_SailorNoAbnormalWeather::
 	msgbox SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday, MSGBOX_DEFAULT
 	release
 	end
+
+#if INCLUDE_KANTO
+SlateportCity_Harbor_EventScript_SailToKanto::
+	call EventScript_InitKanto
+	setrespawn HEAL_LOCATION_VERMILION_CITY
+	warp MAP_VERMILION_CITY, KANTO_VERMILION_DOCK_X, KANTO_VERMILION_DOCK_Y
+	waitstate
+	end
+
+SlateportCity_Harbor_Text_KantoFerry::
+	.string "Quer pegar o barco pra Vermilion,\n"
+	.string "em Kanto?$"
+#endif
 
 SlateportCity_Harbor_EventScript_CountDefeatedLegendary::
 	addvar VAR_0x8004, 1

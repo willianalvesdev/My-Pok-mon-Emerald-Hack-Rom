@@ -17,6 +17,9 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 
 ## Mapas, presentes e eventos
 
+- Após vencer a Liga de Kanto, o barco de Vermilion leva ao Mt. Silver. Red usa a equipe original do hack, paga 100.000 no combate e dá o Old Sea Map e o Rainbow Pass. A vitória também abre a Cerulean Cave.
+- Kanto e Sevii incluem os exclusivos selvagens de LeafGreen nas áreas e métodos originais. O cassino de Celadon oferece Pinsir por 2.500 fichas.
+- Snow Temple tem seis andares com gelo deslizante, uma inscrição em braille e Regigigas no nível 70.
 - Casas novas na Rota 124. Uma abriga o NPC que zera os EVs do Pokémon escolhido. O ourives paga 10.000 por Nugget. O colecionador troca um Shiny por um Shiny Charm que dobra a chance base. O pescador troca um Feebas por cinco Pamtre Berries e tem uma Pokébola com um Magikarp Shiny no nível 5.
 - Casas e passarelas novas na Rota 131. Um menino oferece um Lapras de nível 30 em troca de Psyduck. Na casa central, o artesão troca dez Apricorns da mesma cor por uma Pokébola.
 - Apricorns custam 50 cada. White em Sootopolis gera Fast Ball, Pink em Verdanturf gera Love Ball, Red em Lavaridge gera Level Ball, Blue em Mossdeep gera Lure Ball, Yellow em Fallarbor gera Moon Ball, Green em Fortree gera Friend Ball e Black em Rustboro gera Heavy Ball.
@@ -25,7 +28,7 @@ Mudanças do hack desde a base do `pokeemerald-expansion` (`5953fb6cbe`). A list
 - Presentes de ovos de iniciais e alterações em mapas e eventos de Hoenn, incluindo Littleroot, Rustboro, Fortree, Mossdeep, Pacifidlog, Sootopolis e a Rota 123.
 - Os meteoritos da Rota 113 mudam Deoxys entre as formas Normal, Ataque, Defesa e Velocidade. A captura em Birth Island entrega a forma Normal.
 - Mew em Faraway Island e Shaymin em Flower Paradise estão no nível 50. Flower Paradise usa os tiles de Ever Grande e tem o encontro de Shaymin.
-- Após a quinta insígnia, Uxie pode aparecer em cavernas, Mesprit em gramados e Azelf durante Surf ou Dive. Cada um é de nível 30, tem chance de 1% por encontro elegível e deixa de aparecer depois de ser capturado.
+- Após a quinta insígnia, Uxie, Mesprit e Azelf circulam pelas rotas de Hoenn no nível 30. Os encontros usam o sistema itinerante.
 - Evento de Darkrai após a Liga. A bruxa em Sootopolis pede Cubone, Banette e Spiritomb e entrega a Dream Orb. A cama leva à ilha, que usa tiles de Faraway Island. A floresta tem tempestade e Darkrai no nível 50. A saída devolve o jogador ao lado da cama. Fugir permite tentar novamente. Capturar ou derrotar Darkrai encerra o encontro e faz a bruxa desaparecer.
 - Mirage Island aparece sempre depois da Liga. O crescimento das Berries usa minutos onde antes usava horas.
 

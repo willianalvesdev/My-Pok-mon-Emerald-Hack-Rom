@@ -76,6 +76,10 @@ enum Language
     #define IS_FRLG 0
     #endif
 #endif
+#ifndef INCLUDE_KANTO
+    #define INCLUDE_KANTO 0
+#endif
+#define HAS_FRLG_MAPS (IS_FRLG || INCLUDE_KANTO)
 #define GAME_LANGUAGE (LANGUAGE_ENGLISH)
 
 // party sizes
@@ -107,7 +111,13 @@ enum Language
 #define UNION_ROOM_KB_ROW_COUNT 10
 #define SAVED_TRENDS_COUNT 5
 #define PYRAMID_BAG_ITEMS_COUNT 10
-#define ROAMER_COUNT 1 // Number of maximum concurrent active roamers
+#if INCLUDE_KANTO
+#define BASE_ROAMER_COUNT 4 // Latias or Latios, plus the three Kanto roamers.
+#else
+#define BASE_ROAMER_COUNT 1
+#endif
+#define LAKE_TRIO_ROAMER_COUNT 3
+#define ROAMER_COUNT (BASE_ROAMER_COUNT + LAKE_TRIO_ROAMER_COUNT)
 
 // Bag constants
 #define BAG_ITEMS_COUNT 30

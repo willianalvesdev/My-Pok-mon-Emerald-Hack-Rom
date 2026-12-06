@@ -833,12 +833,15 @@ const struct Tileset gTileset_UnionRoom =
     .callback = NULL,
 };
 
-#else
+#endif // !IS_FRLG
+
+#if HAS_FRLG_MAPS
 
 // FRLG tilesets
 const struct Tileset gTileset_BuildingFrlg =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = FALSE,
     .tiles = gTilesetTiles_Building_Frlg,
     .palettes = gTilesetPalettes_Building_Frlg,
@@ -850,6 +853,7 @@ const struct Tileset gTileset_BuildingFrlg =
 const struct Tileset gTileset_General_Frlg =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = FALSE,
     .tiles = gTilesetTiles_General_Frlg,
     .palettes = gTilesetPalettes_General_Frlg,
@@ -861,6 +865,7 @@ const struct Tileset gTileset_General_Frlg =
 const struct Tileset gTileset_PalletTown =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PalletTown,
     .palettes = gTilesetPalettes_PalletTown,
@@ -872,6 +877,7 @@ const struct Tileset gTileset_PalletTown =
 const struct Tileset gTileset_ViridianCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_ViridianCity,
     .palettes = gTilesetPalettes_ViridianCity,
@@ -883,6 +889,7 @@ const struct Tileset gTileset_ViridianCity =
 const struct Tileset gTileset_PewterCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PewterCity,
     .palettes = gTilesetPalettes_PewterCity,
@@ -894,6 +901,7 @@ const struct Tileset gTileset_PewterCity =
 const struct Tileset gTileset_CeruleanCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CeruleanCity,
     .palettes = gTilesetPalettes_CeruleanCity,
@@ -905,6 +913,7 @@ const struct Tileset gTileset_CeruleanCity =
 const struct Tileset gTileset_LavenderTown =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_LavenderTown,
     .palettes = gTilesetPalettes_LavenderTown,
@@ -916,6 +925,7 @@ const struct Tileset gTileset_LavenderTown =
 const struct Tileset gTileset_VermilionCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_VermilionCity,
     .palettes = gTilesetPalettes_VermilionCity,
@@ -927,6 +937,7 @@ const struct Tileset gTileset_VermilionCity =
 const struct Tileset gTileset_CeladonCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CeladonCity,
     .palettes = gTilesetPalettes_CeladonCity,
@@ -938,6 +949,7 @@ const struct Tileset gTileset_CeladonCity =
 const struct Tileset gTileset_FuchsiaCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_FuchsiaCity,
     .palettes = gTilesetPalettes_FuchsiaCity,
@@ -949,6 +961,7 @@ const struct Tileset gTileset_FuchsiaCity =
 const struct Tileset gTileset_CinnabarIsland =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CinnabarIsland,
     .palettes = gTilesetPalettes_CinnabarIsland,
@@ -960,6 +973,7 @@ const struct Tileset gTileset_CinnabarIsland =
 const struct Tileset gTileset_IndigoPlateau =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_IndigoPlateau,
     .palettes = gTilesetPalettes_IndigoPlateau,
@@ -971,6 +985,7 @@ const struct Tileset gTileset_IndigoPlateau =
 const struct Tileset gTileset_SaffronCity =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_SaffronCity,
     .palettes = gTilesetPalettes_SaffronCity,
@@ -982,6 +997,7 @@ const struct Tileset gTileset_SaffronCity =
 const struct Tileset gTileset_Mart =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_Mart,
     .palettes = gTilesetPalettes_Mart,
@@ -993,6 +1009,7 @@ const struct Tileset gTileset_Mart =
 const struct Tileset gTileset_PokemonCenterFrlg =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PokemonCenter_Frlg,
     .palettes = gTilesetPalettes_PokemonCenter_Frlg,
@@ -1004,6 +1021,7 @@ const struct Tileset gTileset_PokemonCenterFrlg =
 const struct Tileset gTileset_Cave_Frlg =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_Cave_Frlg,
     .palettes = gTilesetPalettes_Cave_Frlg,
@@ -1015,6 +1033,7 @@ const struct Tileset gTileset_Cave_Frlg =
 const struct Tileset gTileset_Museum =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_Museum,
     .palettes = gTilesetPalettes_Museum,
@@ -1026,6 +1045,7 @@ const struct Tileset gTileset_Museum =
 const struct Tileset gTileset_CableClub_Frlg =
 {
     .isCompressed = FALSE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CableClub_Frlg,
     .palettes = gTilesetPalettes_CableClub_Frlg,
@@ -1037,6 +1057,7 @@ const struct Tileset gTileset_CableClub_Frlg =
 const struct Tileset gTileset_BikeShop_Frlg =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_BikeShop_Frlg,
     .palettes = gTilesetPalettes_BikeShop_Frlg,
@@ -1048,6 +1069,7 @@ const struct Tileset gTileset_BikeShop_Frlg =
 const struct Tileset gTileset_GenericBuilding1 =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_GenericBuilding1,
     .palettes = gTilesetPalettes_GenericBuilding1,
@@ -1059,6 +1081,7 @@ const struct Tileset gTileset_GenericBuilding1 =
 const struct Tileset gTileset_Lab_Frlg =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_Lab_Frlg,
     .palettes = gTilesetPalettes_Lab_Frlg,
@@ -1070,6 +1093,7 @@ const struct Tileset gTileset_Lab_Frlg =
 const struct Tileset gTileset_FuchsiaGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_FuchsiaGym,
     .palettes = gTilesetPalettes_FuchsiaGym,
@@ -1081,6 +1105,7 @@ const struct Tileset gTileset_FuchsiaGym =
 const struct Tileset gTileset_ViridianGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_ViridianGym,
     .palettes = gTilesetPalettes_ViridianGym,
@@ -1103,6 +1128,7 @@ const struct Tileset gTileset_HoennBuilding =
 const struct Tileset gTileset_GameCorner =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_GameCorner,
     .palettes = gTilesetPalettes_GameCorner,
@@ -1114,6 +1140,7 @@ const struct Tileset gTileset_GameCorner =
 const struct Tileset gTileset_PewterGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PewterGym,
     .palettes = gTilesetPalettes_PewterGym,
@@ -1125,6 +1152,7 @@ const struct Tileset gTileset_PewterGym =
 const struct Tileset gTileset_CeruleanGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CeruleanGym,
     .palettes = gTilesetPalettes_CeruleanGym,
@@ -1136,6 +1164,7 @@ const struct Tileset gTileset_CeruleanGym =
 const struct Tileset gTileset_VermilionGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_VermilionGym,
     .palettes = gTilesetPalettes_VermilionGym,
@@ -1147,6 +1176,7 @@ const struct Tileset gTileset_VermilionGym =
 const struct Tileset gTileset_CeladonGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CeladonGym,
     .palettes = gTilesetPalettes_CeladonGym,
@@ -1158,6 +1188,7 @@ const struct Tileset gTileset_CeladonGym =
 const struct Tileset gTileset_SaffronGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_SaffronGym,
     .palettes = gTilesetPalettes_SaffronGym,
@@ -1169,6 +1200,7 @@ const struct Tileset gTileset_SaffronGym =
 const struct Tileset gTileset_CinnabarGym =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CinnabarGym,
     .palettes = gTilesetPalettes_CinnabarGym,
@@ -1180,6 +1212,7 @@ const struct Tileset gTileset_CinnabarGym =
 const struct Tileset gTileset_SSAnne =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_SSAnne,
     .palettes = gTilesetPalettes_SSAnne,
@@ -1191,6 +1224,7 @@ const struct Tileset gTileset_SSAnne =
 const struct Tileset gTileset_ViridianForest =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_ViridianForest,
     .palettes = gTilesetPalettes_ViridianForest,
@@ -1213,6 +1247,7 @@ const struct Tileset gTileset_UnusedGatehouse1 =
 const struct Tileset gTileset_RockTunnel =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_RockTunnel,
     .palettes = gTilesetPalettes_RockTunnel,
@@ -1224,6 +1259,7 @@ const struct Tileset gTileset_RockTunnel =
 const struct Tileset gTileset_DiglettsCave =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_DiglettsCave,
     .palettes = gTilesetPalettes_DiglettsCave,
@@ -1235,6 +1271,7 @@ const struct Tileset gTileset_DiglettsCave =
 const struct Tileset gTileset_SeafoamIslands =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_SeafoamIslands,
     .palettes = gTilesetPalettes_SeafoamIslands,
@@ -1257,6 +1294,7 @@ const struct Tileset gTileset_UnusedGatehouse2 =
 const struct Tileset gTileset_CeruleanCave =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_CeruleanCave,
     .palettes = gTilesetPalettes_CeruleanCave,
@@ -1268,6 +1306,7 @@ const struct Tileset gTileset_CeruleanCave =
 const struct Tileset gTileset_DepartmentStore =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_DepartmentStore,
     .palettes = gTilesetPalettes_DepartmentStore,
@@ -1279,6 +1318,7 @@ const struct Tileset gTileset_DepartmentStore =
 const struct Tileset gTileset_GenericBuilding2 =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_GenericBuilding2,
     .palettes = gTilesetPalettes_GenericBuilding2,
@@ -1290,6 +1330,7 @@ const struct Tileset gTileset_GenericBuilding2 =
 const struct Tileset gTileset_PowerPlant =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PowerPlant,
     .palettes = gTilesetPalettes_PowerPlant,
@@ -1301,6 +1342,7 @@ const struct Tileset gTileset_PowerPlant =
 const struct Tileset gTileset_SeaCottage =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_SeaCottage,
     .palettes = gTilesetPalettes_SeaCottage,
@@ -1312,6 +1354,7 @@ const struct Tileset gTileset_SeaCottage =
 const struct Tileset gTileset_SilphCo =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_Condominiums,
     .palettes = gTilesetPalettes_Condominiums,
@@ -1323,6 +1366,7 @@ const struct Tileset gTileset_SilphCo =
 const struct Tileset gTileset_UndergroundPath =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_UndergroundPath,
     .palettes = gTilesetPalettes_UndergroundPath,
@@ -1334,6 +1378,7 @@ const struct Tileset gTileset_UndergroundPath =
 const struct Tileset gTileset_PokemonTower =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PokemonTower,
     .palettes = gTilesetPalettes_PokemonTower,
@@ -1345,6 +1390,7 @@ const struct Tileset gTileset_PokemonTower =
 const struct Tileset gTileset_SafariZoneBuilding =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_SafariZoneBuilding,
     .palettes = gTilesetPalettes_SafariZoneBuilding,
@@ -1356,6 +1402,7 @@ const struct Tileset gTileset_SafariZoneBuilding =
 const struct Tileset gTileset_PokemonMansion =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PokemonMansion,
     .palettes = gTilesetPalettes_PokemonMansion,
@@ -1367,6 +1414,7 @@ const struct Tileset gTileset_PokemonMansion =
 const struct Tileset gTileset_RestaurantHotel =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_RestaurantHotel,
     .palettes = gTilesetPalettes_RestaurantHotel,
@@ -1378,6 +1426,7 @@ const struct Tileset gTileset_RestaurantHotel =
 const struct Tileset gTileset_School =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_School,
     .palettes = gTilesetPalettes_School,
@@ -1389,6 +1438,7 @@ const struct Tileset gTileset_School =
 const struct Tileset gTileset_FanClubDaycare =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_FanClubDaycare,
     .palettes = gTilesetPalettes_FanClubDaycare,
@@ -1400,6 +1450,7 @@ const struct Tileset gTileset_FanClubDaycare =
 const struct Tileset gTileset_Condominiums =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_Condominiums,
     .palettes = gTilesetPalettes_Condominiums,
@@ -1411,6 +1462,7 @@ const struct Tileset gTileset_Condominiums =
 const struct Tileset gTileset_BurgledHouse =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_BurgledHouse,
     .palettes = gTilesetPalettes_BurgledHouse,
@@ -1521,6 +1573,7 @@ const struct Tileset gTileset_IslandHarbor_Frlg =
 const struct Tileset gTileset_PokemonLeague =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PokemonLeague,
     .palettes = gTilesetPalettes_PokemonLeague,
@@ -1532,6 +1585,7 @@ const struct Tileset gTileset_PokemonLeague =
 const struct Tileset gTileset_HallOfFame =
 {
     .isCompressed = TRUE,
+    .nativeFrlgBehaviors = TRUE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_HallOfFame,
     .palettes = gTilesetPalettes_HallOfFame,
@@ -1540,4 +1594,4 @@ const struct Tileset gTileset_HallOfFame =
     .callback = NULL,
 };
 
-#endif // IS_FRLG
+#endif // HAS_FRLG_MAPS

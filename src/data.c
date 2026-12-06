@@ -234,6 +234,13 @@ const struct Trainer gTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
 #include "data/trainers_frlg.h"
 #else
 #include "data/trainers.h"
+#if INCLUDE_KANTO
+#undef TRAINER_NONE
+#define TRAINER_NONE TRAINER_NONE_FRLG
+#include "data/trainers_frlg.h"
+#undef TRAINER_NONE
+#define TRAINER_NONE 0
+#endif
 #endif
 };
 #endif

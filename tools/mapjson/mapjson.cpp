@@ -137,6 +137,12 @@ string generate_map_header_text(Json map_data, Json layouts_data) {
         FATAL_ERROR("Failed to find matching layout for %s.\n", map_layout_id.c_str());
 
     Json layout = matched[0];
+    if (version == "mixed") {
+        bool kanto = json_to_string(map_data, "region", true) == "REGION_KANTO";
+        bool frlg_layout = json_to_string(layout, "layout_version", true) == "frlg";
+        if (kanto != frlg_layout)
+            FATAL_ERROR("%s: REGION_KANTO requires an FRLG layout and vice versa.\n", json_to_string(map_data, "name").c_str());
+    }
 
     ostringstream text;
 
@@ -182,7 +188,7 @@ string generate_map_header_text(Json map_data, Json layouts_data) {
 
     if (version == "ruby")
         text << "\t.byte " << json_to_string(map_data, "show_map_name") << "\n";
-    else if (version == "emerald" || version == "firered")
+    else
     {
         text << "\tmap_header_flags "
              << "allow_cycling=" << json_to_string(map_data, "allow_cycling") << ", "
@@ -479,20 +485,14 @@ string generate_groups_text(Json groups_data, vector<string> &invalid_maps) {
     vector<string> valid_groups;
     for (auto &key : groups_data["group_order"].array_items()) {
         string group = json_to_string(key);
-        vector<string> valid_maps;
-        auto maps = groups_data[group].array_items();
-        for (Json &map_name : maps) {
-            string map_name_str = json_to_string(map_name);
-            auto it = find(invalid_maps.begin(), invalid_maps.end(), map_name_str);
-            if (it == invalid_maps.end()) {
-                valid_maps.push_back(map_name_str);
-            }
-        }
-
-        if (valid_maps.size() > 0) {
+        const auto &maps = groups_data[group].array_items();
+        auto included = [&](const Json &map_name) {
+            return find(invalid_maps.begin(), invalid_maps.end(), json_to_string(map_name)) == invalid_maps.end();
+        };
+        if (any_of(maps.begin(), maps.end(), included)) {
             text << group << "::\n";
-            for (string map : valid_maps)
-                text << "\t.4byte " << map << "\n";
+            for (const Json &map_name : maps)
+                text << "\t.4byte " << (included(map_name) ? json_to_string(map_name) : "NULL") << "\n";
             text << "\n";
             valid_groups.push_back(group);
         }
@@ -568,25 +568,29 @@ string generate_headers_text(Json groups_data, vector<string> &invalid_maps, str
     return text.str();
 }
 
-string generate_events_text(Json groups_data, vector<string> &invalid_maps, string include_path) {
-    vector<string> map_names;
-
-    for (auto &group : groups_data["group_order"].array_items()) {
-        for (auto map_name : groups_data[json_to_string(group)].array_items()) {
-
-            string map_name_str = json_to_string(map_name);
-            auto it = find(invalid_maps.begin(), invalid_maps.end(), map_name_str);
-            if (it == invalid_maps.end())
-                map_names.push_back(json_to_string(map_name));
-        }
-    }
-
+string generate_events_text(Json groups_data, const vector<string> &invalid_maps, const vector<string> &kanto_maps, string include_path) {
     ostringstream text;
+    ostringstream kanto_text;
 
     text << get_generated_warning(include_path + "/map_groups.json", true);
 
-    for (string map_name : map_names)
-        text << "\t.include \"" << include_path << "/" << map_name << "/events.inc\"\n";
+    for (const auto &group : groups_data["group_order"].array_items()) {
+        for (const auto &entry : groups_data[json_to_string(group)].array_items()) {
+            string map_name = json_to_string(entry);
+            if (find(invalid_maps.begin(), invalid_maps.end(), map_name) != invalid_maps.end())
+                continue;
+            auto &dest = find(kanto_maps.begin(), kanto_maps.end(), map_name) != kanto_maps.end() ? kanto_text : text;
+            dest << "\t.include \"" << include_path << "/" << map_name << "/events.inc\"\n";
+        }
+    }
+
+    if (!kanto_maps.empty()) {
+        text << "#define KANTO_EVENT_SCOPE_BEGIN\n"
+             << "#include \"constants/kanto_script_constants.h\"\n"
+             << "#undef KANTO_EVENT_SCOPE_BEGIN\n"
+             << kanto_text.str()
+             << "#include \"constants/kanto_script_constants.h\"\n";
+    }
 
     return text.str();
 }
@@ -619,6 +623,8 @@ string generate_map_constants_text(string groups_filepath, Json groups_data, vec
     vector<int> map_count_vec; //DEBUG
     for (auto &group : groups_data["group_order"].array_items()) {
         string groupName = json_to_string(group);
+        if (group_num >= 128 || groups_data[groupName].array_items().size() > 128)
+            FATAL_ERROR("Map group %s exceeds the signed-byte warp ID range.\n", groupName.c_str());
         text << "    // " << groupName << "\n";
         vector<string> map_ids;
         size_t max_length = 0;
@@ -732,6 +738,7 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
     Json groups_data = Json::parse(read_text_file(groups_filepath), err);
     vector<string> invalid_maps;
     vector<string> valid_map_ids;
+    vector<string> kanto_maps;
 
     for (const string &filepath : map_filepaths) {
         string err;
@@ -753,6 +760,8 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
         if ((version == "emerald" && region != "REGION_HOENN")
          || (version == "firered" && region != "REGION_KANTO")) {
             invalid_maps.push_back(map_name);
+        } else if (version == "mixed" && region == "REGION_KANTO") {
+            kanto_maps.push_back(map_name);
         }
     }
 
@@ -762,7 +771,7 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
     string groups_text = generate_groups_text(groups_data, invalid_maps);
     string connections_text = generate_connections_text(groups_data, invalid_maps, output_asm);
     string headers_text = generate_headers_text(groups_data, invalid_maps, output_asm);
-    string events_text = generate_events_text(groups_data, invalid_maps, output_asm);
+    string events_text = generate_events_text(groups_data, invalid_maps, kanto_maps, output_asm);
     string map_header_text = generate_map_constants_text(groups_filepath, groups_data, valid_map_ids);
 
     clean_heal_locations(valid_map_ids);
@@ -785,10 +794,7 @@ string generate_layout_headers_text(Json layouts_data) {
         string layout_version = json_to_string(layout, "layout_version", true);
 
         if (layout_version.empty()) {
-            if (version == "emerald")
-                layout_version = "emerald";
-            else if (version == "firered")
-                layout_version = "frlg";
+            layout_version = version == "firered" ? "frlg" : "emerald";
         }
         if ((version == "emerald" && layout_version != "emerald")
          || (version == "firered" && layout_version != "frlg"))
@@ -843,10 +849,7 @@ string generate_layouts_table_text(Json layouts_data) {
             continue;
         string layout_version = json_to_string(layout, "layout_version", true);
         if (layout_version.empty()) {
-            if (version == "emerald")
-                layout_version = "emerald";
-            else if (version == "firered")
-                layout_version = "frlg";
+            layout_version = version == "firered" ? "frlg" : "emerald";
         }
         if ((version == "emerald" && layout_version != "emerald") || (version == "firered" && layout_version != "frlg")) {
             text << "\t.4byte NULL\n";
@@ -942,8 +945,8 @@ int main(int argc, char *argv[]) {
 
     char *version_arg = argv[2];
     version = string(version_arg);
-    if (version != "emerald" && version != "ruby" && version != "firered")
-        FATAL_ERROR("ERROR: <game-version> must be 'emerald', 'firered', or 'ruby'.\n");
+    if (version != "emerald" && version != "ruby" && version != "firered" && version != "mixed")
+        FATAL_ERROR("ERROR: <game-version> must be 'emerald', 'firered', 'mixed', or 'ruby'.\n");
 
     char *mode_arg = argv[1];
     string mode(mode_arg);

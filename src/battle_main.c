@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_ai_main.h"
@@ -5099,8 +5100,13 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_LEADER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
+        case TRAINER_CLASS_LEADER_FRLG:
+        case TRAINER_CLASS_ELITE_FOUR_FRLG:
+        case TRAINER_CLASS_CHAMPION_FRLG:
+            PlayBGM(IsKantoField() ? MUS_RG_VICTORY_GYM_LEADER : MUS_VICTORY_TRAINER);
+            break;
         default:
-            PlayBGM(MUS_VICTORY_TRAINER);
+            PlayBGM(IsKantoField() ? MUS_RG_VICTORY_TRAINER : MUS_VICTORY_TRAINER);
             break;
         }
     }
@@ -5428,14 +5434,9 @@ static void ReturnFromBattleToOverworld(void)
         UpdateRoamerHPStatus(&gParties[B_TRAINER_OPPONENT_A][0]);
         ZeroEnemyPartyMons();
 
-#ifndef BUGFIX
-        // Bug: When Roar is used by a roamer, gBattleOutcome is B_OUTCOME_PLAYER_TELEPORTED (5),
-        // which deactivates the roamer.
-        if ((gBattleOutcome & B_OUTCOME_WON) || gBattleOutcome == B_OUTCOME_CAUGHT)
-#else
-        if ((gBattleOutcome == B_OUTCOME_WON) || gBattleOutcome == B_OUTCOME_CAUGHT ||
+        // Roar ends the battle without removing the roamer.
+        if (gBattleOutcome == B_OUTCOME_WON || gBattleOutcome == B_OUTCOME_CAUGHT ||
             gBattleOutcome == B_OUTCOME_DREW)
-#endif
             SetRoamerInactive(gEncounteredRoamerIndex);
     }
 

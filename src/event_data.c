@@ -160,12 +160,32 @@ bool32 CanResetRTC(void)
         return FALSE;
 }
 
+#if INCLUDE_KANTO
+static EWRAM_DATA u8 sKantoFlags[KANTO_FLAG_COUNT / 8] = {};
+static EWRAM_DATA u16 sKantoVars[KANTO_VAR_COUNT] = {};
+
+void ClearKantoEventData(void)
+{
+    memset(sKantoFlags, 0, sizeof(sKantoFlags));
+    memset(sKantoVars, 0, sizeof(sKantoVars));
+}
+#endif
+
 u16 *GetVarPointer(u16 id)
 {
     if (id < VARS_START)
         return NULL;
+#if INCLUDE_KANTO
+    else if (id <= VARS_END)
+        return &gSaveBlock1Ptr->vars[id - VARS_START];
+    else if (id >= KANTO_VAR_START && id < KANTO_VAR_START + KANTO_VAR_COUNT)
+        return &sKantoVars[id - KANTO_VAR_START];
+    else if (id < SPECIAL_VARS_START)
+        return NULL;
+#else
     else if (id < SPECIAL_VARS_START)
         return &gSaveBlock1Ptr->vars[id - VARS_START];
+#endif
 #if TESTING
     else if (id >= TESTING_VARS_START)
         return &sTestVars[id - TESTING_VARS_START];
@@ -208,8 +228,17 @@ u8 *GetFlagPointer(u16 id)
 {
     if (id == 0)
         return NULL;
+#if INCLUDE_KANTO
+    else if (id < FLAGS_COUNT)
+        return &gSaveBlock1Ptr->flags[id / 8];
+    else if (id >= KANTO_FLAG_START && id < KANTO_FLAG_START + KANTO_FLAG_COUNT)
+        return &sKantoFlags[(id - KANTO_FLAG_START) / 8];
+    else if (id < SPECIAL_FLAGS_START)
+        return NULL;
+#else
     else if (id < SPECIAL_FLAGS_START)
         return &gSaveBlock1Ptr->flags[id / 8];
+#endif
 #if TESTING
     else if (id >= TESTING_FLAGS_START)
         return &sTestFlags[(id - TESTING_FLAGS_START) / 8];

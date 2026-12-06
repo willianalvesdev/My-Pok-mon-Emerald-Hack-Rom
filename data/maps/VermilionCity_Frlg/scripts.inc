@@ -49,10 +49,65 @@ VermilionCity_EventScript_OldMan1SSAnneLeft::
 VermilionCity_EventScript_FerrySailor::
 	lock
 	faceplayer
+#if INCLUDE_KANTO
+	goto_if_set FLAG_KANTO_ROAMERS_INITIALIZED, VermilionCity_EventScript_PostgameFerry
+	msgbox VermilionCity_Text_HoennFerry, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, VermilionCity_EventScript_SailToHoenn
+#endif
 	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresent
 	msgbox VermilionCity_Text_WelcomeToTheSSAnne
 	release
 	end
+
+#if INCLUDE_KANTO
+VermilionCity_EventScript_PostgameFerry:
+	message Text_WhereDoYouWantToSail
+	waitmessage
+	checkitem ITEM_RAINBOW_PASS
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_PostgameFerryWithPass
+	multichoice 15, 5, MULTI_VERMILION_MT_SILVER, FALSE
+	switch VAR_RESULT
+	case 0, VermilionCity_EventScript_SailToHoenn
+	case 1, VermilionCity_EventScript_SailToMtSilver
+	release
+	end
+
+VermilionCity_EventScript_PostgameFerryWithPass:
+	multichoice 15, 5, MULTI_VERMILION_MT_SILVER_SEVII, FALSE
+	switch VAR_RESULT
+	case 0, VermilionCity_EventScript_SailToHoenn
+	case 1, VermilionCity_EventScript_SailToMtSilver
+	case 2, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
+	release
+	end
+
+VermilionCity_EventScript_SailToMtSilver:
+	msgbox VermilionCity_Text_MtSilverDeparting
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+	setvar VAR_0x8006, SEAGALLOP_MT_SILVER
+	setrespawn HEAL_LOCATION_VERMILION_CITY
+	goto EventScript_SetSail
+
+VermilionCity_EventScript_UnlockRedDestinations::
+	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, Common_EventScript_NopReturn
+	setvar VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5
+	return
+
+VermilionCity_Text_MtSilverDeparting:
+	.string "O barco para o Mt. Silver já vai\n"
+	.string "partir. Todos a bordo!$"
+
+VermilionCity_EventScript_SailToHoenn::
+	setrespawn HEAL_LOCATION_SLATEPORT_CITY
+	warp MAP_SLATEPORT_CITY_HARBOR, 4, 13
+	waitstate
+	end
+
+VermilionCity_Text_HoennFerry::
+	.string "Quer pegar o barco pra Slateport,\n"
+	.string "em Hoenn?$"
+#endif
 
 VermilionCity_EventScript_CheckHasMysticTicket::
 	goto_if_unset FLAG_ENABLE_SHIP_NAVEL_ROCK, EventScript_SetResultFalse
@@ -77,11 +132,11 @@ VermilionCity_EventScript_CheckSeagallopPresent::
 	end
 
 VermilionCity_EventScript_ChooseSeagallopDestRainbowPass::
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	call VermilionCity_EventScript_CheckHasMysticTicket
 	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasMysticTicket
 	call VermilionCity_EventScript_CheckHasAuroraTicket
 	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasAuroraTicket
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	message VermilionCity_Text_BoardSeagallopRainbowPass
 	waitmessage
 	goto EventScript_SeviiDestinationsPage1

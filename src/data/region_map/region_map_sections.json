@@ -1638,6 +1638,14 @@
     {
       "id": "MAPSEC_FULL_MOON_ISLAND",
       "name": "ILHA FULLMOON"
+    },
+    {
+      "id": "MAPSEC_SNOW_TEMPLE",
+      "name": "SNOW TEMPLE"
+    },
+    {
+      "id": "MAPSEC_MT_SILVER",
+      "name": "MT. SILVER"
     }
   ]
 }

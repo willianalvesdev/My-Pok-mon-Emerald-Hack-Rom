@@ -615,7 +615,13 @@ gStdScripts_End::
 	.include "data/maps/Route124_FishermansHouse/scripts.inc"
 	.include "data/maps/Route124_PokemonBuyerHouse/scripts.inc"
 
-.if IS_FRLG
+#if HAS_FRLG_MAPS
+
+#if INCLUDE_KANTO
+#define KANTO_EVENT_SCOPE_BEGIN
+#include "constants/kanto_script_constants.h"
+#undef KANTO_EVENT_SCOPE_BEGIN
+#endif
 
 @ FRLG scripts
 	.include "data/maps/BattleColosseum_2P_Frlg/scripts.inc"
@@ -1061,14 +1067,22 @@ gStdScripts_End::
 	.include "data/text/ingame_trade_frlg.inc"
 	.include "data/scripts/flavor_text.inc"
 	.include "data/scripts/pkmn_center_nurse_frlg.inc"
+	.include "data/scripts/hall_of_fame_frlg.inc"
+	.include "data/scripts/new_game_frlg.inc"
 
-.endif
+#if INCLUDE_KANTO
+#include "constants/kanto_script_constants.h"
+#endif
+
+#endif
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
 	.include "data/scripts/new_game.inc"
 	.include "data/scripts/hall_of_fame.inc"
+#if !HAS_FRLG_MAPS
 	.include "data/scripts/hall_of_fame_frlg.inc"
+#endif
 
 	.include "data/scripts/config.inc"
 	.include "data/scripts/debug.inc"
@@ -1757,6 +1771,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/wild_encounter.inc"
 
 	.include "data/maps/FullMoon_Exterior/scripts.inc"
+
 	.include "data/maps/FullMoon_Interior/scripts.inc"
 
 	.include "data/maps/ScorchedSlab_Down01/scripts.inc"
@@ -1772,3 +1787,13 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/ScorchedSlab_Bottom_02/scripts.inc"
 
 	.include "data/maps/ScorchedSlab_Bottom_Interior/scripts.inc"
+	.include "data/maps/SnowTemple/scripts.inc"
+	.include "data/maps/SnowTemple_Down01/scripts.inc"
+	.include "data/maps/SnowTemple_Down02/scripts.inc"
+	.include "data/maps/SnowTemple_Down03/scripts.inc"
+	.include "data/maps/SnowTemple_Down04/scripts.inc"
+	.include "data/maps/SnowTemple_Bottom/scripts.inc"
+
+#if INCLUDE_KANTO
+	.include "data/maps/MtSilver_Summit/scripts.inc"
+#endif

@@ -492,11 +492,16 @@ static void DoBattlePikeWildBattle(void)
 
 static void DoTrainerBattle(void)
 {
+    u16 song = MUS_DUMMY;
+    if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_CYNTHIA)
+        song = MUS_DP_VS_CHAMPION;
+    else if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_RED)
+        song = MUS_HGSS_VS_RED;
+
     CreateNPCTrainerParty(&gParties[B_TRAINER_OPPONENT_A][0], TRAINER_BATTLE_PARAM.opponentA);
     if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && !BATTLE_TWO_VS_ONE_OPPONENT)
         CreateNPCTrainerParty(&gParties[B_TRAINER_OPPONENT_B][0], TRAINER_BATTLE_PARAM.opponentB);
-    CreateBattleStartTask(GetTrainerBattleTransition(),
-                         TRAINER_BATTLE_PARAM.opponentA == TRAINER_CYNTHIA ? MUS_DP_VS_CHAMPION : 0);
+    CreateBattleStartTask(GetTrainerBattleTransition(), song);
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_TRAINER_BATTLES);
     TryUpdateGymLeaderRematchFromTrainer();
@@ -622,6 +627,7 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_DARKRAI:
     case SPECIES_CRESSELIA:
     case SPECIES_HEATRAN:
+    case SPECIES_REGIGIGAS:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_DP_VS_LEGEND);
         break;
     case SPECIES_SHAYMIN:
@@ -1072,6 +1078,10 @@ static void TryUpdateGymLeaderRematchFromTrainer(void)
 
 u16 GetTrainerDefeatFlag(u16 trainerId)
 {
+#if INCLUDE_KANTO
+    if (trainerId >= KANTO_TRAINER_OFFSET && trainerId < TRAINERS_COUNT)
+        return KANTO_FLAG(KANTO_TRAINER_FLAG_START + trainerId - KANTO_TRAINER_OFFSET);
+#endif
 #if !IS_FRLG
     if (trainerId >= TRAINER_SCORCHED_SLAB_07 && trainerId < TRAINERS_COUNT_EMERALD)
         return TRAINER_EXTRA_FLAGS_START + trainerId - TRAINER_SCORCHED_SLAB_07;
@@ -2211,7 +2221,7 @@ void SetMultiTrainerBattle(struct ScriptContext *ctx)
     gPartnerTrainerId = TRAINER_PARTNER(ScriptReadHalfword(ctx));
 };
 
-void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer)
+static void CreateTrainerParty(struct Pokemon *party, const struct Trainer *trainer, bool32 scaleForKanto)
 {
     s32 i;
     u8 monsCount;
@@ -2233,16 +2243,32 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
-        GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
+        const struct TrainerMon *trainerMon = &trainer->party[monIndex];
+        if (scaleForKanto)
+        {
+            struct TrainerMon scaledMon = *trainerMon;
+            scaledMon.lvl = min(MAX_LEVEL, 40 + (2 * scaledMon.lvl) / 3);
+            GenerateMonFromTrainerMon(&party[i], &scaledMon, trainerGen);
+        }
+        else
+        {
+            GenerateMonFromTrainerMon(&party[i], trainerMon, trainerGen);
+        }
     }
     Free(trainerGen);
 }
 
+void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer)
+{
+    CreateTrainerParty(party, trainer, FALSE);
+}
+
 static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
+    bool32 scaleForKanto = INCLUDE_KANTO && trainerNum >= KANTO_TRAINER_OFFSET && trainerNum < TRAINERS_COUNT;
     if (!GetTrainerStructFromId(trainerNum)->overrideTrainer)
     {
-        CreateNPCTrainerPartyFromTrainer(party, GetTrainerStructFromId(trainerNum));
+        CreateTrainerParty(party, GetTrainerStructFromId(trainerNum), scaleForKanto);
         return;
     }
 
@@ -2255,7 +2281,7 @@ static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
     tempTrainer.poolSize = origTrainer->poolSize;
     if (tempTrainer.partySize == 0)
         tempTrainer.partySize = origTrainer->partySize;
-    CreateNPCTrainerPartyFromTrainer(party, (const struct Trainer *)(&tempTrainer));
+    CreateTrainerParty(party, &tempTrainer, scaleForKanto);
 }
 
 void CreateTrainerPartyForPlayer(void)

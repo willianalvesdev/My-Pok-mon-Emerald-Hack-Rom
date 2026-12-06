@@ -149,7 +149,7 @@ static const u16 sDoorNullPalette48[16] = {};
 static const u8 sDoorAnimTiles_TrainerHillRoofElevator[] = INCGFX_U8("graphics/door_anims/trainer_hill_roof_elevator.png", ".4bpp");
 static const u16 sDoorNullPalette49[16] = {};
 
-#if IS_FRLG
+#if HAS_FRLG_MAPS
 
 static const u8 sDoorAnimTiles_GeneralFrlg[] = INCGFX_U8("graphics/door_anims/general_frlg.png", ".4bpp");
 static const u8 sDoorAnimTiles_SlidingSingle[] = INCGFX_U8("graphics/door_anims/sliding_single.png", ".4bpp");
@@ -184,7 +184,7 @@ static const u8 sDoorAnimTiles_Teleporter[] = INCGFX_U8("graphics/door_anims/tel
 static const u8 sDoorAnimTiles_TrainerTowerLobbyElevator[] = INCGFX_U8("graphics/door_anims/trainer_tower_lobby_elevator.png", ".4bpp");
 static const u8 sDoorAnimTiles_TrainerTowerRoofElevator[] = INCGFX_U8("graphics/door_anims/trainer_tower_roof_elevator.png", ".4bpp");
 
-#endif // IS_FRLG
+#endif // HAS_FRLG_MAPS
 
 static const struct DoorAnimFrame sDoorAnimFrames_Open1x1[] = {
     {4, -1},
@@ -312,7 +312,7 @@ static const u8 sDoorAnimPalettes_BattleTentInterior[] = {9, 9, 9, 9, 9, 9, 9, 9
 static const u8 sDoorAnimPalettes_TrainerHillLobbyElevator[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_TrainerHillRoofElevator[] = {9, 9, 7, 7, 7, 7, 7, 7};
 
-#if IS_FRLG
+#if HAS_FRLG_MAPS
 
 static const u8 sDoorAnimPalettes_GeneralFrlg[] = {2, 2, 2, 2, 2, 2, 2, 2};
 static const u8 sDoorAnimPalettes_SlidingSingle[] = {3, 3, 3, 3, 3, 3, 3, 3};
@@ -347,11 +347,11 @@ static const u8 sDoorAnimPalettes_Teleporter[] = {8, 8, 8, 8, 8, 8, 8, 8};
 static const u8 sDoorAnimPalettes_TrainerTowerLobbyElevator[] = {8, 8, 2, 2, 2, 2, 2, 2};
 static const u8 sDoorAnimPalettes_TrainerTowerRoofElevator[] = {11, 11, 2, 2, 2, 2, 2, 2};
 
-#endif // IS_FRLG
+#endif // HAS_FRLG_MAPS
 
+#if !IS_FRLG
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
-#if !IS_FRLG
     {
         .metatileNum = METATILE_General_Door,
         .tileset = &gTileset_General,
@@ -791,7 +791,13 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .tiles = sDoorAnimTiles_TrainerHillRoofElevator,
         .palettes = sDoorAnimPalettes_TrainerHillRoofElevator
     },
-#else
+    {},
+};
+#endif
+
+#if HAS_FRLG_MAPS
+static const struct DoorGraphics sDoorAnimGraphicsTableFrlg[] =
+{
     {
         .metatileNum = METATILE_GeneralFrlg_Door,
         .tileset = &gTileset_General_Frlg,
@@ -1040,9 +1046,22 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .tiles = sDoorAnimTiles_TrainerTowerRoofElevator,
         .palettes = sDoorAnimPalettes_TrainerTowerRoofElevator
     },
-#endif // !IS_FRLG
     {},
 };
+#endif
+
+static const struct DoorGraphics *GetMapDoorGraphicsTable(void)
+{
+#if IS_FRLG
+    return sDoorAnimGraphicsTableFrlg;
+#else
+    #if INCLUDE_KANTO
+    if (gMapHeader.mapLayout->isFrlg)
+        return sDoorAnimGraphicsTableFrlg;
+    #endif
+    return sDoorAnimGraphicsTable;
+#endif
+}
 
 // NOTE: The tiles of a door's animation must be copied to VRAM because they are not already part of any given tileset.
 //       This means that if there are any pre-existing tiles in this copied region that are visible when the door
@@ -1315,13 +1334,13 @@ static s8 GetDoorSoundType(const struct DoorGraphics *gfx, u32 x, u32 y)
 void FieldSetDoorOpened(u32 x, u32 y)
 {
     if (MetatileBehavior_IsDoor(MapGridGetMetatileBehaviorAt(x, y)))
-        DrawOpenedDoor(sDoorAnimGraphicsTable, x, y);
+        DrawOpenedDoor(GetMapDoorGraphicsTable(), x, y);
 }
 
 void FieldSetDoorClosed(u32 x, u32 y)
 {
     if (MetatileBehavior_IsDoor(MapGridGetMetatileBehaviorAt(x, y)))
-        DrawClosedDoor(sDoorAnimGraphicsTable, x, y);
+        DrawClosedDoor(GetMapDoorGraphicsTable(), x, y);
 }
 
 s8 FieldAnimateDoorClose(u32 x, u32 y)
@@ -1329,7 +1348,7 @@ s8 FieldAnimateDoorClose(u32 x, u32 y)
     if (!MetatileBehavior_IsDoor(MapGridGetMetatileBehaviorAt(x, y)))
         return -1;
     else
-        return StartDoorCloseAnimation(sDoorAnimGraphicsTable, x, y);
+        return StartDoorCloseAnimation(GetMapDoorGraphicsTable(), x, y);
 }
 
 s8 FieldAnimateDoorOpen(u32 x, u32 y)
@@ -1337,7 +1356,7 @@ s8 FieldAnimateDoorOpen(u32 x, u32 y)
     if (!MetatileBehavior_IsDoor(MapGridGetMetatileBehaviorAt(x, y)))
         return -1;
     else
-        return StartDoorOpenAnimation(sDoorAnimGraphicsTable, x, y);
+        return StartDoorOpenAnimation(GetMapDoorGraphicsTable(), x, y);
 }
 
 bool8 FieldIsDoorAnimationRunning(void)
@@ -1347,7 +1366,7 @@ bool8 FieldIsDoorAnimationRunning(void)
 
 u32 GetDoorSoundEffect(u32 x, u32 y)
 {
-    int sound = GetDoorSoundType(sDoorAnimGraphicsTable, x, y);
+    int sound = GetDoorSoundType(GetMapDoorGraphicsTable(), x, y);
 
     if (sound == DOOR_SOUND_NORMAL)
         return SE_DOOR;

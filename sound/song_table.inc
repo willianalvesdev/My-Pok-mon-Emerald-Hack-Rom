@@ -624,6 +624,7 @@ gSongTable::
 	song mus_dp_floaroma_town, MUSIC_PLAYER_BGM, 0
 	song mus_dp_vs_wild, MUSIC_PLAYER_BGM, 0
 	song mus_dp_stark_mountain, MUSIC_PLAYER_BGM, 0
+	song mus_hgss_vs_red, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:

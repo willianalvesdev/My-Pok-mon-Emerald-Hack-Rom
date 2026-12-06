@@ -5,6 +5,7 @@
 #include "save.h"
 #include "task.h"
 #include "decompress.h"
+#include "event_data.h"
 #include "load_save.h"
 #include "overworld.h"
 #include "hall_of_fame.h"
@@ -84,6 +85,46 @@ STATIC_ASSERT(sizeof(struct SaveBlock2) <= SECTOR_DATA_SIZE, SaveBlock2FreeSpace
 STATIC_ASSERT(sizeof(struct SaveBlock1) <= SECTOR_DATA_SIZE * (SECTOR_ID_SAVEBLOCK1_END - SECTOR_ID_SAVEBLOCK1_START + 1), SaveBlock1FreeSpace);
 STATIC_ASSERT(POKEMON_STORAGE_SAVE_SIZE <= SAVE_SLOT_PC_CAPACITY, PokemonStorageFreeSpace);
 STATIC_ASSERT(offsetof(struct SaveSector, id) == SAVE_SLOT_SECTOR_PAYLOAD_SIZE, SaveSectorPayloadSize);
+
+#if INCLUDE_KANTO
+#include "data/kanto_save_ids.h"
+
+#define KANTO_SAVE_MAGIC 0x4B54
+
+static EWRAM_DATA struct KantoPackedSave
+{
+    u16 magic;
+    u8 flags[128];
+    u16 vars[48];
+} sKantoPackedSave = {};
+
+STATIC_ASSERT(sizeof(sKantoPackedSave) + POKEMON_STORAGE_SAVE_SIZE <= SAVE_SLOT_PC_CAPACITY, KantoSaveFreeSpace);
+STATIC_ASSERT(ARRAY_COUNT(sKantoSavedFlagIds) <= sizeof(sKantoPackedSave.flags) * 8, KantoSavedFlagCount);
+STATIC_ASSERT(ARRAY_COUNT(sKantoSavedVarIds) <= ARRAY_COUNT(sKantoPackedSave.vars), KantoSavedVarCount);
+
+static void PackKantoSave(void)
+{
+    memset(&sKantoPackedSave, 0, sizeof(sKantoPackedSave));
+    sKantoPackedSave.magic = KANTO_SAVE_MAGIC;
+    for (u32 i = 0; i < ARRAY_COUNT(sKantoSavedFlagIds); i++)
+        if (FlagGet(KANTO_FLAG(sKantoSavedFlagIds[i])))
+            sKantoPackedSave.flags[i / 8] |= 1 << (i % 8);
+    for (u32 i = 0; i < ARRAY_COUNT(sKantoSavedVarIds); i++)
+        sKantoPackedSave.vars[i] = VarGet(KANTO_VAR(sKantoSavedVarIds[i]));
+}
+
+static void UnpackKantoSave(void)
+{
+    ClearKantoEventData();
+    if (sKantoPackedSave.magic != KANTO_SAVE_MAGIC)
+        return;
+    for (u32 i = 0; i < ARRAY_COUNT(sKantoSavedFlagIds); i++)
+        if (sKantoPackedSave.flags[i / 8] & (1 << (i % 8)))
+            FlagSet(KANTO_FLAG(sKantoSavedFlagIds[i]));
+    for (u32 i = 0; i < ARRAY_COUNT(sKantoSavedVarIds); i++)
+        VarSet(KANTO_VAR(sKantoSavedVarIds[i]), sKantoPackedSave.vars[i]);
+}
+#endif
 
 COMMON_DATA u16 gLastWrittenSector = 0;
 COMMON_DATA u32 gLastSaveCounter = 0;
@@ -471,6 +512,9 @@ static u8 CopySaveSlotData(u16 sectorId, struct SaveSectorLocation *locations)
 {
     u16 slotOffset = NUM_SECTORS_PER_SLOT * (gSaveCounter % NUM_SAVE_SLOTS);
 
+#if INCLUDE_KANTO
+    memset(&sKantoPackedSave, 0, sizeof(sKantoPackedSave));
+#endif
     for (u16 i = 0; i < NUM_SECTORS_PER_SLOT; i++)
     {
         ReadFlashSector(i + slotOffset, gReadWriteSector);
@@ -484,6 +528,9 @@ static u8 CopySaveSlotData(u16 sectorId, struct SaveSectorLocation *locations)
         CopyExtraSaveData(id, gReadWriteSector, FALSE, FALSE);
     }
 
+#if INCLUDE_KANTO
+    UnpackKantoSave();
+#endif
     return SAVE_STATUS_OK;
 }
 
@@ -1069,9 +1116,26 @@ static void CopyExtraSaveData(u32 sectorId, struct SaveSector *sector, bool32 wr
     for (u32 i = 0; i < sectorId; i++)
         offset += SAVE_SLOT_SECTOR_PAYLOAD_SIZE - sSaveSlotLayout[i].size - SaveBlock3Size(i);
 
+    u32 pcBytes = 0;
     if (offset < POKEMON_STORAGE_SAVE_SIZE)
     {
-        u32 size = min(POKEMON_STORAGE_SAVE_SIZE - offset, SAVE_SLOT_SECTOR_PAYLOAD_SIZE - used);
-        CopySaveBytes((u8 *)sector + used, (u8 *)gPokemonStoragePtr + offset, size, writing);
+        pcBytes = min(POKEMON_STORAGE_SAVE_SIZE - offset, SAVE_SLOT_SECTOR_PAYLOAD_SIZE - used);
+        CopySaveBytes((u8 *)sector + used, (u8 *)gPokemonStoragePtr + offset, pcBytes, writing);
     }
+
+#if INCLUDE_KANTO
+    // Use the free payload after the PC so the original save offsets remain valid.
+    u32 freeBytes = SAVE_SLOT_SECTOR_PAYLOAD_SIZE - used - pcBytes;
+    if (freeBytes != 0)
+    {
+        u32 kantoOffset = offset > POKEMON_STORAGE_SAVE_SIZE ? offset - POKEMON_STORAGE_SAVE_SIZE : 0;
+        if (kantoOffset < sizeof(sKantoPackedSave))
+        {
+            if (writing)
+                PackKantoSave();
+            u32 size = min(freeBytes, sizeof(sKantoPackedSave) - kantoOffset);
+            CopySaveBytes((u8 *)sector + used + pcBytes, (u8 *)&sKantoPackedSave + kantoOffset, size, writing);
+        }
+    }
+#endif
 }

@@ -555,6 +555,7 @@
 #define MUS_DP_FLOAROMA_TOWN        615
 #define MUS_DP_VS_WILD              616
 #define MUS_DP_STARK_MOUNTAIN       617
+#define MUS_HGSS_VS_RED             618
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

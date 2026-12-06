@@ -24,6 +24,7 @@
 #include "constants/trainer_hill.h"
 #include "constants/trainer_tower.h"
 #include "constants/items.h"
+#include "constants/kanto.h"
 #include "constants/moves.h"
 #include "config/save.h"
 
@@ -617,7 +618,6 @@ struct SaveBlock2
              //u16 padding1:2;
              //u16 padding2;
     /*0x18*/ struct Pokedex pokedex;
-    /*0x90*/ u8 filler_90[0x8];
     /*0x98*/ struct Time localTimeOffset;
     /*0xA0*/ struct Time lastBerryTreeUpdate;
     /*0xA8*/ u32 gcnLinkFlags; // Read by Pokémon Colosseum/XD
@@ -718,7 +718,6 @@ struct Roamer
     /*0x13*/ bool8 active;
     /*0x14*/ u8 statusB; // Stores frostbite
     /*0x15*/ bool8 shiny;
-    /*0x16*/ u8 filler[0x6];
 };
 
 struct RamScriptData
@@ -890,7 +889,6 @@ struct DaycareMon
 struct DayCare
 {
     struct DaycareMon mons[DAYCARE_MON_COUNT];
-    u32 offspringPersonality; // Unused in Expansion
     u32 stepCounter;
 };
 

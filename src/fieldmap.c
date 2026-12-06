@@ -479,24 +479,29 @@ u32 ExtractMetatileAttribute(u32 attributes, u8 attributeType, bool32 isFrlg)
 
 static u32 GetAttributeByMetatileIdAndMapLayoutFrlg(u16 metatile, u8 attributeType)
 {
+    const struct MapLayout *layout = gMapHeader.mapLayout;
+    const struct Tileset *tileset = layout->primaryTileset;
     u32 attribute;
-    if (metatile < GetNumMetatilesInPrimary(gMapHeader.mapLayout))
-    {
-        const u32 *attributes = (const u32*)gMapHeader.mapLayout->primaryTileset->metatileAttributes;
-        attribute = attributes[metatile];
-    }
-    else if (metatile < NUM_METATILES_TOTAL)
-    {
-        const u32 *attributes = (const u32*) gMapHeader.mapLayout->secondaryTileset->metatileAttributes;
-        metatile -= GetNumMetatilesInPrimary(gMapHeader.mapLayout);
-        attribute = attributes[metatile];
-    }
-    else
-    {
+
+    if (metatile >= NUM_METATILES_TOTAL)
         return MB_INVALID;
+    if (metatile >= NUM_METATILES_IN_PRIMARY_FRLG)
+    {
+        tileset = layout->secondaryTileset;
+        metatile -= NUM_METATILES_IN_PRIMARY_FRLG;
     }
 
-    return ExtractMetatileAttribute(attribute, attributeType, TRUE);
+    attribute = ExtractMetatileAttribute(((const u32 *)tileset->metatileAttributes)[metatile], attributeType, TRUE);
+#if HAS_FRLG_MAPS
+    if (attributeType == METATILE_ATTRIBUTE_BEHAVIOR && tileset->nativeFrlgBehaviors)
+    {
+        static const u8 nativeBehaviorToEmerald[] = {
+#include "data/frlg_metatile_behavior.h"
+        };
+        return attribute < ARRAY_COUNT(nativeBehaviorToEmerald) ? nativeBehaviorToEmerald[attribute] : MB_INVALID;
+    }
+#endif
+    return attribute;
 }
 
 u32 GetAttributeByMetatileIdAndMapLayout(u16 metatile, u8 attributeType, bool32 isFrlg)

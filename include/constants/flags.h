@@ -524,8 +524,8 @@
 #define FLAG_DEFEATED_HO_OH                  0x1DC
 #define FLAG_DEFEATED_LUGIA                  0x1DD
 
-#define FLAG_UNUSED_0x1DE                    0x1DE // Unused Flag
-#define FLAG_UNUSED_0x1DF                    0x1DF // Unused Flag
+#define FLAG_RECEIVED_CYNTHIA_REWARD         0x1DE
+#define FLAG_MET_CYNTHIA                     0x1DF
 #define FLAG_UNUSED_0x1E0                    0x1E0 // Unused Flag
 #define FLAG_UNUSED_0x1E1                    0x1E1 // Unused Flag
 #define FLAG_UNUSED_0x1E2                    0x1E2 // Unused Flag
@@ -743,9 +743,9 @@
 #define FLAG_ITEM_SCORCHED_SLAB_BOTTOM_ESCAPE_ROPE 0x2B0
 #define FLAG_ITEM_SCORCHED_SLAB_BOTTOM_FULL_HEAL 0x2B1
 #define FLAG_ITEM_SCORCHED_SLAB_BOTTOM_FULL_RESTORE 0x2B2
-#define FLAG_UNUSED_0x2B3  0x2B3 // Unused Flag
-#define FLAG_UNUSED_0x2B4  0x2B4 // Unused Flag
-#define FLAG_UNUSED_0x2B5  0x2B5 // Unused Flag
+#define FLAG_FINISHED_SNOW_TEMPLE_REGIGIGAS 0x2B3
+#define FLAG_LAKE_TRIO_ROAMERS_INITIALIZED 0x2B4
+#define FLAG_DEFEATED_MT_SILVER_RED 0x2B5
 #define FLAG_UNUSED_0x2B6  0x2B6 // Unused Flag
 #define FLAG_UNUSED_0x2B7  0x2B7 // Unused Flag
 #define FLAG_UNUSED_0x2B8  0x2B8 // Unused Flag
@@ -2375,6 +2375,21 @@
 #define FLAG_SYS_UNLOCKED_TANOBY_RUINS                              0
 
 // World Map Flags
+#if INCLUDE_KANTO
+#define FLAG_WORLD_MAP_PALLET_TOWN                      KANTO_FLAG(0x890)
+#define FLAG_WORLD_MAP_VIRIDIAN_CITY                    KANTO_FLAG(0x891)
+#define FLAG_WORLD_MAP_PEWTER_CITY                      KANTO_FLAG(0x892)
+#define FLAG_WORLD_MAP_CERULEAN_CITY                    KANTO_FLAG(0x893)
+#define FLAG_WORLD_MAP_LAVENDER_TOWN                    KANTO_FLAG(0x894)
+#define FLAG_WORLD_MAP_VERMILION_CITY                   KANTO_FLAG(0x895)
+#define FLAG_WORLD_MAP_CELADON_CITY                     KANTO_FLAG(0x896)
+#define FLAG_WORLD_MAP_FUCHSIA_CITY                     KANTO_FLAG(0x897)
+#define FLAG_WORLD_MAP_CINNABAR_ISLAND                  KANTO_FLAG(0x898)
+#define FLAG_WORLD_MAP_INDIGO_PLATEAU_EXTERIOR          KANTO_FLAG(0x899)
+#define FLAG_WORLD_MAP_SAFFRON_CITY                     KANTO_FLAG(0x89A)
+#define FLAG_WORLD_MAP_ROUTE4_POKEMON_CENTER_1F          KANTO_FLAG(0x8A2)
+#define FLAG_WORLD_MAP_ROUTE10_POKEMON_CENTER_1F         KANTO_FLAG(0x8A3)
+#else
 #define FLAG_WORLD_MAP_PALLET_TOWN                                  0
 #define FLAG_WORLD_MAP_VIRIDIAN_CITY                                0
 #define FLAG_WORLD_MAP_PEWTER_CITY                                  0
@@ -2386,6 +2401,9 @@
 #define FLAG_WORLD_MAP_CINNABAR_ISLAND                              0
 #define FLAG_WORLD_MAP_INDIGO_PLATEAU_EXTERIOR                      0
 #define FLAG_WORLD_MAP_SAFFRON_CITY                                 0
+#define FLAG_WORLD_MAP_ROUTE4_POKEMON_CENTER_1F                     0
+#define FLAG_WORLD_MAP_ROUTE10_POKEMON_CENTER_1F                    0
+#endif
 #define FLAG_WORLD_MAP_ONE_ISLAND                                   0
 #define FLAG_WORLD_MAP_TWO_ISLAND                                   0
 #define FLAG_WORLD_MAP_THREE_ISLAND                                 0
@@ -2393,8 +2411,6 @@
 #define FLAG_WORLD_MAP_FIVE_ISLAND                                  0
 #define FLAG_WORLD_MAP_SEVEN_ISLAND                                 0
 #define FLAG_WORLD_MAP_SIX_ISLAND                                   0
-#define FLAG_WORLD_MAP_ROUTE4_POKEMON_CENTER_1F                     0
-#define FLAG_WORLD_MAP_ROUTE10_POKEMON_CENTER_1F                    0
 #define FLAG_WORLD_MAP_VIRIDIAN_FOREST                              0
 #define FLAG_WORLD_MAP_MT_MOON_1F                                   0
 #define FLAG_WORLD_MAP_SSANNE_EXTERIOR                              0

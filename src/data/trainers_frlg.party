@@ -5030,7 +5030,7 @@ Gender: Male
 Music: Dangerous
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Rhyhorn
 Level: 45
@@ -6838,7 +6838,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Purple
 
 Dewgong
@@ -6889,7 +6889,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Green
 
 Onix
@@ -6940,7 +6940,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Pink
 
 Gengar
@@ -6991,7 +6991,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Blue
 
 Gyarados
@@ -7041,7 +7041,7 @@ Pic: Leader Brock Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Geodude
 Level: 12
@@ -7064,7 +7064,7 @@ Gender: Male
 Music: Cute
 Items: Super Potion
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Staryu
 Level: 18
@@ -7090,7 +7090,7 @@ Gender: Male
 Music: Serious
 Items: Super Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Voltorb
 Level: 21
@@ -7124,7 +7124,7 @@ Gender: Male
 Music: Cute
 Items: Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Victreebel
 Level: 29
@@ -7158,7 +7158,7 @@ Gender: Male
 Music: Serious
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Koffing
 Level: 37
@@ -7200,7 +7200,7 @@ Gender: Male
 Music: Serious
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Growlithe
 Level: 42
@@ -7242,7 +7242,7 @@ Gender: Male
 Music: Cute
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Kadabra
 Level: 38
@@ -13398,7 +13398,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Purple
 
 Dewgong
@@ -13449,7 +13449,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Green
 
 Steelix
@@ -13500,7 +13500,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Pink
 
 Gengar
@@ -13551,7 +13551,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 Mugshot: Blue
 
 Gyarados

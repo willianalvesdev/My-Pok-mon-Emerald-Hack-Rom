@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "battle.h"
 #include "battle_hold_effects.h"
 #include "battle_message.h"
@@ -2276,7 +2277,7 @@ static void Cmd_getexp(void)
                     && !gBattleStruct->wildVictorySong)
                 {
                     BattleStopLowHpSound();
-                    PlayBGM(MUS_VICTORY_WILD);
+                    PlayBGM(IsKantoField() ? MUS_RG_VICTORY_WILD : MUS_VICTORY_WILD);
                     gBattleStruct->wildVictorySong++;
                 }
 
@@ -4048,7 +4049,18 @@ static u32 GetTrainerMoneyToGive(u16 trainerId)
         lastMonLevel = party[GetTrainerPartySizeFromId(trainerId) - 1].lvl;
         trainerMoney = gTrainerClasses[GetTrainerClassFromId(trainerId)].money ?: 5;
 
-        moneyReward = 4 * lastMonLevel * trainerMoney;
+        switch (trainerId)
+        {
+        case TRAINER_RED:
+            moneyReward = 100000;
+            break;
+        case TRAINER_CYNTHIA:
+            moneyReward = 50000;
+            break;
+        default:
+            moneyReward = 4 * lastMonLevel * trainerMoney;
+            break;
+        }
         if (!(gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS) && IsDoubleBattle())
             moneyReward *= 2;
     }
@@ -4100,7 +4112,7 @@ static void Cmd_getmoneyreward(void)
         RemoveMoney(&gSaveBlock1Ptr->money, money);
     }
 
-    PREPARE_WORD_NUMBER_BUFFER(gBattleTextBuff1, 5, money);
+    PREPARE_WORD_NUMBER_BUFFER(gBattleTextBuff1, 7, money);
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
 

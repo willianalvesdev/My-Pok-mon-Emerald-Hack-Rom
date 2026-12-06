@@ -884,6 +884,9 @@
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG
+#elif INCLUDE_KANTO
+#define TRAINERS_COUNT                      (KANTO_TRAINER_OFFSET + TRAINERS_COUNT_FRLG)
+#define MAX_TRAINERS_COUNT                  TRAINERS_COUNT
 #else
 #define TRAINERS_COUNT                      TRAINERS_COUNT_EMERALD
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_EMERALD

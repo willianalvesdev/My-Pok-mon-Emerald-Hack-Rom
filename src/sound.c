@@ -190,6 +190,19 @@ void PlayFanfareByFanfareNum(u8 fanfareNum)
     m4aSongNumStart(songNum);
 }
 
+static void ResumeBGMAfterFanfare(void)
+{
+    u16 song = sCurrentMapMusic;
+
+    // Recorded tracks use one tied note, which the fanfare stops.
+    if (song >= MUS_DP_OLD_CHATEAU && song <= MUS_HGSS_VS_RED
+     && gMPlayInfo_BGM.songHeader == gSongTable[song].header
+     && (gMPlayInfo_BGM.status & MUSICPLAYER_STATUS_PAUSE))
+        PlayBGM(song);
+    else
+        m4aMPlayContinue(&gMPlayInfo_BGM);
+}
+
 bool8 WaitFanfare(bool8 stop)
 {
     if (sFanfareCounter)
@@ -200,7 +213,7 @@ bool8 WaitFanfare(bool8 stop)
     else
     {
         if (!stop)
-            m4aMPlayContinue(&gMPlayInfo_BGM);
+            ResumeBGMAfterFanfare();
         else
             m4aSongNumStart(MUS_DUMMY);
 
@@ -249,7 +262,7 @@ static void Task_Fanfare(u8 taskId)
     }
     else
     {
-        m4aMPlayContinue(&gMPlayInfo_BGM);
+        ResumeBGMAfterFanfare();
         DestroyTask(taskId);
     }
 }

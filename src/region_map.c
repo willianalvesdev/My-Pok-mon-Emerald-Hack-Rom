@@ -47,6 +47,8 @@
 #define MAPCURSOR_Y_MAX (MAPCURSOR_Y_MIN + MAP_HEIGHT - 1)
 
 #define FLYDESTICON_RED_OUTLINE 6
+#define KANTO_FLY_EXIT_X 22
+#define KANTO_FLY_EXIT_Y 15
 
 enum {
     TAG_CURSOR,
@@ -2127,7 +2129,8 @@ static void LoadFlyDestIcons(void)
     LoadSpriteSheet(&sheet);
     LoadSpritePalette(&sFlyTargetIconsSpritePalette);
     CreateFlyDestIcons();
-    TryCreateRedOutlineFlyDestIcons();
+    if (GetRegionMapType(gMapHeader.regionMapSectionId) == REGION_MAP_HOENN)
+        TryCreateRedOutlineFlyDestIcons();
 }
 
 struct FlyLocation
@@ -2443,7 +2446,15 @@ static void CB_HandleFlyMapInput(void)
 {
     if (sFlyMap->state == 0)
     {
-        switch (DoRegionMapInputCallback())
+        u8 input = DoRegionMapInputCallback();
+
+        if (input == MAP_INPUT_A_BUTTON
+         && GetRegionMapType(gMapHeader.regionMapSectionId) == REGION_MAP_KANTO
+         && sFlyMap->regionMap.cursorPosX == KANTO_FLY_EXIT_X
+         && sFlyMap->regionMap.cursorPosY == KANTO_FLY_EXIT_Y)
+            input = MAP_INPUT_B_BUTTON;
+
+        switch (input)
         {
         case MAP_INPUT_NONE:
         case MAP_INPUT_MOVE_START:
@@ -2453,6 +2464,9 @@ static void CB_HandleFlyMapInput(void)
             DrawFlyDestTextWindow();
             break;
         case MAP_INPUT_A_BUTTON:
+            if (IsKantoField()
+             && GetMapSecIdAt(sFlyMap->regionMap.cursorPosX, sFlyMap->regionMap.cursorPosY) != sFlyMap->regionMap.mapSecId)
+                break;
             if (sFlyMap->regionMap.mapSecType == MAPSECTYPE_CITY_CANFLY || sFlyMap->regionMap.mapSecType == MAPSECTYPE_BATTLE_FRONTIER)
             {
                 m4aSongNumStart(SE_SELECT);
