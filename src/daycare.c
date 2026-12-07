@@ -1152,6 +1152,8 @@ static bool32 TryToHatchEgg(struct DayCare *daycare)
             continue;
         if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SANITY_IS_BAD_EGG))
             continue;
+        if (IsManaphyQuestEgg(&gParties[B_TRAINER_PLAYER][i]))
+            continue;
 
         eggCycles = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_FRIENDSHIP);
         if (eggCycles != 0)

@@ -9,6 +9,7 @@
 #include "palette.h"
 #include "main.h"
 #include "event_data.h"
+#include "event_scripts.h"
 #include "sound.h"
 #include "constants/songs.h"
 #include "text.h"
@@ -36,6 +37,7 @@
 #include "data.h"
 #include "battle.h" // to get rid of later
 #include "constants/rgb.h"
+#include "constants/region_map_sections.h"
 #include "party_menu.h"
 
 #define GFXTAG_EGG       12345
@@ -304,6 +306,68 @@ static const s16 sEggShardVelocities[][2] =
     {Q_8_8(2.5),        Q_8_8(-7.5)},
 };
 
+bool32 IsManaphyQuestEgg(struct Pokemon *mon)
+{
+    return GetMonData(mon, MON_DATA_IS_EGG)
+        && GetMonData(mon, MON_DATA_SPECIES) == SPECIES_MANAPHY
+        && GetMonData(mon, MON_DATA_MODERN_FATEFUL_ENCOUNTER);
+}
+
+void Script_GiveManaphyQuestEgg(struct ScriptContext *ctx)
+{
+    struct Pokemon egg;
+    bool32 eventEgg = TRUE;
+
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+    gSpecialVar_Result = MON_CANT_GIVE;
+    if (FlagGet(FLAG_RECEIVED_MANAPHY_QUEST_EGG) || CalculatePlayerPartyCount() == PARTY_SIZE)
+        return;
+
+    CreateEgg(&egg, SPECIES_MANAPHY, FALSE);
+    SetMonData(&egg, MON_DATA_MODERN_FATEFUL_ENCOUNTER, &eventEgg);
+    gSpecialVar_Result = GiveCapturedMonToPlayer(&egg);
+    if (gSpecialVar_Result == MON_GIVEN_TO_PARTY)
+        FlagSet(FLAG_RECEIVED_MANAPHY_QUEST_EGG);
+}
+
+void TryReactManaphyEggToSurf(void)
+{
+    static const mapsec_u8_t locations[] = {
+        MAPSEC_ROUTE_119, MAPSEC_METEOR_FALLS, MAPSEC_ROUTE_120, MAPSEC_SHOAL_CAVE,
+    };
+    mapsec_u8_t section = GetCurrentRegionMapSectionId();
+    u32 location;
+
+    if (!FlagGet(FLAG_RECEIVED_MANAPHY_QUEST_EGG))
+        return;
+
+    for (location = 0; location < ARRAY_COUNT(locations); location++)
+    {
+        if (section == locations[location])
+            break;
+    }
+    if (location == ARRAY_COUNT(locations))
+        return;
+
+    u16 progress = VarGet(VAR_MANAPHY_EGG_SURF_LOCATIONS);
+    u16 locationBit = 1 << location;
+    if (progress & locationBit)
+        return;
+
+    for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
+    {
+        if (!IsManaphyQuestEgg(&gParties[B_TRAINER_PLAYER][i]))
+            continue;
+
+        progress |= locationBit;
+        VarSet(VAR_MANAPHY_EGG_SURF_LOCATIONS, progress);
+        gSpecialVar_0x8004 = i;
+        gSpecialVar_0x8005 = progress == (1 << ARRAY_COUNT(locations)) - 1;
+        ScriptContext_SetupScript(Route131_Diver_EventScript_EggReacted);
+        return;
+    }
+}
+
 static void AddHatchedMonToParty(u8 id)
 {
     enum Species species;
@@ -313,6 +377,12 @@ static void AddHatchedMonToParty(u8 id)
     enum Language language;
     metloc_u8_t metLocation;
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][id];
+
+    if (IsManaphyQuestEgg(mon))
+    {
+        SetMonData(mon, MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[SPECIES_MANAPHY].growthRate][50]);
+        GiveMonInitialMoveset(mon);
+    }
 
     bool32 isEgg = FALSE;
     SetMonData(mon, MON_DATA_IS_EGG, &isEgg);

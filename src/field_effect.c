@@ -2,6 +2,7 @@
 #include "regions.h"
 #include "data.h"
 #include "decompress.h"
+#include "egg_hatch.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "field_camera.h"
@@ -3430,6 +3431,7 @@ static void SurfFieldEffect_End(struct Task *task)
         UnlockPlayerFieldControls();
         FieldEffectActiveListRemove(FLDEFF_USE_SURF);
         DestroyTask(FindTaskIdByFunc(Task_SurfFieldEffect));
+        TryReactManaphyEggToSurf();
     }
 }
 

@@ -24,6 +24,9 @@ MeteorFalls_StevensCave_EventScript_Defeated::
 	applymovement LOCALID_METEOR_FALLS_STEVEN, Common_Movement_FacePlayer
 	waitmovement 0
 	goto_if_unset FLAG_RECEIVED_STEVEN_GOLD_BOTTLE_CAP, MeteorFalls_StevensCave_EventScript_ClaimReward
+	checkitem ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_ClaimReward
+	goto_if_unset FLAG_ENABLE_SHIP_SOUTHERN_ISLAND, MeteorFalls_StevensCave_EventScript_ClaimReward
 	msgbox MeteorFalls_StevensCave_Text_MyPredictionCameTrue, MSGBOX_DEFAULT
 	release
 	end
@@ -34,10 +37,26 @@ MeteorFalls_StevensCave_EventScript_ClaimReward::
 	end
 
 MeteorFalls_StevensCave_EventScript_GiveReward::
+	call_if_unset FLAG_RECEIVED_STEVEN_GOLD_BOTTLE_CAP, MeteorFalls_StevensCave_EventScript_GiveGoldBottleCap
+	checkitem ITEM_EON_TICKET
+	call_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_GiveEonTicket
+	checkitem ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_RewardBagFull
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
+	goto_if_unset FLAG_RECEIVED_STEVEN_GOLD_BOTTLE_CAP, MeteorFalls_StevensCave_EventScript_RewardBagFull
+	return
+
+MeteorFalls_StevensCave_EventScript_GiveGoldBottleCap:
 	msgbox MeteorFalls_StevensCave_Text_Reward, MSGBOX_DEFAULT
 	giveitem ITEM_GOLD_BOTTLE_CAP
-	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_RewardBagFull
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setflag FLAG_RECEIVED_STEVEN_GOLD_BOTTLE_CAP
+	return
+
+MeteorFalls_StevensCave_EventScript_GiveEonTicket:
+	giveitem ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	msgbox MeteorFalls_StevensCave_Text_EonTicket, MSGBOX_DEFAULT
 	return
 
 MeteorFalls_StevensCave_EventScript_RewardBagFull::
@@ -80,4 +99,9 @@ MeteorFalls_StevensCave_Text_Reward:
 MeteorFalls_StevensCave_Text_RewardBagFull:
 	.string "Sua Bolsa está cheia. Abra espaço\n"
 	.string "e volte pra buscar seu prêmio.$"
+
+MeteorFalls_StevensCave_Text_EonTicket:
+	.string "STEVEN: Mostre esse bilhete no\n"
+	.string "porto de Lilycove. O navio leva\l"
+	.string "você à Ilha do Sul.$"
 
