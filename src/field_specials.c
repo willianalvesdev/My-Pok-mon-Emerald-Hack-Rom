@@ -2406,7 +2406,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_VITAMIN_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 7;
+        task->tNumItems = 8;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2426,7 +2426,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BERRY_POWDER_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 12;
+        task->tNumItems = 13;
         task->tLeft = 15;
         task->tTop = 1;
         task->tWidth = 14;
@@ -2567,6 +2567,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("ZINC{CLEAR_TO 100}1BP"),
         COMPOUND_STRING("CARBOS{CLEAR_TO 100}1BP"),
         COMPOUND_STRING("HP UP{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("PP MAX{CLEAR_TO 100}1BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_HOLD_ITEM_VENDOR] =
@@ -2595,6 +2596,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("ZINC{CLEAR_TO 99}{FONT_SMALL}1,000"),
         COMPOUND_STRING("HP UP{CLEAR_TO 99}{FONT_SMALL}1,000"),
         COMPOUND_STRING("PP UP{CLEAR_TO 99}{FONT_SMALL}3,000"),
+        COMPOUND_STRING("PP MAX{CLEAR_TO 99}{FONT_SMALL}1,000"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_RECEPTIONIST] =

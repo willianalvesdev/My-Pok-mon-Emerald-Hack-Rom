@@ -399,14 +399,14 @@ const u8 gText_PkmnSkills[] = _("STATUS DO");
 const u8 gText_BattleMoves[] = _("GOLPES DE");
 const u8 gText_ContestMoves[] = _("GOLPES DE");
 const u8 gText_Info[] = _("INFO");
-const u8 gText_EggWillTakeALongTime[] = _("Parece que esse ovo vai demorar\n"
+const u8 gText_EggWillTakeALongTime[] = _("Parece que vai demorar\n"
         "bastante para chocar.");
-const u8 gText_EggWillTakeSomeTime[] = _("Oque será que vai nascer? Ainda vai\n"
-        "levar um tempo.");
-const u8 gText_EggWillHatchSoon[] = _("Ele se mexe de vez em quando. Deve\n"
-        "chocar logo.");
-const u8 gText_EggAboutToHatch[] = _("Está fazendo barulho. Vai chocar a\n"
-        "qualquer momento!");
+const u8 gText_EggWillTakeSomeTime[] = _("O que será que vai nascer?\n"
+        "Ainda vai levar um tempo.");
+const u8 gText_EggWillHatchSoon[] = _("Ele se mexe de vez em\n"
+        "quando. Deve chocar logo.");
+const u8 gText_EggAboutToHatch[] = _("Faz barulho. Vai chocar\n"
+        "a qualquer momento!");
 const u8 gText_HMMovesCantBeForgotten2[] = _("Não pode esquecer golpes de HM agora.");
 const u8 gText_XNatureMetAtYZ[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "Encontrado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n"
@@ -427,16 +427,18 @@ const u8 gText_XNatureMetSomewhereAt[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DY
         "met somewhere at {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
 const u8 gText_XNatureHatchedSomewhereAt[] = _("{DYNAMIC 6}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\n"
         "hatched somewhere at {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
-const u8 gText_OddEggFoundByCouple[] = _("Um ovo Pokémon estranho encontrado\n"
-        "pelo casal do Day Care.");
-const u8 gText_PeculiarEggNicePlace[] = _("Um ovo Pokémon diferente recebido\n"
-        "num lugar agradável.");
-const u8 gText_PeculiarEggTrade[] = _("Um ovo Pokémon diferente recebido\n"
-        "numa troca.");
-const u8 gText_EggFromHotSprings[] = _("Um ovo Pokémon recebido nas águas\n"
-        "quentes.");
-const u8 gText_EggFromTraveler[] = _("Um ovo Pokémon estranho recebido de\n"
-        "um viajante.");
+const u8 gText_OddEggFoundByCouple[] = _("Um ovo Pokémon estranho\n"
+        "que o casal do Day Care\n"
+        "encontrou.");
+const u8 gText_PeculiarEggNicePlace[] = _("Um ovo Pokémon diferente\n"
+        "recebido num lugar\n"
+        "agradável.");
+const u8 gText_PeculiarEggTrade[] = _("Um ovo Pokémon diferente\n"
+        "recebido numa troca.");
+const u8 gText_EggFromHotSprings[] = _("Um ovo Pokémon recebido\n"
+        "nas águas quentes.");
+const u8 gText_EggFromTraveler[] = _("Um ovo Pokémon estranho\n"
+        "recebido de um viajante.");
 const u8 gText_ApostropheSBase[] = _("- BASE");
 const u8 gText_OkayToDeleteFromRegistry[] = _("Pode excluir {STR_VAR_1} do\n"
         "registro?");

@@ -49,7 +49,8 @@ CeruleanCity_House5_EventScript_ChooseExchangeItem::
 	case 8, CeruleanCity_House5_EventScript_Zinc
 	case 9, CeruleanCity_House5_EventScript_HPUp
 	case 10, CeruleanCity_House5_EventScript_PPUp
-	case 11, CeruleanCity_House5_EventScript_ExitMenu
+	case 11, CeruleanCity_House5_EventScript_PPMax
+	case 12, CeruleanCity_House5_EventScript_ExitMenu
 	case 127, CeruleanCity_House5_EventScript_ExitMenu
 	end
 
@@ -129,6 +130,12 @@ CeruleanCity_House5_EventScript_PPUp::
 	setvar VAR_0x8009, 3000
 	goto CeruleanCity_House5_EventScript_ExchangePowderForItem
 	end
+
+CeruleanCity_House5_EventScript_PPMax::
+	bufferitemname STR_VAR_1, ITEM_PP_MAX
+	setvar VAR_0x8008, ITEM_PP_MAX
+	setvar VAR_0x8009, 1000
+	goto CeruleanCity_House5_EventScript_ExchangePowderForItem
 
 CeruleanCity_House5_EventScript_ExitMenu::
 	msgbox CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder

@@ -31,6 +31,7 @@ static const enum Item sFrontierExchangeCorner_Vitamins[] =
     ITEM_ZINC,
     ITEM_CARBOS,
     ITEM_HP_UP,
+    ITEM_PP_MAX,
     ITEM_LIST_END
 };
 
@@ -81,6 +82,7 @@ static const u8 *const sFrontierExchangeCorner_VitaminsDescriptions[] =
     BattleFrontier_ExchangeServiceCorner_Text_ZincDesc,
     BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc,
     BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc,
+    COMPOUND_STRING("Eleva os PP de um golpe ao limite."),
     gText_Exit
 };
 

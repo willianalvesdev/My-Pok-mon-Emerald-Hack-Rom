@@ -131,6 +131,7 @@ SlateportCity_Pokemart_EnergyGuru:
 	.2byte ITEM_ZINC
 	.2byte ITEM_CALCIUM
 	.2byte ITEM_HP_UP
+	.2byte ITEM_PP_MAX
 	pokemartlistend
 
 SlateportCity_EventScript_EffortRibbonWoman::
@@ -771,7 +772,8 @@ SlateportCity_EventScript_ChooseBerryPowderItem::
 	case 8, SlateportCity_EventScript_Zinc
 	case 9, SlateportCity_EventScript_HPUp
 	case 10, SlateportCity_EventScript_PPUp
-	case 11, SlateportCity_EventScript_CancelPowderItemSelect
+	case 11, SlateportCity_EventScript_PPMax
+	case 12, SlateportCity_EventScript_CancelPowderItemSelect
 	case MULTI_B_PRESSED, SlateportCity_EventScript_CancelPowderItemSelect
 	end
 
@@ -851,6 +853,12 @@ SlateportCity_EventScript_PPUp::
 	setvar VAR_0x8009, 3000
 	goto SlateportCity_EventScript_TryBuyBerryPowderItem
 	end
+
+SlateportCity_EventScript_PPMax::
+	bufferitemname STR_VAR_1, ITEM_PP_MAX
+	setvar VAR_0x8008, ITEM_PP_MAX
+	setvar VAR_0x8009, 1000
+	goto SlateportCity_EventScript_TryBuyBerryPowderItem
 
 SlateportCity_EventScript_CancelPowderItemSelect::
 	msgbox SlateportCity_Text_ComeBackToTradeBerryPowder, MSGBOX_DEFAULT
