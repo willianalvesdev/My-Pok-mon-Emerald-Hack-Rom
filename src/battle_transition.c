@@ -116,6 +116,7 @@ static void Task_Magma(u8);
 static void Task_Regice(u8);
 static void Task_Registeel(u8);
 static void Task_Regirock(u8);
+static void Task_Regigigas(u8);
 static void Task_Kyogre(u8);
 static void Task_Groudon(u8);
 static void Task_Rayquaza(u8);
@@ -164,6 +165,8 @@ static bool8 Regi_Init(struct Task *);
 static bool8 Regice_SetGfx(struct Task *);
 static bool8 Registeel_SetGfx(struct Task *);
 static bool8 Regirock_SetGfx(struct Task *);
+static bool8 Regigigas_Init(struct Task *);
+static bool8 Regigigas_SetGfx(struct Task *);
 static bool8 WeatherTrio_BgFadeBlack(struct Task *);
 static bool8 WeatherTrio_WaitFade(struct Task *);
 static bool8 Kyogre_Init(struct Task *);
@@ -313,6 +316,9 @@ static const u16 sRegirock_Palette[] = INCGFX_U16("graphics/battle_transitions/r
 static const u32 sRegice_Tilemap[] = INCBIN_U32("graphics/battle_transitions/regice.bin");
 static const u32 sRegisteel_Tilemap[] = INCBIN_U32("graphics/battle_transitions/registeel.bin");
 static const u32 sRegirock_Tilemap[] = INCBIN_U32("graphics/battle_transitions/regirock.bin");
+static const u32 sRegigigas_Tileset[] = INCGFX_U32("graphics/battle_transitions/regigigas.png", ".4bpp");
+static const u16 sRegigigas_Palette[] = INCGFX_U16("graphics/battle_transitions/regigigas.pal", ".gbapal");
+static const u32 sRegigigas_Tilemap[] = INCBIN_U32("graphics/battle_transitions/regigigas.bin");
 static const u16 sUnused_Palette[] = INCGFX_U16("graphics/battle_transitions/unused.pal", ".gbapal");
 static const u32 sKyogre_Tileset[] = INCGFX_U32("graphics/battle_transitions/kyogre.png", ".4bpp.smol");
 static const u32 sKyogre_Tilemap[] = INCGFX_U32("graphics/battle_transitions/kyogre.bin", ".smolTM");
@@ -383,6 +389,7 @@ static const TaskFunc sTasks_Main[B_TRANSITION_COUNT] =
     [B_TRANSITION_FRONTIER_CIRCLES_CROSS_IN_SEQ] = Task_FrontierCirclesCrossInSeq,
     [B_TRANSITION_FRONTIER_CIRCLES_ASYMMETRIC_SPIRAL_IN_SEQ] = Task_FrontierCirclesAsymmetricSpiralInSeq,
     [B_TRANSITION_FRONTIER_CIRCLES_SYMMETRIC_SPIRAL_IN_SEQ] = Task_FrontierCirclesSymmetricSpiralInSeq,
+    [B_TRANSITION_REGIGIGAS] = Task_Regigigas,
 };
 
 static const TransitionStateFunc sTaskHandlers[] =
@@ -468,6 +475,16 @@ static const TransitionStateFunc sRegirock_Funcs[] =
 {
     Regi_Init,
     Regirock_SetGfx,
+    PatternWeave_Blend1,
+    PatternWeave_Blend2,
+    PatternWeave_FinishAppear,
+    PatternWeave_CircularMask
+};
+
+static const TransitionStateFunc sRegigigas_Funcs[] =
+{
+    Regigigas_Init,
+    Regigigas_SetGfx,
     PatternWeave_Blend1,
     PatternWeave_Blend2,
     PatternWeave_FinishAppear,
@@ -1297,8 +1314,8 @@ static void HBlankCB_Shuffle(void)
 
 //------------------------------------------------------------------------
 // B_TRANSITION_BIG_POKEBALL, B_TRANSITION_AQUA, B_TRANSITION_MAGMA,
-// B_TRANSITION_REGICE, B_TRANSITION_REGISTEEL, B_TRANSITION_REGIROCK
-// and B_TRANSITION_KYOGRE.
+// B_TRANSITION_REGICE, B_TRANSITION_REGISTEEL, B_TRANSITION_REGIROCK,
+// B_TRANSITION_REGIGIGAS and B_TRANSITION_KYOGRE.
 //
 // With the exception of B_TRANSITION_KYOGRE, all of the above transitions
 // use the same weave effect (see the PatternWeave functions).
@@ -1346,6 +1363,11 @@ static void Task_Registeel(u8 taskId)
 static void Task_Regirock(u8 taskId)
 {
     while (sRegirock_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
+}
+
+static void Task_Regigigas(u8 taskId)
+{
+    while (sRegigigas_Funcs[gTasks[taskId].tState](&gTasks[taskId]));
 }
 
 static void Task_Kyogre(u8 taskId)
@@ -1408,7 +1430,7 @@ static bool8 Magma_Init(struct Task *task)
     return FALSE;
 }
 
-static bool8 Regi_Init(struct Task *task)
+static bool8 Regi_InitWithTileset(struct Task *task, const u32 *graphics, u32 size)
 {
     u16 *tilemap, *tileset;
 
@@ -1416,10 +1438,20 @@ static bool8 Regi_Init(struct Task *task)
     InitPatternWeaveTransition(task);
     GetBg0TilesDst(&tilemap, &tileset);
     CpuFill16(0, tilemap, BG_SCREEN_SIZE);
-    CpuCopy16(sRegis_Tileset, tileset, 0x2000);
+    CpuCopy16(graphics, tileset, size);
 
     task->tState++;
     return FALSE;
+}
+
+static bool8 Regi_Init(struct Task *task)
+{
+    return Regi_InitWithTileset(task, sRegis_Tileset, 0x2000);
+}
+
+static bool8 Regigigas_Init(struct Task *task)
+{
+    return Regi_InitWithTileset(task, sRegigigas_Tileset, sizeof(sRegigigas_Tileset));
 }
 
 static bool8 BigPokeball_Init(struct Task *task)
@@ -1480,43 +1512,37 @@ static bool8 Magma_SetGfx(struct Task *task)
     return FALSE;
 }
 
-static bool8 Regice_SetGfx(struct Task *task)
+static bool8 Regi_SetGfx(struct Task *task, const u16 *palette, const u32 *pattern)
 {
     u16 *tilemap, *tileset;
 
     GetBg0TilesDst(&tilemap, &tileset);
-    LoadPalette(sRegice_Palette, BG_PLTT_ID(15), sizeof(sRegice_Palette));
-    CpuCopy16(sRegice_Tilemap, tilemap, 0x500);
+    LoadPalette(palette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+    CpuCopy16(pattern, tilemap, 0x500);
     SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
 
     task->tState++;
     return FALSE;
+}
+
+static bool8 Regice_SetGfx(struct Task *task)
+{
+    return Regi_SetGfx(task, sRegice_Palette, sRegice_Tilemap);
 }
 
 static bool8 Registeel_SetGfx(struct Task *task)
 {
-    u16 *tilemap, *tileset;
-
-    GetBg0TilesDst(&tilemap, &tileset);
-    LoadPalette(sRegisteel_Palette, BG_PLTT_ID(15), sizeof(sRegisteel_Palette));
-    CpuCopy16(sRegisteel_Tilemap, tilemap, 0x500);
-    SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
-
-    task->tState++;
-    return FALSE;
+    return Regi_SetGfx(task, sRegisteel_Palette, sRegisteel_Tilemap);
 }
 
 static bool8 Regirock_SetGfx(struct Task *task)
 {
-    u16 *tilemap, *tileset;
+    return Regi_SetGfx(task, sRegirock_Palette, sRegirock_Tilemap);
+}
 
-    GetBg0TilesDst(&tilemap, &tileset);
-    LoadPalette(sRegirock_Palette, BG_PLTT_ID(15), sizeof(sRegirock_Palette));
-    CpuCopy16(sRegirock_Tilemap, tilemap, 0x500);
-    SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
-
-    task->tState++;
-    return FALSE;
+static bool8 Regigigas_SetGfx(struct Task *task)
+{
+    return Regi_SetGfx(task, sRegigigas_Palette, sRegigigas_Tilemap);
 }
 
 #define tTimer data[1]

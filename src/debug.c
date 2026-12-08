@@ -3322,6 +3322,7 @@ static void DebugSelectionStep_UpdateGigantamaxFactor(u8 taskId, u8 digits, u32 
     DebugSelectionStep_PrintGenericBooleanInput(taskId, COMPOUND_STRING("Gmax Factor:"));
 }
 
+#if B_TERASTALLIZATION_ENABLED
 static void DebugSelectionStep_UpdateTeraType(u8 taskId, u8 digits, u32 min, u32 max)
 {
     if (gTasks[taskId].tInput == TYPE_MYSTERY)
@@ -3337,6 +3338,7 @@ static void DebugSelectionStep_UpdateTeraType(u8 taskId, u8 digits, u32 min, u32
     StringCopy(gStringVar3, COMPOUND_STRING(""));
     DebugNativeStep_PrintWindowSelection(taskId);
 }
+#endif
 
 static const struct DebugSelectionStep sGenderSelectionStep = {
     .stepUpdate = DebugSelectionStep_UpdateGender,
@@ -3405,6 +3407,7 @@ static const struct DebugSelectionStep sGigantamaxFactorSelectionStep = {
     .digits = 1,
 };
 
+#if B_TERASTALLIZATION_ENABLED
 static const struct DebugSelectionStep sTeraTypeSelectionStep = {
     .stepUpdate = DebugSelectionStep_UpdateTeraType,
     .stepConfirm = DebugSelectionStep_GenericInputConfirm,
@@ -3412,6 +3415,7 @@ static const struct DebugSelectionStep sTeraTypeSelectionStep = {
     .maxValue = NUMBER_OF_MON_TYPES - 1,
     .digits = 2,
 };
+#endif
 
 static bool32 DebugSelection_GiveComplexPokemon_OnComplete(u8 taskId)
 {
@@ -3452,7 +3456,9 @@ static bool32 DebugSelection_GiveComplexPokemon_OnComplete(u8 taskId)
 
     SetMonData(&mon, MON_DATA_DYNAMAX_LEVEL, &monData[22]);
     SetMonData(&mon, MON_DATA_GIGANTAMAX_FACTOR, &monData[23]);
+#if B_TERASTALLIZATION_ENABLED
     SetMonData(&mon, MON_DATA_TERA_TYPE, &monData[24]);
+#endif
 
     CalculateMonStats(&mon);
     GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
@@ -3476,9 +3482,11 @@ static const struct DebugSelection sComplexPokemonSelection = {
         &sEVsSelectionStep,
         &sDynamaxLevelSelectionStep,
         &sGigantamaxFactorSelectionStep,
+#if B_TERASTALLIZATION_ENABLED
         &sTeraTypeSelectionStep,
+#endif
     },
-    .maxSteps = 12,
+    .maxSteps = 11 + B_TERASTALLIZATION_ENABLED,
 };
 
 static bool32 DebugSelection_GiveEggPokemon_OnComplete(u8 taskId)

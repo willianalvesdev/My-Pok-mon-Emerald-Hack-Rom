@@ -6,6 +6,8 @@
 #include "text.h"
 #include "event_data.h"
 #include "malloc.h"
+#include "money.h"
+#include "script.h"
 #include "secret_base.h"
 #include "item_menu.h"
 #include "party_menu.h"
@@ -42,8 +44,12 @@ EWRAM_DATA struct BagPocket gBagPockets[POCKETS_COUNT] = {0};
 #include "data/pokemon/item_effects.h"
 #include "data/items.h"
 
-#define UNPACK_TM_ITEM_ID(_tm) [CAT(ENUM_TM_HM_, _tm) + 1] = { CAT(ITEM_TM_, _tm), CAT(MOVE_, _tm) },
-#define UNPACK_HM_ITEM_ID(_hm) [CAT(ENUM_TM_HM_, _hm) + 1] = { CAT(ITEM_HM_, _hm), CAT(MOVE_, _hm) },
+STATIC_ASSERT(BAG_POKEBALLS_COUNT >= POKEBALL_COUNT, AllPokeBallsFitInBag);
+STATIC_ASSERT(BAG_BERRIES_COUNT >= NUM_BERRIES, AllBerriesFitInBag);
+STATIC_ASSERT(NUM_HIDDEN_MACHINES == 8, EightSlotsForHMs);
+
+#define UNPACK_TM_ITEM_ID(_tm) [CAT(ENUM_TM_, _tm) + 1] = { CAT(ITEM_TM_, _tm), CAT(MOVE_, _tm) },
+#define UNPACK_HM_ITEM_ID(_hm) [CAT(ENUM_HM_, _hm) + 1] = { CAT(ITEM_HM_, _hm), CAT(MOVE_, _hm) },
 
 const struct TmHmIndexKey gTMHMItemMoveIds[NUM_ALL_MACHINES + 1] =
 {
@@ -93,6 +99,10 @@ static inline void NONNULL BagPocket_SetSlotDataPC(struct BagPocket *pocket, u32
 
 struct ItemSlot NONNULL BagPocket_GetSlotData(struct BagPocket *pocket, u32 pocketPos)
 {
+    enum Item itemId = pocket->itemSlots[pocketPos].itemId;
+    if (itemId < ITEMS_COUNT && gItemsInfo[itemId].pocket == POCKET_DUMMY)
+        return (struct ItemSlot) {0};
+
     switch (pocket->id)
     {
     case POCKET_ITEMS:
@@ -366,6 +376,75 @@ bool32 AddBagItem(enum Item itemId, u16 count)
     return BagPocket_AddItem(&gBagPockets[GetItemPocket(itemId)], itemId, count);
 }
 
+bool32 ConvertBagTM(enum Item item, bool32 checkOnly)
+{
+    struct BagPocket *pocket = &gBagPockets[POCKET_TM_HM];
+    bool32 damaged = IsDamagedTM(item);
+    enum Item other = damaged ? ITEM_TM01 + item - ITEM_DAMAGED_TM_FIRST
+                              : ITEM_DAMAGED_TM_FIRST + item - ITEM_TM01;
+    u32 from = pocket->capacity, to = pocket->capacity, empty = pocket->capacity;
+    u16 fromCount = 0, toCount = 0;
+
+    if ((!damaged && (item < ITEM_TM01 || item > ITEM_TM100))
+     || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE
+     || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG))
+        return FALSE;
+
+    if (!damaged && BagPocket_CheckHasItem(pocket, item, 2))
+        return checkOnly || RemoveBagItem(item, 1);
+
+    for (u32 i = 0; i < pocket->capacity; i++)
+    {
+        struct ItemSlot slot = BagPocket_GetSlotData(pocket, i);
+        if (slot.itemId == item)
+        {
+            from = i;
+            fromCount = slot.quantity;
+        }
+        else if (slot.itemId == other)
+        {
+            to = i;
+            toCount = slot.quantity;
+        }
+        else if (slot.itemId == ITEM_NONE && empty == pocket->capacity)
+            empty = i;
+    }
+
+    if (!fromCount || toCount >= MAX_BAG_ITEM_CAPACITY)
+        return FALSE;
+    if (to == pocket->capacity)
+        to = fromCount == 1 ? from : empty;
+    if (to == pocket->capacity)
+        return FALSE;
+    if (!checkOnly)
+    {
+        if (to != from)
+            BagPocket_SetSlotItemIdAndCount(pocket, from, item, fromCount - 1);
+        BagPocket_SetSlotItemIdAndCount(pocket, to, other, toCount + 1);
+    }
+    return TRUE;
+}
+
+void Script_RepairDamagedTM(struct ScriptContext *ctx)
+{
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+    gSpecialVar_Result = 0;
+    if (!IsDamagedTM(gSpecialVar_ItemId))
+        return;
+    if (!IsEnoughMoney(&gSaveBlock1Ptr->money, 2000))
+    {
+        gSpecialVar_Result = 2;
+        return;
+    }
+    if (!ConvertBagTM(gSpecialVar_ItemId, FALSE))
+    {
+        gSpecialVar_Result = 3;
+        return;
+    }
+    RemoveMoney(&gSaveBlock1Ptr->money, 2000);
+    gSpecialVar_Result = 1;
+}
+
 static bool32 NONNULL BagPocket_RemoveItem(struct BagPocket *pocket, enum Item itemId, u16 count)
 {
     u32 itemLookupIndex, itemRemoveIndex = 0, totalQuantity = 0;
@@ -469,6 +548,9 @@ bool32 CheckPCHasItem(enum Item itemId, u16 count)
 
 bool32 AddPCItem(enum Item itemId, u16 count)
 {
+    if (GetItemPocket(itemId) == POCKET_DUMMY)
+        return FALSE;
+
     struct BagPocket dummyPocket = DUMMY_PC_BAG_POCKET;
     return BagPocket_AddItem(&dummyPocket, itemId, count);
 }
@@ -807,6 +889,9 @@ static enum Item SanitizeBagItemId(enum Item itemId)
     {
         return ITEM_NONE;
     }
+
+    if (GetItemPocket(itemId) == POCKET_DUMMY)
+        return ITEM_NONE;
 
     assertf(GetItemPocket(itemId) < POCKETS_COUNT, "invalid bag item pocket: %S", gItemsInfo[itemId].name)
     {

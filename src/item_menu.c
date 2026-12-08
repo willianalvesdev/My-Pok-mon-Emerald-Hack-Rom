@@ -390,6 +390,7 @@ static const TaskFunc sContextMenuFuncs[] =
     [ITEMMENULOCATION_PCBOX]                    = Task_ItemContext_GiveToPC,
     [ITEMMENULOCATION_BERRY_TREE_MULCH]         = Task_FadeAndCloseBagMenuIfMulch,
     [ITEMMENULOCATION_RAIDEND]                  = Task_ItemContext_Normal,
+    [ITEMMENULOCATION_TM_REPAIR]                = Task_FadeAndCloseBagMenu,
 };
 
 static const struct YesNoFuncTable sYesNoTossFunctions = {ConfirmToss, CancelToss};
@@ -615,6 +616,16 @@ void CB2_ChooseBerry(void)
     GoToBagMenu(ITEMMENULOCATION_BERRY_TREE, POCKET_BERRIES, CB2_ReturnToFieldContinueScript);
 }
 
+static void CB2_ChooseTMForRepair(void)
+{
+    GoToBagMenu(ITEMMENULOCATION_TM_REPAIR, POCKET_TM_HM, CB2_ReturnToFieldContinueScript);
+}
+
+void Bag_ChooseTMForRepair(void)
+{
+    SetMainCallback2(CB2_ChooseTMForRepair);
+}
+
 // Choosing mulch to use
 void CB2_ChooseMulch(void)
 {
@@ -680,7 +691,8 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
         if (gBagPosition.location == ITEMMENULOCATION_BERRY_TREE
          || gBagPosition.location == ITEMMENULOCATION_BERRY_BLENDER_CRUSH
          || gBagPosition.location == ITEMMENULOCATION_BERRY_TREE_MULCH
-         || gBagPosition.location == ITEMMENULOCATION_RAIDEND)
+         || gBagPosition.location == ITEMMENULOCATION_RAIDEND
+         || gBagPosition.location == ITEMMENULOCATION_TM_REPAIR)
             gBagMenu->pocketSwitchDisabled = TRUE;
         gBagMenu->newScreenCallback = NULL;
         gBagMenu->toSwapPos = NOT_SWAPPING;
@@ -951,7 +963,8 @@ static void GetItemNameFromPocket(u8 *dest, enum Item itemId)
     {
     case POCKET_TM_HM:
     case POCKET_HMS:
-        end = StringCopy(gStringVar2, GetMoveName(ItemIdToBattleMoveId(itemId)));
+        end = StringCopy(gStringVar2, IsDamagedTM(itemId) ? COMPOUND_STRING("Danificada")
+                                                        : GetMoveName(ItemIdToBattleMoveId(itemId)));
         PrependFontIdToFit(gStringVar2, end, FONT_NARROW, NUM_TECHNICAL_MACHINES >= 100 ? 60 : 65);
         if (GetItemTMHMIndex(itemId) > NUM_TECHNICAL_MACHINES)
         {
@@ -961,8 +974,8 @@ static void GetItemNameFromPocket(u8 *dest, enum Item itemId)
         }
         else
         {
-            // Get TM number
-            ConvertIntToDecimalStringN(gStringVar1, itemId - ITEM_TM01 + 1, STR_CONV_MODE_LEADING_ZEROS, NUM_TECHNICAL_MACHINES >= 100 ? 3 : 2);
+            enum Item tm = IsDamagedTM(itemId) ? ITEM_TM01 + itemId - ITEM_DAMAGED_TM_FIRST : itemId;
+            ConvertIntToDecimalStringN(gStringVar1, tm - ITEM_TM01 + 1, STR_CONV_MODE_LEADING_ZEROS, NUM_TECHNICAL_MACHINES >= 100 ? 3 : 2);
             StringExpandPlaceholders(dest, gText_NumberItem_TMBerry);
         }
         break;
@@ -1042,7 +1055,18 @@ static void PrintItemDescription(int itemIndex)
     const u8 *str;
     if (itemIndex != LIST_CANCEL)
     {
-        str = GetItemDescription(GetBagItemId(gBagPosition.pocket, itemIndex));
+        enum Item item = GetBagItemId(gBagPosition.pocket, itemIndex);
+        if (IsDamagedTM(item))
+        {
+            enum Item original = ITEM_TM01 + item - ITEM_DAMAGED_TM_FIRST;
+            StringCopy(gStringVar1, GetMoveName(GetItemTMHMMoveId(original)));
+            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("TM {STR_VAR_1}\nDanificada."));
+            str = gStringVar4;
+        }
+        else
+        {
+            str = GetItemDescription(item);
+        }
     }
     else
     {
@@ -2702,7 +2726,7 @@ static void PrintTMHMMoveData(enum Item itemId)
     const u8 *text;
 
     FillWindowPixelBuffer(WIN_TMHM_INFO, PIXEL_FILL(0));
-    if (itemId == ITEM_NONE)
+    if (itemId == ITEM_NONE || IsDamagedTM(itemId))
     {
         for (i = 0; i < 4; i++)
             BagMenu_Print(WIN_TMHM_INFO, FONT_NORMAL, gText_ThreeDashes, 7, i * 12, 0, 0, TEXT_SKIP_DRAW, COLORID_TMHM_INFO);

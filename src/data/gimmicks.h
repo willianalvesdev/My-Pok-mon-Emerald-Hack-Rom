@@ -49,6 +49,7 @@ const struct GimmickInfo gGimmicksInfo[GIMMICKS_COUNT] =
         .attackerSlideType = TRAINER_SLIDE_ATTACKER_DYNAMAX,
         .opponentSlideType = TRAINER_SLIDE_OPPONENT_DYNAMAX,
     },
+#if B_TERASTALLIZATION_ENABLED || TESTING
     [GIMMICK_TERA] =
     {
         .triggerSheet = &sSpriteSheet_TeraTrigger,
@@ -60,5 +61,6 @@ const struct GimmickInfo gGimmicksInfo[GIMMICKS_COUNT] =
         .ActivateGimmick = ActivateTera,
         .attackerSlideType = TRAINER_SLIDE_ATTACKER_TERA,
         .opponentSlideType = TRAINER_SLIDE_OPPONENT_TERA,
-    }
+    },
+#endif
 };

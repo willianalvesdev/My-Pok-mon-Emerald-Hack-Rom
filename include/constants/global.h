@@ -122,9 +122,9 @@ enum Language
 // Bag constants
 #define BAG_ITEMS_COUNT 30
 #define BAG_KEYITEMS_COUNT 30
-#define BAG_POKEBALLS_COUNT 25 // One stack for each Poké Ball from Generations I–IV.
-#define BAG_TMHM_COUNT 64
-#define BAG_BERRIES_COUNT 46
+#define BAG_POKEBALLS_COUNT 28
+#define BAG_TMHM_COUNT 100
+#define BAG_BERRIES_COUNT 68
 
 // Number of facilities for Ranking Hall.
 // 7 facilities for single mode + tower double mode + tower multi mode.

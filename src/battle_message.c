@@ -1469,9 +1469,9 @@ const u8 gText_PkmnIsEvolving[] = _("Oque? {STR_VAR_1} está evoluindo!");
 const u8 gText_CongratsPkmnEvolved[] = _("Parabéns! Seu {STR_VAR_1} evoluiu para {STR_VAR_2}!{WAIT_SE}\p");
 const u8 gText_PkmnStoppedEvolving[] = _("Ha? {STR_VAR_1} parou de evoluir!\p");
 const u8 gText_EllipsisQuestionMark[] = _("……?\p");
-const u8 gText_WhatWillPkmnDo[] = _("Oque {B_BUFF1} vai fazer?");
-const u8 gText_WhatWillPkmnDo2[] = _("Oque {B_PLAYER_NAME} vai fazer?");
-const u8 gText_WhatWillWallyDo[] = _("Oque Wally vai fazer?");
+const u8 gText_WhatWillPkmnDo[] = _("O que {B_BUFF1}\nvai fazer?");
+const u8 gText_WhatWillPkmnDo2[] = _("O que {B_PLAYER_NAME}\nvai fazer?");
+const u8 gText_WhatWillWallyDo[] = _("O que Wally\nvai fazer?");
 const u8 gText_LinkStandby[] = _("{PAUSE 16}Aguardando conexão…");
 const u8 gText_BattleMenu[] = _("Lutar{CLEAR_TO 56}Bolsa\n"
         "Pokémon{CLEAR_TO 56}Fugir");

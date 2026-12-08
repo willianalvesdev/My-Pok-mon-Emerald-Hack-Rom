@@ -48,7 +48,7 @@ void HealPlayerParty(void)
         HealPlayerBoxes();
 
     // Recharge Tera Orb, if possible.
-    if (!IsTeraOrbCharged() && CheckBagHasItem(ITEM_TERA_ORB, 1))
+    if (B_TERASTALLIZATION_ENABLED && !IsTeraOrbCharged() && CheckBagHasItem(ITEM_TERA_ORB, 1))
         FlagSet(B_FLAG_TERA_ORB_CHARGED);
 }
 
@@ -398,6 +398,46 @@ u32 ScriptGiveMon(enum Species species, u8 level, enum Item item)
     }
 
     return GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
+}
+
+static const enum Species sContestPikachuRewards[CONTEST_CATEGORIES_COUNT] =
+{
+    [CONTEST_CATEGORY_COOL] = SPECIES_PIKACHU_ROCK_STAR,
+    [CONTEST_CATEGORY_BEAUTY] = SPECIES_PIKACHU_BELLE,
+    [CONTEST_CATEGORY_CUTE] = SPECIES_PIKACHU_POP_STAR,
+    [CONTEST_CATEGORY_SMART] = SPECIES_PIKACHU_PHD,
+    [CONTEST_CATEGORY_TOUGH] = SPECIES_PIKACHU_LIBRE,
+};
+
+// The lower bits track wins. The upper bits track which prizes were delivered.
+STATIC_ASSERT(2 * CONTEST_CATEGORIES_COUNT <= 16, ContestRewardsFitSaveVar);
+
+void Script_EarnContestPikachu(struct ScriptContext *ctx)
+{
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+    u32 category = VarGet(VAR_CONTEST_CATEGORY);
+    if (category < ARRAY_COUNT(sContestPikachuRewards))
+        VarSet(VAR_CONTEST_PIKACHU_REWARDS, VarGet(VAR_CONTEST_PIKACHU_REWARDS) | (1 << category));
+}
+
+void Script_ClaimContestPikachu(struct ScriptContext *ctx)
+{
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+    u16 rewards = VarGet(VAR_CONTEST_PIKACHU_REWARDS);
+    gSpecialVar_Result = MON_CANT_GIVE + 1;
+
+    for (u32 category = 0; category < ARRAY_COUNT(sContestPikachuRewards); category++)
+    {
+        u16 earned = 1 << category;
+        u16 claimed = earned << CONTEST_CATEGORIES_COUNT;
+        if (!(rewards & earned) || (rewards & claimed))
+            continue;
+
+        gSpecialVar_Result = ScriptGiveMon(sContestPikachuRewards[category], 20, ITEM_NONE);
+        if (gSpecialVar_Result != MON_CANT_GIVE)
+            VarSet(VAR_CONTEST_PIKACHU_REWARDS, rewards | claimed);
+        return;
+    }
 }
 
 #define PARSE_FLAG(n, default_) (flags & (1 << (n))) ? VarGet(ScriptReadHalfword(ctx)) : (default_)

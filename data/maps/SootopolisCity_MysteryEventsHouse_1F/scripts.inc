@@ -1,5 +1,15 @@
 SootopolisCity_MysteryEventsHouse_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SootopolisCity_MysteryEventsHouse_1F_SetStairs
 	.byte 0
+
+SootopolisCity_MysteryEventsHouse_1F_SetStairs:
+	goto_if_set FLAG_SYS_GAME_CLEAR, SootopolisCity_MysteryEventsHouse_1F_OpenStairs
+	setmaplayoutindex LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F
+	end
+
+SootopolisCity_MysteryEventsHouse_1F_OpenStairs:
+	setmaplayoutindex LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F_STAIRS_UNBLOCKED
+	end
 
 SootopolisCity_MysteryEventsHouse_1F_EventScript_OldMan::
 	lock

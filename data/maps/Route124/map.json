@@ -239,7 +239,7 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 24,
+      "x": 26,
       "y": 38,
       "elevation": 3,
       "dest_map": "MAP_ROUTE124_GOLDSMITH_HOUSE",
@@ -287,7 +287,7 @@
     },
     {
       "type": "sign",
-      "x": 27,
+      "x": 29,
       "y": 38,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",

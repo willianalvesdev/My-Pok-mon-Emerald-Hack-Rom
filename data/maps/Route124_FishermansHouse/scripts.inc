@@ -34,11 +34,11 @@ Route124_FishermansHouse_ReceivedMagikarp:
 	return
 
 Route124_FishermansHouse_Text_Offer:
-	.string "Tem um Magikarp dourado aqui! Quer\n"
-	.string "pegar a Poké Ball?$"
+	.string "Tem um Magikarp nesta Poké Ball.\n"
+	.string "Quer pegar?$"
 
 Route124_FishermansHouse_Text_ReceivedMagikarp:
-	.string "Você recebeu um Magikarp shiny!$"
+	.string "Você recebeu um Magikarp!$"
 
 Route124_FishermansHouse_Text_NoRoom:
 	.string "Não há espaço no time nem no PC.\n"

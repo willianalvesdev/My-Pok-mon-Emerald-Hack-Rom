@@ -627,8 +627,10 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_DARKRAI:
     case SPECIES_CRESSELIA:
     case SPECIES_HEATRAN:
-    case SPECIES_REGIGIGAS:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_DP_VS_LEGEND);
+        break;
+    case SPECIES_REGIGIGAS:
+        CreateBattleStartTask(B_TRANSITION_REGIGIGAS, MUS_DP_VS_LEGEND);
         break;
     case SPECIES_SHAYMIN:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_DP_VS_WILD);
@@ -2265,7 +2267,9 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
 
 static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
-    bool32 scaleForKanto = INCLUDE_KANTO && trainerNum >= KANTO_TRAINER_OFFSET && trainerNum < TRAINERS_COUNT;
+    // The seven gym teams from Brock through Sabrina already use post-League levels.
+    bool32 scaleForKanto = INCLUDE_KANTO && trainerNum >= KANTO_TRAINER_OFFSET && trainerNum < TRAINERS_COUNT
+                       && (trainerNum < TRAINER_LEADER_BROCK || trainerNum > TRAINER_LEADER_SABRINA);
     if (!GetTrainerStructFromId(trainerNum)->overrideTrainer)
     {
         CreateTrainerParty(party, GetTrainerStructFromId(trainerNum), scaleForKanto);

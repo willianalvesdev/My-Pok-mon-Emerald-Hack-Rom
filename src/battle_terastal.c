@@ -16,6 +16,7 @@
 #include "constants/abilities.h"
 #include "constants/rgb.h"
 
+#if B_TERASTALLIZATION_ENABLED || TESTING
 // Sets flags and variables upon a battler's Terastallization.
 void ActivateTera(enum BattlerId battler)
 {
@@ -41,6 +42,7 @@ void ActivateTera(enum BattlerId battler)
     else
         BattleScriptPushCursorAndCallback(BattleScript_Terastallization);
 }
+#endif
 
 // Applies palette blend and enables UI indicator after animation has played
 void ApplyBattlerVisualsForTeraAnim(enum BattlerId battler)
@@ -65,6 +67,7 @@ bool32 IsTeraOrbCharged(void)
     return FlagGet(B_FLAG_TERA_ORB_CHARGED);
 }
 
+#if B_TERASTALLIZATION_ENABLED || TESTING
 // Returns whether a battler can Terastallize.
 bool32 CanTerastallize(enum BattlerId battler)
 {
@@ -108,6 +111,7 @@ bool32 CanTerastallize(enum BattlerId battler)
     // Every check passed!
     return TRUE;
 }
+#endif
 
 // Returns a battler's Tera type.
 enum Type GetBattlerTeraType(enum BattlerId battler)

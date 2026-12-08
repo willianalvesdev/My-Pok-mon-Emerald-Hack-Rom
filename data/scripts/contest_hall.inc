@@ -2,6 +2,7 @@
 LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist::
 	lock
 	faceplayer
+	call ContestHall_EventScript_ClaimPikachu
 	goto_if_ne VAR_CONTEST_PRIZE_PICKUP, 0, LilycoveCity_ContestLobby_EventScript_PickUpPrize
 	call_if_set FLAG_RECEIVED_POKEBLOCK_CASE, LilycoveCity_ContestLobby_EventScript_ReceptionWelcome
 	call_if_unset FLAG_RECEIVED_POKEBLOCK_CASE, LilycoveCity_ContestLobby_EventScript_GivePokeblockCase
@@ -1116,6 +1117,7 @@ ContestHall_EventScript_GivePrizeIfWinner::
 
 ContestHall_EventScript_GiveContestPrizes::
 	call_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_NPC_SUPER, ContestHall_EventScript_SetSketchFlag
+	call_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_EarnPikachu
 	specialvar VAR_RESULT, HasMonWonThisContestBefore
 	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_ReceiveContestRibbon
 	goto_if_eq VAR_CONTEST_RANK, CONTEST_RANK_MASTER, ContestHall_EventScript_GiveLuxuryBall
@@ -1123,6 +1125,41 @@ ContestHall_EventScript_GiveContestPrizes::
 	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
 	releaseall
 	return
+
+ContestHall_EventScript_EarnPikachu:
+	callnative Script_EarnContestPikachu, requests_effects=1
+
+ContestHall_EventScript_ClaimPikachu:
+	callnative Script_ClaimContestPikachu, requests_effects=1
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, ContestHall_EventScript_PikachuParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, ContestHall_EventScript_PikachuPC
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, ContestHall_EventScript_PikachuNoRoom
+	return
+
+ContestHall_EventScript_PikachuParty:
+	msgbox ContestHall_Text_PikachuParty, MSGBOX_DEFAULT
+	return
+
+ContestHall_EventScript_PikachuPC:
+	msgbox ContestHall_Text_PikachuPC, MSGBOX_DEFAULT
+	return
+
+ContestHall_EventScript_PikachuNoRoom:
+	msgbox ContestHall_Text_PikachuNoRoom, MSGBOX_DEFAULT
+	return
+
+ContestHall_Text_PikachuParty:
+	.string "Você ganhou um Pikachu com roupa\n"
+	.string "de prêmio pelo Contest!$"
+
+ContestHall_Text_PikachuPC:
+	.string "Seu Pikachu com roupa foi enviado\n"
+	.string "pro PC!$"
+
+ContestHall_Text_PikachuNoRoom:
+	.string "Seu Pikachu ficou guardado.\n"
+	.string "Abra espaço no time ou no PC\l"
+	.string "e busque o prêmio no balcão.$"
 
 ContestHall_EventScript_NoRoomForLuxuryBall::
 	lockall

@@ -33,39 +33,33 @@ Route131_Diver_EventScript_EggReacted::
 	end
 
 Route131_Diver_Text_Offer:
-	.string "Sou Bento. Na minha família,\n"
-	.string "todo mundo aprendia a mergulhar\l"
-	.string "antes de aprender a pescar.\p"
-	.string "Certa vez, meu avô achou um ovo\n"
-	.string "preso entre as pedras de um recife.\l"
-	.string "Ele o trouxe pra casa e cuidou dele.\p"
-	.string "O ovo passou do meu avô pro meu\n"
-	.string "pai, e do meu pai pra mim.\l"
-	.string "Nunca conseguimos chocá-lo.\p"
-	.string "Meu avô jurava que o ovo se mexeu\n"
-	.string "quando ele voltou a entrar no mar.\l"
-	.string "Anotou até onde queria levá-lo.\p"
-	.string "Já não tenho muito tempo. Meus\n"
-	.string "mergulhos ficaram pra trás, e não\l"
-	.string "tive filhos pra passar o ovo adiante.\p"
-	.string "Se quiser levá-lo nas suas viagens,\n"
-	.string "eu ficaria em paz. Aceita o ovo?$"
+	.string "Pode me chamar de Bento. Lá em\n"
+	.string "casa, todo mundo era mergulhador.\p"
+	.string "Meu avô trouxe este ovo pra casa\n"
+	.string "quando meu pai ainda era menino.\l"
+	.string "Ele jurava que um dia ia chocar.\p"
+	.string "Meu pai guardou o ovo a vida toda.\n"
+	.string "Me entregou no último dia em que\l"
+	.string "a gente conversou.\p"
+	.string "Às vezes me pego falando com o ovo.\n"
+	.string "Conto as mesmas histórias que meu\l"
+	.string "pai contava pra mim. Dá saudade.\p"
+	.string "Já tô velho, e não tive filhos pra\n"
+	.string "passar o ovo adiante. Só de pensar\l"
+	.string "nele ficando aqui sozinho…\p"
+	.string "Você aceita cuidar dele pra mim?$"
 
 Route131_Diver_Text_PartyFull:
-	.string "Sua equipe está cheia. Pode voltar\n"
-	.string "quando tiver espaço. Eu guardo o\l"
-	.string "ovo aqui até lá.$"
+	.string "Ah, seu time tá cheio. Tudo bem.\n"
+	.string "Volta quando tiver espaço. Eu fico\l"
+	.string "com ele mais um pouquinho.$"
 
 Route131_Diver_Text_Received:
 	.string "{PLAYER} recebeu o ovo de Bento!$"
 
 Route131_Diver_Text_Remember:
-	.string "No caderno do meu avô estão as\n"
-	.string "Rotas 119 e 120, Meteor Falls e\l"
-	.string "Shoal Cave.\p"
-	.string "Use Surf com o ovo na equipe em\n"
-	.string "cada um desses lugares. Em Shoal\l"
-	.string "Cave, vá quando a maré estiver alta.$"
+	.string "Obrigado por cuidar dele. Hoje\n"
+	.string "eu acho que vou dormir em paz.$"
 
 Route131_Diver_Text_EggMoved:
 	.string "O ovo se mexeu!$"

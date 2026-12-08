@@ -839,6 +839,7 @@ extern const u32 gItemIcon_DarkMemory[];
 extern const u16 gItemIconPalette_DarkMemory[];
 extern const u32 gItemIcon_SteelMemory[];
 extern const u16 gItemIconPalette_SteelMemory[];
+extern const u16 gItemIconPalette_NormalDamagedTM[];
 extern const u32 gItemIcon_FairyMemory[];
 extern const u16 gItemIconPalette_FairyMemory[];
 extern const u32 gItemIcon_RustedSword[];

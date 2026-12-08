@@ -7041,20 +7041,73 @@ Pic: Leader Brock Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
 
-Geodude
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Defense Curl
+Dugtrio @ ITEM_FOCUS_SASH
+Level: 58
+Ability: ABILITY_ARENA_TRAP
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- MOVE_STEALTH_ROCK
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+- MOVE_SUCKER_PUNCH
 
-Onix
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Bind
-- Rock Tomb
+Golem
+Level: 60
+Ability: ABILITY_STURDY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+- MOVE_SUCKER_PUNCH
+- MOVE_FIRE_PUNCH
+
+Omastar
+Level: 61
+Ability: ABILITY_SHELL_ARMOR
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_SHELL_SMASH
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_ANCIENT_POWER
+
+Kabutops
+Level: 67
+Ability: ABILITY_BATTLE_ARMOR
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Adamant
+- MOVE_SWORDS_DANCE
+- MOVE_LIQUIDATION
+- MOVE_STONE_EDGE
+- MOVE_AQUA_JET
+
+Steelix @ ITEM_LEFTOVERS
+Level: 70
+Ability: ABILITY_STURDY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Def / 252 SpD
+Nature: Careful
+- MOVE_EARTHQUAKE
+- MOVE_HEAVY_SLAM
+- MOVE_ROCK_SLIDE
+- MOVE_ROAR
+
+Aerodactyl @ ITEM_LIFE_ORB
+Level: 72
+Ability: ABILITY_PRESSURE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_DUAL_WINGBEAT
+- MOVE_ROOST
 
 === TRAINER_LEADER_MISTY ===
 Name: MISTY
@@ -7062,25 +7115,74 @@ Class: Leader Frlg
 Pic: Leader Misty Frlg
 Gender: Male
 Music: Cute
-Items: Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
 
-Staryu
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Harden
-- Recover
-- Water Pulse
+Poliwrath @ ITEM_DAMP_ROCK
+Level: 58
+Ability: ABILITY_SWIFT_SWIM
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Adamant
+- MOVE_RAIN_DANCE
+- MOVE_WATERFALL
+- MOVE_DRAIN_PUNCH
+- MOVE_ICE_PUNCH
 
-Starmie
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Swift
-- Recover
-- Rapid Spin
-- Water Pulse
+Tentacruel
+Level: 60
+Ability: ABILITY_LIQUID_OOZE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Def / 252 SpD
+Nature: Calm
+- MOVE_SURF
+- MOVE_SLUDGE_BOMB
+- MOVE_TOXIC_SPIKES
+- MOVE_RAPID_SPIN
+
+Starmie @ ITEM_LIFE_ORB
+Level: 61
+Ability: ABILITY_NATURAL_CURE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_HYDRO_PUMP
+- MOVE_THUNDERBOLT
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
+
+Blastoise
+Level: 67
+Ability: ABILITY_TORRENT
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_YAWN
+- MOVE_RAPID_SPIN
+
+Lapras
+Level: 70
+Ability: ABILITY_WATER_ABSORB
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- MOVE_HYDRO_PUMP
+- MOVE_FREEZE_DRY
+- MOVE_THUNDER
+- MOVE_PSYCHIC
+
+Gyarados @ ITEM_WACAN_BERRY
+Level: 72
+Ability: ABILITY_INTIMIDATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- MOVE_DRAGON_DANCE
+- MOVE_WATERFALL
+- MOVE_EARTHQUAKE
+- MOVE_ICE_FANG
 
 === TRAINER_LEADER_LT_SURGE ===
 Name: LT. SURGE
@@ -7088,33 +7190,74 @@ Class: Leader Frlg
 Pic: Leader Lt Surge Frlg
 Gender: Male
 Music: Serious
-Items: Super Potion / Full Heal
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
 
-Voltorb
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sonic Boom
-- Tackle
-- Screech
-- Shock Wave
-
-Pikachu
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Quick Attack
-- Thunder Wave
-- Double Team
-- Shock Wave
+Pikachu @ ITEM_LIGHT_BALL
+Level: 58
+Ability: ABILITY_LIGHTNING_ROD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 SpA / 252 Spe
+Nature: Naive
+- MOVE_FAKE_OUT
+- MOVE_VOLT_TACKLE
+- MOVE_GRASS_KNOT
+- MOVE_KNOCK_OFF
 
 Raichu
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Quick Attack
-- Thunder Wave
-- Double Team
-- Shock Wave
+Level: 60
+Ability: ABILITY_LIGHTNING_ROD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_NASTY_PLOT
+- MOVE_THUNDERBOLT
+- MOVE_FOCUS_BLAST
+- MOVE_GRASS_KNOT
+
+Electrode @ ITEM_LIGHT_CLAY
+Level: 61
+Ability: ABILITY_AFTERMATH
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Def / 252 Spe
+Nature: Timid
+- MOVE_REFLECT
+- MOVE_LIGHT_SCREEN
+- MOVE_VOLT_SWITCH
+- MOVE_TAUNT
+
+Jolteon
+Level: 67
+Ability: ABILITY_VOLT_ABSORB
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_THUNDERBOLT
+- MOVE_SHADOW_BALL
+- MOVE_VOLT_SWITCH
+- MOVE_THUNDER_WAVE
+
+Magnezone
+Level: 70
+Ability: ABILITY_STURDY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_VOLT_SWITCH
+- MOVE_MAGNET_RISE
+
+Electivire @ ITEM_EXPERT_BELT
+Level: 72
+Ability: ABILITY_MOTOR_DRIVE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- MOVE_WILD_CHARGE
+- MOVE_ICE_PUNCH
+- MOVE_EARTHQUAKE
+- MOVE_CROSS_CHOP
 
 === TRAINER_LEADER_ERIKA ===
 Name: ERIKA
@@ -7122,33 +7265,74 @@ Class: Leader Frlg
 Pic: Leader Erika Frlg
 Gender: Male
 Music: Cute
-Items: Hyper Potion / Full Heal
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
+
+Parasect @ ITEM_FOCUS_SASH
+Level: 58
+Ability: ABILITY_EFFECT_SPORE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- MOVE_SPORE
+- MOVE_SEED_BOMB
+- MOVE_LEECH_LIFE
+- MOVE_KNOCK_OFF
 
 Victreebel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Stun Spore
-- Acid
-- Poison Powder
-- Giga Drain
+Level: 60
+Ability: ABILITY_CHLOROPHYLL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Modest
+- MOVE_GROWTH
+- MOVE_GIGA_DRAIN
+- MOVE_WEATHER_BALL
+- MOVE_SLUDGE_BOMB
 
-Tangela
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Powder
-- Constrict
-- Ingrain
-- Giga Drain
+Vileplume @ ITEM_HEAT_ROCK
+Level: 61
+Ability: ABILITY_CHLOROPHYLL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- MOVE_SUNNY_DAY
+- MOVE_GIGA_DRAIN
+- MOVE_SLUDGE_BOMB
+- MOVE_MOONBLAST
 
-Vileplume
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sleep Powder
-- Acid
-- Stun Spore
-- Giga Drain
+Venusaur
+Level: 67
+Ability: ABILITY_CHLOROPHYLL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Modest
+- MOVE_GROWTH
+- MOVE_GIGA_DRAIN
+- MOVE_SLUDGE_BOMB
+- MOVE_EARTH_POWER
+
+Exeggutor
+Level: 70
+Ability: ABILITY_CHLOROPHYLL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Modest
+- MOVE_SUNNY_DAY
+- MOVE_SOLAR_BEAM
+- MOVE_PSYCHIC
+- MOVE_SLEEP_POWDER
+
+Tangrowth @ ITEM_LIFE_ORB
+Level: 72
+Ability: ABILITY_CHLOROPHYLL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Adamant
+- MOVE_POWER_WHIP
+- MOVE_KNOCK_OFF
+- MOVE_ROCK_SLIDE
+- MOVE_EARTHQUAKE
 
 === TRAINER_LEADER_KOGA ===
 Name: KOGA
@@ -7156,41 +7340,74 @@ Class: Leader Frlg
 Pic: Leader Koga Frlg
 Gender: Male
 Music: Serious
-Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
 
-Koffing
-Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Self Destruct
-- Sludge
-- Smokescreen
-- Toxic
+Arbok
+Level: 58
+Ability: ABILITY_INTIMIDATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- MOVE_GLARE
+- MOVE_GUNK_SHOT
+- MOVE_EARTHQUAKE
+- MOVE_COIL
+
+Weezing @ ITEM_BLACK_SLUDGE
+Level: 60
+Ability: ABILITY_LEVITATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- MOVE_WILL_O_WISP
+- MOVE_SLUDGE_BOMB
+- MOVE_FLAMETHROWER
+- MOVE_PAIN_SPLIT
 
 Muk
-Level: 39
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Minimize
-- Sludge
-- Acid Armor
-- Toxic
+Level: 61
+Ability: ABILITY_STICKY_HOLD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Def / 252 SpD
+Nature: Careful
+- MOVE_POISON_JAB
+- MOVE_KNOCK_OFF
+- MOVE_SHADOW_SNEAK
+- MOVE_CURSE
 
-Koffing
-Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Self Destruct
-- Sludge
-- Smokescreen
-- Toxic
+Gengar @ ITEM_LIFE_ORB
+Level: 67
+Ability: ABILITY_CURSED_BODY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_SHADOW_BALL
+- MOVE_SLUDGE_BOMB
+- MOVE_FOCUS_BLAST
+- MOVE_THUNDERBOLT
 
-Weezing
-Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Sludge
-- Smokescreen
-- Toxic
+Venusaur
+Level: 70
+Ability: ABILITY_OVERGROW
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- MOVE_GIGA_DRAIN
+- MOVE_SLUDGE_BOMB
+- MOVE_EARTH_POWER
+- MOVE_SYNTHESIS
+
+Crobat @ ITEM_HEAVY_DUTY_BOOTS
+Level: 72
+Ability: ABILITY_INFILTRATOR
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- MOVE_BRAVE_BIRD
+- MOVE_CROSS_POISON
+- MOVE_U_TURN
+- MOVE_ROOST
 
 === TRAINER_LEADER_BLAINE ===
 Name: BLAINE
@@ -7198,41 +7415,74 @@ Class: Leader Frlg
 Pic: Leader Blaine Frlg
 Gender: Male
 Music: Serious
-Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
-
-Growlithe
-Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Roar
-- Take Down
-- Fire Blast
-
-Ponyta
-Level: 40
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Stomp
-- Bounce
-- Fire Spin
-- Fire Blast
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
 
 Rapidash
-Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Stomp
-- Bounce
-- Fire Spin
-- Fire Blast
+Level: 58
+Ability: ABILITY_FLAME_BODY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Jolly
+- MOVE_FLARE_BLITZ
+- MOVE_HIGH_HORSEPOWER
+- MOVE_WILD_CHARGE
+- MOVE_MORNING_SUN
 
-Arcanine
-Level: 47
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Roar
-- Take Down
-- Fire Blast
+Ninetales @ ITEM_HEAT_ROCK
+Level: 60
+Ability: ABILITY_DROUGHT
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_WILL_O_WISP
+- MOVE_ENCORE
+
+Flareon
+Level: 61
+Ability: ABILITY_FLASH_FIRE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- MOVE_FLARE_BLITZ
+- MOVE_QUICK_ATTACK
+- MOVE_SUPERPOWER
+- MOVE_BITE
+
+Charizard @ ITEM_HEAVY_DUTY_BOOTS
+Level: 67
+Ability: ABILITY_SOLAR_POWER
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_AIR_SLASH
+- MOVE_FOCUS_BLAST
+
+Magmortar
+Level: 70
+Ability: ABILITY_FLAME_BODY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- MOVE_FIRE_BLAST
+- MOVE_THUNDERBOLT
+- MOVE_FOCUS_BLAST
+- MOVE_PSYCHIC
+
+Arcanine @ ITEM_LIFE_ORB
+Level: 72
+Ability: ABILITY_INTIMIDATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Nature: Adamant
+- MOVE_FLARE_BLITZ
+- MOVE_EXTREME_SPEED
+- MOVE_CLOSE_COMBAT
+- MOVE_MORNING_SUN
 
 === TRAINER_LEADER_SABRINA ===
 Name: SABRINA
@@ -7240,41 +7490,71 @@ Class: Leader Frlg
 Pic: Leader Sabrina Frlg
 Gender: Male
 Music: Cute
-Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin / Ace Pokemon
 
-Kadabra
-Level: 38
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Psybeam
-- Reflect
-- Future Sight
-- Calm Mind
+Ditto @ ITEM_CHOICE_SCARF
+Level: 58
+Ability: ABILITY_IMPOSTER
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Relaxed
+- MOVE_TRANSFORM
 
-Mr Mime
-Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Barrier
-- Psybeam
-- Baton Pass
-- Calm Mind
+Kadabra @ ITEM_LIFE_ORB
+Level: 60
+Ability: ABILITY_MAGIC_GUARD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_PSYCHIC
+- MOVE_SHADOW_BALL
+- MOVE_ENERGY_BALL
+- MOVE_ENCORE
 
-Venomoth
-Level: 38
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Psybeam
-- Gust
-- Leech Life
-- Supersonic
+Jynx
+Level: 61
+Ability: ABILITY_DRY_SKIN
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_LOVELY_KISS
+- MOVE_ICE_BEAM
+- MOVE_PSYCHIC
+- MOVE_NASTY_PLOT
 
-Alakazam
-Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Psychic
-- Recover
-- Future Sight
-- Calm Mind
+SPECIES_MR_MIME
+Level: 67
+Ability: ABILITY_FILTER
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Def / 252 Spe
+Nature: Timid
+- MOVE_REFLECT
+- MOVE_LIGHT_SCREEN
+- MOVE_PSYCHIC
+- MOVE_DAZZLING_GLEAM
+
+Slowbro
+Level: 70
+Ability: ABILITY_REGENERATOR
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- MOVE_SCALD
+- MOVE_PSYCHIC
+- MOVE_SLACK_OFF
+- MOVE_THUNDER_WAVE
+
+Alakazam @ ITEM_FOCUS_SASH
+Level: 72
+Ability: ABILITY_MAGIC_GUARD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+Nature: Timid
+- MOVE_PSYSHOCK
+- MOVE_FOCUS_BLAST
+- MOVE_SHADOW_BALL
+- MOVE_CALM_MIND
 
 === TRAINER_GENTLEMAN_THOMAS ===
 Name: THOMAS

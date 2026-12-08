@@ -154,12 +154,48 @@ u8 AddCustomItemIconSprite(const struct SpriteTemplate *customSpriteTemplate, u1
     }
 }
 
+static u32 GetDamagedTMType(enum Item item)
+{
+    enum Item original = ITEM_TM01 + item - ITEM_DAMAGED_TM_FIRST;
+    return GetMoveType(GetItemTMHMMoveId(original));
+}
+
+static enum Item GetDamagedTMIconItem(u32 type)
+{
+    static const enum Item memories[] =
+    {
+        [TYPE_NORMAL] = ITEM_STEEL_MEMORY,
+        [TYPE_FIRE] = ITEM_FIRE_MEMORY,
+        [TYPE_WATER] = ITEM_WATER_MEMORY,
+        [TYPE_ELECTRIC] = ITEM_ELECTRIC_MEMORY,
+        [TYPE_GRASS] = ITEM_GRASS_MEMORY,
+        [TYPE_ICE] = ITEM_ICE_MEMORY,
+        [TYPE_FIGHTING] = ITEM_FIGHTING_MEMORY,
+        [TYPE_POISON] = ITEM_POISON_MEMORY,
+        [TYPE_GROUND] = ITEM_GROUND_MEMORY,
+        [TYPE_FLYING] = ITEM_FLYING_MEMORY,
+        [TYPE_PSYCHIC] = ITEM_PSYCHIC_MEMORY,
+        [TYPE_BUG] = ITEM_BUG_MEMORY,
+        [TYPE_ROCK] = ITEM_ROCK_MEMORY,
+        [TYPE_GHOST] = ITEM_GHOST_MEMORY,
+        [TYPE_DRAGON] = ITEM_DRAGON_MEMORY,
+        [TYPE_DARK] = ITEM_DARK_MEMORY,
+        [TYPE_STEEL] = ITEM_STEEL_MEMORY,
+        [TYPE_FAIRY] = ITEM_FAIRY_MEMORY,
+    };
+    if (type < ARRAY_COUNT(memories) && memories[type] != ITEM_NONE)
+        return memories[type];
+    return ITEM_STEEL_MEMORY;
+}
+
 const void *GetItemIconPic(enum Item itemId)
 {
     if (itemId == ITEM_LIST_END)
         return gItemIcon_ReturnToFieldArrow; // Use last icon, the "return to field" arrow
     if (itemId >= ITEMS_COUNT)
         return gItemsInfo[0].iconPic;
+    if (IsDamagedTM(itemId))
+        itemId = GetDamagedTMIconItem(GetDamagedTMType(itemId));
     if (gItemsInfo[itemId].pocket == POCKET_TM_HM)
     {
         if (GetItemTMHMIndex(itemId) > NUM_TECHNICAL_MACHINES)
@@ -167,7 +203,7 @@ const void *GetItemIconPic(enum Item itemId)
         return gItemIcon_TM;
     }
 
-    return gItemsInfo[itemId].iconPic;
+    return gItemsInfo[itemId].iconPic != NULL ? gItemsInfo[itemId].iconPic : gItemsInfo[ITEM_NONE].iconPic;
 }
 
 const u16 *GetItemIconPalette(enum Item itemId)
@@ -176,8 +212,15 @@ const u16 *GetItemIconPalette(enum Item itemId)
         return gItemIconPalette_ReturnToFieldArrow;
     if (itemId >= ITEMS_COUNT)
         return gItemsInfo[0].iconPalette;
+    if (IsDamagedTM(itemId))
+    {
+        u32 type = GetDamagedTMType(itemId);
+        if (type == TYPE_NORMAL)
+            return gItemIconPalette_NormalDamagedTM;
+        itemId = GetDamagedTMIconItem(type);
+    }
     if (gItemsInfo[itemId].pocket == POCKET_TM_HM)
         return gTypesInfo[GetMoveType(GetItemTMHMMoveId(itemId))].paletteTMHM;
 
-    return gItemsInfo[itemId].iconPalette;
+    return gItemsInfo[itemId].iconPalette != NULL ? gItemsInfo[itemId].iconPalette : gItemsInfo[ITEM_NONE].iconPalette;
 }

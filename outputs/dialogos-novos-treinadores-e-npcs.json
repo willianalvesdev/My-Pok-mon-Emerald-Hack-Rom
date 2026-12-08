@@ -36,22 +36,47 @@
         {
           "rotulo": "ArtisanCave_B1F_Text_CynthiaGreeting",
           "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
-          "texto": "Ah, você chegou!\nEstava te esperando."
+          "texto": "???: Hm? O que temos aqui?"
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaIntro",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Qual é o seu nome?\\p…\\p{PLAYER}? Prazer. Eu sou Cynthia.\nTambém treino Pokémon.\\pAdoro investigar os mitos sobre\neles. Foi isso que me trouxe até\\lesta caverna."
         },
         {
           "rotulo": "ArtisanCave_B1F_Text_CynthiaChallenge",
           "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
-          "texto": "Eu sou Cynthia. Vim de Sinnoh pra\nconhecer a Fronteira de Batalha.\\pOuvi falar de você desde que cheguei.\nQue tal uma batalha?"
+          "texto": "Quero ver como você batalha.\nAceita o desafio?"
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaAccept",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Meu coração sempre dispara antes\nde uma batalha…\\pE hoje parece que meus Pokémon\nestão tão animados quanto eu.\\pVamos lá, {PLAYER}!"
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaDecline",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Haha. Você prefere ir com calma,\nné?\\pQuando estiver pronto, venha falar\ncomigo. Vou gostar de te ver."
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaReturn",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Ainda quero batalhar com você.\nVamos?"
         },
         {
           "rotulo": "ArtisanCave_B1F_Text_CynthiaDefeated",
           "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
-          "texto": "Foi uma ótima batalha!"
+          "texto": "Que batalha!"
         },
         {
           "rotulo": "ArtisanCave_B1F_Text_CynthiaAfterBattle",
           "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
-          "texto": "Gostei de batalhar com você.\nEspero que a gente se veja de novo!"
+          "texto": "Valeu a pena vir até Hoenn.\\pSabe o que eu gosto numa batalha?\nDá pra conhecer alguém pelo jeito\\lque escolhe os Pokémon, os golpes\\le até os itens.\\pE se quiser saber mais sobre mim…\nvenha a Sinnoh!"
+        },
+        {
+          "rotulo": "ArtisanCave_B1F_Text_CynthiaLater",
+          "arquivo": "data/maps/ArtisanCave_B1F/scripts.inc",
+          "texto": "Gosto muito deste lugar, mas não\nposso ficar para sempre.\\pAinda há muito a investigar em\nSinnoh.\\pVocê tem um grande talento.\nNunca se esqueça disso!"
         }
       ],
       "personagem": "Cynthia"
@@ -960,6 +985,28 @@
       "dialogos": [],
       "personagem": "Shaymin",
       "observacao": "Encontro sem fala própria no script."
+    },
+    {
+      "mapa": "Route124_FishermansHouse",
+      "script": "Route124_FishermansHouse_EventScript_Magikarp",
+      "dialogos": [
+        {
+          "rotulo": "Route124_FishermansHouse_Text_Offer",
+          "arquivo": "data/maps/Route124_FishermansHouse/scripts.inc",
+          "texto": "Tem um Magikarp nesta Poké Ball.\nQuer pegar?"
+        },
+        {
+          "rotulo": "Route124_FishermansHouse_Text_ReceivedMagikarp",
+          "arquivo": "data/maps/Route124_FishermansHouse/scripts.inc",
+          "texto": "Você recebeu um Magikarp!"
+        },
+        {
+          "rotulo": "Route124_FishermansHouse_Text_NoRoom",
+          "arquivo": "data/maps/Route124_FishermansHouse/scripts.inc",
+          "texto": "Não há espaço no time nem no PC.\nA Poké Ball ficou na mesa."
+        }
+      ],
+      "personagem": "Magikarp da casa do pescador"
     },
     {
       "mapa": "FullMoon_Interior",

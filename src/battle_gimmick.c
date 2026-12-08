@@ -267,7 +267,8 @@ void LoadIndicatorSpritesGfx(void)
 {
     LoadSpritePalette(&sSpritePalette_MiscIndicator);
     LoadSpritePalette(&sSpritePalette_MegaIndicator);
-    LoadSpritePalette(&sSpritePalette_TeraIndicator);
+    if (B_TERASTALLIZATION_ENABLED || TESTING)
+        LoadSpritePalette(&sSpritePalette_TeraIndicator);
 }
 
 static void SpriteCb_GimmickIndicator(struct Sprite *sprite)
@@ -296,7 +297,7 @@ const u32 *GetIndicatorSpriteSrc(enum BattlerId battler)
             return (u32 *)&sAlphaIndicatorGfx;
     }
 
-    if (gimmick == GIMMICK_TERA) // special case
+    if ((B_TERASTALLIZATION_ENABLED || TESTING) && gimmick == GIMMICK_TERA)
         return (u32 *)sTeraIndicatorDataPtrs[GetBattlerTeraType(battler)];
 
     if (gGimmicksInfo[gimmick].indicatorData != NULL)

@@ -5106,7 +5106,10 @@ static void HandleEndTurn_BattleWon(void)
             PlayBGM(IsKantoField() ? MUS_RG_VICTORY_GYM_LEADER : MUS_VICTORY_TRAINER);
             break;
         default:
-            PlayBGM(IsKantoField() ? MUS_RG_VICTORY_TRAINER : MUS_VICTORY_TRAINER);
+            if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_RED)
+                PlayBGM(MUS_DUMMY);
+            else
+                PlayBGM(IsKantoField() ? MUS_RG_VICTORY_TRAINER : MUS_VICTORY_TRAINER);
             break;
         }
     }

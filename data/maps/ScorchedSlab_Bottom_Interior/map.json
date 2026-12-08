@@ -5,9 +5,9 @@
   "music": "MUS_DP_STARK_MOUNTAIN",
   "region_map_section": "MAPSEC_SCORCHED_SLAB",
   "requires_flash": false,
-  "weather": "WEATHER_NONE",
+  "weather": "WEATHER_FOG_HORIZONTAL",
   "map_type": "MAP_TYPE_UNDERGROUND",
-  "allow_cycling": true,
+  "allow_cycling": false,
   "allow_escaping": true,
   "allow_running": true,
   "show_map_name": true,
@@ -26,7 +26,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "ScorchedSlab_Bottom_Interior_EventScript_Heatran",
-      "flag": "FLAG_FINISHED_SCORCHED_SLAB_HEATRAN"
+      "flag": "FLAG_TEMP_1"
     }
   ],
   "warp_events": [

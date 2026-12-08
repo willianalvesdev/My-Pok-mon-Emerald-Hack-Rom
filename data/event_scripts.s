@@ -1641,6 +1641,10 @@ Common_EventScript_RemoveStaticPokemon::
 	release
 	end
 
+Common_EventScript_SetTempFlag1::
+	setflag FLAG_TEMP_1
+	return
+
 Common_EventScript_LegendaryFlewAway::
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject VAR_LAST_TALKED
@@ -1796,4 +1800,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 #if INCLUDE_KANTO
 	.include "data/maps/MtSilver_Summit/scripts.inc"
+	.include "data/maps/MtSilver_Harbor/scripts.inc"
 #endif

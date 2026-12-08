@@ -72,7 +72,6 @@ LilycoveCity_DepartmentStore_4F_Pokemart_EvolutionItems::
 	.2byte ITEM_OVAL_STONE
 	.2byte ITEM_RAZOR_CLAW
 	.2byte ITEM_RAZOR_FANG
-	.2byte ITEM_PRISM_SCALE
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:

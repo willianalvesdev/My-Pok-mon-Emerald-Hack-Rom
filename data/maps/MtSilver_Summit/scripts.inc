@@ -4,7 +4,8 @@ MtSilver_Summit_MapScripts::
 MtSilver_Summit_EventScript_Red::
 	lock
 	faceplayer
-	trainerbattle_single TRAINER_RED, MtSilver_Summit_Text_Red, MtSilver_Summit_Text_Red, MtSilver_Summit_EventScript_RedReward
+	playbgm MUS_DUMMY, FALSE
+	trainerbattle_single TRAINER_RED, MtSilver_Summit_Text_Red, MtSilver_Summit_Text_Red, MtSilver_Summit_EventScript_RedReward, NO_MUSIC
 	msgbox MtSilver_Summit_Text_Red, MSGBOX_DEFAULT
 
 MtSilver_Summit_EventScript_RedReward:
@@ -16,6 +17,7 @@ MtSilver_Summit_EventScript_RedReward:
 	giveitem ITEM_RAINBOW_PASS
 
 MtSilver_Summit_EventScript_RedEnd:
+	fadedefaultbgm
 	release
 	end
 
@@ -30,18 +32,5 @@ MtSilver_Summit_EventScript_EnableFaraway:
 	setflag FLAG_RECEIVED_OLD_SEA_MAP
 	return
 
-MtSilver_Summit_EventScript_Sailor::
-	lock
-	faceplayer
-	msgbox MtSilver_Summit_Text_ReturnToVermilion, MSGBOX_YESNO
-	goto_if_ne VAR_RESULT, YES, MtSilver_Summit_EventScript_RedEnd
-	setvar VAR_0x8004, SEAGALLOP_MT_SILVER
-	setvar VAR_0x8006, SEAGALLOP_VERMILION_CITY
-	goto EventScript_SetSail
-
 MtSilver_Summit_Text_Red:
 	.string "...$"
-
-MtSilver_Summit_Text_ReturnToVermilion:
-	.string "Quer voltar de barco para\n"
-	.string "Vermilion?$"

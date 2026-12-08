@@ -4,9 +4,6 @@ static const struct ExtraWildEncounter sRoute101ExtraEncounters[] =
 {
     { {2, 3, SPECIES_STARLY}, WILD_AREA_LAND, OLD_ROD, 2200 },
     { {2, 3, SPECIES_SENTRET}, WILD_AREA_LAND, OLD_ROD, 1800 },
-    { {2, 3, SPECIES_CATERPIE}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {2, 3, SPECIES_RATTATA}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {2, 3, SPECIES_WEEDLE}, WILD_AREA_LAND, OLD_ROD, 600 },
 };
 
 static const struct ExtraWildEncounter sRoute102ExtraEncounters[] =
@@ -14,7 +11,6 @@ static const struct ExtraWildEncounter sRoute102ExtraEncounters[] =
     { {3, 4, SPECIES_HOOTHOOT}, WILD_AREA_LAND, OLD_ROD, 1800 },
     { {3, 4, SPECIES_BIDOOF}, WILD_AREA_LAND, OLD_ROD, 1500 },
     { {3, 4, SPECIES_KRICKETOT}, WILD_AREA_LAND, OLD_ROD, 1200 },
-    { {3, 4, SPECIES_RATTATA}, WILD_AREA_LAND, OLD_ROD, 550 },
     { {3, 4, SPECIES_SLOWPOKE}, WILD_AREA_LAND, OLD_ROD, 275 },
     { {3, 3, SPECIES_POOCHYENA}, WILD_AREA_LAND, OLD_ROD, 15 },
     { {3, 3, SPECIES_WURMPLE}, WILD_AREA_LAND, OLD_ROD, 15 },
@@ -42,7 +38,6 @@ static const struct ExtraWildEncounter sRoute104ExtraEncounters[] =
 {
     { {3, 5, SPECIES_BUDEW}, WILD_AREA_LAND, OLD_ROD, 1800 },
     { {3, 5, SPECIES_STARLY}, WILD_AREA_LAND, OLD_ROD, 800 },
-    { {3, 5, SPECIES_PIDGEY}, WILD_AREA_LAND, OLD_ROD, 627 },
     { {5, 5, SPECIES_MARILL}, WILD_AREA_LAND, OLD_ROD, 569 },
     { {4, 4, SPECIES_MARILL}, WILD_AREA_LAND, OLD_ROD, 569 },
     { {4, 4, SPECIES_POOCHYENA}, WILD_AREA_LAND, OLD_ROD, 9 },
@@ -51,7 +46,6 @@ static const struct ExtraWildEncounter sRoute104ExtraEncounters[] =
     { {4, 4, SPECIES_WINGULL}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {4, 4, SPECIES_TAILLOW}, WILD_AREA_LAND, OLD_ROD, 2 },
     { {5, 5, SPECIES_TAILLOW}, WILD_AREA_LAND, OLD_ROD, 2 },
-    { {10, 30, SPECIES_KRABBY}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
     { {20, 45, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
 };
 
@@ -64,11 +58,7 @@ static const struct ExtraWildEncounter sRoute105ExtraEncounters[] =
     { {25, 30, SPECIES_PELIPPER}, WILD_AREA_WATER, OLD_ROD, 4 },
     { {15, 25, SPECIES_WINGULL}, WILD_AREA_WATER, OLD_ROD, 4 },
     { {10, 30, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {10, 30, SPECIES_POLIWAG}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {20, 45, SPECIES_POLIWAG}, WILD_AREA_FISHING, SUPER_ROD, 4000 },
-    { {20, 45, SPECIES_KRABBY}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
     { {20, 45, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, SUPER_ROD, 400 },
-    { {20, 45, SPECIES_POLIWHIRL}, WILD_AREA_FISHING, SUPER_ROD, 100 },
 };
 
 static const struct ExtraWildEncounter sRoute106ExtraEncounters[] =
@@ -76,15 +66,11 @@ static const struct ExtraWildEncounter sRoute106ExtraEncounters[] =
     { {5, 35, SPECIES_MANTINE}, WILD_AREA_WATER, OLD_ROD, 500 },
     { {15, 25, SPECIES_FINNEON}, WILD_AREA_FISHING, GOOD_ROD, 2400 },
     { {15, 25, SPECIES_CHINCHOU}, WILD_AREA_FISHING, GOOD_ROD, 1800 },
-    { {10, 30, SPECIES_POLIWAG}, WILD_AREA_FISHING, GOOD_ROD, 1160 },
     { {10, 30, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, GOOD_ROD, 1160 },
     { {10, 30, SPECIES_MAGIKARP}, WILD_AREA_FISHING, GOOD_ROD, 48 },
     { {10, 30, SPECIES_TENTACOOL}, WILD_AREA_FISHING, GOOD_ROD, 16 },
     { {10, 30, SPECIES_WAILMER}, WILD_AREA_FISHING, GOOD_ROD, 16 },
-    { {20, 45, SPECIES_POLIWAG}, WILD_AREA_FISHING, SUPER_ROD, 4000 },
-    { {20, 45, SPECIES_KRABBY}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
     { {20, 45, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, SUPER_ROD, 400 },
-    { {20, 45, SPECIES_POLIWHIRL}, WILD_AREA_FISHING, SUPER_ROD, 100 },
 };
 
 static const struct ExtraWildEncounter sRoute107ExtraEncounters[] =
@@ -96,22 +82,14 @@ static const struct ExtraWildEncounter sRoute107ExtraEncounters[] =
     { {25, 30, SPECIES_PELIPPER}, WILD_AREA_WATER, OLD_ROD, 3 },
     { {15, 25, SPECIES_WINGULL}, WILD_AREA_WATER, OLD_ROD, 3 },
     { {10, 30, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {10, 30, SPECIES_POLIWAG}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {20, 45, SPECIES_POLIWAG}, WILD_AREA_FISHING, SUPER_ROD, 4000 },
-    { {20, 45, SPECIES_KRABBY}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
     { {20, 45, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, SUPER_ROD, 400 },
-    { {20, 45, SPECIES_POLIWHIRL}, WILD_AREA_FISHING, SUPER_ROD, 100 },
 };
 
 static const struct ExtraWildEncounter sRoute108ExtraEncounters[] =
 {
     { {5, 35, SPECIES_MANTINE}, WILD_AREA_WATER, OLD_ROD, 500 },
     { {10, 30, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {10, 30, SPECIES_POLIWAG}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {20, 45, SPECIES_POLIWAG}, WILD_AREA_FISHING, SUPER_ROD, 4000 },
-    { {20, 45, SPECIES_KRABBY}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
     { {20, 45, SPECIES_SLOWPOKE}, WILD_AREA_FISHING, SUPER_ROD, 400 },
-    { {20, 45, SPECIES_POLIWHIRL}, WILD_AREA_FISHING, SUPER_ROD, 100 },
 };
 
 static const struct ExtraWildEncounter sRoute110ExtraEncounters[] =
@@ -148,20 +126,16 @@ static const struct ExtraWildEncounter sRoute111ExtraEncounters[] =
 
 static const struct ExtraWildEncounter sRoute112ExtraEncounters[] =
 {
-    { {14, 16, SPECIES_GROWLITHE}, WILD_AREA_LAND, OLD_ROD, 1000 },
     { {14, 16, SPECIES_PONYTA}, WILD_AREA_LAND, OLD_ROD, 1000 },
 };
 
 static const struct ExtraWildEncounter sRoute113ExtraEncounters[] =
 {
     { {14, 16, SPECIES_STUNKY}, WILD_AREA_LAND, OLD_ROD, 2100 },
-    { {14, 16, SPECIES_NIDORAN_F}, WILD_AREA_LAND, OLD_ROD, 629 },
-    { {14, 16, SPECIES_NIDORAN_M}, WILD_AREA_LAND, OLD_ROD, 629 },
     { {14, 16, SPECIES_KRICKETOT}, WILD_AREA_LAND, OLD_ROD, 600 },
     { {15, 15, SPECIES_SLUGMA}, WILD_AREA_LAND, OLD_ROD, 507 },
     { {16, 16, SPECIES_SKARMORY}, WILD_AREA_LAND, OLD_ROD, 253 },
     { {16, 16, SPECIES_SLUGMA}, WILD_AREA_LAND, OLD_ROD, 253 },
-    { {15, 15, SPECIES_GROWLITHE}, WILD_AREA_LAND, OLD_ROD, 7 },
     { {15, 15, SPECIES_SPINDA}, WILD_AREA_LAND, OLD_ROD, 7 },
     { {14, 14, SPECIES_FLAREON}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {14, 14, SPECIES_PONYTA}, WILD_AREA_LAND, OLD_ROD, 4 },
@@ -174,7 +148,6 @@ static const struct ExtraWildEncounter sRoute114ExtraEncounters[] =
     { {15, 18, SPECIES_SKORUPI}, WILD_AREA_LAND, OLD_ROD, 2200 },
     { {15, 18, SPECIES_PHANPY}, WILD_AREA_LAND, OLD_ROD, 1900 },
     { {15, 18, SPECIES_STUNKY}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {15, 18, SPECIES_SPEAROW}, WILD_AREA_LAND, OLD_ROD, 530 },
     { {16, 16, SPECIES_LOTAD}, WILD_AREA_LAND, OLD_ROD, 14 },
     { {16, 16, SPECIES_SWABLU}, WILD_AREA_LAND, OLD_ROD, 14 },
     { {15, 15, SPECIES_LOTAD}, WILD_AREA_LAND, OLD_ROD, 7 },
@@ -193,8 +166,6 @@ static const struct ExtraWildEncounter sRoute115ExtraEncounters[] =
     { {23, 26, SPECIES_CHATOT}, WILD_AREA_LAND, OLD_ROD, 2000 },
     { {23, 26, SPECIES_HOOTHOOT}, WILD_AREA_LAND, OLD_ROD, 1900 },
     { {26, 29, SPECIES_TOGEKISS}, WILD_AREA_LAND, OLD_ROD, 500 },
-    { {23, 26, SPECIES_PIDGEOTTO}, WILD_AREA_LAND, OLD_ROD, 280 },
-    { {23, 23, SPECIES_PIDGEY}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {23, 23, SPECIES_TAILLOW}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {25, 25, SPECIES_SWABLU}, WILD_AREA_LAND, OLD_ROD, 2 },
     { {25, 25, SPECIES_SWELLOW}, WILD_AREA_LAND, OLD_ROD, 2 },
@@ -203,7 +174,6 @@ static const struct ExtraWildEncounter sRoute115ExtraEncounters[] =
     { {24, 24, SPECIES_WINGULL}, WILD_AREA_LAND, OLD_ROD, 2 },
     { {24, 24, SPECIES_JIGGLYPUFF}, WILD_AREA_LAND, OLD_ROD, 1 },
     { {25, 25, SPECIES_JIGGLYPUFF}, WILD_AREA_LAND, OLD_ROD, 1 },
-    { {10, 30, SPECIES_KRABBY}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
     { {20, 45, SPECIES_QWILFISH}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
 };
 
@@ -212,7 +182,6 @@ static const struct ExtraWildEncounter sRoute116ExtraEncounters[] =
     { {6, 8, SPECIES_SHINX}, WILD_AREA_LAND, OLD_ROD, 2200 },
     { {6, 8, SPECIES_LEDYBA}, WILD_AREA_LAND, OLD_ROD, 1700 },
     { {6, 8, SPECIES_KRICKETOT}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {6, 8, SPECIES_PIDGEY}, WILD_AREA_LAND, OLD_ROD, 550 },
     { {6, 6, SPECIES_ABRA}, WILD_AREA_LAND, OLD_ROD, 10 },
     { {6, 6, SPECIES_WHISMUR}, WILD_AREA_LAND, OLD_ROD, 10 },
     { {7, 7, SPECIES_ABRA}, WILD_AREA_LAND, OLD_ROD, 5 },
@@ -250,8 +219,6 @@ static const struct ExtraWildEncounter sRoute118ExtraEncounters[] =
     { {24, 27, SPECIES_LUXIO}, WILD_AREA_LAND, OLD_ROD, 1800 },
     { {24, 27, SPECIES_MAREEP}, WILD_AREA_LAND, OLD_ROD, 1800 },
     { {24, 27, SPECIES_CHATOT}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {24, 27, SPECIES_MANKEY}, WILD_AREA_LAND, OLD_ROD, 580 },
-    { {24, 27, SPECIES_RATICATE}, WILD_AREA_LAND, OLD_ROD, 290 },
     { {24, 24, SPECIES_ELECTRIKE}, WILD_AREA_LAND, OLD_ROD, 6 },
     { {24, 24, SPECIES_ZIGZAGOON}, WILD_AREA_LAND, OLD_ROD, 6 },
     { {26, 26, SPECIES_ELECTRIKE}, WILD_AREA_LAND, OLD_ROD, 3 },
@@ -268,9 +235,7 @@ static const struct ExtraWildEncounter sRoute119ExtraEncounters[] =
 {
     { {24, 27, SPECIES_CROAGUNK}, WILD_AREA_LAND, OLD_ROD, 1900 },
     { {27, 30, SPECIES_YANMEGA}, WILD_AREA_LAND, OLD_ROD, 700 },
-    { {24, 27, SPECIES_EKANS}, WILD_AREA_LAND, OLD_ROD, 698 },
     { {24, 27, SPECIES_YANMA}, WILD_AREA_LAND, OLD_ROD, 698 },
-    { {24, 27, SPECIES_SCYTHER}, WILD_AREA_LAND, OLD_ROD, 279 },
     { {24, 27, SPECIES_HERACROSS}, WILD_AREA_LAND, OLD_ROD, 140 },
     { {25, 25, SPECIES_LINOONE}, WILD_AREA_LAND, OLD_ROD, 17 },
     { {25, 25, SPECIES_ZIGZAGOON}, WILD_AREA_LAND, OLD_ROD, 17 },
@@ -296,9 +261,7 @@ static const struct ExtraWildEncounter sRoute120ExtraEncounters[] =
     { {25, 25, SPECIES_MARILL}, WILD_AREA_LAND, OLD_ROD, 427 },
     { {23, 27, SPECIES_PINSIR}, WILD_AREA_LAND, OLD_ROD, 239 },
     { {27, 27, SPECIES_MARILL}, WILD_AREA_LAND, OLD_ROD, 214 },
-    { {23, 23, SPECIES_EKANS}, WILD_AREA_LAND, OLD_ROD, 8 },
     { {25, 25, SPECIES_MIGHTYENA}, WILD_AREA_LAND, OLD_ROD, 8 },
-    { {25, 25, SPECIES_ARBOK}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {27, 27, SPECIES_MIGHTYENA}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {26, 26, SPECIES_ODDISH}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {27, 27, SPECIES_ODDISH}, WILD_AREA_LAND, OLD_ROD, 2 },
@@ -317,15 +280,12 @@ static const struct ExtraWildEncounter sRoute121ExtraEncounters[] =
     { {24, 28, SPECIES_GLAMEOW}, WILD_AREA_LAND, OLD_ROD, 2000 },
     { {24, 28, SPECIES_SNUBBULL}, WILD_AREA_LAND, OLD_ROD, 1700 },
     { {24, 28, SPECIES_CHATOT}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {24, 28, SPECIES_MEOWTH}, WILD_AREA_LAND, OLD_ROD, 570 },
-    { {24, 28, SPECIES_DROWZEE}, WILD_AREA_LAND, OLD_ROD, 285 },
     { {26, 26, SPECIES_POOCHYENA}, WILD_AREA_LAND, OLD_ROD, 9 },
     { {26, 26, SPECIES_SHUPPET}, WILD_AREA_LAND, OLD_ROD, 9 },
     { {26, 26, SPECIES_MIGHTYENA}, WILD_AREA_LAND, OLD_ROD, 5 },
     { {28, 28, SPECIES_MIGHTYENA}, WILD_AREA_LAND, OLD_ROD, 5 },
     { {28, 28, SPECIES_SHUPPET}, WILD_AREA_LAND, OLD_ROD, 5 },
     { {26, 26, SPECIES_ODDISH}, WILD_AREA_LAND, OLD_ROD, 4 },
-    { {24, 24, SPECIES_GASTLY}, WILD_AREA_LAND, OLD_ROD, 2 },
     { {28, 28, SPECIES_GLOOM}, WILD_AREA_LAND, OLD_ROD, 2 },
     { {26, 26, SPECIES_WINGULL}, WILD_AREA_LAND, OLD_ROD, 2 },
     { {27, 27, SPECIES_WINGULL}, WILD_AREA_LAND, OLD_ROD, 2 },
@@ -333,8 +293,6 @@ static const struct ExtraWildEncounter sRoute121ExtraEncounters[] =
 
 static const struct ExtraWildEncounter sRoute122ExtraEncounters[] =
 {
-    { {10, 30, SPECIES_KRABBY}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {25, 45, SPECIES_KRABBY}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
     { {25, 45, SPECIES_QWILFISH}, WILD_AREA_FISHING, SUPER_ROD, 400 },
 };
 
@@ -345,7 +303,6 @@ static const struct ExtraWildEncounter sRoute123ExtraEncounters[] =
     { {26, 30, SPECIES_ROSERADE}, WILD_AREA_LAND, OLD_ROD, 900 },
     { {25, 28, SPECIES_CHERUBI}, WILD_AREA_LAND, OLD_ROD, 700 },
     { {25, 28, SPECIES_SKIPLOOM}, WILD_AREA_LAND, OLD_ROD, 519 },
-    { {25, 28, SPECIES_TANGELA}, WILD_AREA_LAND, OLD_ROD, 324 },
     { {26, 26, SPECIES_POOCHYENA}, WILD_AREA_LAND, OLD_ROD, 12 },
     { {26, 26, SPECIES_SHUPPET}, WILD_AREA_LAND, OLD_ROD, 11 },
     { {26, 26, SPECIES_MIGHTYENA}, WILD_AREA_LAND, OLD_ROD, 6 },
@@ -365,30 +322,21 @@ static const struct ExtraWildEncounter sRoute124ExtraEncounters[] =
     { {22, 35, SPECIES_MANTINE}, WILD_AREA_WATER, OLD_ROD, 1600 },
     { {28, 35, SPECIES_GASTRODON_WEST}, WILD_AREA_WATER, OLD_ROD, 1400 },
     { {20, 32, SPECIES_MANTYKE}, WILD_AREA_WATER, OLD_ROD, 1100 },
-    { {5, 35, SPECIES_KRABBY}, WILD_AREA_WATER, OLD_ROD, 295 },
     { {5, 35, SPECIES_TENTACOOL}, WILD_AREA_WATER, OLD_ROD, 3 },
     { {10, 30, SPECIES_WINGULL}, WILD_AREA_WATER, OLD_ROD, 2 },
     { {10, 30, SPECIES_QWILFISH}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
     { {25, 45, SPECIES_QWILFISH}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
-    { {25, 45, SPECIES_KRABBY}, WILD_AREA_FISHING, SUPER_ROD, 400 },
 };
 
 static const struct ExtraWildEncounter sRoute125ExtraEncounters[] =
 {
-    { {5, 35, SPECIES_KRABBY}, WILD_AREA_WATER, OLD_ROD, 500 },
     { {30, 40, SPECIES_LUMINEON}, WILD_AREA_FISHING, SUPER_ROD, 2000 },
     { {25, 40, SPECIES_QWILFISH}, WILD_AREA_FISHING, SUPER_ROD, 1700 },
     { {25, 34, SPECIES_FINNEON}, WILD_AREA_FISHING, SUPER_ROD, 600 },
 };
 
-static const struct ExtraWildEncounter sRoute126ExtraEncounters[] =
-{
-    { {5, 35, SPECIES_KRABBY}, WILD_AREA_WATER, OLD_ROD, 500 },
-};
-
 static const struct ExtraWildEncounter sRoute132ExtraEncounters[] =
 {
-    { {5, 35, SPECIES_KRABBY}, WILD_AREA_WATER, OLD_ROD, 500 },
     { {10, 30, SPECIES_QWILFISH}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
     { {25, 45, SPECIES_KINGLER}, WILD_AREA_FISHING, SUPER_ROD, 400 },
     { {25, 30, SPECIES_HORSEA}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
@@ -404,11 +352,6 @@ static const struct ExtraWildEncounter sUnderwaterRoute124ExtraEncounters[] =
     { {20, 35, SPECIES_MANTINE}, WILD_AREA_WATER, OLD_ROD, 500 },
 };
 
-static const struct ExtraWildEncounter sMeteorFalls1F1RExtraEncounters[] =
-{
-    { {14, 20, SPECIES_CLEFAIRY}, WILD_AREA_LAND, OLD_ROD, 500 },
-};
-
 static const struct ExtraWildEncounter sMeteorFallsB1F1RExtraEncounters[] =
 {
     { {30, 35, SPECIES_CRANIDOS}, WILD_AREA_LAND, OLD_ROD, 1200 },
@@ -422,19 +365,9 @@ static const struct ExtraWildEncounter sMeteorFallsB1F2RExtraEncounters[] =
     { {34, 40, SPECIES_GABITE}, WILD_AREA_LAND, OLD_ROD, 700 },
 };
 
-static const struct ExtraWildEncounter sRusturfTunnelExtraEncounters[] =
-{
-    { {5, 8, SPECIES_DIGLETT}, WILD_AREA_LAND, OLD_ROD, 1000 },
-};
-
 static const struct ExtraWildEncounter sGraniteCave1FExtraEncounters[] =
 {
     { {6, 10, SPECIES_BONSLY}, WILD_AREA_LAND, OLD_ROD, 2000 },
-};
-
-static const struct ExtraWildEncounter sGraniteCaveB1FExtraEncounters[] =
-{
-    { {9, 11, SPECIES_ONIX}, WILD_AREA_LAND, OLD_ROD, 500 },
 };
 
 static const struct ExtraWildEncounter sGraniteCaveB2FExtraEncounters[] =
@@ -442,7 +375,6 @@ static const struct ExtraWildEncounter sGraniteCaveB2FExtraEncounters[] =
     { {10, 12, SPECIES_BRONZOR}, WILD_AREA_LAND, OLD_ROD, 2200 },
     { {10, 12, SPECIES_DUNSPARCE}, WILD_AREA_LAND, OLD_ROD, 1600 },
     { {10, 12, SPECIES_BONSLY}, WILD_AREA_LAND, OLD_ROD, 600 },
-    { {10, 12, SPECIES_ONIX}, WILD_AREA_LAND, OLD_ROD, 280 },
     { {11, 11, SPECIES_ARON}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {10, 10, SPECIES_ZUBAT}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {10, 10, SPECIES_ABRA}, WILD_AREA_LAND, OLD_ROD, 2 },
@@ -459,9 +391,6 @@ static const struct ExtraWildEncounter sPetalburgWoodsExtraEncounters[] =
     { {5, 6, SPECIES_SPINARAK}, WILD_AREA_LAND, OLD_ROD, 1800 },
     { {5, 6, SPECIES_COMBEE}, WILD_AREA_LAND, OLD_ROD, 1600 },
     { {5, 6, SPECIES_BURMY}, WILD_AREA_LAND, OLD_ROD, 1200 },
-    { {5, 6, SPECIES_PARAS}, WILD_AREA_LAND, OLD_ROD, 540 },
-    { {5, 6, SPECIES_KAKUNA}, WILD_AREA_LAND, OLD_ROD, 270 },
-    { {5, 6, SPECIES_METAPOD}, WILD_AREA_LAND, OLD_ROD, 270 },
     { {5, 6, SPECIES_PINSIR}, WILD_AREA_LAND, OLD_ROD, 216 },
     { {5, 5, SPECIES_POOCHYENA}, WILD_AREA_LAND, OLD_ROD, 1 },
     { {6, 6, SPECIES_POOCHYENA}, WILD_AREA_LAND, OLD_ROD, 1 },
@@ -474,12 +403,6 @@ static const struct ExtraWildEncounter sJaggedPassExtraEncounters[] =
     { {20, 22, SPECIES_SLUGMA}, WILD_AREA_LAND, OLD_ROD, 1800 },
     { {20, 22, SPECIES_STUNKY}, WILD_AREA_LAND, OLD_ROD, 1600 },
     { {20, 22, SPECIES_SKORUPI}, WILD_AREA_LAND, OLD_ROD, 800 },
-};
-
-static const struct ExtraWildEncounter sMtPyre1FExtraEncounters[] =
-{
-    { {22, 29, SPECIES_GASTLY}, WILD_AREA_LAND, OLD_ROD, 2000 },
-    { {22, 29, SPECIES_HAUNTER}, WILD_AREA_LAND, OLD_ROD, 500 },
 };
 
 static const struct ExtraWildEncounter sMtPyre3FExtraEncounters[] =
@@ -544,7 +467,6 @@ static const struct ExtraWildEncounter sVictoryRoad1FExtraEncounters[] =
     { {36, 40, SPECIES_TYROGUE}, WILD_AREA_LAND, OLD_ROD, 1400 },
     { {36, 40, SPECIES_MEDITITE}, WILD_AREA_LAND, OLD_ROD, 610 },
     { {36, 40, SPECIES_BRONZOR}, WILD_AREA_LAND, OLD_ROD, 500 },
-    { {36, 40, SPECIES_PRIMEAPE}, WILD_AREA_LAND, OLD_ROD, 305 },
     { {40, 40, SPECIES_GOLBAT}, WILD_AREA_LAND, OLD_ROD, 17 },
     { {40, 40, SPECIES_HARIYAMA}, WILD_AREA_LAND, OLD_ROD, 17 },
     { {40, 40, SPECIES_LAIRON}, WILD_AREA_LAND, OLD_ROD, 9 },
@@ -562,7 +484,6 @@ static const struct ExtraWildEncounter sVictoryRoadB1FExtraEncounters[] =
     { {38, 42, SPECIES_URSARING}, WILD_AREA_LAND, OLD_ROD, 1300 },
     { {38, 42, SPECIES_GLISCOR}, WILD_AREA_LAND, OLD_ROD, 1200 },
     { {38, 42, SPECIES_RIOLU}, WILD_AREA_LAND, OLD_ROD, 1200 },
-    { {38, 42, SPECIES_PRIMEAPE}, WILD_AREA_LAND, OLD_ROD, 630 },
     { {38, 42, SPECIES_MEDICHAM}, WILD_AREA_LAND, OLD_ROD, 315 },
     { {40, 40, SPECIES_GOLBAT}, WILD_AREA_LAND, OLD_ROD, 11 },
     { {40, 40, SPECIES_HARIYAMA}, WILD_AREA_LAND, OLD_ROD, 11 },
@@ -597,17 +518,8 @@ static const struct ExtraWildEncounter sVictoryRoadB2FExtraEncounters[] =
 
 static const struct ExtraWildEncounter sShoalCaveLowTideEntranceRoomExtraEncounters[] =
 {
-    { {26, 32, SPECIES_SEEL}, WILD_AREA_LAND, OLD_ROD, 2000 },
     { {26, 32, SPECIES_SWINUB}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {5, 35, SPECIES_SEEL}, WILD_AREA_WATER, OLD_ROD, 3000 },
-    { {5, 35, SPECIES_SHELLDER}, WILD_AREA_WATER, OLD_ROD, 500 },
-    { {5, 35, SPECIES_DEWGONG}, WILD_AREA_WATER, OLD_ROD, 400 },
     { {5, 35, SPECIES_CLOYSTER}, WILD_AREA_WATER, OLD_ROD, 100 },
-    { {10, 30, SPECIES_SEEL}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {10, 30, SPECIES_SHELLDER}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {20, 45, SPECIES_SEEL}, WILD_AREA_FISHING, SUPER_ROD, 4000 },
-    { {20, 45, SPECIES_SHELLDER}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
-    { {20, 45, SPECIES_DEWGONG}, WILD_AREA_FISHING, SUPER_ROD, 400 },
     { {20, 45, SPECIES_CLOYSTER}, WILD_AREA_FISHING, SUPER_ROD, 100 },
 };
 
@@ -615,7 +527,6 @@ static const struct ExtraWildEncounter sShoalCaveLowTideInnerRoomExtraEncounters
 {
     { {26, 30, SPECIES_SNOVER}, WILD_AREA_LAND, OLD_ROD, 2000 },
     { {26, 32, SPECIES_SWINUB}, WILD_AREA_LAND, OLD_ROD, 1345 },
-    { {26, 32, SPECIES_SEEL}, WILD_AREA_LAND, OLD_ROD, 672 },
     { {26, 32, SPECIES_SNEASEL}, WILD_AREA_LAND, OLD_ROD, 672 },
     { {26, 32, SPECIES_PILOSWINE}, WILD_AREA_LAND, OLD_ROD, 538 },
     { {26, 26, SPECIES_SPHEAL}, WILD_AREA_LAND, OLD_ROD, 15 },
@@ -627,15 +538,7 @@ static const struct ExtraWildEncounter sShoalCaveLowTideInnerRoomExtraEncounters
     { {30, 30, SPECIES_ZUBAT}, WILD_AREA_LAND, OLD_ROD, 7 },
     { {32, 32, SPECIES_GOLBAT}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {32, 32, SPECIES_ZUBAT}, WILD_AREA_LAND, OLD_ROD, 4 },
-    { {5, 35, SPECIES_SEEL}, WILD_AREA_WATER, OLD_ROD, 3000 },
-    { {5, 35, SPECIES_SHELLDER}, WILD_AREA_WATER, OLD_ROD, 500 },
-    { {5, 35, SPECIES_DEWGONG}, WILD_AREA_WATER, OLD_ROD, 400 },
     { {5, 35, SPECIES_CLOYSTER}, WILD_AREA_WATER, OLD_ROD, 100 },
-    { {10, 30, SPECIES_SEEL}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {10, 30, SPECIES_SHELLDER}, WILD_AREA_FISHING, GOOD_ROD, 2000 },
-    { {20, 45, SPECIES_SEEL}, WILD_AREA_FISHING, SUPER_ROD, 4000 },
-    { {20, 45, SPECIES_SHELLDER}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
-    { {20, 45, SPECIES_DEWGONG}, WILD_AREA_FISHING, SUPER_ROD, 400 },
     { {20, 45, SPECIES_CLOYSTER}, WILD_AREA_FISHING, SUPER_ROD, 100 },
 };
 
@@ -695,7 +598,6 @@ static const struct ExtraWildEncounter sShoalCaveLowTideIceRoomExtraEncounters[]
 static const struct ExtraWildEncounter sMagmaHideout1FExtraEncounters[] =
 {
     { {27, 33, SPECIES_STUNKY}, WILD_AREA_LAND, OLD_ROD, 1200 },
-    { {27, 33, SPECIES_GROWLITHE}, WILD_AREA_LAND, OLD_ROD, 810 },
     { {27, 33, SPECIES_PONYTA}, WILD_AREA_LAND, OLD_ROD, 810 },
     { {30, 34, SPECIES_MAGMORTAR}, WILD_AREA_LAND, OLD_ROD, 700 },
     { {27, 33, SPECIES_MAGMAR}, WILD_AREA_LAND, OLD_ROD, 405 },
@@ -714,8 +616,6 @@ static const struct ExtraWildEncounter sMagmaHideout1FExtraEncounters[] =
 static const struct ExtraWildEncounter sDesertUnderpassExtraEncounters[] =
 {
     { {38, 45, SPECIES_DITTO}, WILD_AREA_LAND, OLD_ROD, 4000 },
-    { {35, 45, SPECIES_DIGLETT}, WILD_AREA_LAND, OLD_ROD, 2000 },
-    { {35, 45, SPECIES_DUGTRIO}, WILD_AREA_LAND, OLD_ROD, 1000 },
     { {35, 38, SPECIES_WHISMUR}, WILD_AREA_LAND, OLD_ROD, 2000 },
     { {38, 44, SPECIES_LOUDRED}, WILD_AREA_LAND, OLD_ROD, 1000 },
 };
@@ -723,34 +623,23 @@ static const struct ExtraWildEncounter sDesertUnderpassExtraEncounters[] =
 static const struct ExtraWildEncounter sArtisanCaveB1FExtraEncounters[] =
 {
     { {40, 50, SPECIES_SANDSLASH}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {40, 50, SPECIES_MAROWAK}, WILD_AREA_LAND, OLD_ROD, 500 },
-    { {40, 50, SPECIES_CUBONE}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {40, 50, SPECIES_DROWZEE}, WILD_AREA_LAND, OLD_ROD, 1000 },
     { {40, 50, SPECIES_TYROGUE}, WILD_AREA_LAND, OLD_ROD, 400 },
-    { {40, 50, SPECIES_ONIX}, WILD_AREA_LAND, OLD_ROD, 500 },
 };
 
 static const struct ExtraWildEncounter sArtisanCave1FExtraEncounters[] =
 {
     { {40, 50, SPECIES_SANDSLASH}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {40, 50, SPECIES_MAROWAK}, WILD_AREA_LAND, OLD_ROD, 500 },
-    { {40, 50, SPECIES_PARASECT}, WILD_AREA_LAND, OLD_ROD, 500 },
-    { {40, 50, SPECIES_PARAS}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {40, 50, SPECIES_DROWZEE}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {40, 50, SPECIES_KADABRA}, WILD_AREA_LAND, OLD_ROD, 400 },
 };
 
 static const struct ExtraWildEncounter sAlteringCaveExtraEncounters[] =
 {
     { {6, 16, SPECIES_SANDSLASH}, WILD_AREA_LAND, OLD_ROD, 2000 },
-    { {6, 16, SPECIES_DUGTRIO}, WILD_AREA_LAND, OLD_ROD, 1000 },
 };
 
 static const struct ExtraWildEncounter sSafariZoneNorthwestExtraEncounters[] =
 {
     { {27, 31, SPECIES_PACHIRISU}, WILD_AREA_LAND, OLD_ROD, 1200 },
     { {28, 32, SPECIES_AMBIPOM}, WILD_AREA_LAND, OLD_ROD, 1100 },
-    { {27, 31, SPECIES_KANGASKHAN}, WILD_AREA_LAND, OLD_ROD, 308 },
     { {27, 27, SPECIES_ODDISH}, WILD_AREA_LAND, OLD_ROD, 18 },
     { {27, 27, SPECIES_RHYHORN}, WILD_AREA_LAND, OLD_ROD, 18 },
     { {27, 27, SPECIES_DODUO}, WILD_AREA_LAND, OLD_ROD, 9 },
@@ -763,22 +652,17 @@ static const struct ExtraWildEncounter sSafariZoneNorthwestExtraEncounters[] =
     { {27, 27, SPECIES_PINSIR}, WILD_AREA_LAND, OLD_ROD, 4 },
     { {31, 31, SPECIES_DODRIO}, WILD_AREA_LAND, OLD_ROD, 1 },
     { {29, 29, SPECIES_PINSIR}, WILD_AREA_LAND, OLD_ROD, 1 },
-    { {20, 40, SPECIES_DRATINI}, WILD_AREA_WATER, OLD_ROD, 400 },
-    { {25, 40, SPECIES_DRATINI}, WILD_AREA_FISHING, SUPER_ROD, 1500 },
 };
 
 static const struct ExtraWildEncounter sSafariZoneSouthwestExtraEncounters[] =
 {
     { {25, 29, SPECIES_HAPPINY}, WILD_AREA_LAND, OLD_ROD, 1500 },
     { {27, 31, SPECIES_LICKILICKY}, WILD_AREA_LAND, OLD_ROD, 900 },
-    { {25, 29, SPECIES_VENONAT}, WILD_AREA_LAND, OLD_ROD, 576 },
     { {25, 25, SPECIES_GIRAFARIG}, WILD_AREA_LAND, OLD_ROD, 461 },
     { {27, 27, SPECIES_GIRAFARIG}, WILD_AREA_LAND, OLD_ROD, 461 },
     { {25, 25, SPECIES_NATU}, WILD_AREA_LAND, OLD_ROD, 461 },
     { {27, 27, SPECIES_WOBBUFFET}, WILD_AREA_LAND, OLD_ROD, 415 },
     { {25, 29, SPECIES_LICKITUNG}, WILD_AREA_LAND, OLD_ROD, 288 },
-    { {25, 29, SPECIES_TAUROS}, WILD_AREA_LAND, OLD_ROD, 231 },
-    { {25, 29, SPECIES_CHANSEY}, WILD_AREA_LAND, OLD_ROD, 58 },
     { {29, 29, SPECIES_WOBBUFFET}, WILD_AREA_LAND, OLD_ROD, 46 },
     { {27, 27, SPECIES_DODUO}, WILD_AREA_LAND, OLD_ROD, 1 },
     { {25, 25, SPECIES_ODDISH}, WILD_AREA_LAND, OLD_ROD, 1 },
@@ -789,7 +673,6 @@ static const struct ExtraWildEncounter sSafariZoneSouthExtraEncounters[] =
 {
     { {25, 29, SPECIES_MUNCHLAX}, WILD_AREA_LAND, OLD_ROD, 1400 },
     { {25, 29, SPECIES_BUNEARY}, WILD_AREA_LAND, OLD_ROD, 1000 },
-    { {25, 29, SPECIES_EXEGGCUTE}, WILD_AREA_LAND, OLD_ROD, 559 },
     { {25, 25, SPECIES_GIRAFARIG}, WILD_AREA_LAND, OLD_ROD, 506 },
     { {27, 27, SPECIES_GIRAFARIG}, WILD_AREA_LAND, OLD_ROD, 506 },
     { {25, 25, SPECIES_NATU}, WILD_AREA_LAND, OLD_ROD, 506 },
@@ -860,27 +743,17 @@ static const struct ExtraWildEncounterTable sExtraWildEncounterTables[] =
     { MAP_ROUTE123, ARRAY_COUNT(sRoute123ExtraEncounters), sRoute123ExtraEncounters },
     { MAP_ROUTE124, ARRAY_COUNT(sRoute124ExtraEncounters), sRoute124ExtraEncounters },
     { MAP_ROUTE125, ARRAY_COUNT(sRoute125ExtraEncounters), sRoute125ExtraEncounters },
-    { MAP_ROUTE126, ARRAY_COUNT(sRoute126ExtraEncounters), sRoute126ExtraEncounters },
-    { MAP_ROUTE127, ARRAY_COUNT(sRoute126ExtraEncounters), sRoute126ExtraEncounters },
-    { MAP_ROUTE128, ARRAY_COUNT(sRoute126ExtraEncounters), sRoute126ExtraEncounters },
-    { MAP_ROUTE129, ARRAY_COUNT(sRoute126ExtraEncounters), sRoute126ExtraEncounters },
-    { MAP_ROUTE130, ARRAY_COUNT(sRoute126ExtraEncounters), sRoute126ExtraEncounters },
-    { MAP_ROUTE131, ARRAY_COUNT(sRoute126ExtraEncounters), sRoute126ExtraEncounters },
     { MAP_ROUTE132, ARRAY_COUNT(sRoute132ExtraEncounters), sRoute132ExtraEncounters },
     { MAP_ROUTE133, ARRAY_COUNT(sRoute132ExtraEncounters), sRoute132ExtraEncounters },
     { MAP_ROUTE134, ARRAY_COUNT(sRoute132ExtraEncounters), sRoute132ExtraEncounters },
     { MAP_UNDERWATER_ROUTE124, ARRAY_COUNT(sUnderwaterRoute124ExtraEncounters), sUnderwaterRoute124ExtraEncounters },
     { MAP_UNDERWATER_ROUTE126, ARRAY_COUNT(sUnderwaterRoute124ExtraEncounters), sUnderwaterRoute124ExtraEncounters },
-    { MAP_METEOR_FALLS_1F_1R, ARRAY_COUNT(sMeteorFalls1F1RExtraEncounters), sMeteorFalls1F1RExtraEncounters },
     { MAP_METEOR_FALLS_B1F_1R, ARRAY_COUNT(sMeteorFallsB1F1RExtraEncounters), sMeteorFallsB1F1RExtraEncounters },
     { MAP_METEOR_FALLS_B1F_2R, ARRAY_COUNT(sMeteorFallsB1F2RExtraEncounters), sMeteorFallsB1F2RExtraEncounters },
-    { MAP_RUSTURF_TUNNEL, ARRAY_COUNT(sRusturfTunnelExtraEncounters), sRusturfTunnelExtraEncounters },
     { MAP_GRANITE_CAVE_1F, ARRAY_COUNT(sGraniteCave1FExtraEncounters), sGraniteCave1FExtraEncounters },
-    { MAP_GRANITE_CAVE_B1F, ARRAY_COUNT(sGraniteCaveB1FExtraEncounters), sGraniteCaveB1FExtraEncounters },
     { MAP_GRANITE_CAVE_B2F, ARRAY_COUNT(sGraniteCaveB2FExtraEncounters), sGraniteCaveB2FExtraEncounters },
     { MAP_PETALBURG_WOODS, ARRAY_COUNT(sPetalburgWoodsExtraEncounters), sPetalburgWoodsExtraEncounters },
     { MAP_JAGGED_PASS, ARRAY_COUNT(sJaggedPassExtraEncounters), sJaggedPassExtraEncounters },
-    { MAP_MT_PYRE_1F, ARRAY_COUNT(sMtPyre1FExtraEncounters), sMtPyre1FExtraEncounters },
     { MAP_MT_PYRE_3F, ARRAY_COUNT(sMtPyre3FExtraEncounters), sMtPyre3FExtraEncounters },
     { MAP_MT_PYRE_5F, ARRAY_COUNT(sMtPyre5FExtraEncounters), sMtPyre5FExtraEncounters },
     { MAP_MT_PYRE_6F, ARRAY_COUNT(sMtPyre6FExtraEncounters), sMtPyre6FExtraEncounters },

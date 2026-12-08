@@ -4904,24 +4904,27 @@ Items: Potion / Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Geodude
+Aron
 Level: 13
+Ability: ABILITY_STURDY
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
+- Headbutt
+- Harden
+- Mud-Slap
 
-Geodude
+Lileep
 Level: 14
+Ability: ABILITY_SUCTION_CUPS
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
+- Astonish
+- Constrict
+- Acid
+- Giga Drain
 
 Nosepass @ Oran Berry
 Level: 16
+Ability: ABILITY_STURDY
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Block
 - Harden
@@ -4940,6 +4943,7 @@ AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Machop
 Level: 17
+Ability: ABILITY_GUTS
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Karate Chop
 - Low Kick
@@ -4948,19 +4952,29 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Meditite
 Level: 18
+Ability: ABILITY_PURE_POWER
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Focus Punch
+- Brick Break
 - Light Screen
 - Reflect
 - Bulk Up
 
-Makuhita @ Sitrus Berry
+Makuhita
 Level: 19
+Ability: ABILITY_GUTS
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Arm Thrust
 - Vital Throw
 - Reversal
 - Bulk Up
+
+Breloom @ Sitrus Berry
+Level: 23
+Ability: ABILITY_EFFECT_SPORE
+- Mach Punch
+- Bulk Up
+- Mega Drain
+- Stun Spore
 
 === TRAINER_WATTSON_1 ===
 Name: WATTSON
@@ -4971,38 +4985,43 @@ Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Electric Terrain Temporary
 
-Voltorb
-Level: 22
+Electrode
+Level: 24
+Ability: ABILITY_STATIC
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rollout
 - Spark
 - Self Destruct
 - Shock Wave
 
-Electrike
-Level: 23
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Shock Wave
-- Leer
-- Quick Attack
-- Howl
-
 Magneton
 Level: 24
+Ability: ABILITY_STURDY
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Supersonic
-- Shock Wave
+- Thunderbolt
 - Thunder Wave
 - Sonic Boom
 
-Manectric @ Sitrus Berry
-Level: 26
+Manectric
+Level: 25
+Ability: ABILITY_STATIC
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Quick Attack
 - Thunder Wave
-- Shock Wave
+- Thunderbolt
 - Howl
+
+Electabuzz @ Sitrus Berry
+Level: 26
+Ability: ABILITY_STATIC
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Thunder Punch
+- Fire Punch
+- Ice Punch
+- Brick Break
 
 === TRAINER_FLANNERY_1 ===
 Name: FLANNERY
@@ -5014,16 +5033,18 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 28
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
+Magmar
+Level: 27
+Ability: ABILITY_FLAME_BODY
+IVs: 24 HP / 30 Atk / 30 Def / 24 SpA / 24 SpD / 24 Spe
+- Fire Punch
+- Thunder Punch
+- Brick Break
+- Protect
 
-Slugma
+Magcargo
 Level: 28
+Ability: ABILITY_FLAME_BODY
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Overheat
 - Smog
@@ -5032,16 +5053,18 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 Camerupt
 Level: 29
+Ability: ABILITY_MAGMA_ARMOR
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
+- Flamethrower
 - Tackle
 - Sunny Day
 - Attract
 
 Torkoal @ White Herb
 Level: 32
+Ability: ABILITY_WHITE_SMOKE
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
+- Flamethrower
 - Sunny Day
 - Body Slam
 - Attract
@@ -5056,24 +5079,27 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Spinda
-Level: 27
+Zangoose
+Level: 28
+Ability: ABILITY_IMMUNITY
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Teeter Dance
-- Psybeam
-- Facade
-- Encore
+- Swords Dance
+- Quick Attack
+- Aerial Ace
+- Brick Break
 
 Vigoroth
-Level: 28
+Level: 29
+Ability: ABILITY_VITAL_SPIRIT
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Slash
 - Facade
-- Encore
+- Aerial Ace
 - Feint Attack
 
 Linoone
 Level: 30
+Ability: ABILITY_PICKUP
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Slash
 - Belly Drum
@@ -5081,12 +5107,22 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Headbutt
 
 Slaking @ Sitrus Berry
-Level: 40
+Level: 32
+Ability: ABILITY_TRUANT
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Counter
 - Yawn
 - Facade
 - Feint Attack
+
+Ursaring @ Flame Orb
+Level: 36
+Ability: ABILITY_GUTS
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Facade
+- Close Combat
+- Crunch
+- Swords Dance
 
 === TRAINER_WINONA_1 ===
 Name: WINONA
@@ -5097,41 +5133,57 @@ Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Tailwind Opponent Temporary
 
-Swablu
-Level: 30
+Swellow @ Flame Orb
+Level: 32
+Ability: ABILITY_GUTS
+Shiny: Yes
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Perish Song
-- Mirror Move
-- Safeguard
-- Aerial Ace
+- Facade
+- Brave Bird
+- U-turn
+- Quick Attack
 
 Tropius
-Level: 30
+Level: 33
+Ability: ABILITY_CHLOROPHYLL
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Sunny Day
 - Aerial Ace
 - Solar Beam
 - Synthesis
 
-Pelipper
-Level: 30
+Pelipper @ Sitrus Berry
+Level: 34
+Ability: ABILITY_KEEN_EYE
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Water Gun
-- Supersonic
-- Protect
+- Surf
+- Rain Dance
 - Aerial Ace
+- Protect
 
 Skarmory
-Level: 31
+Level: 35
+Ability: ABILITY_KEEN_EYE
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Sand Attack
-- Fury Attack
-- Steel Wing
-- Aerial Ace
+- Spikes
+- Roost
+- Whirlwind
+- Brave Bird
+
+Masquerain
+Level: 36
+Ability: ABILITY_INTIMIDATE
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Agility
+- Air Slash
+- Hydro Pump
+- Baton Pass
 
 Altaria @ Oran Berry
 Level: 40
+Ability: ABILITY_NATURAL_CURE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Dragon Breath
@@ -5149,7 +5201,8 @@ Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Claydol
-Level: 42
+Level: 45
+Ability: ABILITY_LEVITATE
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Earthquake
 - Ancient Power
@@ -5157,7 +5210,8 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Light Screen
 
 Xatu
-Level: 42
+Level: 45
+Ability: ABILITY_SYNCHRONIZE
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Psychic
 - Sunny Day
@@ -5165,7 +5219,8 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Calm Mind
 
 Lunatone @ Sitrus Berry
-Level: 45
+Level: 46
+Ability: ABILITY_LEVITATE
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Light Screen
 - Psychic
@@ -5173,12 +5228,31 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Calm Mind
 
 Solrock @ Sitrus Berry
-Level: 45
+Level: 46
+Ability: ABILITY_LEVITATE
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Sunny Day
 - Solar Beam
 - Psychic
 - Flamethrower
+
+Exeggutor @ Leftovers
+Level: 48
+Ability: ABILITY_CHLOROPHYLL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sleep Powder
+- Leaf Storm
+- Psychic
+- Synthesis
+
+Metagross @ Lum Berry
+Level: 48
+Ability: ABILITY_CLEAR_BODY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Earthquake
+- Thunder Punch
+- Brick Break
 
 === TRAINER_JUAN_1 ===
 Name: JUAN
@@ -5189,6 +5263,7 @@ Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Weather Rain Temporary
 
 Sharpedo @ Focus Sash
 Level: 45
@@ -9632,6 +9707,16 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Tri Attack
 - Screech
 
+Azumarill @ Choice Band
+Level: 44
+Ability: Huge Power
+EVs: 244 HP / 252 Atk / 4 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Waterfall
+- Aqua Jet
+- Return
+- Ice Punch
+
 Gardevoir
 Level: 45
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -12226,6 +12311,16 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Tri Attack
 - Screech
 
+Azumarill @ Choice Band
+Level: 44
+Ability: Huge Power
+EVs: 244 HP / 252 Atk / 4 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Waterfall
+- Aqua Jet
+- Return
+- Ice Punch
+
 Gardevoir
 Level: 48
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -12275,6 +12370,16 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Thunderbolt
 - Tri Attack
 - Screech
+
+Azumarill @ Choice Band
+Level: 46
+Ability: Huge Power
+EVs: 244 HP / 252 Atk / 4 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Waterfall
+- Aqua Jet
+- Return
+- Ice Punch
 
 Gardevoir
 Level: 51
@@ -12326,6 +12431,16 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Tri Attack
 - Screech
 
+Azumarill @ Choice Band
+Level: 48
+Ability: Huge Power
+EVs: 244 HP / 252 Atk / 4 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Waterfall
+- Aqua Jet
+- Return
+- Ice Punch
+
 Gardevoir
 Level: 54
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
@@ -12375,6 +12490,16 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Thunderbolt
 - Tri Attack
 - Screech
+
+Azumarill @ Choice Band
+Level: 50
+Ability: Huge Power
+EVs: 244 HP / 252 Atk / 4 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Waterfall
+- Aqua Jet
+- Return
+- Ice Punch
 
 Gardevoir
 Level: 57
@@ -16001,10 +16126,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Skarmory @ ITEM_LEFTOVERS
-Level: 80
+Level: 70
 Nature: Impish
 Ability: ABILITY_KEEN_EYE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -16015,7 +16140,7 @@ EVs: 252 HP / 252 Def / 4 SpD
 - Steel Wing
 
 Claydol @ ITEM_LIGHT_CLAY
-Level: 80
+Level: 71
 Nature: Relaxed
 Ability: ABILITY_LEVITATE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -16026,7 +16151,7 @@ EVs: 252 HP / 128 Def / 128 SpD
 - Earthquake
 
 Aggron @ ITEM_EXPERT_BELT
-Level: 80
+Level: 71
 Nature: Quiet
 Ability: ABILITY_STURDY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -16037,7 +16162,7 @@ EVs: 252 HP / 4 Atk / 252 SpA
 - Dragon Claw
 
 Cradily @ ITEM_LEFTOVERS
-Level: 80
+Level: 72
 Nature: Calm
 Ability: ABILITY_SUCTION_CUPS
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -16048,7 +16173,7 @@ EVs: 252 HP / 4 Def / 252 SpD
 - Confuse Ray
 
 Armaldo @ ITEM_LIFE_ORB
-Level: 80
+Level: 74
 Nature: Brave
 Ability: ABILITY_BATTLE_ARMOR
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -16059,8 +16184,9 @@ EVs: 252 HP / 252 Atk / 4 SpA
 - Slash
 
 Metagross @ ITEM_LUM_BERRY
-Level: 90
+Level: 75
 Nature: Adamant
+Shiny: Yes
 Ability: ABILITY_CLEAR_BODY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Atk / 4 SpA
@@ -16992,7 +17118,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction
 
 Pikachu @ ITEM_LIGHT_BALL
 Level: 88
@@ -17262,17 +17388,16 @@ Nature: Bold
 - Dark Pulse
 - Psychic
 - Silver Wind
-- Embargo
+- Shadow Ball
 
-SPECIES_GASTRODON_EAST
-Ability: Sticky Hold
+Togekiss
+Ability: Hustle
 Level: 76
-EVs: 252 HP / 252 SpA / 4 SpD
-Nature: Modest
-- Muddy Water
-- Earthquake
-- Sludge Bomb
-- Stone Edge
+Nature: Hardy
+- Air Slash
+- Aura Sphere
+- Water Pulse
+- Shock Wave
 
 Roserade
 Ability: Natural Cure
@@ -17281,7 +17406,7 @@ EVs: 4 HP / 252 SpA / 252 Spe
 Nature: Timid
 - Energy Ball
 - Sludge Bomb
-- Shadow Ball
+- Toxic
 - Extrasensory
 
 Lucario
@@ -17290,9 +17415,9 @@ Level: 78
 EVs: 4 Atk / 252 SpA / 252 Spe
 Nature: Rash
 - Aura Sphere
-- Dragon Pulse
-- Psychic
-- Earthquake
+- Extreme Speed
+- Shadow Ball
+- Stone Edge
 
 Milotic
 Ability: Marvel Scale
@@ -17302,16 +17427,16 @@ Nature: Bold
 - Surf
 - Ice Beam
 - Mirror Coat
-- Aqua Ring
+- Dragon Pulse
 
 Garchomp @ Sitrus Berry
 Ability: Sand Veil
 Level: 80
 EVs: 4 HP / 252 Atk / 252 Spe
 Nature: Jolly
-- Earthquake
 - Dragon Rush
-- Brick Break
+- Earthquake
+- Flamethrower
 - Giga Impact
 
 === TRAINER_SCORCHED_SLAB_01 ===

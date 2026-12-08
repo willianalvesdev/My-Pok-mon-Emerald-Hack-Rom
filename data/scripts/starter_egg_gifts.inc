@@ -48,7 +48,7 @@ StarterEggs_EventScript_KantoFallarbor::
 	lock
 	faceplayer
 	goto_if_set FLAG_RECEIVED_STARTER_EGG_KANTO_FALLARBOR, StarterEggs_EventScript_AlreadyGiven
-	setvar VAR_0x8004, SPECIES_BULBASAUR
+	setvar VAR_0x8004, SPECIES_TURTWIG
 	call StarterEggs_EventScript_Offer
 	goto_if_ne VAR_RESULT, MON_GIVEN_TO_PARTY, StarterEggs_EventScript_End
 	setflag FLAG_RECEIVED_STARTER_EGG_KANTO_FALLARBOR
@@ -58,7 +58,7 @@ StarterEggs_EventScript_KantoRoute123::
 	lock
 	faceplayer
 	goto_if_set FLAG_RECEIVED_STARTER_EGG_KANTO_ROUTE123, StarterEggs_EventScript_AlreadyGiven
-	setvar VAR_0x8004, SPECIES_CHARMANDER
+	setvar VAR_0x8004, SPECIES_CHIMCHAR
 	call StarterEggs_EventScript_Offer
 	goto_if_ne VAR_RESULT, MON_GIVEN_TO_PARTY, StarterEggs_EventScript_End
 	setflag FLAG_RECEIVED_STARTER_EGG_KANTO_ROUTE123
@@ -68,7 +68,7 @@ StarterEggs_EventScript_KantoRoute124::
 	lock
 	faceplayer
 	goto_if_set FLAG_RECEIVED_STARTER_EGG_KANTO_ROUTE124, StarterEggs_EventScript_AlreadyGiven
-	setvar VAR_0x8004, SPECIES_SQUIRTLE
+	setvar VAR_0x8004, SPECIES_PIPLUP
 	call StarterEggs_EventScript_Offer
 	goto_if_ne VAR_RESULT, MON_GIVEN_TO_PARTY, StarterEggs_EventScript_End
 	setflag FLAG_RECEIVED_STARTER_EGG_KANTO_ROUTE124

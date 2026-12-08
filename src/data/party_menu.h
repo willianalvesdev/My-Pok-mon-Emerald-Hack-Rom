@@ -806,7 +806,7 @@ struct
     [MENU_CANCEL2]         = {COMPOUND_STRING("CANCELAR"),                      CursorCb_Cancel2},
     [MENU_SHIFT]           = {COMPOUND_STRING("TROCAR"),           CursorCb_SendMon},
     [MENU_SEND_OUT]        = {COMPOUND_STRING("ENVIAR"),        CursorCb_SendMon},
-    [MENU_ENTER]           = {COMPOUND_STRING("Entrar"),           CursorCb_Enter},
+    [MENU_ENTER]           = {COMPOUND_STRING("ENTRAR"),           CursorCb_Enter},
     [MENU_NO_ENTRY]        = {COMPOUND_STRING("NÃO"),        CursorCb_NoEntry},
     [MENU_STORE]           = {COMPOUND_STRING("GUARDAR"),           CursorCb_Store},
     [MENU_REGISTER]        = {gText_Register,                     CursorCb_Register},

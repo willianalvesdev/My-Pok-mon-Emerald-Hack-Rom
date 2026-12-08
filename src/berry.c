@@ -23,15 +23,21 @@ static u8 CalcBerryYield(struct BerryTree *tree);
 static u32 GetBerryTreeAge(u8 id, u8 stage);
 static u8 GetBerryCountByBerryTreeId(u8 id);
 static u16 GetStageDurationByBerryType(u8);
+#if OW_BERRY_MOISTURE || OW_BERRY_WEEDS || OW_BERRY_PESTS
 static u8 GetDrainRateByBerryType(u8);
+#endif
+#if OW_BERRY_MOISTURE
 static u8 GetWaterBonusByBerryType(u8);
+#endif
 static u8 GetWeedingBonusByBerryType(u8);
 static u8 GetPestsBonusByBerryType(u8);
 static void SetTreeMutations(u8 id, u8 berry);
 static u8 GetTreeMutationValue(u8 id);
 static enum Species GetBerryPestSpecies(u8 berryId);
+#if OW_BERRY_MOISTURE || OW_BERRY_WEEDS || OW_BERRY_PESTS
 static void TryForWeeds(struct BerryTree *tree);
 static void TryForPests(struct BerryTree *tree);
+#endif
 static void AddTreeBonus(struct BerryTree *tree, u8 bonus);
 
 // Check include/config/overworld.h configs and throw an error if illegal
@@ -288,8 +294,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .minYield = YIELD_RATE(2, 2, 4, 4),
             .description1 = COMPOUND_STRING("Fruta com uma mistura de\n"
         "sabores."),
-            .description2 = COMPOUND_STRING("As frutas crescem em 12\n"
-        "minutos."),
+            .description2 = COMPOUND_STRING("As frutas crescem em\n"
+        "seis horas."),
             .growthDuration = GROWTH_DURATION(12, 16, 24, 24, 16, 24),
             .spicy = 10,
             .dry = 10,
@@ -599,8 +605,8 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
             .minYield = YIELD_RATE(3, 2, 3, 4),
             .description1 = COMPOUND_STRING("A fruta vermelha é um pouco\n"
         "picante."),
-            .description2 = COMPOUND_STRING("Cresce rápido, em só quatro\n"
-        "minutos."),
+            .description2 = COMPOUND_STRING("Cresce rápido, em só duas\n"
+        "horas."),
             .growthDuration = GROWTH_DURATION(4, 8, 12, 24, 16, 24),
             .spicy = 10,
             .dry = 10,
@@ -2479,15 +2485,12 @@ bool32 ObjectEventInteractionWaterBerryTree(void)
 {
     struct BerryTree *tree = GetBerryTreeInfo(GetObjectEventBerryTreeId(gSelectedObjectEvent));
 
-    if (OW_BERRY_MOISTURE)
-    {
-        tree->moistureLevel = 100;
-        if (OW_BERRY_ALWAYS_WATERABLE)
-        {
-            return TRUE;
-        }
-        AddTreeBonus(tree, GetWaterBonusByBerryType(tree->berry));
-    }
+#if OW_BERRY_MOISTURE
+    tree->moistureLevel = 100;
+    if (OW_BERRY_ALWAYS_WATERABLE)
+        return TRUE;
+    AddTreeBonus(tree, GetWaterBonusByBerryType(tree->berry));
+#endif
 
     switch (tree->stage)
     {
@@ -2568,7 +2571,9 @@ bool32 BerryTreeGrow(struct BerryTree *tree)
         tree->watered = 0;
         tree->berryYield = 0;
         tree->stage = BERRY_STAGE_SPROUTED;
+#if OW_BERRY_MOISTURE
         tree->moistureLevel = 100;
+#endif
         if (++tree->regrowthCount == ((tree->mulch == ITEM_TO_MULCH(ITEM_GOOEY_MULCH)) ? 15 : 10))
             *tree = gBlankBerryTree;
         break;
@@ -2590,7 +2595,6 @@ static u16 GetMulchAffectedGrowthRate(u16 berryDuration, u8 mulch, u8 stage)
 void BerryTreeTimeUpdate(s32 minutes)
 {
     int i;
-    u32 drainVal;
     struct BerryTree *tree;
 
     for (i = 0; i < BERRY_TREES_COUNT; i++)
@@ -2607,6 +2611,7 @@ void BerryTreeTimeUpdate(s32 minutes)
             {
                 s32 time = minutes;
 
+#if OW_BERRY_MOISTURE || OW_BERRY_WEEDS || OW_BERRY_PESTS
                 // Check moisture gradient, pests and weeds
                 while (time > 0 && tree->stage != BERRY_STAGE_BERRIES)
                 {
@@ -2616,7 +2621,7 @@ void BerryTreeTimeUpdate(s32 minutes)
                     {
                         if (OW_BERRY_MOISTURE)
                         {
-                            drainVal = (OW_BERRY_DRAIN_RATE == GEN_4) ? GetDrainRateByBerryType(tree->berry) : (OW_BERRY_DRAIN_RATE == GEN_6_XY) ? 4 : 25;
+                            u32 drainVal = (OW_BERRY_DRAIN_RATE == GEN_4) ? GetDrainRateByBerryType(tree->berry) : (OW_BERRY_DRAIN_RATE == GEN_6_XY) ? 4 : 25;
                             if (OW_BERRY_MULCH_USAGE)
                             {
                                 if (tree->mulch == ITEM_TO_MULCH(ITEM_GROWTH_MULCH))
@@ -2648,6 +2653,8 @@ void BerryTreeTimeUpdate(s32 minutes)
                         }
                     }
                 }
+
+#endif
 
                 // Check Berry growth
                 time = minutes;
@@ -2682,7 +2689,9 @@ void PlantBerryTree(u8 id, enum BerryId berry, u8 stage, bool8 allowGrowth)
     tree->berry = berry;
     tree->minutesUntilNextStage = GetMulchAffectedGrowthRate(GetStageDurationByBerryType(berry), tree->mulch, stage);
     tree->stage = stage;
+#if OW_BERRY_MOISTURE
     tree->moistureLevel = 100;
+#endif
     if (OW_BERRY_ALWAYS_WATERABLE)
     {
         // We simulate a tree having grown without water
@@ -2822,18 +2831,24 @@ static u8 GetBerryCountByBerryTreeId(u8 id)
 
 static u16 GetStageDurationByBerryType(u8 berry)
 {
-    return max(1, GetBerryInfo(berry)->growthDuration / (OW_BERRY_SIX_STAGES ? 6 : 4));
+    return max(1, GetBerryInfo(berry)->growthDuration * 30 / (OW_BERRY_SIX_STAGES ? 6 : 4));
 }
 
+#if OW_BERRY_MOISTURE || OW_BERRY_WEEDS || OW_BERRY_PESTS
 static u8 GetDrainRateByBerryType(u8 berry)
 {
     return GetBerryInfo(berry)->drainRate;
 }
 
+#endif
+
+#if OW_BERRY_MOISTURE
 static u8 GetWaterBonusByBerryType(u8 berry)
 {
     return GetBerryInfo(berry)->waterBonus;
 }
+
+#endif
 
 static u8 GetWeedingBonusByBerryType(u8 berry)
 {
@@ -2849,9 +2864,11 @@ static u8 GetPestsBonusByBerryType(u8 berry)
 
 bool8 CanWaterBerryPlot(void)
 {
-    if (!OW_BERRY_MOISTURE || OW_BERRY_ALWAYS_WATERABLE)
-        return TRUE;
-    return (gSaveBlock1Ptr->berryTrees[GetObjectEventBerryTreeId(gSelectedObjectEvent)].moistureLevel == 0);
+#if OW_BERRY_MOISTURE && !OW_BERRY_ALWAYS_WATERABLE
+    return GetBerryTreeInfo(GetObjectEventBerryTreeId(gSelectedObjectEvent))->moistureLevel == 0;
+#else
+    return TRUE;
+#endif
 }
 
 void ObjectEventInteractionGetBerryTreeData(void)
@@ -3189,6 +3206,7 @@ static enum Species GetBerryPestSpecies(u8 berryId)
     return SPECIES_NONE;
 }
 
+#if OW_BERRY_MOISTURE || OW_BERRY_WEEDS || OW_BERRY_PESTS
 #define BERRY_WEEDS_CHANCE 15
 #define BERRY_PESTS_CHANCE 15
 
@@ -3211,6 +3229,8 @@ static void TryForPests(struct BerryTree *tree)
     if (Random() % 100 < BERRY_PESTS_CHANCE && tree->stage > BERRY_STAGE_PLANTED)
         tree->pests = TRUE;
 }
+
+#endif
 
 static void AddTreeBonus(struct BerryTree *tree, u8 bonus)
 {

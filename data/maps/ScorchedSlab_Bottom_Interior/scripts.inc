@@ -1,5 +1,10 @@
 ScorchedSlab_Bottom_Interior_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ScorchedSlab_Bottom_Interior_OnTransition
 	.byte 0
+
+ScorchedSlab_Bottom_Interior_OnTransition:
+	call_if_set FLAG_FINISHED_SCORCHED_SLAB_HEATRAN, Common_EventScript_SetTempFlag1
+	end
 
 ScorchedSlab_Bottom_Interior_EventScript_Heatran::
 	lockall
@@ -13,6 +18,9 @@ ScorchedSlab_Bottom_Interior_EventScript_Heatran::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, ScorchedSlab_Bottom_Interior_FinishHeatran
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, ScorchedSlab_Bottom_Interior_FinishHeatran
+	setvar VAR_0x8004, SPECIES_HEATRAN
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Common_EventScript_LegendaryFlewAway
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Common_EventScript_LegendaryFlewAway
 	releaseall
 	end
 
