@@ -3,6 +3,7 @@
 #include "text.h"
 #include "strings.h"
 #include "union_room_chat.h"
+#include "regions.h"
 
 EWRAM_DATA u8 gStringVar1[0x100] = {0};
 EWRAM_DATA u8 gStringVar2[0x100] = {0};
@@ -470,6 +471,9 @@ static const u8 *ExpandPlaceholder_RivalName(void)
 #if IS_FRLG
     if (gSaveBlock1Ptr->rivalName[0] != EOS)
         return gSaveBlock1Ptr->rivalName;
+#elif INCLUDE_KANTO
+    if (IsKantoField())
+        return COMPOUND_STRING("BLUE");
 #endif
 
     if (gSaveBlock2Ptr->playerGender == MALE)

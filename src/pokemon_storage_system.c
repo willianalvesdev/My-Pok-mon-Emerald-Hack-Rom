@@ -166,8 +166,28 @@ enum {
     MENU_MACHINE,
     MENU_SIMPLE,
     MENU_SELECT,
+    MENU_KANTO,
+    MENU_KANTO_SCENERY_1,
+    MENU_KANTO_SCENERY_2,
+    MENU_KANTO_SCENERY_3,
+    MENU_KANTO_ETCETERA,
+    MENU_KANTO_FOREST,
+    MENU_KANTO_CITY,
+    MENU_KANTO_DESERT,
+    MENU_KANTO_SAVANNA,
+    MENU_KANTO_CRAG,
+    MENU_KANTO_VOLCANO,
+    MENU_KANTO_SNOW,
+    MENU_KANTO_CAVE,
+    MENU_KANTO_BEACH,
+    MENU_KANTO_SEAFLOOR,
+    MENU_KANTO_RIVER,
+    MENU_KANTO_SKY,
+    MENU_KANTO_STARS,
+    MENU_KANTO_POKECENTER,
+    MENU_KANTO_TILES,
+    MENU_KANTO_SIMPLE,
 };
-#define MENU_WALLPAPER_SETS_START MENU_SCENERY_1
 #define MENU_WALLPAPERS_START MENU_FOREST
 #define SPECIES_MASK 0x3FFF
 
@@ -787,7 +807,7 @@ static void LoadWallpaperGfx(u8, s8);
 static bool32 WaitForWallpaperGfxLoad(void);
 static void DrawWallpaper(const void *, s8, u8);
 static void TrimOldWallpaper(void *);
-static void AddWallpaperSetsMenu(void);
+static void AddWallpaperSetsMenu(bool8 kanto);
 static void AddWallpapersMenu(u8);
 static u8 GetBoxWallpaper(u8);
 static void SetBoxWallpaper(u8, u8);
@@ -3433,7 +3453,7 @@ static void Task_HandleWallpapers(u8 taskId)
     switch (sStorage->state)
     {
     case 0:
-        AddWallpaperSetsMenu();
+        AddWallpaperSetsMenu(FALSE);
         PrintMessage(MSG_PICK_A_THEME);
         sStorage->state++;
         break;
@@ -3455,15 +3475,16 @@ static void Task_HandleWallpapers(u8 taskId)
         case MENU_SCENERY_3:
         case MENU_ETCETERA:
             PlaySE(SE_SELECT);
-            RemoveMenu();
-            sStorage->wallpaperSetId -= MENU_WALLPAPER_SETS_START;
             sStorage->state++;
+            break;
+        case MENU_KANTO:
+            PlaySE(SE_SELECT);
+            sStorage->state = 7;
             break;
         case MENU_FRIENDS:
             // New wallpaper from Walda.
             PlaySE(SE_SELECT);
             sStorage->wallpaperId = WALLPAPER_FRIENDS;
-            RemoveMenu();
             ClearBottomWindow();
             sStorage->state = 6;
             break;
@@ -3485,12 +3506,15 @@ static void Task_HandleWallpapers(u8 taskId)
             break;
         case MENU_B_PRESSED:
             ClearBottomWindow();
-            sStorage->state = 0;
+            sStorage->state = sStorage->wallpaperSetId >= MENU_KANTO_SCENERY_1 ? 7 : 0;
             break;
         default:
             PlaySE(SE_SELECT);
             ClearBottomWindow();
-            sStorage->wallpaperId -= MENU_WALLPAPERS_START;
+            if (sStorage->wallpaperId >= MENU_KANTO_FOREST)
+                sStorage->wallpaperId += WALLPAPER_KANTO_FOREST - MENU_KANTO_FOREST;
+            else
+                sStorage->wallpaperId -= MENU_WALLPAPERS_START;
             SetWallpaperForCurrentBox(sStorage->wallpaperId);
             sStorage->state++;
             break;
@@ -3508,6 +3532,23 @@ static void Task_HandleWallpapers(u8 taskId)
         {
             SetWallpaperForCurrentBox(sStorage->wallpaperId);
             sStorage->state = 5;
+        }
+        break;
+    case 7:
+        if (!IsDma3ManagerBusyWithBgCopy())
+        {
+            AddWallpaperSetsMenu(TRUE);
+            sStorage->state = 8;
+        }
+        break;
+    case 8:
+        sStorage->wallpaperSetId = HandleMenuInput();
+        if (sStorage->wallpaperSetId == MENU_B_PRESSED)
+            sStorage->state = 0;
+        else if (sStorage->wallpaperSetId != MENU_NOTHING_CHOSEN)
+        {
+            PlaySE(SE_SELECT);
+            sStorage->state = 3;
         }
         break;
     }
@@ -4362,15 +4403,26 @@ static void ClearBottomWindow(void)
     ScheduleBgCopyTilemapToVram(0);
 }
 
-static void AddWallpaperSetsMenu(void)
+static void AddWallpaperSetsMenu(bool8 kanto)
 {
     InitMenu();
-    SetMenuText(MENU_SCENERY_1);
-    SetMenuText(MENU_SCENERY_2);
-    SetMenuText(MENU_SCENERY_3);
-    SetMenuText(MENU_ETCETERA);
-    if (IsWaldaWallpaperUnlocked())
-        SetMenuText(MENU_FRIENDS);
+    if (kanto)
+    {
+        SetMenuText(MENU_KANTO_SCENERY_1);
+        SetMenuText(MENU_KANTO_SCENERY_2);
+        SetMenuText(MENU_KANTO_SCENERY_3);
+        SetMenuText(MENU_KANTO_ETCETERA);
+    }
+    else
+    {
+        SetMenuText(MENU_SCENERY_1);
+        SetMenuText(MENU_SCENERY_2);
+        SetMenuText(MENU_SCENERY_3);
+        SetMenuText(MENU_ETCETERA);
+        SetMenuText(MENU_KANTO);
+        if (IsWaldaWallpaperUnlocked())
+            SetMenuText(MENU_FRIENDS);
+    }
     AddMenu();
 }
 
@@ -4379,29 +4431,53 @@ static void AddWallpapersMenu(u8 wallpaperSet)
     InitMenu();
     switch (wallpaperSet)
     {
-    case MENU_SCENERY_1 - MENU_WALLPAPER_SETS_START:
+    case MENU_SCENERY_1:
         SetMenuText(MENU_FOREST);
         SetMenuText(MENU_CITY);
         SetMenuText(MENU_DESERT);
         SetMenuText(MENU_SAVANNA);
         break;
-    case MENU_SCENERY_2 - MENU_WALLPAPER_SETS_START:
+    case MENU_SCENERY_2:
         SetMenuText(MENU_CRAG);
         SetMenuText(MENU_VOLCANO);
         SetMenuText(MENU_SNOW);
         SetMenuText(MENU_CAVE);
         break;
-    case MENU_SCENERY_3 - MENU_WALLPAPER_SETS_START:
+    case MENU_SCENERY_3:
         SetMenuText(MENU_BEACH);
         SetMenuText(MENU_SEAFLOOR);
         SetMenuText(MENU_RIVER);
         SetMenuText(MENU_SKY);
         break;
-    case MENU_ETCETERA - MENU_WALLPAPER_SETS_START:
+    case MENU_ETCETERA:
         SetMenuText(MENU_POLKADOT);
         SetMenuText(MENU_POKECENTER);
         SetMenuText(MENU_MACHINE);
         SetMenuText(MENU_SIMPLE);
+        break;
+    case MENU_KANTO_SCENERY_1:
+        SetMenuText(MENU_KANTO_FOREST);
+        SetMenuText(MENU_KANTO_CITY);
+        SetMenuText(MENU_KANTO_DESERT);
+        SetMenuText(MENU_KANTO_SAVANNA);
+        break;
+    case MENU_KANTO_SCENERY_2:
+        SetMenuText(MENU_KANTO_CRAG);
+        SetMenuText(MENU_KANTO_VOLCANO);
+        SetMenuText(MENU_KANTO_SNOW);
+        SetMenuText(MENU_KANTO_CAVE);
+        break;
+    case MENU_KANTO_SCENERY_3:
+        SetMenuText(MENU_KANTO_BEACH);
+        SetMenuText(MENU_KANTO_SEAFLOOR);
+        SetMenuText(MENU_KANTO_RIVER);
+        SetMenuText(MENU_KANTO_SKY);
+        break;
+    case MENU_KANTO_ETCETERA:
+        SetMenuText(MENU_KANTO_STARS);
+        SetMenuText(MENU_KANTO_POKECENTER);
+        SetMenuText(MENU_KANTO_TILES);
+        SetMenuText(MENU_KANTO_SIMPLE);
         break;
     }
     AddMenu();
@@ -8122,6 +8198,27 @@ static const u8 *const sMenuTexts[] =
     [MENU_MACHINE]    = COMPOUND_STRING("MÁQUINA"),
     [MENU_SIMPLE]     = COMPOUND_STRING("SIMPLE"),
     [MENU_SELECT]     = COMPOUND_STRING("SELECION"),
+    [MENU_KANTO] = COMPOUND_STRING("KANTO"),
+    [MENU_KANTO_SCENERY_1] = COMPOUND_STRING("CENÁRIO 1"),
+    [MENU_KANTO_SCENERY_2] = COMPOUND_STRING("CENÁRIO 2"),
+    [MENU_KANTO_SCENERY_3] = COMPOUND_STRING("CENÁRIO 3"),
+    [MENU_KANTO_ETCETERA] = COMPOUND_STRING("OUTROS"),
+    [MENU_KANTO_FOREST] = COMPOUND_STRING("FLORESTA"),
+    [MENU_KANTO_CITY] = COMPOUND_STRING("CIDADE"),
+    [MENU_KANTO_DESERT] = COMPOUND_STRING("DESERTO"),
+    [MENU_KANTO_SAVANNA] = COMPOUND_STRING("SAVANA"),
+    [MENU_KANTO_CRAG] = COMPOUND_STRING("ROCHEDO"),
+    [MENU_KANTO_VOLCANO] = COMPOUND_STRING("VULCÃO"),
+    [MENU_KANTO_SNOW] = COMPOUND_STRING("NEVE"),
+    [MENU_KANTO_CAVE] = COMPOUND_STRING("CAVERNA"),
+    [MENU_KANTO_BEACH] = COMPOUND_STRING("PRAIA"),
+    [MENU_KANTO_SEAFLOOR] = COMPOUND_STRING("FUNDO DO MAR"),
+    [MENU_KANTO_RIVER] = COMPOUND_STRING("RIO"),
+    [MENU_KANTO_SKY] = COMPOUND_STRING("CÉU"),
+    [MENU_KANTO_STARS] = COMPOUND_STRING("ESTRELAS"),
+    [MENU_KANTO_POKECENTER] = COMPOUND_STRING("CENTRO PKMN"),
+    [MENU_KANTO_TILES] = COMPOUND_STRING("LADRILHOS"),
+    [MENU_KANTO_SIMPLE] = COMPOUND_STRING("SIMPLES"),
 };
 
 static void SetMenuText(u8 textId)

@@ -16,6 +16,22 @@ enum {
     WALLPAPER_MACHINE,
     WALLPAPER_PLAIN,
     WALLPAPER_FRIENDS, // The one received as a gift from Walda's parents.
+    WALLPAPER_KANTO_FOREST,
+    WALLPAPER_KANTO_CITY,
+    WALLPAPER_KANTO_DESERT,
+    WALLPAPER_KANTO_SAVANNA,
+    WALLPAPER_KANTO_CRAG,
+    WALLPAPER_KANTO_VOLCANO,
+    WALLPAPER_KANTO_SNOW,
+    WALLPAPER_KANTO_CAVE,
+    WALLPAPER_KANTO_BEACH,
+    WALLPAPER_KANTO_SEAFLOOR,
+    WALLPAPER_KANTO_RIVER,
+    WALLPAPER_KANTO_SKY,
+    WALLPAPER_KANTO_STARS,
+    WALLPAPER_KANTO_POKECENTER,
+    WALLPAPER_KANTO_TILES,
+    WALLPAPER_KANTO_SIMPLE,
     WALLPAPER_COUNT
 };
 #define MAX_DEFAULT_WALLPAPER WALLPAPER_SAVANNA
@@ -147,6 +163,70 @@ static const u16 sWallpaperPalettes_Plain[][16] =
 static const u32 sWallpaperTiles_Plain[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/plain/tiles.4bpp", ".smol");
 static const u32 sWallpaperTilemap_Plain[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/plain/tilemap.bin", ".smolTM");
 
+static const u16 sWallpaperPalettes_KantoForest[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/forest/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoForest[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/forest/tiles.png", ".4bpp.smol", "-num_tiles 53 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoForest[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/forest/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoCity[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/city/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoCity[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/city/tiles.png", ".4bpp.smol", "-num_tiles 40 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoCity[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/city/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoDesert[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/desert/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoDesert[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/desert/tiles.png", ".4bpp.smol", "-num_tiles 52 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoDesert[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/desert/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoSavanna[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/savanna/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoSavanna[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/savanna/tiles.png", ".4bpp.smol", "-num_tiles 45 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoSavanna[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/savanna/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoCrag[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/crag/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoCrag[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/crag/tiles.png", ".4bpp.smol", "-num_tiles 54 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoCrag[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/crag/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoVolcano[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/volcano/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoVolcano[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/volcano/tiles.png", ".4bpp.smol", "-num_tiles 57 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoVolcano[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/volcano/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoSnow[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/snow/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoSnow[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/snow/tiles.png", ".4bpp.smol", "-num_tiles 51 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoSnow[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/snow/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoCave[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/cave/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoCave[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/cave/tiles.png", ".4bpp.smol", "-num_tiles 61 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoCave[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/cave/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoBeach[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/beach/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoBeach[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/beach/tiles.png", ".4bpp.smol", "-num_tiles 60 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoBeach[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/beach/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoSeafloor[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/seafloor/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoSeafloor[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/seafloor/tiles.png", ".4bpp.smol", "-num_tiles 53 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoSeafloor[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/seafloor/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoRiver[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/river/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoRiver[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/river/tiles.png", ".4bpp.smol", "-num_tiles 63 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoRiver[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/river/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoSky[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/sky/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoSky[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/sky/tiles.png", ".4bpp.smol", "-num_tiles 52 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoSky[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/sky/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoStars[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/stars/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoStars[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/stars/tiles.png", ".4bpp.smol", "-num_tiles 37 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoStars[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/stars/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoPokecenter[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/pokecenter/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoPokecenter[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/pokecenter/tiles.png", ".4bpp.smol", "-num_tiles 57 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoPokecenter[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/pokecenter/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoTiles[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/tiles/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoTiles[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/tiles/tiles.png", ".4bpp.smol", "-num_tiles 31 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoTiles[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/tiles/tilemap.bin", ".smolTM");
+
+static const u16 sWallpaperPalettes_KantoSimple[32] = INCGFX_U16("graphics/pokemon_storage/wallpapers/frlg/simple/tiles.png", ".gbapal");
+static const u32 sWallpaperTiles_KantoSimple[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/simple/tiles.png", ".4bpp.smol", "-num_tiles 25 -Wnum_tiles");
+static const u32 sWallpaperTilemap_KantoSimple[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/frlg/simple/tilemap.bin", ".smolTM");
+
 // 12x18 tilemap
 static const u32 sWallpaperTilemap_Unused[] = INCBIN_U32("graphics/pokemon_storage/wallpapers/unused.bin");
 
@@ -169,14 +249,16 @@ static const u16 sBoxTitleColors[WALLPAPER_COUNT][2] =
     [WALLPAPER_POKECENTER] = {RGB(7, 7, 7), RGB_WHITE},
     [WALLPAPER_MACHINE]    = {RGB(7, 7, 7), RGB_WHITE},
     [WALLPAPER_PLAIN]      = {RGB(7, 7, 7), RGB_WHITE},
-    [WALLPAPER_FRIENDS]    = {RGB(7, 7, 7), RGB_WHITE}
+    [WALLPAPER_FRIENDS]    = {RGB(7, 7, 7), RGB_WHITE},
+    [WALLPAPER_KANTO_FOREST ... WALLPAPER_KANTO_SIMPLE] = {RGB(7, 7, 7), RGB_WHITE},
 };
 
+#define WALLPAPER_ENTRY_FRLG(name) {sWallpaperTiles_##name, sWallpaperTilemap_##name, sWallpaperPalettes_##name}
 #define WALLPAPER_ENTRY(name) {sWallpaperTiles_##name, sWallpaperTilemap_##name, sWallpaperPalettes_##name[0]}
 // A few wallpapers are not defined in this file
 #define WALLPAPER_ENTRY_G(name) {gWallpaperTiles_##name, gWallpaperTilemap_##name, gWallpaperPalettes_##name[0]}
 
-static const struct Wallpaper sWallpapers[WALLPAPER_COUNT - 1] =
+static const struct Wallpaper sWallpapers[WALLPAPER_COUNT] =
 {
     [WALLPAPER_FOREST]     = WALLPAPER_ENTRY(Forest),
     [WALLPAPER_CITY]       = WALLPAPER_ENTRY(City),
@@ -194,6 +276,22 @@ static const struct Wallpaper sWallpapers[WALLPAPER_COUNT - 1] =
     [WALLPAPER_POKECENTER] = WALLPAPER_ENTRY(Pokecenter),
     [WALLPAPER_MACHINE]    = WALLPAPER_ENTRY(Machine),
     [WALLPAPER_PLAIN]      = WALLPAPER_ENTRY(Plain),
+    [WALLPAPER_KANTO_FOREST] = WALLPAPER_ENTRY_FRLG(KantoForest),
+    [WALLPAPER_KANTO_CITY] = WALLPAPER_ENTRY_FRLG(KantoCity),
+    [WALLPAPER_KANTO_DESERT] = WALLPAPER_ENTRY_FRLG(KantoDesert),
+    [WALLPAPER_KANTO_SAVANNA] = WALLPAPER_ENTRY_FRLG(KantoSavanna),
+    [WALLPAPER_KANTO_CRAG] = WALLPAPER_ENTRY_FRLG(KantoCrag),
+    [WALLPAPER_KANTO_VOLCANO] = WALLPAPER_ENTRY_FRLG(KantoVolcano),
+    [WALLPAPER_KANTO_SNOW] = WALLPAPER_ENTRY_FRLG(KantoSnow),
+    [WALLPAPER_KANTO_CAVE] = WALLPAPER_ENTRY_FRLG(KantoCave),
+    [WALLPAPER_KANTO_BEACH] = WALLPAPER_ENTRY_FRLG(KantoBeach),
+    [WALLPAPER_KANTO_SEAFLOOR] = WALLPAPER_ENTRY_FRLG(KantoSeafloor),
+    [WALLPAPER_KANTO_RIVER] = WALLPAPER_ENTRY_FRLG(KantoRiver),
+    [WALLPAPER_KANTO_SKY] = WALLPAPER_ENTRY_FRLG(KantoSky),
+    [WALLPAPER_KANTO_STARS] = WALLPAPER_ENTRY_FRLG(KantoStars),
+    [WALLPAPER_KANTO_POKECENTER] = WALLPAPER_ENTRY_FRLG(KantoPokecenter),
+    [WALLPAPER_KANTO_TILES] = WALLPAPER_ENTRY_FRLG(KantoTiles),
+    [WALLPAPER_KANTO_SIMPLE] = WALLPAPER_ENTRY_FRLG(KantoSimple),
 };
 
 static const u8 sArrow_Gfx[] = INCGFX_U8("graphics/pokemon_storage/arrow.png", ".4bpp");

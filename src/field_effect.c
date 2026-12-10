@@ -567,6 +567,24 @@ static const union AnimCmd *const sAnims_Flicker[] =
     sAnim_Flicker
 };
 
+static const union AnimCmd sAnim_PokecenterMonitorFrlg[] =
+{
+    ANIMCMD_FRAME(1, 5),
+    ANIMCMD_FRAME(2, 5),
+    ANIMCMD_FRAME(3, 7),
+    ANIMCMD_FRAME(2, 5),
+    ANIMCMD_FRAME(1, 5),
+    ANIMCMD_FRAME(0, 5),
+    ANIMCMD_LOOP(3),
+    ANIMCMD_END
+};
+
+static const union AnimCmd *const sAnims_PokecenterMonitorFrlg[] =
+{
+    sAnim_Static,
+    sAnim_PokecenterMonitorFrlg
+};
+
 static const union AnimCmd *const sAnims_HofMonitor[] =
 {
     sAnim_Static
@@ -613,7 +631,7 @@ static const struct SpriteTemplate sSpriteTemplate_PokecenterMonitor_FrLg = {
     .tileTag = TAG_NONE,
     .paletteTag = FLDEFF_PAL_TAG_POKEBALL_GLOW,
     .oam = &sOam_32x16,
-    .anims = sAnims_Flicker,
+    .anims = sAnims_PokecenterMonitorFrlg,
     .images = sPicTable_PokecenterMonitor_Frlg,
     .callback = SpriteCB_PokecenterMonitor
 };
@@ -1391,7 +1409,7 @@ static u8 CreatePokecenterMonitorSprite(s16 x, s16 y)
 {
     u8 spriteId;
     struct Sprite *sprite;
-    if (IS_FRLG)
+    if (IsKantoField())
     {
         spriteId = CreateSpriteAtEnd(&sSpriteTemplate_PokecenterMonitor_FrLg, x + 4, y, 0);
     }

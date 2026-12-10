@@ -630,7 +630,7 @@ void BattleSetup_StartLegendaryBattle(void)
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_DP_VS_LEGEND);
         break;
     case SPECIES_REGIGIGAS:
-        CreateBattleStartTask(B_TRANSITION_REGIGIGAS, MUS_DP_VS_LEGEND);
+        CreateBattleStartTask(B_TRANSITION_REGIGIGAS, MUS_VS_REGI);
         break;
     case SPECIES_SHAYMIN:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_DP_VS_WILD);
