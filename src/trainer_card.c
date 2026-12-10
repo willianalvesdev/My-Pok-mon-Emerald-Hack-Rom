@@ -29,6 +29,7 @@
 #include "decompress.h"
 #include "constants/songs.h"
 #include "constants/game_stat.h"
+#include "constants/kanto.h"
 #include "constants/battle_frontier.h"
 #include "constants/rgb.h"
 #include "constants/trainers.h"
@@ -59,7 +60,10 @@ struct TrainerCardData
     bool8 unused_E;
     bool8 unused_F;
     bool8 hasTrades;
-    u8 badgeCount[NUM_BADGES];
+    u8 hoennBadges;
+    u8 kantoBadges;
+    bool8 showKantoBadges;
+    u16 badgeFadeTimer;
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 textPlayersCard[70];
     u8 textHofTime[70];
@@ -374,6 +378,73 @@ static void CloseTrainerCard(u8 taskId)
 #define STATE_WAIT_LINK_PARTNER   15
 #define STATE_CLOSE_CARD_LINK     16
 
+#define BADGE_ROW_X 4
+#define BADGE_ROW_Y (IS_FRLG ? 16 : 15)
+#define BADGE_ROW_WIDTH (3 * NUM_BADGES - 1)
+#define BADGE_HOLD_FRAMES 180
+#define BADGE_FADE_FRAMES 16
+
+static void ResetBadgeFade(void)
+{
+    if (sData->badgeFadeTimer >= BADGE_HOLD_FRAMES)
+    {
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG0 | BLDCNT_EFFECT_DARKEN);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG1 | WINOUT_WIN01_BG2 | WINOUT_WIN01_BG3 | WINOUT_WIN01_OBJ);
+        SetGpuReg(REG_OFFSET_WIN0H, DISPLAY_WIDTH);
+        SetGpuReg(REG_OFFSET_WIN0V, DISPLAY_HEIGHT);
+    }
+    sData->badgeFadeTimer = 0;
+}
+
+static void UpdateBadgeFade(void)
+{
+    u16 timer;
+    u16 opacity;
+
+    if (!sData->kantoBadges || sData->isLink)
+        return;
+
+    timer = ++sData->badgeFadeTimer;
+    if (timer < BADGE_HOLD_FRAMES)
+        return;
+
+    if (timer == BADGE_HOLD_FRAMES)
+    {
+        // BG3 also contains the portrait and stars, so blend only the badge row.
+        SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(BADGE_ROW_X * 8, (BADGE_ROW_X + BADGE_ROW_WIDTH) * 8));
+        SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(BADGE_ROW_Y * 8, (BADGE_ROW_Y + 2) * 8));
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ);
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_BLEND | BLDCNT_TGT2_BG0 | BLDCNT_TGT2_BG2 | BLDCNT_TGT2_BD);
+    }
+
+    timer -= BADGE_HOLD_FRAMES;
+    if (timer <= BADGE_FADE_FRAMES)
+        opacity = BADGE_FADE_FRAMES - timer;
+    else if (IsDma3ManagerBusyWithBgCopy())
+    {
+        // Keep the row transparent until both the tiles and tilemap have arrived.
+        sData->badgeFadeTimer--;
+        return;
+    }
+    else
+        opacity = timer - BADGE_FADE_FRAMES;
+
+    SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(opacity, BADGE_FADE_FRAMES - opacity));
+
+    if (timer == BADGE_FADE_FRAMES)
+    {
+        sData->showKantoBadges = !sData->showKantoBadges;
+        DecompressDataWithHeaderWram(sData->showKantoBadges ? sKantoTrainerCardBadges_Gfx : sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
+        LoadBgTiles(3, sData->badgeTiles, sizeof(sData->badgeTiles), 0);
+        LoadPalette(sData->showKantoBadges ? sKantoTrainerCardBadges_Pal : sHoennTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+        DrawStarsAndBadgesOnCard();
+    }
+    else if (timer == 2 * BADGE_FADE_FRAMES)
+    {
+        ResetBadgeFade();
+    }
+}
+
 static void Task_TrainerCard(u8 taskId)
 {
     switch (sData->mainState)
@@ -445,12 +516,14 @@ static void Task_TrainerCard(u8 taskId)
         }
         if (JOY_NEW(A_BUTTON))
         {
+            ResetBadgeFade();
             FlipTrainerCard();
             PlaySE(SE_RG_CARD_FLIP);
             sData->mainState = STATE_WAIT_FLIP_TO_BACK;
         }
         else if (JOY_NEW(B_BUTTON))
         {
+            ResetBadgeFade();
             if (gReceivedRemoteLinkPlayers && sData->isLink && InUnionRoom() == TRUE)
             {
                 sData->mainState = STATE_WAIT_LINK_PARTNER;
@@ -460,6 +533,10 @@ static void Task_TrainerCard(u8 taskId)
                 BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, sData->blendColor);
                 sData->mainState = STATE_CLOSE_CARD;
             }
+        }
+        else
+        {
+            UpdateBadgeFade();
         }
         break;
     case STATE_WAIT_FLIP_TO_BACK:
@@ -826,9 +903,6 @@ void CopyTrainerCardData(struct TrainerCard *dst, struct TrainerCard *src, u8 ga
 
 static void SetDataFromTrainerCard(void)
 {
-    u8 i;
-    u32 badgeFlag;
-
     sData->hasPokedex = FALSE;
     sData->hasHofResult = FALSE;
     sData->hasLinkResults = FALSE;
@@ -836,7 +910,6 @@ static void SetDataFromTrainerCard(void)
     sData->unused_E = FALSE;
     sData->unused_F = FALSE;
     sData->hasTrades = FALSE;
-    memset(sData->badgeCount, 0, sizeof(sData->badgeCount));
     if (sData->trainerCard.hasPokedex)
         sData->hasPokedex++;
 
@@ -852,10 +925,14 @@ static void SetDataFromTrainerCard(void)
     if (sData->trainerCard.battleTowerWins || sData->trainerCard.battleTowerStraightWins)
         sData->hasBattleTowerWins++;
 
-    for (i = 0, badgeFlag = FLAG_BADGE01_GET; badgeFlag < FLAG_BADGE01_GET + NUM_BADGES; badgeFlag++, i++)
+    for (u32 i = 0; i < NUM_BADGES; i++)
     {
-        if (FlagGet(badgeFlag))
-            sData->badgeCount[i]++;
+        if (FlagGet(gBadgeFlags[i]))
+            sData->hoennBadges |= 1 << i;
+#if INCLUDE_KANTO
+        if (FlagGet(FLAG_KANTO_BADGE01_GET + i))
+            sData->kantoBadges |= 1 << i;
+#endif
     }
 }
 
@@ -1520,11 +1597,13 @@ static void DrawStarsAndBadgesOnCard(void)
     FillBgTilemapBufferRect(3, 143, 15, yOffsets[sData->isHoenn], sData->trainerCard.stars, 1, 4);
     if (!sData->isLink)
     {
-        x = 4;
-        y = IS_FRLG ? 16 : 15;
+        u8 badges = sData->showKantoBadges ? sData->kantoBadges : sData->hoennBadges;
+        x = BADGE_ROW_X;
+        y = BADGE_ROW_Y;
+        FillBgTilemapBufferRect_Palette0(3, 0, x, y, BADGE_ROW_WIDTH, 2);
         for (i = 0; i < NUM_BADGES; i++, tileNum += 2, x += 3)
         {
-            if (sData->badgeCount[i])
+            if (badges & (1 << i))
             {
                 FillBgTilemapBufferRect(3, tileNum, x, y, 1, 1, palNum);
                 FillBgTilemapBufferRect(3, tileNum + 1, x + 1, y, 1, 1, palNum);
