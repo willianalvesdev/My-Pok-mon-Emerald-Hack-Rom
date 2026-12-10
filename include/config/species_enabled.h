@@ -378,8 +378,8 @@
 #define P_FAMILY_VIRIZION                P_GEN_5_POKEMON
 #define P_FAMILY_TORNADUS                P_GEN_5_POKEMON
 #define P_FAMILY_THUNDURUS               P_GEN_5_POKEMON
-#define P_FAMILY_RESHIRAM                P_GEN_5_POKEMON
-#define P_FAMILY_ZEKROM                  P_GEN_5_POKEMON
+#define P_FAMILY_RESHIRAM                TRUE
+#define P_FAMILY_ZEKROM                  TRUE
 #define P_FAMILY_LANDORUS                P_GEN_5_POKEMON
 #define P_FAMILY_KYUREM                  P_GEN_5_POKEMON
 #define P_FAMILY_KELDEO                  P_GEN_5_POKEMON

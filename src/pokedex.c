@@ -2075,6 +2075,11 @@ static void FreeWindowAndBgBuffers(void)
 
 bool32 ShouldSkipPokedexListEntry(enum NationalDexOrder dexNum)
 {
+#ifdef NATIONAL_DEX_HAS_GEN5_DRAGON_EXTRAS
+    // Skip disabled Gen 5 entries and reveal each dragon only once registered.
+    if (dexNum > NATIONAL_DEX_ARCEUS)
+        return !GetSetPokedexFlag(dexNum, FLAG_GET_SEEN);
+#endif
     if (P_SKIP_POKEDEX_GAPS == DONT_SKIP_GAPS)
         return FALSE;
 
@@ -4467,8 +4472,18 @@ s8 GetSetPokedexFlag(enum NationalDexOrder nationalDexNo, u8 caseID)
     if (nationalDexNo == NATIONAL_DEX_NONE || nationalDexNo > NATIONAL_DEX_COUNT)
         return FALSE;
 
-    u32 index = (nationalDexNo - 1) / 8;
-    u32 mask = 1 << ((nationalDexNo - 1) % 8);
+    u32 flagIndex = nationalDexNo - 1;
+#ifdef NATIONAL_DEX_HAS_GEN5_DRAGON_EXTRAS
+    if (nationalDexNo > NATIONAL_DEX_ARCEUS)
+    {
+        if (nationalDexNo < NATIONAL_DEX_RESHIRAM)
+            return FALSE;
+        // Use the spare bits after Gen 4 while retaining National Dex numbers.
+        flagIndex = NATIONAL_DEX_ARCEUS + (nationalDexNo - NATIONAL_DEX_RESHIRAM);
+    }
+#endif
+    u32 index = flagIndex / 8;
+    u32 mask = 1 << (flagIndex % 8);
     u8 *seen = gSaveBlock1Ptr->dexSeen;
     u8 *caught = gSaveBlock1Ptr->dexCaught;
 
@@ -4492,6 +4507,10 @@ s8 GetSetPokedexFlag(enum NationalDexOrder nationalDexNo, u8 caseID)
         break;
     case FLAG_SET_CAUGHT:
         caught[index] |= mask;
+#ifdef NATIONAL_DEX_HAS_GEN5_DRAGON_EXTRAS
+        if (nationalDexNo > NATIONAL_DEX_ARCEUS)
+            seen[index] |= mask;
+#endif
         if (nationalDexNo == NATIONAL_DEX_REGIROCK || nationalDexNo == NATIONAL_DEX_REGICE || nationalDexNo == NATIONAL_DEX_REGISTEEL)
             UnlockCaughtRegiDolls();
         break;
@@ -4611,7 +4630,13 @@ bool16 HasAllMons(void)
 {
     u32 i, j;
 
-    for (i = 1; i < NATIONAL_DEX_COUNT + 1; i++)
+#ifdef NATIONAL_DEX_HAS_GEN5_DRAGON_EXTRAS
+    // The two bonus entries have no capture encounters yet.
+    const u32 requiredCount = NATIONAL_DEX_ARCEUS;
+#else
+    const u32 requiredCount = NATIONAL_DEX_COUNT;
+#endif
+    for (i = 1; i <= requiredCount; i++)
     {
         j = NationalPokedexNumToSpecies(i);
         if (!(gSpeciesInfo[j].isMythical && !gSpeciesInfo[j].dexForceRequired) && !GetSetPokedexFlag(i, FLAG_GET_CAUGHT))
