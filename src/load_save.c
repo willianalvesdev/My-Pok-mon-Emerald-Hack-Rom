@@ -243,12 +243,14 @@ void LoadObjectEvents(void)
 
 void CopyPartyAndObjectsToSave(void)
 {
+    PackBagMachineSlots();
     SavePlayerParty();
     SaveObjectEvents();
 }
 
 void CopyPartyAndObjectsFromSave(void)
 {
+    UnpackBagMachineSlots();
     LoadPlayerParty();
     LoadObjectEvents();
 }
@@ -258,6 +260,7 @@ void LoadPlayerBag(void)
     int i;
 
     // load player bag.
+    PackBagMachineSlots();
     memcpy(&gLoadedSaveData.bag, &gSaveBlock1Ptr->bag, sizeof(struct Bag));
 
     // load mail.
@@ -281,6 +284,7 @@ void SavePlayerBag(void)
 
     encryptionKeyBackup = gSaveBlock2Ptr->encryptionKey;
     gSaveBlock2Ptr->encryptionKey = gLastEncryptionKey;
+    UnpackBagMachineSlots();
     ApplyNewEncryptionKeyToBagItems(encryptionKeyBackup);
     gSaveBlock2Ptr->encryptionKey = encryptionKeyBackup; // updated twice?
 }

@@ -363,16 +363,15 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_DREAM_BALL] =
     {
         .name = ITEM_NAME("Dream Ball"),
-        .price = 0,
+        .price = 1000,
         .description = COMPOUND_STRING(
         #if B_DREAM_BALL_MODIFIER >= GEN_8
-            "A Ball that works\n"
-            "better on Pokémon\n"
-            "that are alseep."),
+            "Funciona melhor\n"
+            "em Pokémon que\n"
+            "estão dormindo."),
         #else
-            "A special Ball that\n"
-            "appears in the\n"
-            "Entree Forest."),
+            "Uma Bola especial\n"
+            "da Entree Forest."),
         #endif
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
@@ -12685,93 +12684,44 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM93] =
-    {
-        .name = ITEM_NAME("TM93"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+#define GEN5_TM(number, text) \
+    [ITEM_TM##number] = { \
+        .name = ITEM_NAME("TM" #number), \
+        .price = 3000, \
+        .description = COMPOUND_STRING(text), \
+        .importance = I_REUSABLE_TMS, \
+        .pocket = POCKET_TM_HM, \
+        .type = ITEM_USE_PARTY_MENU, \
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM, \
     },
 
-    [ITEM_TM94] =
-    {
-        .name = ITEM_NAME("TM94"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
+    GEN5_TM(93, "Aumenta Ataque e\nPrecisão.")
+    GEN5_TM(94, "Golpe especial que\natinge a Defesa\ndo alvo.")
+    GEN5_TM(95, "Dobra o dano se o\nalvo estiver\nenvenenado.")
+    GEN5_TM(96, "Faz o alvo flutuar\ne facilita acertar\ngolpes por 3 turnos.")
+    GEN5_TM(97, "Derruba o alvo\nvoador no chão.")
+    GEN5_TM(98, "Uma onda tóxica\npode envenenar\nquem for atingido.")
+    GEN5_TM(99, "Ataca com fogo e\naumenta a Veloc.\ndo usuário.")
+    GEN5_TM(100, "Um chute baixo que\nreduz a Veloc.\ndo alvo.")
+    GEN5_TM(101, "Um canto em coro\nque fica mais forte\ncom aliados.")
+    GEN5_TM(102, "A voz fica mais\nforte ao ser usada\nem turnos seguidos.")
+    GEN5_TM(103, "Troca de posição\ncom um aliado.")
+    GEN5_TM(104, "Água fervente que\npode queimar o alvo.")
+    GEN5_TM(105, "Ergue o alvo e o\nsolta no turno\nseguinte.")
+    GEN5_TM(106, "Queima a Berry\nque o alvo segura.")
+    GEN5_TM(107, "Faz o alvo agir\npor último no turno.")
+    GEN5_TM(108, "Dobra o dano se o\nusuário estiver\nsem item.")
+    GEN5_TM(109, "Dobra o dano após\num aliado cair no\nturno anterior.")
+    GEN5_TM(110, "Ataca e volta para\ndar lugar a um\naliado.")
+    GEN5_TM(111, "Ataca e reduz o\nAtq. Esp. dos\nadversários.")
+    GEN5_TM(112, "Abala o chão e\nreduz a Veloc.\ndos atingidos.")
+    GEN5_TM(113, "Um sopro gelado\nque sempre causa\num golpe crítico.")
+    GEN5_TM(114, "Ataca e força o\nalvo a sair de\ncampo.")
+    GEN5_TM(115, "Aumenta Ataque\ne Atq. Esp. do\nusuário.")
+    GEN5_TM(116, "Uma investida\nelétrica que causa\ndano de recuo.")
+    GEN5_TM(117, "Um rosnado que\nreduz o Atq. Esp.\ndos adversários.")
 
-    [ITEM_TM95] =
-    {
-        .name = ITEM_NAME("TM95"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
-
-    [ITEM_TM96] =
-    {
-        .name = ITEM_NAME("TM96"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
-
-    [ITEM_TM97] =
-    {
-        .name = ITEM_NAME("TM97"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
-
-    [ITEM_TM98] =
-    {
-        .name = ITEM_NAME("TM98"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
-
-    [ITEM_TM99] =
-    {
-        .name = ITEM_NAME("TM99"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
-
-    [ITEM_TM100] =
-    {
-        .name = ITEM_NAME("TM100"),
-        .price = 3000,
-        .description = COMPOUND_STRING("?????"),
-        .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
-    },
+#undef GEN5_TM
 
     [ITEM_HM_CUT] =
     {
@@ -15119,17 +15069,6 @@ const struct ItemInfo gItemsInfo[] =
         //.effect = currently missing
         .iconPic = gItemIcon_TwiceSpicedRadish,
         .iconPalette = gItemIconPalette_TwiceSpicedRadish,
-    },
-
-    [ITEM_DAMAGED_TM_FIRST ... ITEM_DAMAGED_TM_LAST] =
-    {
-        .name = ITEM_NAME("TM danificada"),
-        .description = COMPOUND_STRING("TM Danificada."),
-        .pocket = POCKET_TM_HM,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_ElectricMemory,
-        .iconPalette = gItemIconPalette_ElectricMemory,
     },
 
     [ITEM_POKESHI_DOLL] =

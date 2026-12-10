@@ -717,7 +717,6 @@ const u16 gItemIconPalette_DarkMemory[] = INCGFX_U16("graphics/items/icon_palett
 
 const u32 gItemIcon_SteelMemory[] = INCGFX_U32("graphics/items/icons/steel_memory.png", ".4bpp.smol");
 const u16 gItemIconPalette_SteelMemory[] = INCGFX_U16("graphics/items/icon_palettes/steel_memory.pal", ".gbapal");
-const u16 gItemIconPalette_NormalDamagedTM[] = INCGFX_U16("graphics/items/icon_palettes/normal_damaged_tm.pal", ".gbapal");
 
 const u32 gItemIcon_FairyMemory[] = INCGFX_U32("graphics/items/icons/fairy_memory.png", ".4bpp.smol");
 const u16 gItemIconPalette_FairyMemory[] = INCGFX_U16("graphics/items/icon_palettes/fairy_memory.pal", ".gbapal");

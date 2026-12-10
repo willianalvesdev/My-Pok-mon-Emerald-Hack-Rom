@@ -640,4 +640,3 @@ gSpecials::
 	def_special CheckAddCoins
 	def_special Script_ResetChosenMonEVs
 	def_special ChangePartyDeoxysForm
-	def_special Bag_ChooseTMForRepair, waitstate=1

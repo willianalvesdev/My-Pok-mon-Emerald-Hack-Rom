@@ -105,60 +105,6 @@ MossdeepCity_SpaceCenter_2F_EventScript_ScientistNormal::
 	release
 	end
 
-MossdeepCity_SpaceCenter_2F_EventScript_TMRepair::
-	lock
-	faceplayer
-	msgbox MossdeepCity_SpaceCenter_2F_Text_TMRepairOffer, MSGBOX_YESNO
-	goto_if_ne VAR_RESULT, YES, MossdeepCity_SpaceCenter_2F_EventScript_TMRepairEnd
-	fadescreen FADE_TO_BLACK
-	special Bag_ChooseTMForRepair
-	goto_if_eq VAR_ITEM_ID, ITEM_NONE, MossdeepCity_SpaceCenter_2F_EventScript_TMRepairEnd
-	callnative Script_RepairDamagedTM, requests_effects=1
-	call_if_eq VAR_RESULT, 0, MossdeepCity_SpaceCenter_2F_EventScript_TMRepairWrongItem
-	call_if_eq VAR_RESULT, 1, MossdeepCity_SpaceCenter_2F_EventScript_TMRepairDone
-	call_if_eq VAR_RESULT, 2, MossdeepCity_SpaceCenter_2F_EventScript_TMRepairNoMoney
-	call_if_eq VAR_RESULT, 3, MossdeepCity_SpaceCenter_2F_EventScript_TMRepairNoRoom
-
-MossdeepCity_SpaceCenter_2F_EventScript_TMRepairEnd:
-	release
-	end
-
-MossdeepCity_SpaceCenter_2F_EventScript_TMRepairWrongItem:
-	msgbox MossdeepCity_SpaceCenter_2F_Text_TMRepairWrongItem, MSGBOX_DEFAULT
-	return
-
-MossdeepCity_SpaceCenter_2F_EventScript_TMRepairDone:
-	playfanfare MUS_OBTAIN_ITEM
-	msgbox MossdeepCity_SpaceCenter_2F_Text_TMRepairDone, MSGBOX_DEFAULT
-	waitfanfare
-	return
-
-MossdeepCity_SpaceCenter_2F_EventScript_TMRepairNoMoney:
-	msgbox MossdeepCity_SpaceCenter_2F_Text_TMRepairNoMoney, MSGBOX_DEFAULT
-	return
-
-MossdeepCity_SpaceCenter_2F_EventScript_TMRepairNoRoom:
-	msgbox MossdeepCity_SpaceCenter_2F_Text_TMRepairNoRoom, MSGBOX_DEFAULT
-	return
-
-MossdeepCity_SpaceCenter_2F_Text_TMRepairOffer:
-	.string "Eu restauro TMs danificadas.\n"
-	.string "Cobro ¥2.000 por TM. Quer consertar?$"
-
-MossdeepCity_SpaceCenter_2F_Text_TMRepairWrongItem:
-	.string "Escolha uma TM danificada.$"
-
-MossdeepCity_SpaceCenter_2F_Text_TMRepairDone:
-	.string "Pronto! Pode usar essa TM de novo.$"
-
-MossdeepCity_SpaceCenter_2F_Text_TMRepairNoMoney:
-	.string "Você precisa de ¥2.000 pra pagar\n"
-	.string "pelo conserto.$"
-
-MossdeepCity_SpaceCenter_2F_Text_TMRepairNoRoom:
-	.string "Abra espaço no bolso de TMs\n"
-	.string "e volte pra gente consertar.$"
-
 MossdeepCity_SpaceCenter_2F_EventScript_ScientistMagma::
 	msgbox MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel, MSGBOX_DEFAULT
 	release

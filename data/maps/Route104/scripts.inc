@@ -334,7 +334,7 @@ Route104_EventScript_Boy2::
 	end
 
 Route104_EventScript_ReceivedBulletSeed::
-	msgbox Route104_Text_TMsAreOneTimeUse, MSGBOX_DEFAULT
+	msgbox Route104_Text_TMsAreReusable, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1034,11 +1034,10 @@ Route104_Text_LikeFillingMouthWithSeedsTakeThis:
 	.string "aprender um golpe que dispara\l"
 	.string "várias sementes.$"
 
-Route104_Text_TMsAreOneTimeUse:
+Route104_Text_TMsAreReusable:
 	.string "Um conselho!\p"
-	.string "Uma TM só pode ser usada uma vez.\n"
-	.string "Depois disso, ela acaba.\p"
-	.string "Pense bem antes de usar!$"
+	.string "Você pode usar a mesma TM mais de\n"
+	.string "uma vez para ensinar um golpe.$"
 
 Route104_Text_DontNeedThisTakeIt:
 	.string "A floricultura começou a vender\n"

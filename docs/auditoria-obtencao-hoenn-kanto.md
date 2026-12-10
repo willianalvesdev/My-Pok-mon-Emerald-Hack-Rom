@@ -61,7 +61,7 @@ Arbok, Caterpie, Chansey, Clefairy, Cubone, Dewgong, Diglett, Dratini, Drowzee, 
 
 ## Todas as TMs ativas
 
-TM01 a TM50 e TM61 têm fontes de obtenção. TM51 a TM60 e TM62 a TM92 têm golpe programado, mas nenhuma distribuição encontrada. As oito posições de TM93 a TM100 são reservas sem golpe associado. As versões danificadas seguem a obtenção das TMs correspondentes e são produzidas ao usar uma TM obtida.
+TM01 a TM50 e TM61 têm fontes de obtenção. TM51 a TM60 e TM62 a TM92 têm golpe programado, mas nenhuma distribuição encontrada. As TM93 a TM117 incluem os golpes de TM da Gen 5 que faltavam. As TMs são reutilizáveis.
 
 | TM | Golpe | Obtenção |
 |---|---|---|

@@ -118,8 +118,7 @@ PewterCity_Gym_Text_ReceivedTM39FromBrock::
 PewterCity_Gym_Text_ExplainTM39::
 	.string "Uma TM ensina um golpe a um Pokémon.\p"
 	.string "Use a TM no Pokémon que quer ensinar.\p"
-	.string "Depois de usada, ela fica danificada.\p"
-	.string "Então escolha bem o Pokémon.\p"
+	.string "Você pode usar a mesma TM de novo.\p"
 	.string "A TM39 ensina Rock Tomb.\p"
 	.string "Ela joga pedras no adversário e reduz\n"
 	.string "a Velocidade dele.$"

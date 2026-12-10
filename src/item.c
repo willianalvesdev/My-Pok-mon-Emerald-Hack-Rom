@@ -6,8 +6,6 @@
 #include "text.h"
 #include "event_data.h"
 #include "malloc.h"
-#include "money.h"
-#include "script.h"
 #include "secret_base.h"
 #include "item_menu.h"
 #include "party_menu.h"
@@ -40,6 +38,7 @@ static enum Item SanitizeItemId(enum Item itemId);
 static enum Item SanitizeBagItemId(enum Item itemId);
 
 EWRAM_DATA struct BagPocket gBagPockets[POCKETS_COUNT] = {0};
+static EWRAM_DATA struct ItemSlot sBagMachineSlots[BAG_TMHM_COUNT] = {0};
 
 #include "data/pokemon/item_effects.h"
 #include "data/items.h"
@@ -47,6 +46,9 @@ EWRAM_DATA struct BagPocket gBagPockets[POCKETS_COUNT] = {0};
 STATIC_ASSERT(BAG_POKEBALLS_COUNT >= POKEBALL_COUNT, AllPokeBallsFitInBag);
 STATIC_ASSERT(BAG_BERRIES_COUNT >= NUM_BERRIES, AllBerriesFitInBag);
 STATIC_ASSERT(NUM_HIDDEN_MACHINES == 8, EightSlotsForHMs);
+STATIC_ASSERT(BAG_TMHM_COUNT >= NUM_ALL_MACHINES, AllMachinesFitInBag);
+STATIC_ASSERT(NUM_ALL_MACHINES <= 127, MachineIndexFitsInSave);
+STATIC_ASSERT(MAX_BAG_ITEM_CAPACITY <= 1023, MachineQuantityFitsInSave);
 
 #define UNPACK_TM_ITEM_ID(_tm) [CAT(ENUM_TM_, _tm) + 1] = { CAT(ITEM_TM_, _tm), CAT(MOVE_, _tm) },
 #define UNPACK_HM_ITEM_ID(_hm) [CAT(ENUM_HM_, _hm) + 1] = { CAT(ITEM_HM_, _hm), CAT(MOVE_, _hm) },
@@ -168,9 +170,9 @@ void SetBagItemsPointers(void)
     gBagPockets[POCKET_POKE_BALLS].capacity = BAG_POKEBALLS_COUNT;
     gBagPockets[POCKET_POKE_BALLS].id = POCKET_POKE_BALLS;
 
-    gBagPockets[POCKET_TM_HM].itemSlots = gSaveBlock1Ptr->bag.TMsHMs;
+    gBagPockets[POCKET_TM_HM].itemSlots = sBagMachineSlots;
     gBagPockets[POCKET_TM_HM].capacity = BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES;
-    gBagPockets[POCKET_HMS].itemSlots = gSaveBlock1Ptr->bag.TMsHMs + BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES;
+    gBagPockets[POCKET_HMS].itemSlots = sBagMachineSlots + BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES;
     gBagPockets[POCKET_HMS].capacity = NUM_HIDDEN_MACHINES;
     gBagPockets[POCKET_HMS].id = POCKET_HMS;
     gBagPockets[POCKET_TM_HM].id = POCKET_TM_HM;
@@ -178,6 +180,33 @@ void SetBagItemsPointers(void)
     gBagPockets[POCKET_BERRIES].itemSlots = gSaveBlock1Ptr->bag.berries;
     gBagPockets[POCKET_BERRIES].capacity = BAG_BERRIES_COUNT;
     gBagPockets[POCKET_BERRIES].id = POCKET_BERRIES;
+}
+
+// Each slot stores a 7-bit machine index and a 10-bit encrypted quantity.
+// The highest quantity bit is stored separately so slot order can be preserved.
+void PackBagMachineSlots(void)
+{
+    struct SavedMachineBag *saved = &gSaveBlock1Ptr->bag.TMsHMs;
+    memset(saved->quantityHighBits, 0, sizeof(saved->quantityHighBits));
+    for (u32 i = 0; i < BAG_TMHM_COUNT; i++)
+    {
+        const struct ItemSlot *slot = &sBagMachineSlots[i];
+        saved->slots[i] = GetItemTMHMIndex(slot->itemId) | ((slot->quantity & 0x1FF) << 7);
+        saved->quantityHighBits[i / 8] |= ((slot->quantity >> 9) & 1) << (i % 8);
+    }
+}
+
+void UnpackBagMachineSlots(void)
+{
+    const struct SavedMachineBag *saved = &gSaveBlock1Ptr->bag.TMsHMs;
+    u16 upperKeyBits = gSaveBlock2Ptr->encryptionKey & 0xFC00;
+    for (u32 i = 0; i < BAG_TMHM_COUNT; i++)
+    {
+        u16 index = saved->slots[i] & 0x7F;
+        u16 highBit = (saved->quantityHighBits[i / 8] >> (i % 8)) & 1;
+        sBagMachineSlots[i].itemId = index <= NUM_ALL_MACHINES ? gTMHMItemMoveIds[index].itemId : ITEM_NONE;
+        sBagMachineSlots[i].quantity = upperKeyBits | (highBit << 9) | (saved->slots[i] >> 7);
+    }
 }
 
 u8 *CopyItemName(enum Item itemId, u8 *dst)
@@ -374,75 +403,6 @@ bool32 AddBagItem(enum Item itemId, u16 count)
         return AddPyramidBagItem(itemId, count);
 
     return BagPocket_AddItem(&gBagPockets[GetItemPocket(itemId)], itemId, count);
-}
-
-bool32 ConvertBagTM(enum Item item, bool32 checkOnly)
-{
-    struct BagPocket *pocket = &gBagPockets[POCKET_TM_HM];
-    bool32 damaged = IsDamagedTM(item);
-    enum Item other = damaged ? ITEM_TM01 + item - ITEM_DAMAGED_TM_FIRST
-                              : ITEM_DAMAGED_TM_FIRST + item - ITEM_TM01;
-    u32 from = pocket->capacity, to = pocket->capacity, empty = pocket->capacity;
-    u16 fromCount = 0, toCount = 0;
-
-    if ((!damaged && (item < ITEM_TM01 || item > ITEM_TM100))
-     || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE
-     || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG))
-        return FALSE;
-
-    if (!damaged && BagPocket_CheckHasItem(pocket, item, 2))
-        return checkOnly || RemoveBagItem(item, 1);
-
-    for (u32 i = 0; i < pocket->capacity; i++)
-    {
-        struct ItemSlot slot = BagPocket_GetSlotData(pocket, i);
-        if (slot.itemId == item)
-        {
-            from = i;
-            fromCount = slot.quantity;
-        }
-        else if (slot.itemId == other)
-        {
-            to = i;
-            toCount = slot.quantity;
-        }
-        else if (slot.itemId == ITEM_NONE && empty == pocket->capacity)
-            empty = i;
-    }
-
-    if (!fromCount || toCount >= MAX_BAG_ITEM_CAPACITY)
-        return FALSE;
-    if (to == pocket->capacity)
-        to = fromCount == 1 ? from : empty;
-    if (to == pocket->capacity)
-        return FALSE;
-    if (!checkOnly)
-    {
-        if (to != from)
-            BagPocket_SetSlotItemIdAndCount(pocket, from, item, fromCount - 1);
-        BagPocket_SetSlotItemIdAndCount(pocket, to, other, toCount + 1);
-    }
-    return TRUE;
-}
-
-void Script_RepairDamagedTM(struct ScriptContext *ctx)
-{
-    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
-    gSpecialVar_Result = 0;
-    if (!IsDamagedTM(gSpecialVar_ItemId))
-        return;
-    if (!IsEnoughMoney(&gSaveBlock1Ptr->money, 2000))
-    {
-        gSpecialVar_Result = 2;
-        return;
-    }
-    if (!ConvertBagTM(gSpecialVar_ItemId, FALSE))
-    {
-        gSpecialVar_Result = 3;
-        return;
-    }
-    RemoveMoney(&gSaveBlock1Ptr->money, 2000);
-    gSpecialVar_Result = 1;
 }
 
 static bool32 NONNULL BagPocket_RemoveItem(struct BagPocket *pocket, enum Item itemId, u16 count)
@@ -647,7 +607,8 @@ void MoveItemSlotInPC(struct ItemSlot *itemSlots, u32 from, u32 to)
 
 void ClearBag(void)
 {
-    CpuFastFill(0, &gSaveBlock1Ptr->bag, sizeof(struct Bag));
+    memset(&gSaveBlock1Ptr->bag, 0, sizeof(struct Bag));
+    memset(sBagMachineSlots, 0, sizeof(sBagMachineSlots));
 }
 
 static inline u16 NONNULL BagPocket_CountTotalItemQuantity(struct BagPocket *pocket, enum Item itemId)

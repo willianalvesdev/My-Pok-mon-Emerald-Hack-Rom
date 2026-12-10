@@ -37,6 +37,7 @@ LilycoveCity_DepartmentStore_2F_Pokemart1:
 	.2byte ITEM_QUICK_BALL
 	.2byte ITEM_REPEAT_BALL
 	.2byte ITEM_LUXURY_BALL
+	.2byte ITEM_DREAM_BALL
 	.2byte ITEM_SPORT_BALL
 	.2byte ITEM_PARK_BALL
 	.2byte ITEM_ESCAPE_ROPE

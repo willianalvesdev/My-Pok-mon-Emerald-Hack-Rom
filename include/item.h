@@ -116,15 +116,8 @@ extern const struct TmHmIndexKey gTMHMItemMoveIds[];
 #define UNPACK_ITEM_TO_HM_MOVE_ID(_hm) case CAT(ITEM_HM_, _hm): return CAT(MOVE_, _hm);
 #define UNPACK_HM_MOVE_TO_ITEM_ID(_move) case CAT(MOVE_, _move): return CAT(ITEM_HM_, _move);
 
-static inline bool32 IsDamagedTM(enum Item item)
-{
-    return item >= ITEM_DAMAGED_TM_FIRST && item <= ITEM_DAMAGED_TM_LAST;
-}
-
 static inline enum TMHMIndex GetItemTMHMIndex(enum Item item)
 {
-    if (IsDamagedTM(item))
-        item = ITEM_TM01 + item - ITEM_DAMAGED_TM_FIRST;
     switch (item)
     {
     /* Expands to:
@@ -139,8 +132,6 @@ static inline enum TMHMIndex GetItemTMHMIndex(enum Item item)
         return 0;
     }
 }
-
-bool32 ConvertBagTM(enum Item item, bool32 checkOnly);
 
 static inline enum Move GetItemTMHMMoveId(enum Item item)
 {
@@ -251,6 +242,8 @@ static inline struct ItemSlot GetBagItemIdAndQuantity(enum Pocket pocketId, u32 
 
 void ApplyNewEncryptionKeyToBagItems(u32 newKey);
 void SetBagItemsPointers(void);
+void PackBagMachineSlots(void);
+void UnpackBagMachineSlots(void);
 u8 *CopyItemName(enum Item itemId, u8 *dst);
 u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity);
 bool32 IsBagPocketNonEmpty(enum Pocket pocketId);

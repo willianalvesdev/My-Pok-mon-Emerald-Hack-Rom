@@ -235,40 +235,6 @@
       "personagem": "Vendedor de Apricorns"
     },
     {
-      "mapa": "MossdeepCity_SpaceCenter_2F",
-      "script": "MossdeepCity_SpaceCenter_2F_EventScript_TMRepair",
-      "x": 8,
-      "y": 8,
-      "dialogos": [
-        {
-          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairOffer",
-          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
-          "texto": "Eu restauro TMs danificadas.\nCobro ¥2.000 por TM. Quer consertar?"
-        },
-        {
-          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairWrongItem",
-          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
-          "texto": "Escolha uma TM danificada."
-        },
-        {
-          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairDone",
-          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
-          "texto": "Pronto! Pode usar essa TM de novo."
-        },
-        {
-          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairNoMoney",
-          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
-          "texto": "Você precisa de ¥2.000 pra pagar\npelo conserto."
-        },
-        {
-          "rotulo": "MossdeepCity_SpaceCenter_2F_Text_TMRepairNoRoom",
-          "arquivo": "data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc",
-          "texto": "Abra espaço no bolso de TMs\ne volte pra gente consertar."
-        }
-      ],
-      "personagem": "Cientista que restaura TMs"
-    },
-    {
       "mapa": "PacifidlogTown",
       "script": "StarterEggs_EventScript_HoennPacifidlog",
       "x": 2,

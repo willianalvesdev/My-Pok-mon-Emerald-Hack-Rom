@@ -204,8 +204,7 @@ RustboroCity_Gym_Text_ExplainRockTomb:
 	.string "causando dano e diminuindo a\l"
 	.string "Speed.\p"
 	.string "Uma TM ensina o golpe na hora.\p"
-	.string "Mas só pode ser usada uma vez,\n"
-	.string "então pense antes de usar.$"
+	.string "Você pode usar a mesma TM de novo.$"
 
 RustboroCity_Gym_Text_RoxannePostBattle:
 	.string "Com essa força, você deveria\n"

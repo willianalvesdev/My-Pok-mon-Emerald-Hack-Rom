@@ -5588,12 +5588,6 @@ void ItemUseCB_TMHM(u8 taskId, TaskFunc task)
         break;
     }
 
-    if (GetItemPocket(item) == POCKET_TM_HM && !ConvertBagTM(item, TRUE))
-    {
-        DisplayLearnMoveMessageAndClose(taskId, COMPOUND_STRING("Abra espaço no bolso de TMs."));
-        return;
-    }
-
     if (GiveMoveToMon(mon, move) != MON_HAS_MAX_MOVES)
     {
         gTasks[taskId].func = Task_LearnedMove;
@@ -5613,9 +5607,7 @@ static void Task_LearnedMove(u8 taskId)
     if (gPartyMenu.learnMoveState == 0)
     {
         AdjustFriendship(mon, FRIENDSHIP_EVENT_LEARN_TMHM);
-        if (GetItemPocket(item) == POCKET_TM_HM)
-            ConvertBagTM(item, FALSE);
-        else if (!GetItemImportance(item))
+        if (!GetItemImportance(item))
             RemoveBagItem(item, 1);
     }
     GetMonNickname(mon, gStringVar1);

@@ -828,6 +828,25 @@ enum __attribute__((packed)) Item
      *   ...
      *   ITEM_HM_CUT = ITM_HM01,
      *   ... */
+    // Keep existing item IDs stable and leave retired IDs unused.
+    ITEM_TM101 = 975,
+    ITEM_TM102 = 976,
+    ITEM_TM103 = 977,
+    ITEM_TM104 = 978,
+    ITEM_TM105 = 979,
+    ITEM_TM106 = 980,
+    ITEM_TM107 = 981,
+    ITEM_TM108 = 982,
+    ITEM_TM109 = 983,
+    ITEM_TM110 = 984,
+    ITEM_TM111 = 985,
+    ITEM_TM112 = 986,
+    ITEM_TM113 = 987,
+    ITEM_TM114 = 988,
+    ITEM_TM115 = 989,
+    ITEM_TM116 = 990,
+    ITEM_TM117 = 991,
+
     #define ENUM_TM(n, id) CAT(ITEM_TM_, id) = CAT(ITEM_TM, n),
     #define ENUM_HM(n, id) CAT(ITEM_HM_, id) = CAT(ITEM_HM, n),
     #define TO_TMHM_NUMS(a, ...) (__VA_ARGS__)
@@ -1053,9 +1072,7 @@ enum __attribute__((packed)) Item
     ITEM_GLIMMORANITE = 873,
     ITEM_DREAM_ORB = 874,
 
-    ITEM_DAMAGED_TM_FIRST,
-    ITEM_DAMAGED_TM_LAST = ITEM_DAMAGED_TM_FIRST + ITEM_TM100 - ITEM_TM01,
-    ITEMS_COUNT,
+    ITEMS_COUNT = ITEM_TM117 + 1,
     ITEM_FIELD_ARROW = ITEMS_COUNT,
 };
 

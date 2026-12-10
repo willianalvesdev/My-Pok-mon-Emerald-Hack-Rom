@@ -1093,12 +1093,18 @@ struct ExternalEventFlags
 
 } __attribute__((packed));/*size = 0x15*/
 
+struct SavedMachineBag
+{
+    u16 slots[BAG_TMHM_COUNT];
+    u8 quantityHighBits[(BAG_TMHM_COUNT + 7) / 8];
+};
+
 struct Bag
 {
     struct ItemSlot items[BAG_ITEMS_COUNT];
     struct ItemSlot keyItems[BAG_KEYITEMS_COUNT];
     struct ItemSlot pokeBalls[BAG_POKEBALLS_COUNT];
-    struct ItemSlot TMsHMs[BAG_TMHM_COUNT];
+    struct SavedMachineBag TMsHMs;
     struct ItemSlot berries[BAG_BERRIES_COUNT];
 };
 
