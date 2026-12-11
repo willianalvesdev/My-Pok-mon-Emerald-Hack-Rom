@@ -10582,6 +10582,32 @@
       "border_height": 2,
       "border_width": 2,
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_HOUSE2",
+      "name": "SlateportCity_House2_Layout",
+      "width": 10,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/SlateportCity_House2/border.bin",
+      "blockdata_filepath": "data/layouts/SlateportCity_House2/map.bin",
+      "border_height": 0,
+      "border_width": 0,
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_HOUSE3",
+      "name": "SlateportCity_House3_Layout",
+      "width": 10,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/SlateportCity_House3/border.bin",
+      "blockdata_filepath": "data/layouts/SlateportCity_House3/map.bin",
+      "border_height": 0,
+      "border_width": 0,
+      "layout_version": "emerald"
     }
   ]
 }
