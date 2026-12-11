@@ -13475,6 +13475,21 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_AuroraTicket,
     },
 
+    [ITEM_MEMBER_CARD] =
+    {
+        .name = ITEM_NAME("Member's Card"),
+        .price = 0,
+        .description = COMPOUND_STRING("Um cartão antigo\n"
+        "com o nome de uma\n"
+        "hospedaria."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_MemberCard,
+        .iconPalette = gItemIconPalette_MemberCard,
+    },
+
     [ITEM_OLD_SEA_MAP] =
     {
         .name = ITEM_NAME("Old Sea Map"),

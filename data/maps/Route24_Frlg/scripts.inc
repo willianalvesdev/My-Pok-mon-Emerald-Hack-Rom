@@ -189,3 +189,20 @@ Route24_Text_CaleDefeat::
 
 Route24_Text_CalePostBattle::
 	.string "Fiz o que pude. Não me arrependo!$"
+
+Route24_EventScript_CharmanderGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_KANTO_CHARMANDER, KantoStarterGift_EventScript_AlreadyReceived
+	msgbox Route24_Text_OfferCharmander, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, KantoStarterGift_EventScript_End
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHARMANDER
+	call KantoStarterGift_EventScript_Give
+	setflag FLAG_RECEIVED_KANTO_CHARMANDER
+	removeobject LOCALID_CHARMANDER_GIFT
+	goto KantoStarterGift_EventScript_Received
+
+Route24_Text_OfferCharmander::
+	.string "Esse Charmander tem energia de sobra!\p"
+	.string "Ele vai adorar viajar com você.\n"
+	.string "Quer levá-lo?$"

@@ -439,3 +439,21 @@ VermilionCity_Text_Route2AideHasPackageForYou::
 	.string "2, {PLAYER}.\p"
 	.string "Se passar pela Rota 2, procure por ele.$"
 
+
+VermilionCity_EventScript_SquirtleGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_KANTO_SQUIRTLE, KantoStarterGift_EventScript_AlreadyReceived
+	msgbox VermilionCity_Text_OfferSquirtle, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, KantoStarterGift_EventScript_End
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_SQUIRTLE
+	call KantoStarterGift_EventScript_Give
+	setflag FLAG_RECEIVED_KANTO_SQUIRTLE
+	removeobject LOCALID_SQUIRTLE_GIFT
+	goto KantoStarterGift_EventScript_Received
+
+VermilionCity_Text_OfferSquirtle::
+	.string "Este Squirtle sempre vem me ver\n"
+	.string "quando faço ronda no porto.\p"
+	.string "Que tal levar ele com você na\n"
+	.string "próxima aventura?$"

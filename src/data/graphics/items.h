@@ -1897,6 +1897,9 @@ const u16 gItemIconPalette_MysticTicket[] = INCGFX_U16("graphics/items/icon_pale
 const u32 gItemIcon_AuroraTicket[] = INCGFX_U32("graphics/items/icons/aurora_ticket.png", ".4bpp.smol");
 const u16 gItemIconPalette_AuroraTicket[] = INCGFX_U16("graphics/items/icon_palettes/aurora_ticket.pal", ".gbapal");
 
+const u32 gItemIcon_MemberCard[] = INCGFX_U32("graphics/items/icons/member_card.png", ".4bpp.smol");
+const u16 gItemIconPalette_MemberCard[] = INCGFX_U16("graphics/items/icon_palettes/member_card.pal", ".gbapal");
+
 const u32 gItemIcon_OldSeaMap[] = INCGFX_U32("graphics/items/icons/old_sea_map.png", ".4bpp.smol");
 const u16 gItemIconPalette_OldSeaMap[] = INCGFX_U16("graphics/items/icon_palettes/old_sea_map.pal", ".gbapal");
 

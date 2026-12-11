@@ -46,3 +46,21 @@ CeruleanCity_House3_Text_PleaseTradeWithMyHusband::
 	.string "Será que pode fazer uma troca com\n"
 	.string "ele?$"
 
+
+CeruleanCity_House3_EventScript_BulbasaurGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_KANTO_BULBASAUR, KantoStarterGift_EventScript_AlreadyReceived
+	msgbox CeruleanCity_House3_Text_OfferBulbasaur, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, KantoStarterGift_EventScript_End
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BULBASAUR
+	call KantoStarterGift_EventScript_Give
+	setflag FLAG_RECEIVED_KANTO_BULBASAUR
+	removeobject LOCALID_BULBASAUR_GIFT
+	goto KantoStarterGift_EventScript_Received
+
+CeruleanCity_House3_Text_OfferBulbasaur::
+	.string "Cuido desse Bulbasaur desde que\n"
+	.string "ele era bem pequenininho.\p"
+	.string "Acho que chegou a hora de ele\n"
+	.string "conhecer o mundo. Quer levá-lo?$"

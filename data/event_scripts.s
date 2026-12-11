@@ -1799,6 +1799,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/SnowTemple_Bottom/scripts.inc"
 
 #if INCLUDE_KANTO
+	.include "data/scripts/kanto_starter_gifts.inc"
 	.include "data/maps/MtSilver_Summit/scripts.inc"
 	.include "data/maps/MtSilver_Harbor/scripts.inc"
 #endif
