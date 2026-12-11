@@ -4,7 +4,7 @@
   "layout": "LAYOUT_ROUTE131_APRICORN_WORKSHOP",
   "music": "MUS_LILYCOVE",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ROUTE_131",
+  "region_map_section": "MAPSEC_PACIFIDLOG_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
@@ -34,15 +34,15 @@
       "x": 4,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_ROUTE131",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_PACIFIDLOG_TOWN",
+      "dest_warp_id": "7"
     },
     {
       "x": 5,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_ROUTE131",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_PACIFIDLOG_TOWN",
+      "dest_warp_id": "7"
     }
   ],
   "coord_events": [],

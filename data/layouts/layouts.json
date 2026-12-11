@@ -199,7 +199,7 @@
     {
       "id": "LAYOUT_PACIFIDLOG_TOWN",
       "name": "PacifidlogTown_Layout",
-      "width": 20,
+      "width": 42,
       "height": 40,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Pacifidlog",
@@ -602,7 +602,7 @@
     {
       "id": "LAYOUT_ROUTE131",
       "name": "Route131_Layout",
-      "width": 60,
+      "width": 38,
       "height": 40,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Pacifidlog",
@@ -4138,7 +4138,7 @@
     {
       "id": "LAYOUT_ROUTE131_SKY_PILLAR",
       "name": "Route131_SkyPillar_Layout",
-      "width": 60,
+      "width": 38,
       "height": 40,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Pacifidlog",
