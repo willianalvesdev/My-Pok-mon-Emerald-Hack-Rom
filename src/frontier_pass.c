@@ -41,6 +41,8 @@
 #define NUM_BG_PAL_SLOTS 13
 #endif
 
+#define CARD_BADGE_PALETTE 8
+
 // All windows displayed in the frontier pass.
 enum
 {
@@ -770,8 +772,23 @@ static bool32 InitFrontierPass(void)
         CopyBgTilemapBufferToVram(2);
         break;
     case 8:
+    {
+        u16 cardBadgePalette[16];
+        const u16 *cardPalette = gFrontierPassBg_Pal[1 + sPassData->trainerStars];
+
         LoadPalette(gFrontierPassBg_Pal, 0, NUM_BG_PAL_SLOTS * PLTT_SIZE_4BPP);
-        LoadPalette(gFrontierPassBg_Pal[1 + sPassData->trainerStars], BG_PLTT_ID(1), PLTT_SIZE_4BPP);
+        LoadPalette(cardPalette, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
+        // Keep the card's stripes and outline colors in the miniature badge row.
+        memcpy(cardBadgePalette, cardPalette, sizeof(cardBadgePalette));
+        cardBadgePalette[3] = RGB(25, 18, 7);  // Stone
+        cardBadgePalette[4] = RGB(12, 24, 30); // Knuckle
+        cardBadgePalette[7] = RGB(31, 25, 5);  // Dynamo
+        cardBadgePalette[8] = RGB(29, 11, 5);  // Heat
+        cardBadgePalette[9] = RGB(21, 16, 24); // Balance
+        cardBadgePalette[13] = RGB(18, 27, 31); // Feather
+        cardBadgePalette[14] = RGB(29, 12, 22); // Mind
+        cardBadgePalette[15] = RGB(9, 19, 29);  // Rain
+        LoadPalette(cardBadgePalette, BG_PLTT_ID(CARD_BADGE_PALETTE), sizeof(cardBadgePalette));
         LoadPalette(GetTextWindowPalette(0), BG_PLTT_ID(15), PLTT_SIZE_4BPP);
         DrawFrontierPassBg();
         UpdateAreaHighlight(sPassData->cursorArea, sPassData->previousCursorArea);
@@ -781,6 +798,7 @@ static bool32 InitFrontierPass(void)
             return TRUE;
         }
         break;
+    }
     case 9:
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);

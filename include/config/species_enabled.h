@@ -381,7 +381,7 @@
 #define P_FAMILY_RESHIRAM                TRUE
 #define P_FAMILY_ZEKROM                  TRUE
 #define P_FAMILY_LANDORUS                P_GEN_5_POKEMON
-#define P_FAMILY_KYUREM                  P_GEN_5_POKEMON
+#define P_FAMILY_KYUREM                  TRUE
 #define P_FAMILY_KELDEO                  P_GEN_5_POKEMON
 #define P_FAMILY_MELOETTA                P_GEN_5_POKEMON
 #define P_FAMILY_GENESECT                P_GEN_5_POKEMON

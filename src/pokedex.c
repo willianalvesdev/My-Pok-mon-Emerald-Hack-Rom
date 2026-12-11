@@ -4476,10 +4476,10 @@ s8 GetSetPokedexFlag(enum NationalDexOrder nationalDexNo, u8 caseID)
 #ifdef NATIONAL_DEX_HAS_GEN5_DRAGON_EXTRAS
     if (nationalDexNo > NATIONAL_DEX_ARCEUS)
     {
-        if (nationalDexNo < NATIONAL_DEX_RESHIRAM)
+        if (nationalDexNo < NATIONAL_DEX_RESHIRAM || nationalDexNo == NATIONAL_DEX_LANDORUS)
             return FALSE;
         // Use the spare bits after Gen 4 while retaining National Dex numbers.
-        flagIndex = NATIONAL_DEX_ARCEUS + (nationalDexNo - NATIONAL_DEX_RESHIRAM);
+        flagIndex = NATIONAL_DEX_ARCEUS + (nationalDexNo == NATIONAL_DEX_KYUREM ? 2 : nationalDexNo - NATIONAL_DEX_RESHIRAM);
     }
 #endif
     u32 index = flagIndex / 8;
@@ -4631,7 +4631,7 @@ bool16 HasAllMons(void)
     u32 i, j;
 
 #ifdef NATIONAL_DEX_HAS_GEN5_DRAGON_EXTRAS
-    // The two bonus entries have no capture encounters yet.
+    // The bonus entries have no capture encounters yet.
     const u32 requiredCount = NATIONAL_DEX_ARCEUS;
 #else
     const u32 requiredCount = NATIONAL_DEX_COUNT;
