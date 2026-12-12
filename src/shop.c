@@ -645,7 +645,8 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
     }
 
     FillWindowPixelBuffer(WIN_ITEM_DESCRIPTION, PIXEL_FILL(0));
-    BuyMenuPrint(WIN_ITEM_DESCRIPTION, description, 3, 1, 0, COLORID_NORMAL);
+    u32 fontId = GetFontIdToFit(description, FONT_NORMAL, 0, WindowWidthPx(WIN_ITEM_DESCRIPTION) - 6);
+    AddTextPrinterParameterized4(WIN_ITEM_DESCRIPTION, fontId, 3, 1, 0, 0, sShopBuyMenuTextColors[COLORID_NORMAL], 0, description);
 }
 
 static u32 GetShopItemBuyPrice(enum Item item)

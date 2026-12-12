@@ -1323,8 +1323,9 @@ const struct Decoration gDecorations[] =
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
-        .description = COMPOUND_STRING("Boneco de AZURILL. Coloque\n"
-        "sobre um tapete ou mesa."),
+        .description = COMPOUND_STRING("Boneco de AZURILL.\n"
+        "Coloque sobre um\n"
+        "tapete ou mesa."),
         .tiles = DecorGfx_AZURILL_DOLL,
         .icon = {NULL, NULL},
     },
