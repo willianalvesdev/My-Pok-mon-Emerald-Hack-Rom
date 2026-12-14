@@ -2,6 +2,7 @@
 #include "berry.h"
 #include "bike.h"
 #include "field_camera.h"
+#include "field_door.h"
 #include "field_player_avatar.h"
 #include "fieldmap.h"
 #include "event_object_movement.h"
@@ -221,6 +222,12 @@ void DrawDoorMetatileAt(int x, int y, u16 *tiles)
         DrawMetatile(METATILE_LAYER_TYPE_COVERED, tiles, offset);
         sFieldCameraOffset.copyBGToVRAM = TRUE;
     }
+}
+
+bool32 MapMetatileUsesAnimatedDoorTiles(s32 x, s32 y)
+{
+    s32 offset = MapPosToBgTilemapOffset(&sFieldCameraOffset, x, y);
+    return offset >= 0 && (gOverworldTilemapBuffer_Bg2[offset] & (NUM_TILES_TOTAL - 1)) >= DOOR_TILE_START_SIZE2;
 }
 
 static void DrawMetatileAt(const struct MapLayout *mapLayout, u16 offset, int x, int y)

@@ -12,6 +12,7 @@
 #include "event_object_movement.h"
 #include "event_scripts.h"
 #include "faraway_island.h"
+#include "field_building_lights.h"
 #include "field_camera.h"
 #include "field_effect.h"
 #include "field_effect_helpers.h"
@@ -2825,11 +2826,12 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
     case LIGHT_TYPE_BALL:
         sprite->centerToCornerVecX = -(32 >> 1);
         sprite->centerToCornerVecY = -(32 >> 1);
-        sprite->oam.priority = 1;
+        sprite->oam.priority = 2;
+        sprite->subpriority = 0xFF;
         sprite->oam.objMode = ST_OAM_OBJ_BLEND;
         sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
         sprite->x += 8;
-        sprite->y += 22 + sprite->centerToCornerVecY;
+        sprite->y += 24 + sprite->centerToCornerVecY;
         break;
     case LIGHT_TYPE_PKMN_CENTER_SIGN:
     case LIGHT_TYPE_POKE_MART_SIGN:
@@ -2911,6 +2913,7 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
             }
         }
     }
+    TrySpawnBuildingLights(cameraX, cameraY);
 }
 
 void RemoveObjectEventsOutsideView(void)
@@ -2977,6 +2980,7 @@ void SpawnObjectEventsOnReturnToField(s16 x, s16 y)
     }
     CreateReflectionEffectSprites();
     TrySpawnLightSprites(x, y);
+    TrySpawnBuildingLights(x, y);
 }
 
 static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
