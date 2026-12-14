@@ -6,14 +6,13 @@ enum Pocket
     POCKET_ITEMS,
     POCKET_POKE_BALLS,
     POCKET_TM_HM,
-    POCKET_HMS,
     POCKET_BERRIES,
     POCKET_KEY_ITEMS,
     POCKETS_COUNT,
     POCKET_DUMMY = POCKETS_COUNT,
 };
 
-#define IS_MACHINE_POCKET(pocket) ((pocket) == POCKET_TM_HM || (pocket) == POCKET_HMS)
+#define IS_MACHINE_POCKET(pocket) ((pocket) == POCKET_TM_HM)
 
 #define REPEL_LURE_MASK         (1 << 15)
 #define IS_LAST_USED_LURE(var)  (var & REPEL_LURE_MASK)

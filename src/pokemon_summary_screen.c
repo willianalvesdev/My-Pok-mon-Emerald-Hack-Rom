@@ -18,6 +18,7 @@
 #include "graphics.h"
 #include "international_string_util.h"
 #include "item.h"
+#include "item_icon.h"
 #include "link.h"
 #include "m4a.h"
 #include "malloc.h"
@@ -795,6 +796,7 @@ static const u8 sMovesPPLayout[] = _("{PP}{DYNAMIC 0}/{DYNAMIC 1}");
 #define TAG_MOVE_TYPES 30002
 #define TAG_MON_MARKINGS 30003
 #define TAG_CATEGORY_ICONS 30004
+#define TAG_CAUGHT_BALL_ICON 30005
 
 static const struct OamData sOamData_CategoryIcons =
 {
@@ -2010,7 +2012,13 @@ static void Task_ChangeSummaryMon(u8 taskId)
         DestroySpriteAndFreeResources(&gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_MON]]);
         break;
     case 2:
-        DestroySpriteAndFreeResources(&gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL]]);
+        if (sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] != SPRITE_NONE)
+        {
+            DestroySprite(&gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL]]);
+            sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] = SPRITE_NONE;
+        }
+        FreeSpriteTilesByTag(TAG_CAUGHT_BALL_ICON);
+        FreeSpritePaletteByTag(TAG_CAUGHT_BALL_ICON);
         break;
     case 3:
         CopyMonToSummaryStruct(&sMonSummaryScreen->currentMon);
@@ -4649,11 +4657,18 @@ static void RemoveAndCreateMonMarkingsSprite(struct Pokemon *mon)
 static void CreateCaughtBallSprite(struct Pokemon *mon)
 {
     enum PokeBall ball = GetMonData(mon, MON_DATA_POKEBALL);
+    if (ball >= POKEBALL_COUNT)
+        ball = BALL_STRANGE;
 
-    LoadBallGfx(ball);
-    sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] = CreateSprite(&gPokeBalls[ball].spriteTemplate, 16, 136, 0);
-    gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL]].callback = SpriteCallbackDummy;
-    gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL]].oam.priority = 3;
+    u8 spriteId = AddItemIconSprite(TAG_CAUGHT_BALL_ICON, TAG_CAUGHT_BALL_ICON, gPokeBalls[ball].itemId);
+    if (spriteId == MAX_SPRITES)
+        return;
+
+    // The icon occupies the top-left 24x24 pixels of its 32x32 sprite.
+    gSprites[spriteId].x = 20;
+    gSprites[spriteId].y = 140;
+    gSprites[spriteId].oam.priority = 3;
+    sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] = spriteId;
 }
 
 static void CreateSetStatusSprite(void)

@@ -7833,8 +7833,8 @@ static void AddBoxOptionsMenu(void)
     InitMenu();
     SetMenuText(MENU_NAME);
     SetMenuText(MENU_WALLPAPER);
-    SetMenuText(MENU_CANCEL);
     SetMenuText(MENU_JUMP);
+    SetMenuText(MENU_CANCEL);
 }
 
 static u8 SetSelectionMenuTexts(void)

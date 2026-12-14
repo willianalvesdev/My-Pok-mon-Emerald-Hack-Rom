@@ -950,7 +950,6 @@ static void GetItemNameFromPocket(u8 *dest, enum Item itemId)
     switch (gBagPosition.pocket)
     {
     case POCKET_TM_HM:
-    case POCKET_HMS:
         end = StringCopy(gStringVar2, GetMoveName(ItemIdToBattleMoveId(itemId)));
         PrependFontIdToFit(gStringVar2, end, FONT_NARROW, NUM_TECHNICAL_MACHINES >= 100 ? 60 : 65);
         if (GetItemTMHMIndex(itemId) > NUM_TECHNICAL_MACHINES)
@@ -1169,7 +1168,6 @@ void UpdatePocketItemList(enum Pocket pocketId)
     switch (pocketId)
     {
     case POCKET_TM_HM:
-    case POCKET_HMS:
     case POCKET_BERRIES:
         SortItemsInBag(pocket, SORT_BY_INDEX);
         break;
@@ -1728,7 +1726,6 @@ static void OpenContextMenu(u8 taskId)
                 gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_BallsPocket);
                 break;
             case POCKET_TM_HM:
-            case POCKET_HMS:
                 gBagMenu->contextMenuItemsPtr = sContextMenuItems_TmHmPocket;
                 gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_TmHmPocket);
                 break;
@@ -2802,7 +2799,6 @@ static void AddBagSortSubMenu(void)
         break;
     case POCKET_BERRIES:
     case POCKET_TM_HM:
-    case POCKET_HMS:
         gBagMenu->contextMenuItemsPtr = sBagMenuSortBerriesTMsHMs;
         memcpy(&gBagMenu->contextMenuItemsBuffer, &sBagMenuSortBerriesTMsHMs, NELEMS(sBagMenuSortBerriesTMsHMs));
         gBagMenu->contextMenuNumItems = NELEMS(sBagMenuSortBerriesTMsHMs);
@@ -2916,20 +2912,38 @@ void SortItemsInBag(struct BagPocket *pocket, enum BagSortOptions type)
 
 static inline __attribute__((always_inline)) void Merge(struct BagPocket *pocket, u32 iLeft, u32 iRight, u32 iEnd, struct ItemSlot *dummySlots, s32 (*comparator)(enum Pocket, struct ItemSlot, struct ItemSlot))
 {
-    struct ItemSlot item_i, item_j;
     u32 i = iLeft, j = iRight;
     for (u32 k = iLeft; k < iEnd; k++)
     {
-        item_i = BagPocket_GetSlotData(pocket, i);
-        item_j = BagPocket_GetSlotData(pocket, j);
-        if (i < iRight && (j >= iEnd || comparator(pocket->id, item_i, item_j) < 0))
+        if (j >= iEnd)
         {
-            dummySlots[k] = item_i;
+            dummySlots[k] = BagPocket_GetSlotData(pocket, i++);
+            continue;
+        }
+        if (i >= iRight)
+        {
+            dummySlots[k] = BagPocket_GetSlotData(pocket, j++);
+            continue;
+        }
+
+        struct ItemSlot left = BagPocket_GetSlotData(pocket, i);
+        struct ItemSlot right = BagPocket_GetSlotData(pocket, j);
+        s32 groupOrder = 0;
+        if (pocket->id == POCKET_TM_HM)
+        {
+            bool32 leftIsHM = left.itemId >= ITEM_HM01 && left.itemId <= ITEM_HM08;
+            bool32 rightIsHM = right.itemId >= ITEM_HM01 && right.itemId <= ITEM_HM08;
+            groupOrder = (s32)rightIsHM - (s32)leftIsHM;
+        }
+
+        if (groupOrder < 0 || (groupOrder == 0 && comparator(pocket->id, left, right) < 0))
+        {
+            dummySlots[k] = left;
             i++;
         }
         else
         {
-            dummySlots[k] = item_j;
+            dummySlots[k] = right;
             j++;
         }
     }
@@ -3032,7 +3046,6 @@ static s32 CompareItemsByIndex(enum Pocket pocketId, struct ItemSlot item1, stru
     switch (pocketId)
     {
     case POCKET_TM_HM:
-    case POCKET_HMS:
         index1 = GetItemTMHMIndex(item1.itemId);
         index2 = GetItemTMHMIndex(item2.itemId);
         break;

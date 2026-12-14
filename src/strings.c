@@ -55,7 +55,8 @@ const u8 gText_HOFDexRating[] = _("Pokémon vistos: {STR_VAR_1}!\n"
         "Avaliação da Pokédex!\p"
         "PROF. BIRCH: Vamos ver…\p");
 const u8 gText_HOFDexSaving[] = _("SALVANDO... NÃO DESLIGUE O JOGO.");
-const u8 gText_HOFCorrupted[] = _("Os dados do Hall da fama estão");
+const u8 gText_HOFCorrupted[] = _("Os dados do Hall da Fama estão\n"
+                                "corrompidos.");
 const u8 gText_HOFNumber[] = _("Hall da fama N. {STR_VAR_1}");
 const u8 gText_LeagueChamp[] = _("CAMPEÃO DA LIGA! PARABÉNS!");
 const u8 gText_Number[] = _("N. ");
@@ -155,8 +156,7 @@ const u8 *const gPocketNamesStringsTable[] =
 {
     [POCKET_ITEMS]      = COMPOUND_STRING("ITENS"),
     [POCKET_POKE_BALLS] = COMPOUND_STRING("POKéBOLAS"),
-    [POCKET_TM_HM]      = COMPOUND_STRING("TMs"),
-    [POCKET_HMS]        = COMPOUND_STRING("HMs"),
+    [POCKET_TM_HM]      = COMPOUND_STRING("TMs e HMs"),
     [POCKET_BERRIES]    = COMPOUND_STRING("FRUTAS"),
     [POCKET_KEY_ITEMS]  = COMPOUND_STRING("OBJ.CHAVE")
 };
