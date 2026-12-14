@@ -228,6 +228,25 @@
 #define METATILE_Fallarbor_RedRockWall               0x269
 
 // gTileset_Fortree
+#define METATILE_FlowerParadise_FlowersRed              0x2A8
+#define METATILE_FlowerParadise_FlowersYellow           0x2A9
+#define METATILE_FlowerParadise_FlowersBlue             0x2AA
+#define METATILE_FlowerParadise_WoodenStairs            0x2AB
+#define METATILE_FlowerParadise_GrassCliffTopLeft       0x2B0
+#define METATILE_FlowerParadise_GrassCliffTopCenter     0x2B1
+#define METATILE_FlowerParadise_GrassCliffTopRight      0x2B2
+#define METATILE_FlowerParadise_GrassCliffWallLeft      0x2B8
+#define METATILE_FlowerParadise_GrassCliffWallCenter    0x2B9
+#define METATILE_FlowerParadise_GrassCliffWallRight     0x2BA
+#define METATILE_FlowerParadise_GrassCliffBaseLeft      0x2C0
+#define METATILE_FlowerParadise_GrassCliffBaseCenter    0x2C1
+#define METATILE_FlowerParadise_GrassCliffBaseRight     0x2C2
+#define METATILE_FlowerParadise_GrassCliffDiagonalLeft  0x2D1
+#define METATILE_FlowerParadise_FlowerCliffTop          0x2D8
+#define METATILE_FlowerParadise_FlowerCliffBase         0x2D9
+#define METATILE_FlowerParadise_FlowerCliffWallLeft     0x2DA
+#define METATILE_FlowerParadise_FlowerCliffWallRight    0x2DB
+
 #define METATILE_Fortree_DreamForestExit_Left              0x318
 #define METATILE_Fortree_DreamForestExit_Right             0x319
 #define METATILE_Fortree_MoonForestExit_BottomLeft         0x31A

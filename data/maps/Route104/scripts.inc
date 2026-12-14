@@ -13,10 +13,18 @@ Route104_EventScript_StartSailToDewford::
 	end
 
 Route104_OnTransition:
+	call_if_unset FLAG_ROUTE_104_BERRY_PATCH_PLANTED, Route104_EventScript_PlantBerries
 	call Common_EventScript_SetupRivalGfxId
 	call Route104_EventScript_TrySetRivalPos
 	call Route104_EventScript_ShowOrHideWhiteHerbFlorist
 	end
+
+Route104_EventScript_PlantBerries::
+	setberrytree BERRY_TREE_ROUTE_104_CHESTO, BERRY_ID_CHESTO, BERRY_STAGE_BERRIES
+	setberrytree BERRY_TREE_ROUTE_104_RAWST, BERRY_ID_RAWST, BERRY_STAGE_BERRIES
+	setberrytree BERRY_TREE_ROUTE_104_ASPEAR, BERRY_ID_ASPEAR, BERRY_STAGE_BERRIES
+	setflag FLAG_ROUTE_104_BERRY_PATCH_PLANTED
+	return
 
 Route104_EventScript_ShowOrHideWhiteHerbFlorist::
 	goto_if_unset FLAG_MET_PRETTY_PETAL_SHOP_OWNER, Route104_EventScript_HideWhiteHerbFlorist

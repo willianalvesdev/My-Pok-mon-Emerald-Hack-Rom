@@ -1,5 +1,7 @@
 ## Credits ✨
 
+The battle scenery and platforms adapted from the supplied Pokémon DP reference sheet are by KLNOTHINCOMIN.
+
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/en/reference/emoji-key/)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->

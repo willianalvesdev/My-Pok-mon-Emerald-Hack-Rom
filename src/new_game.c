@@ -107,6 +107,7 @@ static void SetDefaultOptions(void)
     gSaveBlock2Ptr->optionsBattleSceneOff = FALSE;
     gSaveBlock2Ptr->optionsFollowers = FALSE;
     gSaveBlock2Ptr->optionsRunToggle = FALSE;
+    gSaveBlock2Ptr->optionsDpBattleScenery = FALSE;
     gSaveBlock2Ptr->regionMapZoom = FALSE;
 }
 

@@ -10342,7 +10342,7 @@
       "width": 31,
       "height": 200,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_EverGrande",
+      "secondary_tileset": "gTileset_FlowerParadise",
       "border_filepath": "data/layouts/FlowerParadise/border.bin",
       "blockdata_filepath": "data/layouts/FlowerParadise/map.bin",
       "border_height": 0,

@@ -1189,6 +1189,26 @@ static void BlendAnimPalette_BattleDome_FloorLightsNoBlend(u16 timer)
 
 // FRLG anims
 
+#define FRLG_FLOWER_FRAME_DELAY 16
+#define FRLG_FLOWER_FRAME_OFFSET 2
+#define FRLG_TILESET_ANIM_PERIOD 640
+#define FLOWER_PARADISE_FLOWER_TILE (NUM_TILES_IN_PRIMARY + 320)
+
+// The three tints occupy consecutive tiles, with four tiles per flower.
+static const u16 sFlowerParadiseFlowers0[] = INCGFX_U16("data/tilesets/secondary/flower_paradise/anim/flowers/0.png", ".4bpp");
+static const u16 sFlowerParadiseFlowers1[] = INCGFX_U16("data/tilesets/secondary/flower_paradise/anim/flowers/1.png", ".4bpp");
+static const u16 sFlowerParadiseFlowers2[] = INCGFX_U16("data/tilesets/secondary/flower_paradise/anim/flowers/2.png", ".4bpp");
+static const u16 sFlowerParadiseFlowers3[] = INCGFX_U16("data/tilesets/secondary/flower_paradise/anim/flowers/3.png", ".4bpp");
+static const u16 sFlowerParadiseFlowers4[] = INCGFX_U16("data/tilesets/secondary/flower_paradise/anim/flowers/4.png", ".4bpp");
+
+static const u16 *const sFlowerParadiseFlowers[] = {
+    sFlowerParadiseFlowers0,
+    sFlowerParadiseFlowers1,
+    sFlowerParadiseFlowers2,
+    sFlowerParadiseFlowers3,
+    sFlowerParadiseFlowers4,
+};
+
 // palette: general 00
 static const u16 sTilesetAnims_General_Flower_Frame0[] = INCGFX_U16("data/tilesets/primary/general_frlg/anim/flower/0.png", ".4bpp");
 static const u16 sTilesetAnims_General_Flower_Frame1[] = INCGFX_U16("data/tilesets/primary/general_frlg/anim/flower/1.png", ".4bpp");
@@ -1327,15 +1347,34 @@ static void TilesetAnim_General_Frlg(u16 timer)
         QueueAnimTiles_General_SandWatersEdge(timer / 8);
     if (timer % 16 == 1)
         QueueAnimTiles_General_Water_Current_LandWatersEdge(timer / 16);
-    if (timer % 16 == 2)
-        QueueAnimTiles_General_Frlg_Flower(timer / 16);
+    if (timer % FRLG_FLOWER_FRAME_DELAY == FRLG_FLOWER_FRAME_OFFSET)
+        QueueAnimTiles_General_Frlg_Flower(timer / FRLG_FLOWER_FRAME_DELAY);
 }
 
 void InitTilesetAnim_General_Frlg(void)
 {
     sPrimaryTilesetAnimCounter = 0;
-    sPrimaryTilesetAnimCounterMax = 640;
+    sPrimaryTilesetAnimCounterMax = FRLG_TILESET_ANIM_PERIOD;
     sPrimaryTilesetAnimCallback = TilesetAnim_General_Frlg;
+}
+
+static void TilesetAnim_FlowerParadise(u16 timer)
+{
+    TilesetAnim_EverGrande(timer);
+    if (timer % FRLG_FLOWER_FRAME_DELAY == FRLG_FLOWER_FRAME_OFFSET)
+    {
+        u32 frame = (timer / FRLG_FLOWER_FRAME_DELAY) % ARRAY_COUNT(sFlowerParadiseFlowers);
+        AppendTilesetAnimToBuffer(sFlowerParadiseFlowers[frame],
+                                  (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(FLOWER_PARADISE_FLOWER_TILE)),
+                                  sizeof(sFlowerParadiseFlowers0));
+    }
+}
+
+void InitTilesetAnim_FlowerParadise(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = FRLG_TILESET_ANIM_PERIOD;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FlowerParadise;
 }
 
 static void QueueAnimTiles_CeladonCity_Fountain(u16 timer)

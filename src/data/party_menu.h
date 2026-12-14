@@ -527,9 +527,9 @@ static const struct WindowTemplate sDoWhatWithMonMsgWindowTemplate =
 {
     .bg = 2,
     .tilemapLeft = 1,
-    .tilemapTop = 17,
+    .tilemapTop = 15,
     .width = 16,
-    .height = 2,
+    .height = 4,
     .paletteNum = 15,
     .baseBlock = 0x279,
 };

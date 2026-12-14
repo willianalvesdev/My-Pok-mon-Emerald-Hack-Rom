@@ -162,6 +162,17 @@ const struct Tileset gTileset_EverGrande =
     .callback = InitTilesetAnim_EverGrande,
 };
 
+const struct Tileset gTileset_FlowerParadise =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FlowerParadise,
+    .palettes = gTilesetPalettes_FlowerParadise,
+    .metatiles = gMetatiles_FlowerParadise,
+    .metatileAttributes = gMetatileAttributes_FlowerParadise,
+    .callback = InitTilesetAnim_FlowerParadise,
+};
+
 const struct Tileset gTileset_Pacifidlog =
 {
     .isCompressed = TRUE,

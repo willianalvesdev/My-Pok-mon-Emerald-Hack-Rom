@@ -9,6 +9,7 @@
 #include "bg.h"
 #include "data.h"
 #include "decompress.h"
+#include "field_weather.h"
 #include "gpu_regs.h"
 #include "graphics.h"
 #include "link.h"
@@ -16,6 +17,7 @@
 #include "menu.h"
 #include "overworld.h"
 #include "palette.h"
+#include "rtc.h"
 #include "sound.h"
 #include "sprite.h"
 #include "task.h"
@@ -29,6 +31,32 @@
 #include "constants/battle_anim.h"
 #include "constants/battle_partner.h"
 #include "data/battle_environment.h"
+
+struct BattleScenery
+{
+    struct BattleBackground background;
+    const u16 *palette;
+};
+
+enum BattleSceneryId
+{
+    SCENERY_FIELD,
+    SCENERY_GRASS,
+    SCENERY_FOREST,
+    SCENERY_OCEAN,
+    SCENERY_BEACH,
+    SCENERY_DESERT,
+    SCENERY_MOUNTAIN,
+    SCENERY_SNOW,
+    SCENERY_CAVE,
+    SCENERY_CAVE_WATER,
+    SCENERY_INDOOR,
+    SCENERY_COUNT,
+};
+
+#include "data/battle_scenery.h"
+
+static EWRAM_DATA const struct BattleScenery *sBattleScenery = NULL;
 
 // .rodata
 
@@ -870,26 +898,32 @@ static u8 GetBattleEnvironmentByMapScene(u8 mapBattleScene)
     return BATTLE_ENVIRONMENT_PLAIN;
 }
 
-// Loads the initial battle environment.
-static void LoadBattleEnvironmentGfx(u16 environment)
-{
-    if (environment >= NELEMS(gBattleEnvironmentInfo))
-        environment = BATTLE_ENVIRONMENT_PLAIN;  // If higher than the number of entries in gBattleEnvironmentInfo, use the default.
-    // Copy to bg3
-    DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].background.tileset, (void *)(BG_CHAR_ADDR(2)));
-    DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].background.tilemap, (void *)(BG_SCREEN_ADDR(26)));
-    LoadPalette(gBattleEnvironmentInfo[environment].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
-}
-
 // Loads the entry associated with the battle environment.
 // This can be the grass moving on the screen at the start of a wild encounter in tall grass.
 static void LoadBattleEnvironmentEntryGfx(u16 environment)
 {
     if (environment >= NELEMS(gBattleEnvironmentInfo))
         environment = BATTLE_ENVIRONMENT_PLAIN;
+    if (gBattleEnvironmentInfo[environment].entry.tileset == NULL)
+        environment = BATTLE_ENVIRONMENT_CAVE;
     // Copy to bg1
     DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].entry.tileset, (void *)BG_CHAR_ADDR(1));
     DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].entry.tilemap, (void *)BG_SCREEN_ADDR(28));
+
+    if (sBattleScenery != NULL)
+    {
+        // Keep the native entry-animation colors separate from the scenery.
+        enum { FIRST_ENTRY_PALETTE = 12, FIRST_SCENERY_PALETTE = 2, NUM_SCENERY_PALETTES = 3 };
+        vu16 *tilemap = (vu16 *)BG_SCREEN_ADDR(28);
+        LoadPalette(gBattleEnvironmentInfo[environment].palette, BG_PLTT_ID(FIRST_ENTRY_PALETTE), NUM_SCENERY_PALETTES * PLTT_SIZE_4BPP);
+        for (u32 i = 0; i < BG_SCREEN_SIZE / sizeof(*tilemap); i++)
+        {
+            u16 tile = tilemap[i];
+            u32 palette = tile >> 12;
+            if (palette >= FIRST_SCENERY_PALETTE && palette < FIRST_SCENERY_PALETTE + NUM_SCENERY_PALETTES)
+                tilemap[i] = tile + ((FIRST_ENTRY_PALETTE - FIRST_SCENERY_PALETTE) << 12);
+        }
+    }
 }
 
 static u8 GetBattleEnvironmentOverride(void)
@@ -931,6 +965,83 @@ static u8 GetBattleEnvironmentOverride(void)
         return gBattleEnvironment;
 
     return GetBattleEnvironmentByMapScene(battleScene);
+}
+
+static enum BattleSceneryId GetBattleSceneryId(enum BattleEnvironments environment)
+{
+    u32 section = gMapHeader.regionMapSectionId;
+    u16 map = ((u8)gSaveBlock1Ptr->location.mapGroup << 8) | (u8)gSaveBlock1Ptr->location.mapNum;
+
+    switch (environment)
+    {
+    case BATTLE_ENVIRONMENT_PLAIN:
+    case BATTLE_ENVIRONMENT_GRASS:
+    case BATTLE_ENVIRONMENT_LONG_GRASS:
+        switch (section)
+        {
+        case MAPSEC_PETALBURG_WOODS:
+        case MAPSEC_VIRIDIAN_FOREST:
+        case MAPSEC_BERRY_FOREST:
+        case MAPSEC_PATTERN_BUSH:
+            return SCENERY_FOREST;
+        case MAPSEC_MT_CHIMNEY:
+        case MAPSEC_MT_PYRE:
+        case MAPSEC_MT_SILVER:
+            return SCENERY_MOUNTAIN;
+        }
+        return environment == BATTLE_ENVIRONMENT_PLAIN ? SCENERY_FIELD : SCENERY_GRASS;
+    case BATTLE_ENVIRONMENT_SAND:
+        if (GetSavedWeather() == WEATHER_SANDSTORM || map == MAP_ROUTE113)
+            return SCENERY_DESERT;
+        return SCENERY_BEACH;
+    case BATTLE_ENVIRONMENT_WATER:
+        return SCENERY_OCEAN;
+    case BATTLE_ENVIRONMENT_POND:
+        return gMapHeader.mapType == MAP_TYPE_UNDERGROUND ? SCENERY_CAVE_WATER : SCENERY_OCEAN;
+    case BATTLE_ENVIRONMENT_MOUNTAIN:
+        return SCENERY_MOUNTAIN;
+    case BATTLE_ENVIRONMENT_CAVE:
+        if (section == MAPSEC_SNOW_TEMPLE || section == MAPSEC_ICEFALL_CAVE || section == MAPSEC_ISLAND_CAVE
+         || map == MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM)
+            return SCENERY_SNOW;
+        return SCENERY_CAVE;
+    case BATTLE_ENVIRONMENT_SNOW:
+    case BATTLE_ENVIRONMENT_ICE:
+        return SCENERY_SNOW;
+    case BATTLE_ENVIRONMENT_BUILDING:
+        return SCENERY_INDOOR;
+    default:
+        return SCENERY_COUNT;
+    }
+}
+
+void InitBattleScenery(void)
+{
+    sBattleScenery = NULL;
+    if (!gSaveBlock2Ptr->optionsDpBattleScenery || TestRunner_Battle_GetForcedEnvironment())
+        return;
+
+    enum BattleSceneryId scenery = GetBattleSceneryId(GetBattleEnvironmentOverride());
+    if (scenery != SCENERY_COUNT)
+        sBattleScenery = sBattleSceneryByTime[scenery][GetTimeOfDay()];
+}
+
+static const struct BattleEnvironment *GetBaseBattleEnvironment(void)
+{
+    u32 environment = GetBattleEnvironmentOverride();
+    if (environment >= ARRAY_COUNT(gBattleEnvironmentInfo))
+        environment = BATTLE_ENVIRONMENT_PLAIN;
+    return &gBattleEnvironmentInfo[environment];
+}
+
+static const struct BattleBackground *GetBattleBackground(void)
+{
+    return sBattleScenery != NULL ? &sBattleScenery->background : &GetBaseBattleEnvironment()->background;
+}
+
+static const void *GetBattleBackgroundPalette(void)
+{
+    return sBattleScenery != NULL ? sBattleScenery->palette : GetBaseBattleEnvironment()->palette;
 }
 
 void BattleInitBgsAndWindows(void)
@@ -987,7 +1098,10 @@ void LoadBattleMenuWindowGfx(void)
 
 void DrawMainBattleBackground(void)
 {
-    LoadBattleEnvironmentGfx(GetBattleEnvironmentOverride());
+    const struct BattleBackground *background = GetBattleBackground();
+    DecompressDataWithHeaderVram(background->tileset, (void *)BG_CHAR_ADDR(2));
+    DecompressDataWithHeaderVram(background->tilemap, (void *)BG_SCREEN_ADDR(26));
+    LoadPalette(GetBattleBackgroundPalette(), BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
 }
 
 void LoadBattleTextboxAndBackground(void)
@@ -1338,13 +1452,13 @@ bool8 LoadChosenBattleElement(u8 caseId)
         LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
         break;
     case 3:
-        DecompressDataWithHeaderVram(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tileset, (void *)(BG_CHAR_ADDR(2)));
+        DecompressDataWithHeaderVram(GetBattleBackground()->tileset, (void *)BG_CHAR_ADDR(2));
         break;
     case 4:
-        DecompressDataWithHeaderVram(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tilemap, (void *)(BG_SCREEN_ADDR(26)));
+        DecompressDataWithHeaderVram(GetBattleBackground()->tilemap, (void *)BG_SCREEN_ADDR(26));
         break;
     case 5:
-        LoadPalette(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+        LoadPalette(GetBattleBackgroundPalette(), BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
         break;
     case 6:
         LoadBattleMenuWindowGfx();

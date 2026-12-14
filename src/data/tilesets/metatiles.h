@@ -42,6 +42,9 @@ const u16 gMetatileAttributes_Mossdeep[] = INCBIN_U16("data/tilesets/secondary/m
 const u16 gMetatiles_EverGrande[] = INCBIN_U16("data/tilesets/secondary/ever_grande/metatiles.bin");
 const u16 gMetatileAttributes_EverGrande[] = INCBIN_U16("data/tilesets/secondary/ever_grande/metatile_attributes.bin");
 
+const u16 gMetatiles_FlowerParadise[] = INCBIN_U16("data/tilesets/secondary/flower_paradise/metatiles.bin");
+const u16 gMetatileAttributes_FlowerParadise[] = INCBIN_U16("data/tilesets/secondary/flower_paradise/metatile_attributes.bin");
+
 const u16 gMetatiles_Pacifidlog[] = INCBIN_U16("data/tilesets/secondary/pacifidlog/metatiles.bin");
 const u16 gMetatileAttributes_Pacifidlog[] = INCBIN_U16("data/tilesets/secondary/pacifidlog/metatile_attributes.bin");
 

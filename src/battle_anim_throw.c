@@ -1,6 +1,7 @@
 #include "global.h"
 #include "battle.h"
 #include "battle_anim.h"
+#include "battle_bg.h"
 #include "battle_controllers.h"
 #include "battle_interface.h"
 #include "decompress.h"
@@ -826,7 +827,7 @@ static void SpriteCB_Ball_Arc(struct Sprite *sprite)
 
             enum PokeBall ballId = ItemIdToBallId(gLastUsedItem);
             AnimateBallOpenParticles(sprite->x, sprite->y - 5, 1, 28, ballId);
-            LaunchBallFadeMonTask(FALSE, gBattleAnimTarget, 14, ballId);
+            LaunchBallFadeMonTask(FALSE, gBattleAnimTarget, BATTLE_BACKGROUND_PALETTES, ballId);
         }
     }
 }
@@ -1406,7 +1407,7 @@ static void SpriteCB_Ball_Release_Step(struct Sprite *sprite)
 
     enum PokeBall ballId = ItemIdToBallId(gLastUsedItem);
     AnimateBallOpenParticles(sprite->x, sprite->y - 5, 1, 28, ballId);
-    LaunchBallFadeMonTask(TRUE, gBattleAnimTarget, 14, ballId);
+    LaunchBallFadeMonTask(TRUE, gBattleAnimTarget, BATTLE_BACKGROUND_PALETTES, ballId);
 
     // Animate Pokémon emerging from Poké Ball
     gSprites[gBattlerSpriteIds[gBattleAnimTarget]].invisible = FALSE;
