@@ -5684,6 +5684,9 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, enum Move move, enum BattlerId
         else
             return moveType;
     case EFFECT_TERRAIN_PULSE:
+        if (!B_TERRAIN_ENABLED)
+            return moveType;
+
         if (state == MON_IN_BATTLE)
         {
             if (IsAnyTerrainAffected(battler, ability, holdEffect, gFieldTimers.terrain))

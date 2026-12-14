@@ -3228,7 +3228,6 @@ static const u16 sTurtwigEggMoveLearnset[] = {
     MOVE_SPIT_UP,
     MOVE_EARTH_POWER,
     MOVE_WIDE_GUARD,
-    MOVE_GRASSY_TERRAIN,
     MOVE_HEAVY_SLAM,
     MOVE_UNAVAILABLE,
 };
@@ -3426,7 +3425,6 @@ static const u16 sCherubiEggMoveLearnset[] = {
     MOVE_DEFENSE_CURL,
     MOVE_ROLLOUT,
     MOVE_FLOWER_SHIELD,
-    MOVE_GRASSY_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_CHERUBI
@@ -3722,7 +3720,6 @@ static const u16 sSnivyEggMoveLearnset[] = {
     MOVE_PURSUIT,
     MOVE_MEAN_LOOK,
     MOVE_TWISTER,
-    MOVE_GRASSY_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_SNIVY
@@ -4019,7 +4016,6 @@ static const u16 sSewaddleEggMoveLearnset[] = {
     MOVE_BATON_PASS,
     MOVE_CAMOUFLAGE,
     MOVE_AIR_SLASH,
-    MOVE_GRASSY_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_SEWADDLE
@@ -4048,7 +4044,6 @@ static const u16 sCottoneeEggMoveLearnset[] = {
     MOVE_SWITCHEROO,
     MOVE_WORRY_SEED,
     MOVE_CAPTIVATE,
-    MOVE_MISTY_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_COTTONEE
@@ -4150,7 +4145,6 @@ static const u16 sMaractusEggMoveLearnset[] = {
     MOVE_WOOD_HAMMER,
     MOVE_SPIKES,
     MOVE_GRASS_WHISTLE,
-    MOVE_GRASSY_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_MARACTUS
@@ -4750,7 +4744,6 @@ static const u16 sFennekinEggMoveLearnset[] = {
     MOVE_HYPNOSIS,
     MOVE_HEAT_WAVE,
     MOVE_MAGIC_COAT,
-    MOVE_PSYCHIC_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_FENNEKIN
@@ -4821,7 +4814,6 @@ static const u16 sSkiddoEggMoveLearnset[] = {
     MOVE_DEFENSE_CURL,
     MOVE_ROLLOUT,
     MOVE_MILK_DRINK,
-    MOVE_GRASSY_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_SKIDDO
@@ -4940,7 +4932,6 @@ static const u16 sHelioptileEggMoveLearnset[] = {
     MOVE_AGILITY,
     MOVE_GLARE,
     MOVE_CAMOUFLAGE,
-    MOVE_ELECTRIC_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_HELIOPTILE
@@ -5285,7 +5276,6 @@ static const u16 sComfeyEggMoveLearnset[] = {
 static const u16 sOranguruEggMoveLearnset[] = {
     MOVE_EXTRASENSORY,
     MOVE_WONDER_ROOM,
-    MOVE_PSYCHIC_TERRAIN,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_ORANGURU

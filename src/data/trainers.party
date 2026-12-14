@@ -4985,7 +4985,6 @@ Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
-Starting Status: Electric Terrain Temporary
 
 Electrode
 Level: 24
@@ -14428,37 +14427,49 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Golem
-Level: 32
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Lairon
+Level: 52
+Ability: ABILITY_ROCK_HEAD
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Rock Slide
+- Double-Edge
+- Iron Head
 - Protect
-- Rollout
-- Magnitude
-- Explosion
 
-Kabuto @ Sitrus Berry
-Level: 35
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
-
-Onix
-Level: 35
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
-
-Nosepass @ Sitrus Berry
-Level: 37
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
+Cradily @ ITEM_LEFTOVERS
+Level: 53
+Ability: ABILITY_STORM_DRAIN
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Giga Drain
+- Ancient Power
+- Recover
 - Protect
+
+Golem @ ITEM_LUM_BERRY
+Level: 55
+Ability: ABILITY_STURDY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
 - Rock Slide
+- High Horsepower
+- Sucker Punch
+- Protect
+
+Nosepass @ ITEM_EVIOLITE
+Level: 57
+Ability: ABILITY_STURDY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Thunder Wave
+- Power Gem
+- Wide Guard
+- Protect
 
 === TRAINER_ROXANNE_3 ===
 Name: ROXANNE
@@ -14470,45 +14481,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Omanyte
-Level: 37
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Ice Beam
+Aggron
+Level: 57
+Ability: ABILITY_ROCK_HEAD
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Head Smash
+- Heavy Slam
 - Rock Slide
-- Surf
+- Protect
+
+Cradily @ ITEM_LEFTOVERS
+Level: 58
+Ability: ABILITY_STORM_DRAIN
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Giga Drain
+- Ancient Power
+- Recover
+- Protect
 
 Golem
-Level: 37
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 59
+Ability: ABILITY_STURDY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Rock Slide
+- High Horsepower
+- Sucker Punch
 - Protect
-- Rollout
-- Magnitude
-- Explosion
 
-Kabutops @ Sitrus Berry
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Kabutops @ ITEM_LIFE_ORB
+Level: 60
+Ability: ABILITY_BATTLE_ARMOR
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Rock Slide
+- Waterfall
+- Aqua Jet
 - Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
 
-Onix
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
-
-Nosepass @ Sitrus Berry
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+Probopass @ ITEM_SITRUS_BERRY
+Level: 62
+Ability: ABILITY_STURDY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Power Gem
+- Flash Cannon
+- Thunder Wave
+- Wide Guard
 
 === TRAINER_ROXANNE_4 ===
 Name: ROXANNE
@@ -14520,45 +14546,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
+Aggron
+Level: 62
+Ability: ABILITY_ROCK_HEAD
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Head Smash
+- Heavy Slam
+- Rock Slide
+- Protect
+
+Cradily @ ITEM_LEFTOVERS
+Level: 63
+Ability: ABILITY_STORM_DRAIN
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Giga Drain
+- Ancient Power
+- Recover
+- Protect
+
 Omastar
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
+Level: 64
+Ability: ABILITY_SHELL_ARMOR
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Muddy Water
 - Ice Beam
+- Ancient Power
+- Shell Smash
+
+Kabutops @ ITEM_LIFE_ORB
+Level: 65
+Ability: ABILITY_BATTLE_ARMOR
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Rock Slide
-- Surf
-
-Golem
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Rollout
-- Earthquake
-- Explosion
-
-Kabutops @ Sitrus Berry
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Aqua Jet
 - Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
 
-Onix
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
-
-Nosepass @ Sitrus Berry
-Level: 47
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+Probopass @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_STURDY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Power Gem
+- Flash Cannon
+- Thunder Wave
+- Wide Guard
 
 === TRAINER_ROXANNE_5 ===
 Name: ROXANNE
@@ -14571,52 +14612,70 @@ Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
 Aerodactyl
-Level: 47
+Level: 67
+Ability: ABILITY_PRESSURE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Rock Slide
-- Hyper Beam
-- Supersonic
+- Tailwind
+- Taunt
 - Protect
 
-Golem
-Level: 47
+Aggron
+Level: 68
+Ability: ABILITY_ROCK_HEAD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Rollout
-- Earthquake
-- Explosion
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Head Smash
+- Heavy Slam
+- Rock Slide
+- Protect
+
+Cradily @ ITEM_LEFTOVERS
+Level: 69
+Ability: ABILITY_STORM_DRAIN
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Giga Drain
+- Ancient Power
+- Recover
+- Protect
 
 Omastar
-Level: 47
+Level: 70
+Ability: ABILITY_SHELL_ARMOR
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Muddy Water
 - Ice Beam
-- Rock Slide
-- Surf
+- Ancient Power
+- Shell Smash
 
-Kabutops @ Sitrus Berry
-Level: 50
+Kabutops @ ITEM_LIFE_ORB
+Level: 71
+Ability: ABILITY_BATTLE_ARMOR
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Rock Slide
+- Waterfall
+- Aqua Jet
 - Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
 
-Steelix
-Level: 50
+Probopass @ ITEM_SITRUS_BERRY
+Level: 72
+Ability: ABILITY_STURDY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
-
-Nosepass @ Sitrus Berry
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Power Gem
+- Flash Cannon
+- Thunder Wave
+- Wide Guard
 
 === TRAINER_BRAWLY_2 ===
 Name: BRAWLY
@@ -14628,37 +14687,49 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Machamp @ Sitrus Berry
-Level: 33
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Karate Chop
+Machamp @ ITEM_SITRUS_BERRY
+Level: 52
+Ability: ABILITY_NO_GUARD
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Dynamic Punch
 - Rock Slide
-- Focus Punch
-- Bulk Up
-
-Meditite
-Level: 33
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Light Screen
-- Reflect
-- Focus Punch
-
-Hitmontop
-Level: 35
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
+- Bullet Punch
 - Protect
-- Triple Kick
 
-Hariyama @ Sitrus Berry
-Level: 37
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Medicham
+Level: 53
+Ability: ABILITY_PURE_POWER
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Drain Punch
+- Zen Headbutt
 - Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Protect
+
+Hariyama @ ITEM_FLAME_ORB
+Level: 55
+Ability: ABILITY_GUTS
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Fake Out
+- Close Combat
+- Knock Off
+- Wide Guard
+
+Breloom @ ITEM_FOCUS_SASH
+Level: 57
+Ability: ABILITY_TECHNICIAN
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Spore
+- Mach Punch
+- Bullet Seed
+- Protect
 
 === TRAINER_BRAWLY_3 ===
 Name: BRAWLY
@@ -14670,37 +14741,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Machamp @ Sitrus Berry
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Karate Chop
+Hitmontop
+Level: 57
+Ability: ABILITY_INTIMIDATE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Careful
+- Fake Out
+- Close Combat
+- Wide Guard
+- Helping Hand
+
+Machamp @ ITEM_SITRUS_BERRY
+Level: 58
+Ability: ABILITY_NO_GUARD
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Dynamic Punch
 - Rock Slide
-- Focus Punch
-- Bulk Up
+- Bullet Punch
+- Protect
 
 Medicham
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Light Screen
-- Reflect
-- Focus Punch
-
-Hitmontop
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
-
-Hariyama @ Sitrus Berry
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 59
+Ability: ABILITY_PURE_POWER
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Drain Punch
+- Zen Headbutt
 - Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Protect
+
+Hariyama @ ITEM_FLAME_ORB
+Level: 60
+Ability: ABILITY_GUTS
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Fake Out
+- Close Combat
+- Knock Off
+- Wide Guard
+
+Breloom @ ITEM_FOCUS_SASH
+Level: 62
+Ability: ABILITY_TECHNICIAN
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Spore
+- Mach Punch
+- Bullet Seed
+- Protect
 
 === TRAINER_BRAWLY_4 ===
 Name: BRAWLY
@@ -14712,45 +14806,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Hitmonchan
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Uppercut
-- Protect
-- Fire Punch
-- Ice Punch
-
-Machamp @ Sitrus Berry
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Karate Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
-
-Medicham
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Light Screen
-- Reflect
-- Psychic
-
 Hitmontop
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
-
-Hariyama @ Sitrus Berry
-Level: 47
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 62
+Ability: ABILITY_INTIMIDATE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Careful
 - Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Close Combat
+- Wide Guard
+- Helping Hand
+
+Machamp @ ITEM_SITRUS_BERRY
+Level: 63
+Ability: ABILITY_NO_GUARD
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Dynamic Punch
+- Rock Slide
+- Bullet Punch
+- Protect
+
+Heracross
+Level: 64
+Ability: ABILITY_GUTS
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Adamant
+- Close Combat
+- Megahorn
+- Rock Slide
+- Protect
+
+Hariyama @ ITEM_FLAME_ORB
+Level: 65
+Ability: ABILITY_GUTS
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Fake Out
+- Close Combat
+- Knock Off
+- Wide Guard
+
+Breloom @ ITEM_FOCUS_SASH
+Level: 67
+Ability: ABILITY_TECHNICIAN
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Spore
+- Mach Punch
+- Bullet Seed
+- Protect
 
 === TRAINER_BRAWLY_5 ===
 Name: BRAWLY
@@ -14762,53 +14871,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Hitmonlee
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Mega Kick
-- Focus Punch
-- Earthquake
-- Bulk Up
-
-Hitmonchan
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Uppercut
-- Protect
-- Fire Punch
-- Ice Punch
-
-Machamp @ Sitrus Berry
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Cross Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
-
-Medicham
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Light Screen
-- Reflect
-- Psychic
-
 Hitmontop
-Level: 50
+Level: 67
+Ability: ABILITY_INTIMIDATE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
-
-Hariyama @ Sitrus Berry
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Careful
 - Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- Close Combat
+- Wide Guard
+- Helping Hand
+
+Machamp @ ITEM_SITRUS_BERRY
+Level: 68
+Ability: ABILITY_NO_GUARD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Dynamic Punch
+- Rock Slide
+- Bullet Punch
+- Protect
+
+Gallade
+Level: 69
+Ability: ABILITY_STEADFAST
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Psycho Cut
+- Drain Punch
+- Leaf Blade
+- Protect
+
+Heracross
+Level: 70
+Ability: ABILITY_GUTS
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Adamant
+- Close Combat
+- Megahorn
+- Rock Slide
+- Protect
+
+Hariyama @ ITEM_FLAME_ORB
+Level: 71
+Ability: ABILITY_GUTS
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Fake Out
+- Close Combat
+- Knock Off
+- Wide Guard
+
+Breloom @ ITEM_FOCUS_SASH
+Level: 72
+Ability: ABILITY_TECHNICIAN
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Spore
+- Mach Punch
+- Bullet Seed
+- Protect
 
 === TRAINER_WATTSON_2 ===
 Name: WATTSON
@@ -14820,36 +14947,48 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Mareep
-Level: 36
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
+Electrode @ ITEM_LIGHT_CLAY
+Level: 52
+Ability: ABILITY_SOUNDPROOF
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Spe / 4 SpD
+Nature: Timid
 - Thunder Wave
 - Light Screen
+- Volt Switch
+- Taunt
 
-Electrode
-Level: 36
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
-
-Magneton @ Sitrus Berry
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
+Magneton @ ITEM_EVIOLITE
+Level: 53
+Ability: ABILITY_STURDY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
 - Protect
-- Thunder
-- Rain Dance
 
-Manectric @ Sitrus Berry
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
+Manectric
+Level: 55
+Ability: ABILITY_STATIC
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Volt Switch
+- Thunderbolt
+- Flamethrower
+- Protect
+
+Electabuzz @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_STATIC
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Thunderbolt
+- Volt Switch
+- Focus Blast
 - Protect
 
 === TRAINER_WATTSON_3 ===
@@ -14862,44 +15001,59 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Pikachu
-Level: 39
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
-- Shock Wave
-
-Flaaffy
-Level: 41
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
+Electrode @ ITEM_LIGHT_CLAY
+Level: 57
+Ability: ABILITY_SOUNDPROOF
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Spe / 4 SpD
+Nature: Timid
 - Thunder Wave
 - Light Screen
+- Volt Switch
+- Taunt
 
-Electrode
-Level: 41
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
-
-Magneton @ Sitrus Berry
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
+Magneton @ ITEM_EVIOLITE
+Level: 58
+Ability: ABILITY_STURDY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
 - Protect
-- Thunder
-- Rain Dance
 
-Manectric @ Sitrus Berry
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
+Ampharos
+Level: 59
+Ability: ABILITY_STATIC
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Thunderbolt
+- Volt Switch
+- Signal Beam
+- Protect
+
+Manectric
+Level: 60
+Ability: ABILITY_STATIC
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Volt Switch
+- Thunderbolt
+- Flamethrower
+- Protect
+
+Electivire @ ITEM_EXPERT_BELT
+Level: 62
+Ability: ABILITY_MOTOR_DRIVE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Thunder Punch
+- Ice Punch
+- Low Kick
 - Protect
 
 === TRAINER_WATTSON_4 ===
@@ -14912,44 +15066,59 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Raichu
-Level: 44
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
-- Protect
-
-Ampharos
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
+Electrode @ ITEM_LIGHT_CLAY
+Level: 62
+Ability: ABILITY_SOUNDPROOF
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Spe / 4 SpD
+Nature: Timid
 - Thunder Wave
 - Light Screen
+- Volt Switch
+- Taunt
 
-Electrode
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
-
-Magneton @ Sitrus Berry
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
+Magnezone @ ITEM_SITRUS_BERRY
+Level: 63
+Ability: ABILITY_STURDY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
 - Protect
-- Thunder
-- Rain Dance
 
-Manectric @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
+Rotom
+Level: 64
+Ability: ABILITY_LEVITATE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Volt Switch
+- Shadow Ball
+- Will-O-Wisp
+- Protect
+
+Manectric
+Level: 65
+Ability: ABILITY_STATIC
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Volt Switch
+- Thunderbolt
+- Flamethrower
+- Protect
+
+Electivire @ ITEM_EXPERT_BELT
+Level: 67
+Ability: ABILITY_MOTOR_DRIVE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Thunder Punch
+- Ice Punch
+- Low Kick
 - Protect
 
 === TRAINER_WATTSON_5 ===
@@ -14962,52 +15131,70 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Electabuzz
-Level: 50
+Electrode @ ITEM_LIGHT_CLAY
+Level: 67
+Ability: ABILITY_SOUNDPROOF
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swift
-- Focus Punch
-- Thunder Punch
+EVs: 252 HP / 252 Spe / 4 SpD
+Nature: Timid
+- Thunder Wave
 - Light Screen
+- Volt Switch
+- Taunt
 
-Raichu
-Level: 51
+Magnezone @ ITEM_SITRUS_BERRY
+Level: 68
+Ability: ABILITY_STURDY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Protect
+
+Rotom Heat
+Level: 69
+Ability: ABILITY_LEVITATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Overheat
+- Volt Switch
+- Discharge
 - Protect
 
 Ampharos
-Level: 51
+Level: 70
+Ability: ABILITY_STATIC
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Thunderbolt
+- Volt Switch
+- Signal Beam
 - Protect
-- Thunder Wave
-- Light Screen
 
-Electrode
-Level: 53
+Manectric
+Level: 71
+Ability: ABILITY_STATIC
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
-
-Magneton @ Sitrus Berry
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Volt Switch
+- Thunderbolt
+- Flamethrower
 - Protect
-- Thunder
-- Rain Dance
 
-Manectric @ Sitrus Berry
-Level: 55
+Electivire @ ITEM_EXPERT_BELT
+Level: 72
+Ability: ABILITY_MOTOR_DRIVE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Thunder Punch
+- Ice Punch
+- Low Kick
 - Protect
 
 === TRAINER_FLANNERY_2 ===
@@ -15020,37 +15207,49 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Magcargo @ White Herb
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
+Magmar @ ITEM_EVIOLITE
+Level: 52
+Ability: ABILITY_FLAME_BODY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Heat Wave
+- Focus Blast
+- Sunny Day
+- Protect
+
+Magcargo
+Level: 53
+Ability: ABILITY_FLAME_BODY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Heat Wave
+- Power Gem
+- Recover
+- Protect
+
+Camerupt @ ITEM_SITRUS_BERRY
+Level: 55
+Ability: ABILITY_SOLID_ROCK
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Heat Wave
+- Earth Power
 - Rock Slide
+- Protect
 
-Ponyta
-Level: 36
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
+Torkoal @ ITEM_WHITE_HERB
+Level: 57
+Ability: ABILITY_DROUGHT
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Overheat
+- Heat Wave
 - Solar Beam
-- Bounce
-
-Camerupt @ White Herb
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
-
-Torkoal @ White Herb
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- Protect
 
 === TRAINER_FLANNERY_3 ===
 Name: FLANNERY
@@ -15062,45 +15261,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Growlithe
-Level: 41
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Roar
-- Sunny Day
+Rapidash
+Level: 57
+Ability: ABILITY_FLASH_FIRE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Flare Blitz
+- Wild Charge
+- Low Kick
+- Protect
 
-Magcargo @ White Herb
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
+Magmortar @ ITEM_LIFE_ORB
+Level: 58
+Ability: ABILITY_FLAME_BODY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Heat Wave
+- Thunderbolt
+- Focus Blast
+- Protect
+
+Magcargo
+Level: 59
+Ability: ABILITY_FLAME_BODY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Heat Wave
+- Power Gem
+- Recover
+- Protect
+
+Camerupt @ ITEM_SITRUS_BERRY
+Level: 60
+Ability: ABILITY_SOLID_ROCK
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Heat Wave
+- Earth Power
 - Rock Slide
+- Protect
 
-Ponyta
-Level: 41
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
+Torkoal @ ITEM_WHITE_HERB
+Level: 62
+Ability: ABILITY_DROUGHT
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Overheat
+- Heat Wave
 - Solar Beam
-- Bounce
-
-Camerupt @ White Herb
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
-
-Torkoal @ White Herb
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- Protect
 
 === TRAINER_FLANNERY_4 ===
 Name: FLANNERY
@@ -15112,53 +15326,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Houndour
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Roar
+Ninetales @ ITEM_HEAT_ROCK
+Level: 62
+Ability: ABILITY_DROUGHT
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Heat Wave
 - Solar Beam
-- Taunt
-- Sunny Day
+- Will-O-Wisp
+- Protect
 
-Growlithe
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Sunny Day
-- Roar
+Magmortar @ ITEM_LIFE_ORB
+Level: 63
+Ability: ABILITY_FLAME_BODY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Heat Wave
+- Thunderbolt
+- Focus Blast
+- Protect
 
-Magcargo @ White Herb
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
+Magcargo
+Level: 64
+Ability: ABILITY_FLAME_BODY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Heat Wave
+- Power Gem
+- Recover
+- Protect
+
+Camerupt
+Level: 65
+Ability: ABILITY_SOLID_ROCK
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Heat Wave
+- Earth Power
 - Rock Slide
+- Protect
 
-Rapidash
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
+Houndoom
+Level: 66
+Ability: ABILITY_FLASH_FIRE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Heat Wave
+- Dark Pulse
 - Solar Beam
-- Bounce
+- Protect
 
-Camerupt @ White Herb
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Torkoal @ ITEM_WHITE_HERB
+Level: 67
+Ability: ABILITY_DROUGHT
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
 - Overheat
-- Sunny Day
-- Earthquake
-- Attract
-
-Torkoal @ White Herb
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- Heat Wave
+- Solar Beam
+- Protect
 
 === TRAINER_FLANNERY_5 ===
 Name: FLANNERY
@@ -15170,53 +15402,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Arcanine
-Level: 51
+Ninetales @ ITEM_HEAT_ROCK
+Level: 67
+Ability: ABILITY_DROUGHT
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Sunny Day
-- Roar
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Heat Wave
+- Solar Beam
+- Will-O-Wisp
+- Protect
 
-Magcargo @ White Herb
-Level: 53
+Magmortar @ ITEM_LIFE_ORB
+Level: 68
+Ability: ABILITY_FLAME_BODY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Heat Wave
+- Thunderbolt
+- Focus Blast
+- Protect
+
+Arcanine
+Level: 69
+Ability: ABILITY_INTIMIDATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Protect
+
+Camerupt
+Level: 70
+Ability: ABILITY_SOLID_ROCK
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Heat Wave
+- Earth Power
 - Rock Slide
+- Protect
 
 Houndoom
-Level: 51
+Level: 71
+Ability: ABILITY_FLASH_FIRE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Roar
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Heat Wave
+- Dark Pulse
 - Solar Beam
-- Taunt
-- Sunny Day
+- Protect
 
-Rapidash
-Level: 51
+Torkoal @ ITEM_WHITE_HERB
+Level: 72
+Ability: ABILITY_DROUGHT
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Quiet
+- Overheat
+- Heat Wave
 - Solar Beam
-- Bounce
-
-Camerupt @ White Herb
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
-
-Torkoal @ White Herb
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- Protect
 
 === TRAINER_NORMAN_2 ===
 Name: NORMAN
@@ -15228,37 +15478,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Chansey
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
-- Sing
-- Skill Swap
-- Focus Punch
-
-Slaking @ Sitrus Berry
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
-
-Spinda
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
+Zangoose @ ITEM_TOXIC_ORB
+Level: 52
+Ability: ABILITY_TOXIC_BOOST
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Facade
-- Hypnosis
+- Close Combat
+- Quick Attack
+- Protect
 
-Slaking @ Sitrus Berry
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+Vigoroth
+Level: 53
+Ability: ABILITY_VITAL_SPIRIT
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Spe / 4 SpD
+Nature: Jolly
+- Bulk Up
+- Facade
+- Slack Off
+- Taunt
+
+Linoone @ ITEM_SITRUS_BERRY
+Level: 54
+Ability: ABILITY_GLUTTONY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Belly Drum
+- Extreme Speed
+- Seed Bomb
+- Protect
+
+Slaking
+Level: 55
+Ability: ABILITY_TRUANT
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Double-Edge
+- Hammer Arm
+- Rock Slide
+- Slack Off
+
+Ursaring @ ITEM_FLAME_ORB
+Level: 57
+Ability: ABILITY_GUTS
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Facade
+- Close Combat
+- Crunch
+- Protect
 
 === TRAINER_NORMAN_3 ===
 Name: NORMAN
@@ -15270,45 +15543,60 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Slaking @ Sitrus Berry
-Level: 47
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
-
-Chansey
-Level: 47
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
-- Sing
-- Skill Swap
-- Focus Punch
+Zangoose @ ITEM_TOXIC_ORB
+Level: 57
+Ability: ABILITY_TOXIC_BOOST
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Close Combat
+- Quick Attack
+- Protect
 
 Kangaskhan
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 58
+Ability: ABILITY_SCRAPPY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+- Double-Edge
+- Low Kick
+- Sucker Punch
 
-Spinda
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
+Linoone @ ITEM_SITRUS_BERRY
+Level: 59
+Ability: ABILITY_GLUTTONY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Belly Drum
+- Extreme Speed
+- Seed Bomb
+- Protect
+
+Slaking
+Level: 60
+Ability: ABILITY_TRUANT
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Double-Edge
+- Hammer Arm
+- Rock Slide
+- Slack Off
+
+Ursaring @ ITEM_FLAME_ORB
+Level: 62
+Ability: ABILITY_GUTS
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
 - Facade
-- Hypnosis
-
-Slaking @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- Close Combat
+- Crunch
+- Protect
 
 === TRAINER_NORMAN_4 ===
 Name: NORMAN
@@ -15320,45 +15608,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Slaking @ Sitrus Berry
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
-
-Blissey
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
-- Sing
-- Skill Swap
-- Focus Punch
+Zangoose @ ITEM_TOXIC_ORB
+Level: 62
+Ability: ABILITY_TOXIC_BOOST
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Close Combat
+- Quick Attack
+- Protect
 
 Kangaskhan
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 63
+Ability: ABILITY_SCRAPPY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+- Double-Edge
+- Low Kick
+- Sucker Punch
 
-Spinda
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
+Porygon2
+Level: 64
+Ability: ABILITY_DOWNLOAD
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Tri Attack
+- Ice Beam
+- Recover
+- Thunder Wave
+
+Linoone @ ITEM_SITRUS_BERRY
+Level: 65
+Ability: ABILITY_GLUTTONY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Belly Drum
+- Extreme Speed
+- Stomping Tantrum
+- Protect
+
+Slaking
+Level: 66
+Ability: ABILITY_TRUANT
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Double-Edge
+- Hammer Arm
+- Rock Slide
+- Slack Off
+
+Ursaring @ ITEM_FLAME_ORB
+Level: 67
+Ability: ABILITY_GUTS
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
 - Facade
-- Hypnosis
-
-Slaking @ Sitrus Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- Close Combat
+- Crunch
+- Protect
 
 === TRAINER_NORMAN_5 ===
 Name: NORMAN
@@ -15370,53 +15684,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Slaking @ Sitrus Berry
-Level: 57
+Zangoose @ ITEM_TOXIC_ORB
+Level: 67
+Ability: ABILITY_TOXIC_BOOST
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
-
-Blissey
-Level: 57
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Close Combat
+- Quick Attack
 - Protect
-- Sing
-- Skill Swap
-- Focus Punch
 
 Kangaskhan
-Level: 55
+Level: 68
+Ability: ABILITY_SCRAPPY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+- Double-Edge
+- Low Kick
+- Sucker Punch
 
-Tauros
-Level: 57
+Porygon-Z
+Level: 69
+Ability: ABILITY_ADAPTABILITY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Take Down
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Tri Attack
+- Dark Pulse
+- Ice Beam
 - Protect
-- Fire Blast
-- Earthquake
 
-Spinda
-Level: 58
+Linoone @ ITEM_SITRUS_BERRY
+Level: 70
+Ability: ABILITY_GLUTTONY
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Belly Drum
+- Extreme Speed
+- Stomping Tantrum
+- Protect
+
+Slaking
+Level: 71
+Ability: ABILITY_TRUANT
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Double-Edge
+- Hammer Arm
+- Rock Slide
+- Slack Off
+
+Ursaring @ ITEM_FLAME_ORB
+Level: 72
+Ability: ABILITY_GUTS
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
 - Facade
-- Hypnosis
-
-Slaking @ Sitrus Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- Close Combat
+- Crunch
+- Protect
 
 === TRAINER_WINONA_2 ===
 Name: WINONA
@@ -15427,46 +15759,74 @@ Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Tailwind Opponent Temporary
 
-Dratini @ Sitrus Berry
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
+Swellow @ ITEM_FLAME_ORB
+Level: 52
+Ability: ABILITY_GUTS
+Shiny: Yes
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Brave Bird
+- U-turn
 - Protect
-- Ice Beam
 
 Tropius
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+Level: 53
+Ability: ABILITY_HARVEST
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Giga Drain
+- Air Slash
+- Leech Seed
+- Protect
 
 Pelipper
-Level: 41
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
+Level: 54
+Ability: ABILITY_KEEN_EYE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Hydro Pump
+- Air Slash
+- Tailwind
+- Wide Guard
+
+Skarmory @ ITEM_LEFTOVERS
+Level: 55
+Ability: ABILITY_STURDY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Impish
+- Brave Bird
+- Iron Head
+- Roost
+- Tailwind
+
+Masquerain
+Level: 56
+Ability: ABILITY_INTIMIDATE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Air Slash
+- Bug Buzz
+- Hydro Pump
 - Protect
-- Aerial Ace
 
-Skarmory
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
-
-Altaria @ Chesto Berry
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
+Altaria @ ITEM_LUM_BERRY
+Level: 57
+Ability: ABILITY_NATURAL_CURE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Dragon Dance
-- Earthquake
+- Dragon Claw
+- Aerial Ace
+- Roost
 
 === TRAINER_WINONA_3 ===
 Name: WINONA
@@ -15477,54 +15837,74 @@ Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Tailwind Opponent Temporary
 
-Hoothoot
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+Swellow @ ITEM_FLAME_ORB
+Level: 57
+Ability: ABILITY_GUTS
+Shiny: Yes
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Brave Bird
+- U-turn
+- Protect
 
 Tropius
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
-
-Dragonair @ Sitrus Berry
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
+Level: 58
+Ability: ABILITY_HARVEST
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Giga Drain
+- Air Slash
+- Leech Seed
 - Protect
-- Ice Beam
 
 Pelipper
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+Level: 59
+Ability: ABILITY_KEEN_EYE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Hydro Pump
+- Air Slash
+- Tailwind
+- Wide Guard
 
-Skarmory
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+Skarmory @ ITEM_LEFTOVERS
+Level: 60
+Ability: ABILITY_STURDY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Impish
+- Brave Bird
+- Iron Head
+- Roost
+- Tailwind
 
-Altaria @ Chesto Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
-- Dragon Dance
+Gliscor
+Level: 61
+Ability: ABILITY_HYPER_CUTTER
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Earthquake
+- Acrobatics
+- Rock Slide
+- Protect
+
+Altaria @ ITEM_LUM_BERRY
+Level: 62
+Ability: ABILITY_NATURAL_CURE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Dragon Dance
+- Dragon Claw
+- Aerial Ace
+- Roost
 
 === TRAINER_WINONA_4 ===
 Name: WINONA
@@ -15535,54 +15915,74 @@ Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Tailwind Opponent Temporary
 
-Noctowl
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
-
-Tropius
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
-
-Dragonair @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
+Swellow @ ITEM_FLAME_ORB
+Level: 62
+Ability: ABILITY_GUTS
+Shiny: Yes
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Brave Bird
+- U-turn
 - Protect
-- Ice Beam
+
+Honchkrow
+Level: 63
+Ability: ABILITY_MOXIE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Adamant
+- Brave Bird
+- Sucker Punch
+- Night Slash
+- Protect
 
 Pelipper
-Level: 51
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+Level: 64
+Ability: ABILITY_KEEN_EYE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Hydro Pump
+- Air Slash
+- Tailwind
+- Wide Guard
 
-Skarmory
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+Skarmory @ ITEM_LEFTOVERS
+Level: 65
+Ability: ABILITY_STURDY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Impish
+- Brave Bird
+- Iron Head
+- Roost
+- Tailwind
 
-Altaria @ Chesto Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
-- Dragon Dance
+Gliscor
+Level: 66
+Ability: ABILITY_HYPER_CUTTER
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Earthquake
+- Acrobatics
+- Rock Slide
+- Protect
+
+Altaria @ ITEM_LUM_BERRY
+Level: 67
+Ability: ABILITY_NATURAL_CURE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Dragon Dance
+- Dragon Claw
+- Aerial Ace
+- Roost
 
 === TRAINER_WINONA_5 ===
 Name: WINONA
@@ -15593,54 +15993,74 @@ Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Tailwind Opponent Temporary
 
-Noctowl
-Level: 53
+Swellow @ ITEM_FLAME_ORB
+Level: 67
+Ability: ABILITY_GUTS
+Shiny: Yes
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Facade
+- Brave Bird
+- U-turn
+- Protect
 
-Tropius
-Level: 54
+Dragonite
+Level: 68
+Ability: ABILITY_MULTISCALE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Adamant
+- Dragon Claw
+- Extreme Speed
+- Fire Punch
+- Protect
 
 Pelipper
-Level: 55
+Level: 69
+Ability: ABILITY_KEEN_EYE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Hydro Pump
+- Air Slash
+- Tailwind
+- Wide Guard
+
+Skarmory @ ITEM_LEFTOVERS
+Level: 70
+Ability: ABILITY_STURDY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Impish
+- Brave Bird
+- Iron Head
+- Roost
+- Tailwind
+
+Gliscor
+Level: 71
+Ability: ABILITY_HYPER_CUTTER
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Earthquake
+- Acrobatics
+- Rock Slide
 - Protect
-- Aerial Ace
 
-Dragonite @ Sitrus Berry
-Level: 55
+Altaria @ ITEM_LUM_BERRY
+Level: 72
+Ability: ABILITY_NATURAL_CURE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Thunderbolt
-- Earthquake
-- Ice Beam
-
-Skarmory
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
-
-Altaria @ Chesto Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Attack
-- Rest
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
 - Dragon Dance
-- Earthquake
+- Dragon Claw
+- Aerial Ace
+- Roost
 
 === TRAINER_TATE_AND_LIZA_2 ===
 Name: TATE&LIZA
@@ -15652,45 +16072,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Slowpoke
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
+Claydol @ ITEM_LIGHT_CLAY
+Level: 52
+Ability: ABILITY_LEVITATE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Sassy
+- Earthquake
 - Psychic
+- Light Screen
+- Protect
+
+Xatu
+Level: 53
+Ability: ABILITY_MAGIC_BOUNCE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Spe / 4 SpD
+Nature: Timid
+- Psychic
+- Air Slash
+- Reflect
+- Sunny Day
+
+Lunatone @ ITEM_SITRUS_BERRY
+Level: 54
+Ability: ABILITY_LEVITATE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Psychic
+- Power Gem
 - Calm Mind
 - Protect
 
-Claydol
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Solrock
+Level: 55
+Ability: ABILITY_LEVITATE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Rock Slide
+- Zen Headbutt
+- Will-O-Wisp
+- Protect
+
+Exeggutor
+Level: 56
+Ability: ABILITY_CHLOROPHYLL
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Psychic
+- Giga Drain
+- Sleep Powder
+- Protect
+
+Metagross @ ITEM_LUM_BERRY
+Level: 57
+Ability: ABILITY_CLEAR_BODY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Meteor Mash
+- Bullet Punch
 - Earthquake
-- Ancient Power
-- Psychic
-- Light Screen
-
-Xatu @ Chesto Berry
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
-
-Lunatone @ Chesto Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- Protect
 
 === TRAINER_TATE_AND_LIZA_3 ===
 Name: TATE&LIZA
@@ -15702,53 +16148,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Drowzee
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
-
-Slowpoke
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
-
-Claydol
-Level: 54
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Claydol @ ITEM_LIGHT_CLAY
+Level: 57
+Ability: ABILITY_LEVITATE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Sassy
 - Earthquake
-- Explosion
 - Psychic
 - Light Screen
+- Protect
 
-Xatu @ Chesto Berry
-Level: 54
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bronzong
+Level: 58
+Ability: ABILITY_LEVITATE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Relaxed
+- Gyro Ball
+- Zen Headbutt
+- Reflect
+- Helping Hand
+
+Lunatone @ ITEM_SITRUS_BERRY
+Level: 59
+Ability: ABILITY_LEVITATE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
 - Psychic
-- Rest
-- Confuse Ray
+- Power Gem
 - Calm Mind
+- Protect
 
-Lunatone @ Chesto Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Solrock
+Level: 60
+Ability: ABILITY_LEVITATE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Rock Slide
+- Zen Headbutt
+- Will-O-Wisp
+- Protect
+
+Exeggutor
+Level: 61
+Ability: ABILITY_CHLOROPHYLL
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Psychic
+- Giga Drain
+- Sleep Powder
+- Protect
+
+Metagross @ ITEM_LUM_BERRY
+Level: 62
+Ability: ABILITY_CLEAR_BODY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Meteor Mash
+- Bullet Punch
 - Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- Protect
 
 === TRAINER_TATE_AND_LIZA_4 ===
 Name: TATE&LIZA
@@ -15760,53 +16224,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Hypno
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
-
-Claydol
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Claydol @ ITEM_LIGHT_CLAY
+Level: 62
+Ability: ABILITY_LEVITATE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Sassy
 - Earthquake
-- Explosion
 - Psychic
 - Light Screen
+- Protect
 
-Slowpoke
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
+Bronzong
+Level: 63
+Ability: ABILITY_LEVITATE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Relaxed
+- Gyro Ball
+- Zen Headbutt
+- Reflect
+- Helping Hand
+
+Lunatone @ ITEM_SITRUS_BERRY
+Level: 64
+Ability: ABILITY_LEVITATE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
 - Psychic
+- Power Gem
 - Calm Mind
 - Protect
 
-Xatu @ Chesto Berry
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+Solrock
+Level: 65
+Ability: ABILITY_LEVITATE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Rock Slide
+- Zen Headbutt
+- Will-O-Wisp
+- Protect
 
-Lunatone @ Chesto Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Slowking
+Level: 66
+Ability: ABILITY_REGENERATOR
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Psychic
+- Ice Beam
+- Scald
+- Protect
+
+Metagross @ ITEM_LUM_BERRY
+Level: 67
+Ability: ABILITY_CLEAR_BODY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Meteor Mash
+- Bullet Punch
 - Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 60
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- Protect
 
 === TRAINER_TATE_AND_LIZA_5 ===
 Name: TATE&LIZA
@@ -15818,53 +16300,71 @@ Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
 
-Hypno
-Level: 63
+Claydol @ ITEM_LIGHT_CLAY
+Level: 67
+Ability: ABILITY_LEVITATE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
-
-Claydol
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Sassy
 - Earthquake
-- Explosion
 - Psychic
 - Light Screen
+- Protect
 
-Slowking
-Level: 63
+Bronzong
+Level: 68
+Ability: ABILITY_LEVITATE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Relaxed
+- Gyro Ball
+- Zen Headbutt
+- Reflect
+- Helping Hand
+
+Lunatone @ ITEM_SITRUS_BERRY
+Level: 69
+Ability: ABILITY_LEVITATE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
 - Psychic
+- Power Gem
 - Calm Mind
 - Protect
 
-Xatu @ Chesto Berry
-Level: 64
+Solrock
+Level: 70
+Ability: ABILITY_LEVITATE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Rock Slide
+- Zen Headbutt
+- Will-O-Wisp
+- Protect
 
-Lunatone @ Chesto Berry
-Level: 65
+Gallade
+Level: 71
+Ability: ABILITY_STEADFAST
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Psycho Cut
+- Drain Punch
+- Leaf Blade
+- Protect
+
+Metagross @ ITEM_LUM_BERRY
+Level: 72
+Ability: ABILITY_CLEAR_BODY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Meteor Mash
+- Bullet Punch
 - Earthquake
-- Psychic
-- Rest
-- Calm Mind
-
-Solrock @ Sitrus Berry
-Level: 65
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- Protect
 
 === TRAINER_JUAN_2 ===
 Name: JUAN
@@ -15875,46 +16375,73 @@ Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Weather Rain Temporary
 
-Poliwag
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
+Sharpedo @ ITEM_FOCUS_SASH
+Level: 52
+Ability: ABILITY_SPEED_BOOST
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Waterfall
+- Crunch
+- Ice Fang
 - Protect
-- Hydro Pump
 
-Whiscash
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
+Swampert
+Level: 53
+Ability: ABILITY_TORRENT
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Waterfall
+- High Horsepower
+- Ice Punch
+- Protect
 
 Walrein
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
+Level: 54
+Ability: ABILITY_THICK_FAT
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
+- Hydro Pump
+- Ice Beam
+- Encore
 - Protect
-- Ice Beam
 
-Crawdaunt @ Chesto Berry
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
+Crawdaunt
+Level: 55
+Ability: ABILITY_ADAPTABILITY
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
 - Crabhammer
-- Taunt
-- Double Team
+- Knock Off
+- Aqua Jet
+- Protect
 
-Kingdra @ Chesto Berry
-Level: 51
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
+Kingdra @ ITEM_LIFE_ORB
+Level: 56
+Ability: ABILITY_SWIFT_SWIM
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Muddy Water
+- Draco Meteor
 - Ice Beam
-- Rest
+- Protect
+
+Milotic @ ITEM_LEFTOVERS
+Level: 57
+Ability: ABILITY_MARVEL_SCALE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Scald
+- Ice Beam
+- Recover
+- Protect
 
 === TRAINER_JUAN_3 ===
 Name: JUAN
@@ -15925,46 +16452,73 @@ Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Weather Rain Temporary
 
-Poliwhirl
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
+Sharpedo @ ITEM_FOCUS_SASH
+Level: 57
+Ability: ABILITY_SPEED_BOOST
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 Atk / 252 Spe / 4 HP
+Nature: Jolly
+- Waterfall
+- Crunch
+- Ice Fang
 - Protect
+
+Swampert
+Level: 58
+Ability: ABILITY_TORRENT
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Waterfall
+- High Horsepower
+- Ice Punch
+- Protect
+
+Lapras
+Level: 59
+Ability: ABILITY_WATER_ABSORB
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
 - Hydro Pump
-
-Whiscash
-Level: 51
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
-
-Walrein
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
+- Freeze-Dry
+- Thunder
 - Protect
-- Ice Beam
 
-Crawdaunt @ Chesto Berry
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Guillotine
-- Taunt
-- Double Team
+Crawdaunt
+Level: 60
+Ability: ABILITY_ADAPTABILITY
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Protect
 
-Kingdra @ Chesto Berry
-Level: 56
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
+Kingdra @ ITEM_LIFE_ORB
+Level: 61
+Ability: ABILITY_SWIFT_SWIM
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Muddy Water
+- Draco Meteor
 - Ice Beam
-- Rest
+- Protect
+
+Milotic @ ITEM_LEFTOVERS
+Level: 62
+Ability: ABILITY_MARVEL_SCALE
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Scald
+- Ice Beam
+- Recover
+- Protect
 
 === TRAINER_JUAN_4 ===
 Name: JUAN
@@ -15975,54 +16529,73 @@ Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Weather Rain Temporary
+
+Politoed @ ITEM_DAMP_ROCK
+Level: 62
+Ability: ABILITY_DRIZZLE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Scald
+- Helping Hand
+- Encore
+- Protect
+
+Swampert
+Level: 63
+Ability: ABILITY_TORRENT
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Waterfall
+- High Horsepower
+- Ice Punch
+- Protect
 
 Lapras
-Level: 56
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 64
+Ability: ABILITY_WATER_ABSORB
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+Nature: Modest
 - Hydro Pump
-- Perish Song
-- Ice Beam
-- Confuse Ray
-
-Whiscash
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
-
-Poliwhirl
-Level: 56
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
+- Freeze-Dry
+- Thunder
 - Protect
-- Hydro Pump
 
-Walrein
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
+Crawdaunt
+Level: 65
+Ability: ABILITY_ADAPTABILITY
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Crabhammer
+- Knock Off
+- Aqua Jet
 - Protect
-- Ice Beam
 
-Crawdaunt @ Chesto Berry
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Guillotine
-- Taunt
-- Double Team
-
-Kingdra @ Chesto Berry
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
+Kingdra @ ITEM_LIFE_ORB
+Level: 66
+Ability: ABILITY_SWIFT_SWIM
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Muddy Water
+- Draco Meteor
 - Ice Beam
-- Rest
+- Protect
+
+Milotic @ ITEM_LEFTOVERS
+Level: 67
+Ability: ABILITY_MARVEL_SCALE
+IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Scald
+- Ice Beam
+- Recover
+- Protect
 
 === TRAINER_JUAN_5 ===
 Name: JUAN
@@ -16033,54 +16606,73 @@ Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
 AI: Basic Trainer / Smart Switching / PP Stall Prevention / Randomize Switchin
+Starting Status: Weather Rain Temporary
 
-Lapras
-Level: 61
+Politoed @ ITEM_DAMP_ROCK
+Level: 67
+Ability: ABILITY_DRIZZLE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Perish Song
-- Ice Beam
-- Confuse Ray
-
-Whiscash
-Level: 63
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
-
-Politoed
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
-- Hydro Pump
-- Perish Song
-
-Walrein
-Level: 63
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
+EVs: 252 HP / 252 SpD / 4 Spe
+Nature: Calm
+- Scald
+- Helping Hand
+- Encore
 - Protect
-- Sheer Cold
 
-Crawdaunt @ Chesto Berry
-Level: 63
+Swampert
+Level: 68
+Ability: ABILITY_TORRENT
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Guillotine
-- Taunt
-- Double Team
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Waterfall
+- High Horsepower
+- Ice Punch
+- Protect
 
-Kingdra @ Chesto Berry
-Level: 66
+Starmie
+Level: 69
+Ability: ABILITY_NATURAL_CURE
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Timid
+- Hydro Pump
+- Psyshock
+- Thunder
+- Protect
+
+Crawdaunt
+Level: 70
+Ability: ABILITY_ADAPTABILITY
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+Nature: Adamant
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Protect
+
+Kingdra @ ITEM_LIFE_ORB
+Level: 71
+Ability: ABILITY_SWIFT_SWIM
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 252 Spe / 4 HP
+Nature: Modest
+- Muddy Water
+- Draco Meteor
 - Ice Beam
-- Rest
+- Protect
+
+Milotic @ ITEM_LEFTOVERS
+Level: 72
+Ability: ABILITY_MARVEL_SCALE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+Nature: Bold
+- Scald
+- Ice Beam
+- Recover
+- Protect
 
 === TRAINER_ANGELO ===
 Name: ANGELO

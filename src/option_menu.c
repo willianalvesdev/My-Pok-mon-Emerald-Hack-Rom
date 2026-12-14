@@ -25,7 +25,7 @@
 #define tWindowFrameType data[6]
 #define tFollowers data[7]
 #define tRunToggle data[8]
-#define tDpBattleScenery data[9]
+#define tRseBattleScenery data[9]
 
 enum
 {
@@ -76,7 +76,7 @@ static u8 ToggleOption_ProcessInput(u8 selection);
 static void DrawOnOffChoices(bool8 enabled, u8 y);
 static void Running_DrawChoices(bool8 toggle);
 static void Followers_DrawChoices(bool8 enabled);
-static void BattleScenery_DrawChoices(bool8 useDp);
+static void BattleScenery_DrawChoices(bool8 useRse);
 static void BattleStyle_DrawChoices(u8 selection);
 static u8 Sound_ProcessInput(u8 selection);
 static void Sound_DrawChoices(u8 selection);
@@ -279,7 +279,7 @@ void CB2_InitOptionMenu(void)
         gTasks[taskId].tWindowFrameType = gSaveBlock2Ptr->optionsWindowFrameType;
         gTasks[taskId].tFollowers = gSaveBlock2Ptr->optionsFollowers;
         gTasks[taskId].tRunToggle = gSaveBlock2Ptr->optionsRunToggle;
-        gTasks[taskId].tDpBattleScenery = gSaveBlock2Ptr->optionsDpBattleScenery;
+        gTasks[taskId].tRseBattleScenery = gSaveBlock2Ptr->optionsRseBattleScenery;
 
         DrawOptionMenu(taskId);
         HighlightOptionMenuItem(taskId);
@@ -349,11 +349,11 @@ static void Task_OptionMenuProcessInput(u8 taskId)
                 DrawOnOffChoices(!gTasks[taskId].tBattleSceneOff, YPOS_BATTLESCENE);
             break;
         case MENUITEM_BATTLESCENERY:
-            previousOption = gTasks[taskId].tDpBattleScenery;
-            gTasks[taskId].tDpBattleScenery = ToggleOption_ProcessInput(gTasks[taskId].tDpBattleScenery);
+            previousOption = gTasks[taskId].tRseBattleScenery;
+            gTasks[taskId].tRseBattleScenery = ToggleOption_ProcessInput(gTasks[taskId].tRseBattleScenery);
 
-            if (previousOption != gTasks[taskId].tDpBattleScenery)
-                BattleScenery_DrawChoices(gTasks[taskId].tDpBattleScenery);
+            if (previousOption != gTasks[taskId].tRseBattleScenery)
+                BattleScenery_DrawChoices(gTasks[taskId].tRseBattleScenery);
             break;
         case MENUITEM_BATTLESTYLE:
             previousOption = gTasks[taskId].tBattleStyle;
@@ -419,7 +419,7 @@ static void Task_OptionMenuSave(u8 taskId)
     gSaveBlock2Ptr->optionsWindowFrameType = gTasks[taskId].tWindowFrameType;
     gSaveBlock2Ptr->optionsFollowers = gTasks[taskId].tFollowers;
     gSaveBlock2Ptr->optionsRunToggle = gTasks[taskId].tRunToggle;
-    gSaveBlock2Ptr->optionsDpBattleScenery = gTasks[taskId].tDpBattleScenery;
+    gSaveBlock2Ptr->optionsRseBattleScenery = gTasks[taskId].tRseBattleScenery;
 
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
     gTasks[taskId].func = Task_OptionMenuFadeOut;
@@ -440,7 +440,7 @@ static void DrawOptionMenu(u8 taskId)
     DrawOptionMenuTexts();
     TextSpeed_DrawChoices(gTasks[taskId].tTextSpeed);
     DrawOnOffChoices(!gTasks[taskId].tBattleSceneOff, YPOS_BATTLESCENE);
-    BattleScenery_DrawChoices(gTasks[taskId].tDpBattleScenery);
+    BattleScenery_DrawChoices(gTasks[taskId].tRseBattleScenery);
     BattleStyle_DrawChoices(gTasks[taskId].tBattleStyle);
     Sound_DrawChoices(gTasks[taskId].tSound);
     ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
@@ -550,10 +550,10 @@ static void Followers_DrawChoices(bool8 enabled)
     DrawOptionMenuChoice(sText_OptionOn, GetStringRightAlignXOffset(FONT_SHORT, sText_OptionOn, OPTION_CHOICE_RIGHT_X), YPOS_FOLLOWERS, enabled);
 }
 
-static void BattleScenery_DrawChoices(bool8 useDp)
+static void BattleScenery_DrawChoices(bool8 useRse)
 {
-    DrawOptionMenuChoice(sText_BattleSceneryRse, OPTION_CHOICE_LEFT_X, YPOS_BATTLESCENERY, !useDp);
-    DrawOptionMenuChoice(sText_BattleSceneryDp, GetStringRightAlignXOffset(FONT_SHORT, sText_BattleSceneryDp, OPTION_CHOICE_RIGHT_X), YPOS_BATTLESCENERY, useDp);
+    DrawOptionMenuChoice(sText_BattleSceneryDp, OPTION_CHOICE_LEFT_X, YPOS_BATTLESCENERY, !useRse);
+    DrawOptionMenuChoice(sText_BattleSceneryRse, GetStringRightAlignXOffset(FONT_SHORT, sText_BattleSceneryRse, OPTION_CHOICE_RIGHT_X), YPOS_BATTLESCENERY, useRse);
 }
 
 static void Running_DrawChoices(bool8 toggle)

@@ -2114,7 +2114,7 @@ enum WeatherFailure TryChangeBattleWeather(enum BattlerId battler, u32 battleWea
 
 bool32 TryChangeBattleTerrain(enum BattlerId battler, enum BattleTerrain terrain)
 {
-    if (terrain == B_TERRAIN_NONE || terrain == gFieldTimers.terrain)
+    if (!B_TERRAIN_ENABLED || terrain == B_TERRAIN_NONE || terrain == gFieldTimers.terrain)
         return FALSE;
 
     if (gBattleStruct->isSkyBattle)
@@ -2605,28 +2605,28 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
     switch (caseId)
     {
     case FIELD_EFFECT_TRAINER_STATUSES:  // starting field/side/etc statuses with a variable
-        if (gStartingStatuses.electricTerrain || gStartingStatuses.electricTerrainTemporary)
+        if (B_TERRAIN_ENABLED && (gStartingStatuses.electricTerrain || gStartingStatuses.electricTerrainTemporary))
         {
             effect = SetStartingFieldTerrain(B_TERRAIN_ELECTRIC, &gFieldTimers.terrainTimer,
                 gStartingStatuses.electricTerrain ? 0 : 5);
             gStartingStatuses.electricTerrainTemporary = gStartingStatuses.electricTerrain = FALSE;
             return effect;
         }
-        else if (gStartingStatuses.mistyTerrain || gStartingStatuses.mistyTerrainTemporary)
+        else if (B_TERRAIN_ENABLED && (gStartingStatuses.mistyTerrain || gStartingStatuses.mistyTerrainTemporary))
         {
             effect = SetStartingFieldTerrain(B_TERRAIN_MISTY, &gFieldTimers.terrainTimer,
                 gStartingStatuses.mistyTerrain ? 0 : 5);
             gStartingStatuses.mistyTerrainTemporary = gStartingStatuses.mistyTerrain = FALSE;
             return effect;
         }
-        else if (gStartingStatuses.grassyTerrain || gStartingStatuses.grassyTerrainTemporary)
+        else if (B_TERRAIN_ENABLED && (gStartingStatuses.grassyTerrain || gStartingStatuses.grassyTerrainTemporary))
         {
             effect = SetStartingFieldTerrain(B_TERRAIN_GRASSY, &gFieldTimers.terrainTimer,
                 gStartingStatuses.grassyTerrain ? 0 : 5);
             gStartingStatuses.grassyTerrainTemporary = gStartingStatuses.grassyTerrain = FALSE;
             return effect;
         }
-        else if (gStartingStatuses.psychicTerrain || gStartingStatuses.psychicTerrainTemporary)
+        else if (B_TERRAIN_ENABLED && (gStartingStatuses.psychicTerrain || gStartingStatuses.psychicTerrainTemporary))
         {
             effect = SetStartingFieldTerrain(B_TERRAIN_PSYCHIC, &gFieldTimers.terrainTimer,
                 gStartingStatuses.psychicTerrain ? 0 : 5);
@@ -2892,6 +2892,9 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
         }
         break;
     case FIELD_EFFECT_OVERWORLD_TERRAIN:   // terrain starting from overworld weather
+        if (!B_TERRAIN_ENABLED)
+            break;
+
         if (B_THUNDERSTORM_TERRAIN == TRUE
          && gFieldTimers.terrain != B_TERRAIN_ELECTRIC
          && GetCurrentWeather() == WEATHER_RAIN_THUNDERSTORM)

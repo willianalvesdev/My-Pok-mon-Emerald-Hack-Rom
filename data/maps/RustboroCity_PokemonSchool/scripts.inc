@@ -338,3 +338,32 @@ RustboroCity_PokemonSchool_Text_ScottMetAlreadyStoneBadge:
 	.string "batalha. Só pela insígnia é difícil\l"
 	.string "conhecer seu jeito de treinar.$"
 
+RustboroCity_PokemonSchool_EventScript_StudentTMs::
+	msgbox RustboroCity_PokemonSchool_Text_StudentTMs, MSGBOX_NPC
+	end
+
+RustboroCity_PokemonSchool_Text_StudentTMs:
+	.string "Eu achava que só dava pra usar\n"
+	.string "uma TM uma vez. Dá pra ensinar\p"
+	.string "o mesmo golpe pra vários\n"
+	.string "Pokémon com uma TM só!$"
+
+RustboroCity_PokemonSchool_EventScript_StudentTypes::
+	msgbox RustboroCity_PokemonSchool_Text_StudentTypes, MSGBOX_NPC
+	end
+
+RustboroCity_PokemonSchool_Text_StudentTypes:
+	.string "Pokémon do tipo Terra são\n"
+	.string "imunes a golpes Elétricos.\p"
+	.string "Se você acha que vem um, pode\n"
+	.string "trocar e aproveitar a chance.$"
+
+RustboroCity_PokemonSchool_EventScript_StudentMoves::
+	msgbox RustboroCity_PokemonSchool_Text_StudentMoves, MSGBOX_NPC
+	end
+
+RustboroCity_PokemonSchool_Text_StudentMoves:
+	.string "Veja a categoria do golpe.\n"
+	.string "Físicos usam Ataque. Especiais\p"
+	.string "usam Ataque Especial. O tipo\n"
+	.string "do golpe é outra coisa.$"

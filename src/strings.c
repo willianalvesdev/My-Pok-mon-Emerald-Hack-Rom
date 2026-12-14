@@ -102,7 +102,8 @@ const u8 gText_Var1IsSelected[] = _("Selecionou\n"
         "{STR_VAR_1}");
 const u8 gText_CantWriteMail[] = _("Não pode escrever uma carta aqui.");
 const u8 gText_NoPokemon[] = _("Não há Pokémon.");
-const u8 gText_MoveVar1Where[] = _("Mover {STR_VAR_1} para onde?");
+const u8 gText_MoveVar1Where[] = _("Mover para onde?\n"
+        "{STR_VAR_1}");
 const u8 gText_Var1CantBeHeld[] = _("Não pode equipar {STR_VAR_1}.");
 const u8 gText_TossHowManyVar1s[] = _("Quantos jogar fora?\n"
         "{STR_VAR_1}");
@@ -806,7 +807,7 @@ const u8 gText_ThankYou[] = _("OBRIGADO");
 const u8 gText_ByeBye[] = _("TCHAU!");
 const u8 gText_HatchedFromEgg[] = _("{STR_VAR_1} saiu do ovo!");
 const u8 gText_NicknameHatchPrompt[] = _("Quer dar um apelido ao\n"
-        "{STR_VAR_1} que acabou de");
+        "{STR_VAR_1} que acabou de chocar?");
 ALIGNED(4) const u8 gText_ReadyPickBerry[] = _("Pronto para o Berry Crush? Escolha\n"
         "uma Berry.");
 ALIGNED(4) const u8 gText_WaitForAllChooseBerry[] = _("Espere todos escolherem uma Berry.");

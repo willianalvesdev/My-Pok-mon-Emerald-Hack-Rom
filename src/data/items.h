@@ -8908,6 +8908,7 @@ const struct ItemInfo gItemsInfo[] =
 
 // Terrain Seeds
 
+#if B_TERRAIN_ENABLED || TESTING
     [ITEM_ELECTRIC_SEED] =
     {
         .name = ITEM_NAME("Electric Seed"),
@@ -8978,6 +8979,10 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_TerrainSeed,
         .iconPalette = gItemIconPalette_GrassySeed,
     },
+
+#else
+    [ITEM_ELECTRIC_SEED ... ITEM_GRASSY_SEED] = { .pocket = POCKET_DUMMY },
+#endif
 
 // Type-activated stat modifiers
 
@@ -10165,6 +10170,7 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_AdrenalineOrb,
     },
 
+#if B_TERRAIN_ENABLED || TESTING
     [ITEM_TERRAIN_EXTENDER] =
     {
         .name = ITEM_NAME("Terrain Extender"),
@@ -10181,6 +10187,10 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_TerrainExtender,
         .iconPalette = gItemIconPalette_TerrainExtender,
     },
+
+#else
+    [ITEM_TERRAIN_EXTENDER] = { .pocket = POCKET_DUMMY },
+#endif
 
     [ITEM_PROTECTIVE_PADS] =
     {

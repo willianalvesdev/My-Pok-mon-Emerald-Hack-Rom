@@ -707,12 +707,15 @@ static void CB2_EggHatch(void)
             sEggHatchData->state++;
         break;
     case 8:
+    {
         // Ready the nickname prompt
         GetMonNickname(&gParties[B_TRAINER_PLAYER][sEggHatchData->eggPartyId], gStringVar1);
-        StringExpandPlaceholders(gStringVar4, gText_NicknameHatchPrompt);
+        u8 *end = StringExpandPlaceholders(gStringVar4, gText_NicknameHatchPrompt);
+        PrependFontIdToFit(gStringVar4, end, FONT_NORMAL, WindowWidthPx(sEggHatchData->windowId));
         EggHatchPrintMessage(sEggHatchData->windowId, gStringVar4, 0, 2, 1);
         sEggHatchData->state++;
         break;
+    }
     case 9:
         // Print the nickname prompt
         if (!IsTextPrinterActiveOnWindow(sEggHatchData->windowId))

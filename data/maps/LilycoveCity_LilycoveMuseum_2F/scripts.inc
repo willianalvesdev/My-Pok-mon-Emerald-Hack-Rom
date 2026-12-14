@@ -319,3 +319,28 @@ LilycoveCity_LilycoveMuseum_2F_Text_ThesePaintingsOfYourPokemon:
 	.string "Deve ser uma felicidade enorme pra\n"
 	.string "um treinador!$"
 
+LilycoveCity_LilycoveMuseum_2F_EventScript_Sketcher::
+	msgbox LilycoveCity_LilycoveMuseum_2F_Text_Sketcher, MSGBOX_NPC
+	end
+
+LilycoveCity_LilycoveMuseum_2F_Text_Sketcher:
+	.string "Trouxe um caderno pra tentar\n"
+	.string "desenhar igual aos artistas.\p"
+	.string "Até agora só acertei os olhos!$"
+
+LilycoveCity_LilycoveMuseum_2F_EventScript_ContestVisitor::
+	msgbox LilycoveCity_LilycoveMuseum_2F_Text_ContestVisitor, MSGBOX_NPC
+	end
+
+LilycoveCity_LilycoveMuseum_2F_Text_ContestVisitor:
+	.string "Saí do Concurso e vim direto\n"
+	.string "pra cá. Gosto de imaginar como\p"
+	.string "cada Pokémon posou pro quadro.$"
+
+LilycoveCity_LilycoveMuseum_2F_EventScript_ArtVisitor::
+	msgbox LilycoveCity_LilycoveMuseum_2F_Text_ArtVisitor, MSGBOX_NPC
+	end
+
+LilycoveCity_LilycoveMuseum_2F_Text_ArtVisitor:
+	.string "Lá embaixo eu olhei tudo\n"
+	.string "correndo. Aqui vou com calma.$"

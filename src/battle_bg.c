@@ -1018,7 +1018,7 @@ static enum BattleSceneryId GetBattleSceneryId(enum BattleEnvironments environme
 void InitBattleScenery(void)
 {
     sBattleScenery = NULL;
-    if (!gSaveBlock2Ptr->optionsDpBattleScenery || TestRunner_Battle_GetForcedEnvironment())
+    if (gSaveBlock2Ptr->optionsRseBattleScenery || TestRunner_Battle_GetForcedEnvironment())
         return;
 
     enum BattleSceneryId scenery = GetBattleSceneryId(GetBattleEnvironmentOverride());

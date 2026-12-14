@@ -615,8 +615,8 @@ struct SaveBlock2
              u16 regionMapZoom:1; // whether the map is zoomed in
              u16 optionsFollowers:1; // Whether Pokémon follow the player
              u16 optionsRunToggle:1; // Press B to toggle running instead of holding it
+             u16 optionsRseBattleScenery:1; // Use the RSE-style battle backgrounds
              u16 :1;
-             u16 optionsDpBattleScenery:1; // Use the DP-style battle backgrounds
              //u16 padding2;
     /*0x18*/ struct Pokedex pokedex;
     /*0x98*/ struct Time localTimeOffset;

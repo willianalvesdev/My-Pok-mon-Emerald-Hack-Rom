@@ -9483,25 +9483,12 @@ void BS_SetTerrain(void)
     enum BattleTerrain terrain = B_TERRAIN_NONE;
 
     if (GetMoveEffect(gCurrentMove) == EFFECT_TERRAIN)
-    {
         terrain = GetMoveTerrainType(gCurrentMove);
-        if (gFieldTimers.terrain == terrain)
-            terrain = B_TERRAIN_NONE;
-    }
 
-    if (gBattleStruct->isSkyBattle)
-    {
-        gBattlescriptCurrInstr = cmd->jumpInstr;
-    }
-    else if (terrain != B_TERRAIN_NONE)
-    {
-        TryChangeBattleTerrain(gBattlerAttacker, terrain);
+    if (TryChangeBattleTerrain(gBattlerAttacker, terrain))
         gBattlescriptCurrInstr = cmd->nextInstr;
-    }
     else
-    {
         gBattlescriptCurrInstr = cmd->jumpInstr;
-    }
 }
 
 void BS_JumpIfTerrainAffected(void)

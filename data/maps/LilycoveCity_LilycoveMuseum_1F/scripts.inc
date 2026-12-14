@@ -283,3 +283,29 @@ LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
 	.string "conseguiu todas as pinturas lá de\l"
 	.string "cima.$"
 
+LilycoveCity_LilycoveMuseum_1F_EventScript_Collector::
+	msgbox LilycoveCity_LilycoveMuseum_1F_Text_Collector, MSGBOX_NPC
+	end
+
+LilycoveCity_LilycoveMuseum_1F_Text_Collector:
+	.string "Vim ver um quadro só, mas já\n"
+	.string "dei duas voltas pelo museu.$"
+
+LilycoveCity_LilycoveMuseum_1F_EventScript_Tourist::
+	msgbox LilycoveCity_LilycoveMuseum_1F_Text_Tourist, MSGBOX_NPC
+	end
+
+LilycoveCity_LilycoveMuseum_1F_Text_Tourist:
+	.string "De perto dá pra ver cada\n"
+	.string "pincelada. De longe, parece\p"
+	.string "que o Pokémon vai sair do quadro.$"
+
+LilycoveCity_LilycoveMuseum_1F_EventScript_Visitor::
+	msgbox LilycoveCity_LilycoveMuseum_1F_Text_Visitor, MSGBOX_NPC
+	end
+
+LilycoveCity_LilycoveMuseum_1F_Text_Visitor:
+	.string "Minha filha apostou que\n"
+	.string "encontrava um Pokémon escondido\p"
+	.string "num dos quadros. Agora tô\n"
+	.string "procurando também.$"
