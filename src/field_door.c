@@ -46,8 +46,6 @@ struct DoorSizeInfo
 
 static bool8 ShouldUseMultiCorridorDoor(void);
 
-static EWRAM_DATA u8 sRenderedDoorFrame = 0;
-
 static const u8 sDoorAnimTiles_Littleroot[] = INCGFX_U8("graphics/door_anims/littleroot.png", ".4bpp");
 static const u16 sDoorNullPalette1[16] = {};
 static const u8 sDoorAnimTiles_BirchsLab[] = INCGFX_U8("graphics/door_anims/birchs_lab.png", ".4bpp");
@@ -1077,6 +1075,9 @@ static const struct DoorGraphics *GetMapDoorGraphicsTable(void)
 // NOTE: The tiles of a door's animation must be copied to VRAM because they are not already part of any given tileset.
 //       This means that if there are any pre-existing tiles in this copied region that are visible when the door
 //       animation is played they will be overwritten.
+#define DOOR_TILE_START_SIZE1 (NUM_TILES_TOTAL - 8)
+#define DOOR_TILE_START_SIZE2 (NUM_TILES_TOTAL - 16)
+
 static void CopyDoorTilesToVram(const struct DoorGraphics *gfx, const struct DoorAnimFrame *frame)
 {
     if (gfx->size == DOOR_SIZE_2x2_LEFT || gfx->size == DOOR_SIZE_2x2_RIGHT)
@@ -1199,10 +1200,6 @@ static void DrawDoor(const struct DoorGraphics *gfx, const struct DoorAnimFrame 
     }
     else
     {
-        u32 tilesPerFrame = gfx->size == DOOR_SIZE_1x1 ? 4 : gfx->size == DOOR_SIZE_1x2 ? 8 : 16;
-
-        // Animated doors share the same tiles in VRAM. Track which frame occupies them.
-        sRenderedDoorFrame = 1 + frame->offset / (tilesPerFrame * TILE_SIZE_4BPP);
         CopyDoorTilesToVram(gfx, frame);
         DrawCurrentDoorAnimFrame(gfx, x, y, gfx->palettes);
         if (ShouldUseMultiCorridorDoor())
@@ -1374,11 +1371,6 @@ s8 FieldAnimateDoorOpen(u32 x, u32 y)
 bool8 FieldIsDoorAnimationRunning(void)
 {
     return FuncIsActiveTask(Task_AnimateDoor);
-}
-
-u8 FieldGetDoorAnimationFrame(s32 x, s32 y)
-{
-    return MapMetatileUsesAnimatedDoorTiles(x, y) ? sRenderedDoorFrame : 0;
 }
 
 u32 GetDoorSoundEffect(u32 x, u32 y)

@@ -12,7 +12,6 @@
 #include "event_object_movement.h"
 #include "event_scripts.h"
 #include "faraway_island.h"
-#include "field_building_lights.h"
 #include "field_camera.h"
 #include "field_effect.h"
 #include "field_effect_helpers.h"
@@ -584,7 +583,6 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPaletteLight,              OBJ_EVENT_PAL_TAG_LIGHT},
     {gObjectEventPaletteLight2,             OBJ_EVENT_PAL_TAG_LIGHT_2},
     {gObjectEventPaletteEmotes,             OBJ_EVENT_PAL_TAG_EMOTES},
-    {gObjectEventPaletteNeonLight,          OBJ_EVENT_PAL_TAG_NEON_LIGHT},
 #ifdef BUGFIX
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
 #else
@@ -2736,7 +2734,6 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a big switch fo
                         gFollowerBasicMessages[emotion].script);
 }
 
-#define sLightType data[5]
 #define sLightXPos data[6]
 #define sLightYPos data[7]
 
@@ -2768,36 +2765,21 @@ void UpdateLightSprite(struct Sprite *sprite)
         return;
     }
 
-    if (sprite->sLightType == LIGHT_TYPE_BALL)
-    {
-        if (gPaletteFade.active) // if palette fade is active, don't flicker since the timer won't be updated
-        {
-            sprite->invisible = FALSE;
-        }
-        else if (gPlayerAvatar.tileTransitionState)
-        {
-            sprite->invisible = FALSE;
-            if (GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum) == OBJ_EVENT_PAL_TAG_LIGHT_2)
-                LoadSpritePaletteInSlot(&sObjectEventSpritePalettes[FindObjectEventPaletteIndexByTag(OBJ_EVENT_PAL_TAG_LIGHT)], sprite->oam.paletteNum);
-        }
-        else if ((sprite->invisible = gTimeUpdateCounter & 1))
-        {
-            sprite->invisible = FALSE;
-            if (GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum) == OBJ_EVENT_PAL_TAG_LIGHT_2)
-                LoadSpritePaletteInSlot(&sObjectEventSpritePalettes[FindObjectEventPaletteIndexByTag(OBJ_EVENT_PAL_TAG_LIGHT)], sprite->oam.paletteNum);
-        }
-    } else {
-        sprite->invisible = FALSE;
-    }
+    sprite->invisible = FALSE;
+    if (!gPaletteFade.active
+     && (gPlayerAvatar.tileTransitionState || (gTimeUpdateCounter & 1))
+     && GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum) == OBJ_EVENT_PAL_TAG_LIGHT_2)
+        LoadSpritePaletteInSlot(&sObjectEventSpritePalettes[FindObjectEventPaletteIndexByTag(OBJ_EVENT_PAL_TAG_LIGHT)], sprite->oam.paletteNum);
     // Note: Don't set window registers during hardware fade!
     Weather_SetBlendCoeffs(7, BASE_SHADOW_INTENSITY);
 }
 
 // Spawn a light at a map coordinate
-static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
+static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY)
 {
     struct Sprite *sprite;
-    const struct SpriteTemplate *template;
+    const struct SpriteTemplate *template = &gFieldEffectObjectTemplate_BallLight;
+    u8 spriteId;
     u32 i;
     for (i = 0; i < MAX_SPRITES; i++)
     {
@@ -2805,46 +2787,35 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
         if (sprite->inUse && sprite->callback == UpdateLightSprite && sprite->sLightXPos == x && sprite->sLightYPos == y)
             return;
     }
-    lightType = min(lightType, ARRAY_COUNT(gFieldEffectLightTemplates) - 1); // bounds checking
-    template = gFieldEffectLightTemplates[lightType];
     LoadSpriteSheetByTemplate(template, 0, 0);
-    sprite = &gSprites[CreateSprite(template, 0, 0, 0)];
-    if (lightType == 0 && (i = IndexOfSpritePaletteTag(template->paletteTag + 1)) < 16)
+    spriteId = CreateSprite(template, 0, 0, 0);
+    if (spriteId == MAX_SPRITES)
+    {
+        FieldEffectFreeTilesIfUnused(GetSpriteTileStartByTag(template->tileTag));
+        return;
+    }
+
+    sprite = &gSprites[spriteId];
+    if ((i = IndexOfSpritePaletteTag(OBJ_EVENT_PAL_TAG_LIGHT_2)) < 16)
         sprite->oam.paletteNum = i;
     else
         UpdateSpritePaletteByTemplate(template, sprite);
     GetMapCoordsFromSpritePos(x + camX, y + camY, &sprite->x, &sprite->y);
-    sprite->sLightType = lightType;
     sprite->sLightXPos = x;
     sprite->sLightYPos = y;
     sprite->affineAnims = gDummySpriteAffineAnimTable;
     sprite->affineAnimBeginning = TRUE;
     sprite->coordOffsetEnabled = TRUE;
-    switch (lightType)
-    {
-    default:
-    case LIGHT_TYPE_BALL:
-        sprite->centerToCornerVecX = -(32 >> 1);
-        sprite->centerToCornerVecY = -(32 >> 1);
-        sprite->oam.priority = 2;
-        sprite->subpriority = 0xFF;
-        sprite->oam.objMode = ST_OAM_OBJ_BLEND;
-        sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
-        sprite->x += 8;
-        sprite->y += 24 + sprite->centerToCornerVecY;
-        break;
-    case LIGHT_TYPE_PKMN_CENTER_SIGN:
-    case LIGHT_TYPE_POKE_MART_SIGN:
-        sprite->centerToCornerVecX = -(16 >> 1);
-        sprite->centerToCornerVecY = -(16 >> 1);
-        sprite->oam.priority = 2;
-        sprite->subpriority = 0xFF;
-        sprite->oam.objMode = ST_OAM_OBJ_BLEND;
-        break;
-    }
+    sprite->centerToCornerVecX = -(32 >> 1);
+    sprite->centerToCornerVecY = -(32 >> 1);
+    sprite->oam.priority = 2;
+    sprite->subpriority = 0xFF;
+    sprite->oam.objMode = ST_OAM_OBJ_BLEND;
+    sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
+    sprite->x += 8;
+    sprite->y += 24 + sprite->centerToCornerVecY;
 }
 
-#undef sLightType
 #undef sLightXPos
 #undef sLightYPos
 
@@ -2874,8 +2845,9 @@ void TrySpawnLightSprites(s16 camX, s16 camY)
         if (top <= npcY && bottom >= npcY
          && left <= npcX && right >= npcX
          && !FlagGet(template->flagId)
-         && template->graphicsId == OBJ_EVENT_GFX_LIGHT_SPRITE)  // event is light sprite instead
-            SpawnLightSprite(npcX, npcY, camX, camY, template->trainerRange_berryTreeId);
+         && template->graphicsId == OBJ_EVENT_GFX_LIGHT_SPRITE
+         && template->trainerRange_berryTreeId == LIGHT_TYPE_BALL)
+            SpawnLightSprite(npcX, npcY, camX, camY);
     }
 }
 
@@ -2907,13 +2879,15 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
             if (top <= npcY && bottom >= npcY && left <= npcX && right >= npcX && !FlagGet(template->flagId))
             {
                 if (template->graphicsId == OBJ_EVENT_GFX_LIGHT_SPRITE)
-                    SpawnLightSprite(npcX, npcY, cameraX, cameraY, template->trainerRange_berryTreeId); // light sprite instead
+                {
+                    if (template->trainerRange_berryTreeId == LIGHT_TYPE_BALL)
+                        SpawnLightSprite(npcX, npcY, cameraX, cameraY);
+                }
                 else
                     TrySpawnObjectEventTemplate(template, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, cameraX, cameraY);
             }
         }
     }
-    TrySpawnBuildingLights(cameraX, cameraY);
 }
 
 void RemoveObjectEventsOutsideView(void)
@@ -2980,7 +2954,6 @@ void SpawnObjectEventsOnReturnToField(s16 x, s16 y)
     }
     CreateReflectionEffectSprites();
     TrySpawnLightSprites(x, y);
-    TrySpawnBuildingLights(x, y);
 }
 
 static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)

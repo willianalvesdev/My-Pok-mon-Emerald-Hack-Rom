@@ -28,7 +28,7 @@ When writing scripts, it is important to use the correct fade macro to avoid odd
 
 A: Making lamps glow is not part of the tileset itself.  Instead, place certain object events on top of where you desire a glowing effect.
 
-These object events should use `OBJ_EVENT_GFX_LIGHT_SPRITE` and then as their `trainer_sight_or_berry_tree_id` (called Sight Radius/Berry Tree ID in porymap), use `LIGHT_TYPE_BALL` for round lights (such as candles or gas lamps), `LIGHT_TYPE_PKMN_CENTER_SIGN` over a Pok&eacute;mon Center sign, or `LIGHT_TYPE_POKE_MART_SIGN` over a Pok&eacute;mart sign.
+These object events use `OBJ_EVENT_GFX_LIGHT_SPRITE` and `LIGHT_TYPE_BALL` in `trainer_sight_or_berry_tree_id` (called Sight Radius/Berry Tree ID in Porymap).
 
 ### Q: How do I mark certain colors in a palette as light-blended?
 A: Create a `.pla` file in the same folder as the `.pal` with the same name. This can be done on any kind of palette, except for palette 0, which is skipped over.
