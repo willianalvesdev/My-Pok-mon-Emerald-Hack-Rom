@@ -948,6 +948,9 @@ static u8 GetBattleEnvironmentOverride(void)
             return BATTLE_ENVIRONMENT_KYOGRE;
         case SPECIES_RAYQUAZA:
             return BATTLE_ENVIRONMENT_RAYQUAZA;
+        case SPECIES_DARKRAI:
+        case SPECIES_CRESSELIA:
+            return BATTLE_ENVIRONMENT_GRASS;
         default:
             return gBattleEnvironment;
         }
@@ -983,6 +986,8 @@ static enum BattleSceneryId GetBattleSceneryId(enum BattleEnvironments environme
         case MAPSEC_VIRIDIAN_FOREST:
         case MAPSEC_BERRY_FOREST:
         case MAPSEC_PATTERN_BUSH:
+        case MAPSEC_NEW_MOON_ISLAND:
+        case MAPSEC_FULL_MOON_ISLAND:
             return SCENERY_FOREST;
         case MAPSEC_MT_CHIMNEY:
         case MAPSEC_MT_PYRE:

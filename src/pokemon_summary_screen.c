@@ -18,7 +18,6 @@
 #include "graphics.h"
 #include "international_string_util.h"
 #include "item.h"
-#include "item_icon.h"
 #include "link.h"
 #include "m4a.h"
 #include "malloc.h"
@@ -796,7 +795,6 @@ static const u8 sMovesPPLayout[] = _("{PP}{DYNAMIC 0}/{DYNAMIC 1}");
 #define TAG_MOVE_TYPES 30002
 #define TAG_MON_MARKINGS 30003
 #define TAG_CATEGORY_ICONS 30004
-#define TAG_CAUGHT_BALL_ICON 30005
 
 static const struct OamData sOamData_CategoryIcons =
 {
@@ -2014,11 +2012,9 @@ static void Task_ChangeSummaryMon(u8 taskId)
     case 2:
         if (sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] != SPRITE_NONE)
         {
-            DestroySprite(&gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL]]);
+            DestroySpriteAndFreeResources(&gSprites[sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL]]);
             sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] = SPRITE_NONE;
         }
-        FreeSpriteTilesByTag(TAG_CAUGHT_BALL_ICON);
-        FreeSpritePaletteByTag(TAG_CAUGHT_BALL_ICON);
         break;
     case 3:
         CopyMonToSummaryStruct(&sMonSummaryScreen->currentMon);
@@ -4660,13 +4656,15 @@ static void CreateCaughtBallSprite(struct Pokemon *mon)
     if (ball >= POKEBALL_COUNT)
         ball = BALL_STRANGE;
 
-    u8 spriteId = AddItemIconSprite(TAG_CAUGHT_BALL_ICON, TAG_CAUGHT_BALL_ICON, gPokeBalls[ball].itemId);
+    LoadBallGfx(ball);
+    u8 spriteId = CreateSprite(&gPokeBalls[ball].spriteTemplate, 16, 136, 0);
     if (spriteId == MAX_SPRITES)
+    {
+        FreeBallGfx(ball);
         return;
+    }
 
-    // The icon occupies the top-left 24x24 pixels of its 32x32 sprite.
-    gSprites[spriteId].x = 20;
-    gSprites[spriteId].y = 140;
+    gSprites[spriteId].callback = SpriteCallbackDummy;
     gSprites[spriteId].oam.priority = 3;
     sMonSummaryScreen->spriteIds[SPRITE_ARR_ID_BALL] = spriteId;
 }

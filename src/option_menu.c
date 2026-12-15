@@ -48,7 +48,8 @@ enum
     WIN_OPTIONS
 };
 
-#define OPTION_ROW_HEIGHT 14
+#define OPTION_ROW_HEIGHT 16
+#define OPTION_ROW_TEXT_Y 1
 #define OPTION_CHOICE_LEFT_X 80
 #define OPTION_CHOICE_RIGHT_X 198
 #define OPTIONS_WINDOW_HEIGHT 14
@@ -68,8 +69,9 @@ static void Task_OptionMenuFadeIn(u8 taskId);
 static void Task_OptionMenuProcessInput(u8 taskId);
 static void Task_OptionMenuSave(u8 taskId);
 static void Task_OptionMenuFadeOut(u8 taskId);
-static void HighlightOptionMenuItem(u8 taskId);
+static void HighlightOptionMenuItem(u8 taskId, u8 previousSelection);
 static void DrawOptionMenu(u8 taskId);
+static void DrawOptionMenuFocus(u8 selection, u8 color);
 static u8 TextSpeed_ProcessInput(u8 selection);
 static void TextSpeed_DrawChoices(u8 selection);
 static u8 ToggleOption_ProcessInput(u8 selection);
@@ -218,14 +220,10 @@ void CB2_InitOptionMenu(void)
         ChangeBgY(3, 0, BG_COORD_SET);
         InitWindows(sOptionMenuWinTemplates);
         DeactivateAllTextPrinters();
-        SetGpuReg(REG_OFFSET_WIN0H, 0);
-        SetGpuReg(REG_OFFSET_WIN0V, 0);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_CLR);
-        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG0 | BLDCNT_EFFECT_DARKEN);
+        SetGpuReg(REG_OFFSET_BLDCNT, 0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
-        SetGpuReg(REG_OFFSET_BLDY, 4);
-        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
+        SetGpuReg(REG_OFFSET_BLDY, 0);
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);
         ShowBg(1);
         gMain.state++;
@@ -260,7 +258,6 @@ void CB2_InitOptionMenu(void)
         break;
     case 8:
         PutWindowTilemap(WIN_OPTIONS);
-        DrawOptionMenuTexts();
         gMain.state++;
     case 9:
         DrawBgWindowFrames();
@@ -282,7 +279,7 @@ void CB2_InitOptionMenu(void)
         gTasks[taskId].tRseBattleScenery = gSaveBlock2Ptr->optionsRseBattleScenery;
 
         DrawOptionMenu(taskId);
-        HighlightOptionMenuItem(taskId);
+        CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
 
         gMain.state++;
         break;
@@ -303,6 +300,8 @@ static void Task_OptionMenuFadeIn(u8 taskId)
 
 static void Task_OptionMenuProcessInput(u8 taskId)
 {
+    u8 previousSelection = gTasks[taskId].tMenuSelection;
+
     if (JOY_NEW(A_BUTTON))
     {
         if (gTasks[taskId].tMenuSelection == MENUITEM_CANCEL)
@@ -318,7 +317,7 @@ static void Task_OptionMenuProcessInput(u8 taskId)
             gTasks[taskId].tMenuSelection--;
         else
             gTasks[taskId].tMenuSelection = MENUITEM_CANCEL;
-        HighlightOptionMenuItem(taskId);
+        HighlightOptionMenuItem(taskId, previousSelection);
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
@@ -326,7 +325,7 @@ static void Task_OptionMenuProcessInput(u8 taskId)
             gTasks[taskId].tMenuSelection++;
         else
             gTasks[taskId].tMenuSelection = 0;
-        HighlightOptionMenuItem(taskId);
+        HighlightOptionMenuItem(taskId, previousSelection);
     }
     else
     {
@@ -447,14 +446,24 @@ static void DrawOptionMenu(u8 taskId)
     FrameType_DrawChoices(gTasks[taskId].tWindowFrameType);
     Followers_DrawChoices(gTasks[taskId].tFollowers);
     Running_DrawChoices(gTasks[taskId].tRunToggle);
-    CopyWindowToVram(WIN_OPTIONS, COPYWIN_GFX);
+    DrawOptionMenuFocus(gTasks[taskId].tMenuSelection, TEXT_COLOR_LIGHT_RED);
 }
 
-static void HighlightOptionMenuItem(u8 taskId)
+static void DrawOptionMenuFocus(u8 selection, u8 color)
+{
+    u8 y = (selection - sTopOption) * OPTION_ROW_HEIGHT;
+    u8 right = GetWindowAttribute(WIN_OPTIONS, WINDOW_WIDTH) * 8 - 2;
+
+    FillWindowPixelRect(WIN_OPTIONS, color, 1, y, right, 1);
+    FillWindowPixelRect(WIN_OPTIONS, color, 1, y + OPTION_ROW_HEIGHT - 1, right, 1);
+    FillWindowPixelRect(WIN_OPTIONS, color, 1, y + 1, 1, OPTION_ROW_HEIGHT - 2);
+    FillWindowPixelRect(WIN_OPTIONS, color, right, y + 1, 1, OPTION_ROW_HEIGHT - 2);
+}
+
+static void HighlightOptionMenuItem(u8 taskId, u8 previousSelection)
 {
     u8 index = gTasks[taskId].tMenuSelection;
     u8 previousTop = sTopOption;
-    u8 y;
 
     if (index < sTopOption)
         sTopOption = index;
@@ -463,10 +472,13 @@ static void HighlightOptionMenuItem(u8 taskId)
 
     if (previousTop != sTopOption)
         DrawOptionMenu(taskId);
+    else
+    {
+        DrawOptionMenuFocus(previousSelection, TEXT_COLOR_WHITE);
+        DrawOptionMenuFocus(index, TEXT_COLOR_LIGHT_RED);
+    }
 
-    y = OPTIONS_TOP_TILE * 8 + (index - sTopOption) * OPTION_ROW_HEIGHT;
-    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(16, DISPLAY_WIDTH - 16));
-    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(y, y + OPTION_ROW_HEIGHT));
+    CopyWindowToVram(WIN_OPTIONS, COPYWIN_GFX);
 }
 
 static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style)
@@ -477,7 +489,7 @@ static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style)
     if (y < sTopOption * OPTION_ROW_HEIGHT
      || y >= (sTopOption + OPTIONS_VISIBLE_ROWS) * OPTION_ROW_HEIGHT)
         return;
-    y -= sTopOption * OPTION_ROW_HEIGHT;
+    y = y - sTopOption * OPTION_ROW_HEIGHT + OPTION_ROW_TEXT_Y;
 
     for (i = 0; *text != EOS && i < ARRAY_COUNT(dst) - 1; i++)
         dst[i] = *(text++);
@@ -709,8 +721,7 @@ static void DrawOptionMenuTexts(void)
 
     FillWindowPixelBuffer(WIN_OPTIONS, PIXEL_FILL(1));
     for (i = sTopOption; i < MENUITEM_COUNT && i < sTopOption + OPTIONS_VISIBLE_ROWS; i++)
-        AddTextPrinterParameterized(WIN_OPTIONS, FONT_SHORT, sOptionMenuItemsNames[i], 8, (i - sTopOption) * OPTION_ROW_HEIGHT, TEXT_SKIP_DRAW, NULL);
-    CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
+        AddTextPrinterParameterized(WIN_OPTIONS, FONT_SHORT, sOptionMenuItemsNames[i], 8, (i - sTopOption) * OPTION_ROW_HEIGHT + OPTION_ROW_TEXT_Y, TEXT_SKIP_DRAW, NULL);
 }
 
 #define TILE_TOP_CORNER_L 0x1A2

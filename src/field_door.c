@@ -46,6 +46,8 @@ struct DoorSizeInfo
 
 static bool8 ShouldUseMultiCorridorDoor(void);
 
+static EWRAM_DATA u8 sRenderedDoorFrame = 0;
+
 static const u8 sDoorAnimTiles_Littleroot[] = INCGFX_U8("graphics/door_anims/littleroot.png", ".4bpp");
 static const u16 sDoorNullPalette1[16] = {};
 static const u8 sDoorAnimTiles_BirchsLab[] = INCGFX_U8("graphics/door_anims/birchs_lab.png", ".4bpp");
@@ -272,6 +274,7 @@ static const u8 sDoorAnimPalettes_FallarborLightRoof[] = {7, 7, 7, 7, 7, 7, 7, 7
 static const u8 sDoorAnimPalettes_Lilycove[] = {8, 8, 8, 8, 8, 8, 8, 8};
 static const u8 sDoorAnimPalettes_Oldale[] = {10, 10, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_Mossdeep[] = {9, 9, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_MossdeepYellow[] = {6, 6, 12, 12, 12, 12, 12, 12};
 static const u8 sDoorAnimPalettes_PokemonLeague[] = {8, 8, 8, 8, 8, 8, 8, 8};
 static const u8 sDoorAnimPalettes_Pacifidlog[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_SootopolisPeakedRoof[] = {6, 6, 6, 6, 6, 6, 6, 6};
@@ -495,6 +498,14 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .size = DOOR_SIZE_1x2,
         .tiles = sDoorAnimTiles_Mossdeep,
         .palettes = sDoorAnimPalettes_Mossdeep
+    },
+    {
+        .metatileNum = METATILE_Mossdeep_YellowGameCorner_Door,
+        .tileset = &gTileset_Mossdeep,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Mossdeep,
+        .palettes = sDoorAnimPalettes_MossdeepYellow
     },
     {
         .metatileNum = METATILE_Sootopolis_Door_PeakedRoof,
@@ -1188,6 +1199,10 @@ static void DrawDoor(const struct DoorGraphics *gfx, const struct DoorAnimFrame 
     }
     else
     {
+        u32 tilesPerFrame = gfx->size == DOOR_SIZE_1x1 ? 4 : gfx->size == DOOR_SIZE_1x2 ? 8 : 16;
+
+        // Animated doors share the same tiles in VRAM. Track which frame occupies them.
+        sRenderedDoorFrame = 1 + frame->offset / (tilesPerFrame * TILE_SIZE_4BPP);
         CopyDoorTilesToVram(gfx, frame);
         DrawCurrentDoorAnimFrame(gfx, x, y, gfx->palettes);
         if (ShouldUseMultiCorridorDoor())
@@ -1359,6 +1374,11 @@ s8 FieldAnimateDoorOpen(u32 x, u32 y)
 bool8 FieldIsDoorAnimationRunning(void)
 {
     return FuncIsActiveTask(Task_AnimateDoor);
+}
+
+u8 FieldGetDoorAnimationFrame(s32 x, s32 y)
+{
+    return MapMetatileUsesAnimatedDoorTiles(x, y) ? sRenderedDoorFrame : 0;
 }
 
 u32 GetDoorSoundEffect(u32 x, u32 y)

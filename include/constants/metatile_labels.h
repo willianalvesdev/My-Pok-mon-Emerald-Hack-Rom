@@ -456,6 +456,8 @@
 // gTileset_Mossdeep
 #define METATILE_Mossdeep_Door              0x2A1
 #define METATILE_Mossdeep_Door_SpaceCenter  0x2ED
+#define METATILE_Mossdeep_YellowGameCorner_Roof  0x3C8
+#define METATILE_Mossdeep_YellowGameCorner_Door  0x3D7
 
 // gTileset_MossdeepGameCorner
 #define METATILE_MossdeepGameCorner_CounterClosed_Bottom  0x232
