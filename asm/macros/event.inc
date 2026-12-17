@@ -496,6 +496,13 @@
 	formatwarp \map, \a, \b, \c
 	.endm
 
+	@ Slowly fades the screen to black and back in at the destination.
+	.macro dreamwarp map:req, x:req, y:req
+	callnative Script_DreamWarp, requests_effects=1
+	map \map
+	.2byte \x, \y
+	.endm
+
 	@ Warps the player to the specified map and plays a door opening animation before stepping upwards into it.
 	@ Warp commands can be given either the id of which warp location to go to on the destination map
 	@ or a pair of x/y coordinates to go to directly on the destination map.

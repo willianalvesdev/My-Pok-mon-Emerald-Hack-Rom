@@ -129,6 +129,17 @@ const struct Tileset gTileset_Fortree =
     .callback = InitTilesetAnim_Fortree,
 };
 
+const struct Tileset gTileset_NewMoon =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_NewMoon,
+    .palettes = gTilesetPalettes_NewMoon,
+    .metatiles = gMetatiles_NewMoon,
+    .metatileAttributes = gMetatileAttributes_NewMoon,
+    .callback = InitTilesetAnim_Fortree,
+};
+
 const struct Tileset gTileset_Lilycove =
 {
     .isCompressed = TRUE,
@@ -555,6 +566,17 @@ const struct Tileset gTileset_GenericBuilding =
     .palettes = gTilesetPalettes_GenericBuilding,
     .metatiles = gMetatiles_GenericBuilding,
     .metatileAttributes = gMetatileAttributes_GenericBuilding,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SlateportLunarHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SlateportLunarHouse,
+    .palettes = gTilesetPalettes_SlateportLunarHouse,
+    .metatiles = gMetatiles_SlateportLunarHouse,
+    .metatileAttributes = gMetatileAttributes_SlateportLunarHouse,
     .callback = NULL,
 };
 

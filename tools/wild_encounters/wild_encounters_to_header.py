@@ -1,5 +1,9 @@
 import json
 import re
+from itertools import accumulate
+
+RODS = ('old_rod', 'good_rod', 'super_rod')
+STANDARD_SLOTS = ('land_mons', 'water_mons', 'rock_smash_mons')
 
 class Config:
     def __init__(self, config_file_name, rtc_constants_file_name, encounters_json_data):
@@ -47,6 +51,8 @@ class Config:
             if "fields" in group:
                 for field in group["fields"]:
                     field_type = field["type"]
+                    if field_type == 'scripted_mons':
+                        continue
                     if not self.mon_types:
                         self.mon_types = []
                     self.mon_types.append(field_type)
@@ -80,46 +86,50 @@ class WildEncounterAssembler:
         self.WriteLine("//")
         self.output_file.write("\n\n")
 
-    def WriteMacro(self, macro, value):
-        self.output_file.write("#define " + macro + " " + value + "\n")
-
-    def WriteMacros(self):
-        wild_encounter_groups = self.json_data["wild_encounter_groups"]
-        for wild_encounter_group in wild_encounter_groups:
-            if "fields" in wild_encounter_group:
-                fields = wild_encounter_group["fields"]
-                for field in fields:
-                    field_type = field["type"]
-                    macro_base = "ENCOUNTER_CHANCE_" + field_type.upper()
-                    previous_group = None
-                    previous_macro = None
-                    encounter_rates = field["encounter_rates"]
-
-                    group_name_mapping = len(encounter_rates) * [""]
-                    if "groups" in field:
-                        groups = field["groups"]
-                        for group_name, indices in groups.items():
-                            for index in indices:
-                                group_name_mapping[index] = "_" + group_name.upper()
-                    
-                    for idx, rate in enumerate(encounter_rates):
-                        macro_name = macro_base + group_name_mapping[idx] + "_SLOT_" + str(idx)
-                        macro_value = str(rate)
-                        if previous_group == group_name_mapping[idx]:
-                            macro_value = "(" + previous_macro + " + " + macro_value + ")"
-                        elif idx > 0:
-                            macro_total_name = macro_base + group_name_mapping[idx - 1] + "_TOTAL"
-                            self.WriteMacro(macro_total_name, "(" + previous_macro + ")")
-                        self.WriteMacro(macro_name, macro_value)
-                        previous_group = group_name_mapping[idx]
-                        previous_macro = macro_name
-                        if idx == len(encounter_rates) - 1:
-                            macro_total_name = macro_base + group_name_mapping[idx] + "_TOTAL"
-                            self.WriteMacro(macro_total_name, "(" + previous_macro + ")")
-                    macro_total_name = macro_base + group_name_mapping[-1] + "_TOTAL"
-                    self.WriteLine()
+    def WriteSlotTables(self):
+        self.fields = {
+            field['type']: field
+            for group in self.json_data['wild_encounter_groups']
+            for field in group.get('fields', [])
+        }
+        if 'outbreak_mons' in self.fields and len(self.fields['outbreak_mons']['encounter_rates']) != 1:
+            raise ValueError('outbreak_mons: each TV outbreak has one species')
+        for field_type in (*STANDARD_SLOTS, 'fishing_mons', 'hidden_mons', 'feebas_mons'):
+            field = self.fields.get(field_type, {})
+            rates = field.get('encounter_rates', [])
+            if field and (not 1 <= len(rates) <= 255 or any(rate <= 0 for rate in rates)):
+                raise ValueError(f'{field_type}: expected 1–255 slots with positive weights')
+            name = 's' + field_type.title().replace('_', '') + 'Slots'
+            if field_type == 'fishing_mons':
+                groups = field.get('groups', {})
+                if field and (set(groups) != set(RODS)
+                              or any(not slots for slots in groups.values())
+                              or sorted(slot for slots in groups.values() for slot in slots) != list(range(len(rates)))):
+                    raise ValueError(f'{field_type}: assign each slot to exactly one fishing rod')
+                self.WriteLine(f'static const struct WildEncounterSlotTable {name}[3] =')
+                self.WriteLine('{')
+                for rod in RODS:
+                    indexes = groups.get(rod, [])
+                    if indexes:
+                        weights = ', '.join(str(weight) for weight in accumulate(rates[i] for i in indexes))
+                        slots = ', '.join(str(i) for i in indexes)
+                        self.WriteLine(f'[{rod.upper()}] = {{ {len(indexes)}, (const u32[]){{ {weights} }}, (const u8[]){{ {slots} }} }},', 1)
+                    else:
+                        self.WriteLine(f'[{rod.upper()}] = {{ 0 }},', 1)
+                self.WriteLine('};')
+            elif rates:
+                weights = ', '.join(str(weight) for weight in accumulate(rates))
+                self.WriteLine(f'static const struct WildEncounterSlotTable {name} =')
+                self.WriteLine(f'    {{ {len(rates)}, (const u32[]){{ {weights} }}, NULL }};')
+            else:
+                self.WriteLine(f'static const struct WildEncounterSlotTable {name} = {{ 0 }};')
+            self.WriteLine()
+        # The Battle Frontier uses the land roll as part of its own encounter rules.
+        self.WriteLine('static const struct WildEncounterSlotTable sFrontierLandSlots =')
+        self.WriteLine('    { 12, (const u32[]){ 20, 40, 50, 60, 70, 80, 85, 90, 94, 98, 99, 100 }, NULL };')
+        self.WriteLine()
     
-    def WriteMonInfos(self, name, mons, encounter_rate):
+    def WriteMonInfos(self, name, mons, encounter_rate, slots):
         info_name = name + "Info"
         self.WriteLine(f"const struct WildPokemon {name}[] =")
         self.WriteLine("{")
@@ -131,7 +141,7 @@ class WildEncounterAssembler:
 
         self.WriteLine("};")
         self.WriteLine()
-        self.WriteLine(f"const struct WildPokemonInfo {info_name} = {{ {encounter_rate}, {name} }};")
+        self.WriteLine(f"const struct WildPokemonInfo {info_name} = {{ {encounter_rate}, ARRAY_COUNT({name}), {name}, {slots} }};")
         self.WriteLine()
     
     def WriteTerminator(self):
@@ -215,6 +225,13 @@ class WildEncounterAssembler:
             encounters = wild_encounter_group["encounters"]
 
             for map_encounters in encounters:
+                if 'scripted_mons' in map_encounters:
+                    mons = map_encounters['scripted_mons']['mons']
+                    if len(mons) != 1 or mons[0]['min_level'] != mons[0]['max_level']:
+                        raise ValueError(f"{map_encounters['base_label']}: set the same fixed level in Min Level and Max Level")
+                    # Scripted battles read their species and level from generated constants.
+                    continue
+
                 map_group = "0"
                 map_num = str(map_num_counter)
                 if for_maps:
@@ -247,9 +264,15 @@ class WildEncounterAssembler:
                     mons_entry = map_encounters[mon_type]
                     encounter_rate = mons_entry["encounter_rate"]
                     mons = mons_entry["mons"]
+                    expected_count = len(self.fields[mon_type]['encounter_rates']) if for_maps else 12
+                    if len(mons) != expected_count:
+                        raise ValueError(f'{base_label} / {mon_type}: expected {expected_count} slots, found {len(mons)}')
 
                     mon_array_name = base_label + "_" + mon_type.title().replace("_", "")
-                    self.WriteMonInfos(mon_array_name, mons, encounter_rate)
+                    slots = 'NULL'
+                    if mon_type in STANDARD_SLOTS:
+                        slots = '&s' + mon_type.title().replace('_', '') + 'Slots' if for_maps else '&sFrontierLandSlots'
+                    self.WriteMonInfos(mon_array_name, mons, encounter_rate, slots)
                     headers["data"][shared_label][time][mon_type] = mon_array_name + "Info"
                 self.WriteLine(f"#endif")
 
@@ -261,7 +284,7 @@ def ConvertToHeaderFile(json_data):
         config = Config('include/config/overworld.h', 'include/constants/rtc.h', json_data)
         assembler = WildEncounterAssembler(output_file, json_data, config)
         assembler.WriteHeader()
-        assembler.WriteMacros()
+        assembler.WriteSlotTables()
         assembler.WriteEncounters()
 
 def main():

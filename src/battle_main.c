@@ -535,16 +535,18 @@ static void CB2_InitBattleInternal(void)
         ScanlineEffect_Clear();
         if (B_FAST_INTRO_NO_SLIDE == FALSE && !gTestRunnerHeadless)
         {
+            bool32 splitBackground = gSaveBlock2Ptr->optionsRseBattleScenery || (gBattleTypeFlags & BATTLE_TYPE_LINK);
+            u16 upperOffset = splitBackground ? DISPLAY_WIDTH : -DISPLAY_WIDTH;
             for (i = 0; i < DISPLAY_HEIGHT / 2; i++)
             {
-                gScanlineEffectRegBuffers[0][i] = 0xF0;
-                gScanlineEffectRegBuffers[1][i] = 0xF0;
+                gScanlineEffectRegBuffers[0][i] = upperOffset;
+                gScanlineEffectRegBuffers[1][i] = upperOffset;
             }
 
             for (; i < DISPLAY_HEIGHT; i++)
             {
-                gScanlineEffectRegBuffers[0][i] = 0xFF10;
-                gScanlineEffectRegBuffers[1][i] = 0xFF10;
+                gScanlineEffectRegBuffers[0][i] = -DISPLAY_WIDTH;
+                gScanlineEffectRegBuffers[1][i] = -DISPLAY_WIDTH;
             }
 
             ScanlineEffect_SetParams(sIntroScanlineParams16Bit);

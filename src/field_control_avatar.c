@@ -23,6 +23,7 @@
 #include "fldeff_misc.h"
 #include "follower_npc.h"
 #include "item_menu.h"
+#include "item.h"
 #include "link.h"
 #include "match_call.h"
 #include "metatile_behavior.h"
@@ -41,6 +42,7 @@
 #include "constants/event_bg.h"
 #include "constants/event_objects.h"
 #include "constants/field_poison.h"
+#include "constants/items.h"
 #include "constants/layouts.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/songs.h"
@@ -1117,6 +1119,12 @@ static bool8 TryDoorWarp(struct MapPosition *position, u16 metatileBehavior, enu
             warpEventId = GetWarpEventAtMapPosition(&gMapHeader, position);
             if (warpEventId != WARP_ID_NONE && IsWarpMetatileBehavior(metatileBehavior) == TRUE)
             {
+                const struct WarpEvent *warp = &gMapHeader.events->warps[warpEventId];
+                if (warp->mapGroup == MAP_GROUP(MAP_SLATEPORT_CITY_HOUSE3)
+                 && warp->mapNum == MAP_NUM(MAP_SLATEPORT_CITY_HOUSE3)
+                 && (FlagGet(FLAG_FINISHED_DREAM_DARKRAI) || !CheckBagHasItem(ITEM_MEMBER_CARD, 1)))
+                    return FALSE;
+
                 StoreInitialPlayerAvatarState();
                 SetupWarp(&gMapHeader, warpEventId, position);
                 DoDoorWarp();

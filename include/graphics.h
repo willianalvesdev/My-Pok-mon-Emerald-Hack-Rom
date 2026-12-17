@@ -1617,6 +1617,8 @@ extern const u32 gItemIcon_AuroraTicket[];
 extern const u16 gItemIconPalette_AuroraTicket[];
 extern const u32 gItemIcon_MemberCard[];
 extern const u16 gItemIconPalette_MemberCard[];
+extern const u32 gItemIcon_LunarWing[];
+extern const u16 gItemIconPalette_LunarWing[];
 extern const u32 gItemIcon_OldSeaMap[];
 extern const u16 gItemIconPalette_OldSeaMap[];
 extern const u32 gItemIcon_Letter[];

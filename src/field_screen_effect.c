@@ -557,6 +557,123 @@ void DoDiveWarp(void)
     CreateTask(Task_WarpAndLoadMap, 10);
 }
 
+struct DreamFade
+{
+    u8 darkness;
+    u8 duration;
+};
+
+static const struct DreamFade sDreamFades[] =
+{
+    {10, 70},
+    {3, 100},
+    {16, 145},
+};
+
+#define DREAM_FADE_IN_DURATION 120
+#define tDreamPhase data[0]
+#define tDreamFrame data[1]
+#define tDreamBldCnt data[2]
+#define tDreamBldY data[3]
+#define tDreamWinIn data[4]
+#define tDreamWinOut data[5]
+
+static void InitDreamFade(struct Task *task, u8 darkness)
+{
+    task->tDreamBldCnt = GetGpuReg(REG_OFFSET_BLDCNT);
+    task->tDreamBldY = GetGpuReg(REG_OFFSET_BLDY);
+    task->tDreamWinIn = GetGpuReg(REG_OFFSET_WININ);
+    task->tDreamWinOut = GetGpuReg(REG_OFFSET_WINOUT);
+
+    SetGpuRegBits(REG_OFFSET_WININ, WININ_WIN0_CLR | WININ_WIN1_CLR);
+    SetGpuRegBits(REG_OFFSET_WINOUT, WINOUT_WIN01_CLR);
+    SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_ALL | BLDCNT_EFFECT_DARKEN);
+    SetGpuReg(REG_OFFSET_BLDY, darkness);
+}
+
+static void RestoreDreamFade(const struct Task *task)
+{
+    SetGpuReg(REG_OFFSET_WININ, task->tDreamWinIn);
+    SetGpuReg(REG_OFFSET_WINOUT, task->tDreamWinOut);
+    SetGpuReg(REG_OFFSET_BLDCNT, task->tDreamBldCnt);
+    SetGpuReg(REG_OFFSET_BLDY, task->tDreamBldY);
+}
+
+static void Task_DreamWarpIn(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+
+    // Let the destination's weather and the slow fade come in together.
+    if (task->tDreamFrame < DREAM_FADE_IN_DURATION)
+    {
+        task->tDreamFrame++;
+        SetGpuReg(REG_OFFSET_BLDY, 15 - task->tDreamFrame * 15 / DREAM_FADE_IN_DURATION);
+    }
+    else if (IsWeatherNotFadingIn())
+    {
+        RestoreDreamFade(task);
+        UnlockPlayerFieldControls();
+        ScriptUnfreezeObjectEvents();
+        DestroyTask(taskId);
+    }
+}
+
+static void FieldCB_DreamWarpIn(void)
+{
+    u8 taskId = CreateTask(Task_DreamWarpIn, 10);
+    LockPlayerFieldControls();
+    Overworld_PlaySpecialMapMusic();
+    FadeInFromBlack();
+    InitDreamFade(&gTasks[taskId], 15);
+}
+
+static void Task_DreamWarpOut(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+    const struct DreamFade *fade = &sDreamFades[task->tDreamPhase];
+    s16 from = task->tDreamPhase == 0 ? 0 : sDreamFades[task->tDreamPhase - 1].darkness;
+
+    task->tDreamFrame++;
+    SetGpuReg(REG_OFFSET_BLDY, from + (fade->darkness - from) * task->tDreamFrame / fade->duration);
+    if (task->tDreamFrame == fade->duration)
+    {
+        task->tDreamFrame = 0;
+        if (++task->tDreamPhase == ARRAY_COUNT(sDreamFades))
+        {
+            FillPalBufferBlack();
+            RestoreDreamFade(task);
+            gFieldCallback = FieldCB_DreamWarpIn;
+            WarpIntoMap();
+            SetMainCallback2(CB2_LoadMap);
+            DestroyTask(taskId);
+        }
+    }
+}
+
+void Script_DreamWarp(struct ScriptContext *ctx)
+{
+    u8 mapGroup = ScriptReadByte(ctx);
+    u8 mapNum = ScriptReadByte(ctx);
+    s16 x = ScriptReadHalfword(ctx);
+    s16 y = ScriptReadHalfword(ctx);
+
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE);
+    SetWarpDestination(mapGroup, mapNum, WARP_ID_NONE, x, y);
+    LockPlayerFieldControls();
+    ResetInitialPlayerAvatarState();
+    SetFollowerNPCData(FNPC_DATA_COME_OUT_DOOR, FNPC_DOOR_NONE);
+    InitDreamFade(&gTasks[CreateTask(Task_DreamWarpOut, 10)], 0);
+    ScriptContext_Stop();
+}
+
+#undef DREAM_FADE_IN_DURATION
+#undef tDreamPhase
+#undef tDreamFrame
+#undef tDreamBldCnt
+#undef tDreamBldY
+#undef tDreamWinIn
+#undef tDreamWinOut
+
 void DoWhiteFadeWarp(void)
 {
     LockPlayerFieldControls();

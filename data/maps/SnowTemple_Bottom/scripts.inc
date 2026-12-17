@@ -12,7 +12,7 @@ SnowTemple_Bottom_EventScript_Regigigas::
 	playmoncry SPECIES_REGIGIGAS, CRY_MODE_ENCOUNTER
 	delay 30
 	waitmoncry
-	seteventmon SPECIES_REGIGIGAS, 70
+	seteventmon Scripted_SnowTemple_Bottom_Regigigas
 	special BattleSetup_StartLegendaryBattle
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, SnowTemple_Bottom_FinishRegigigas

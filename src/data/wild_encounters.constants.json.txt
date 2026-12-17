@@ -25,7 +25,19 @@
 {% endif %}
 ## endfor
 
+## for wild_encounter_group in wild_encounter_groups
+## for encounter in wild_encounter_group.encounters
+{% if existsIn(encounter, "scripted_mons") %}
+## for mon in encounter.scripted_mons.mons
+#define {{ encounter.base_label }} {{ mon.species }}, {{ mon.min_level }}
+## endfor
+{% endif %}
+## endfor
+## endfor
+
+#ifndef NUM_HIDDEN_MONS_ENCOUNTER_SLOTS
 #define NUM_HIDDEN_MONS_ENCOUNTER_SLOTS   3
+#endif
 
 #define WILD_CHECK_REPEL    (1 << 0)
 #define WILD_CHECK_KEEN_EYE (1 << 1)

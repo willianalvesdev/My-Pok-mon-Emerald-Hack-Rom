@@ -8,7 +8,7 @@ FlowerParadise_EventScript_Shaymin::
 	playmoncry SPECIES_SHAYMIN, CRY_MODE_ENCOUNTER
 	delay 30
 	waitmoncry
-	seteventmon SPECIES_SHAYMIN, 50
+	seteventmon Scripted_FlowerParadise_Shaymin
 	special BattleSetup_StartLegendaryBattle
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, FlowerParadise_EventScript_FinishShaymin

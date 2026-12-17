@@ -8,45 +8,30 @@
 #include "script.h"
 #include "wild_encounter.h"
 
-static const struct MassOutbreak sPokeOutbreakSpeciesList[OUTBREAK_COUNT] = {
+static const struct MassOutbreak sOutbreakDefaults[OUTBREAK_COUNT] = {
     [OUTBREAK_ID_ROUTE102] = {
-        .species = SPECIES_SEEDOT,
         .moves = {MOVE_BIDE, MOVE_HARDEN, MOVE_LEECH_SEED},
-        .level = 3,
-        .probability = 100,
         .duration = 1,
         .location = MAP_ROUTE102
 
     },
     [OUTBREAK_ID_ROUTE114] = {
-        .species = SPECIES_NUZLEAF,
         .moves = {MOVE_HARDEN, MOVE_GROWTH, MOVE_NATURE_POWER, MOVE_LEECH_SEED},
-        .level = 15,
-        .probability = 50,
         .duration = 1,
         .location = MAP_ROUTE114,
     },
     [OUTBREAK_ID_ROUTE117] = {
-        .species = SPECIES_SEEDOT,
         .moves = {MOVE_HARDEN, MOVE_GROWTH, MOVE_NATURE_POWER, MOVE_LEECH_SEED},
-        .level = 13,
-        .probability = 50,
         .duration = 1,
         .location = MAP_ROUTE117,
     },
     [OUTBREAK_ID_ROUTE120] = {
-        .species = SPECIES_SEEDOT,
         .moves = {MOVE_GIGA_DRAIN, MOVE_FRUSTRATION, MOVE_SOLAR_BEAM, MOVE_LEECH_SEED},
-        .level = 25,
-        .probability = 50,
         .duration = 1,
         .location = MAP_ROUTE120,
     },
     [OUTBREAK_ID_ROUTE116] = {
-        .species = SPECIES_SKITTY,
         .moves = {MOVE_GROWL, MOVE_TACKLE, MOVE_TAIL_WHIP, MOVE_ATTRACT},
-        .level = 8,
-        .probability = 50,
         .duration = 1,
         .location = MAP_ROUTE116,
     }
@@ -65,30 +50,63 @@ void ZeroMassOutbreak(void)
     gSaveBlock1Ptr->outbreakDaysLeft = 0;
 }
 
+static const struct WildPokemonInfo *GetOutbreakEncounterInfo(u16 map)
+{
+    for (const struct WildPokemonHeader *header = gWildMonHeaders;
+         header->mapGroup != MAP_GROUP(MAP_UNDEFINED);
+         header++)
+    {
+        if (header->mapGroup == MAP_GROUP(map) && header->mapNum == MAP_NUM(map))
+            return header->encounterTypes[OW_TIME_OF_DAY_FALLBACK].outbreakMonsInfo;
+    }
+    return NULL;
+}
+
 struct MassOutbreak GetStaticOutbreak(enum MassOutbreakIndex outbreakIdx)
 {
-    return sPokeOutbreakSpeciesList[outbreakIdx];
+    struct MassOutbreak outbreak = sOutbreakDefaults[outbreakIdx];
+    const struct WildPokemonInfo *info = GetOutbreakEncounterInfo(outbreak.location);
+    if (info != NULL && info->encounterRate > 0)
+    {
+        outbreak.species = info->wildPokemon[0].species;
+        outbreak.level = info->wildPokemon[0].minLevel;
+        outbreak.probability = min(info->encounterRate, 100);
+    }
+    return outbreak;
 }
 
 enum Species GetStaticOutbreakSpecies(enum MassOutbreakIndex outbreakIdx)
 {
-    return sPokeOutbreakSpeciesList[outbreakIdx].species;
+    return GetStaticOutbreak(outbreakIdx).species;
 }
 
 u8 *GetStaticOutbreakMapName(u8 *dest, enum MassOutbreakIndex outbreakIdx)
 {
-    u16 mapGroup = MAP_GROUP(sPokeOutbreakSpeciesList[outbreakIdx].location);
-    u16 mapNum = MAP_NUM(sPokeOutbreakSpeciesList[outbreakIdx].location);
+    u16 mapGroup = MAP_GROUP(sOutbreakDefaults[outbreakIdx].location);
+    u16 mapNum = MAP_NUM(sOutbreakDefaults[outbreakIdx].location);
     return GetMapName(dest, Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId, 0);
 }
 
-void PrepareTvShowForRandomOutbreak(TVShow *show)
+bool32 PrepareTvShowForRandomOutbreak(TVShow *show)
 {
-    u32 outbreakIdx = RandomUniform(RNG_NONE, 0, ARRAY_COUNT(sPokeOutbreakSpeciesList));
+    u8 activeOutbreaks[OUTBREAK_COUNT];
+    u32 count = 0;
+
+    for (u32 i = 0; i < OUTBREAK_COUNT; i++)
+    {
+        if (GetStaticOutbreakSpecies(i) != SPECIES_NONE)
+            activeOutbreaks[count++] = i;
+    }
+    if (count == 0)
+        return FALSE;
+
+    u32 outbreakIdx = activeOutbreaks[RandomUniform(RNG_NONE, 0, count - 1)];
+    struct MassOutbreak outbreak = GetStaticOutbreak(outbreakIdx);
     show->massOutbreak.outbreakIndex = outbreakIdx + 1;
-    show->massOutbreak.species = sPokeOutbreakSpeciesList[outbreakIdx].species;
-    show->massOutbreak.locationMapNum = MAP_NUM(sPokeOutbreakSpeciesList[outbreakIdx].location);
-    show->massOutbreak.locationMapGroup = MAP_GROUP(sPokeOutbreakSpeciesList[outbreakIdx].location);
+    show->massOutbreak.species = outbreak.species;
+    show->massOutbreak.locationMapNum = MAP_NUM(outbreak.location);
+    show->massOutbreak.locationMapGroup = MAP_GROUP(outbreak.location);
+    return TRUE;
 }
 
 void StartMassOutbreak(struct MassOutbreak outbreak)
@@ -107,7 +125,16 @@ void StartMassOutbreak(struct MassOutbreak outbreak)
 
 void StartStaticMassOutbreak(enum MassOutbreakIndex outbreakIdx)
 {
-    StartMassOutbreak(sPokeOutbreakSpeciesList[outbreakIdx]);
+    struct MassOutbreak outbreak = GetStaticOutbreak(outbreakIdx);
+    if (outbreak.species == SPECIES_NONE)
+        return;
+
+    const struct WildPokemon *mon = GetOutbreakEncounterInfo(outbreak.location)->wildPokemon;
+    u8 minLevel = min(mon->minLevel, mon->maxLevel);
+    u8 maxLevel = max(mon->minLevel, mon->maxLevel);
+    if (minLevel != maxLevel)
+        outbreak.level = minLevel + Random() % (maxLevel - minLevel + 1);
+    StartMassOutbreak(outbreak);
 }
 
 void UpdateMassOutbreakDaysLeft(u16 days)

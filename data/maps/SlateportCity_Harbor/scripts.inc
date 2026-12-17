@@ -7,7 +7,69 @@ SlateportCity_Harbor_OnTransition:
 	setvar VAR_TEMP_1, 0
 	call_if_eq VAR_SLATEPORT_HARBOR_STATE, 1, SlateportCity_Harbor_EventScript_ReadyAquaEscapeScene
 	call_if_set FLAG_SYS_GAME_CLEAR, SlateportCity_Harbor_EventScript_ShowSSTidal
+	call_if_unset FLAG_STARTED_LUNAR_WING_QUEST, SlateportCity_Harbor_HideLunarSailor
 	end
+
+SlateportCity_Harbor_HideLunarSailor:
+	setflag FLAG_TEMP_4
+	return
+
+SlateportCity_Harbor_EventScript_LunarSailor::
+	lock
+	faceplayer
+	goto_if_set FLAG_CURED_SLATEPORT_BOY, SlateportCity_Harbor_LunarSailorRepeatTrip
+	checkitem ITEM_LUNAR_WING
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_Harbor_LunarSailorSendHome
+	msgbox SlateportCity_Harbor_Text_LunarSailorFirstTrip, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, SlateportCity_Harbor_SailToFullMoon
+	goto SlateportCity_Harbor_LunarSailorDecline
+
+SlateportCity_Harbor_LunarSailorRepeatTrip:
+	msgbox SlateportCity_Harbor_Text_LunarSailorRepeatTrip, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_LunarSailorDecline
+	setflag FLAG_RETURNED_TO_FULL_MOON
+	goto SlateportCity_Harbor_SailToFullMoon
+
+SlateportCity_Harbor_LunarSailorSendHome:
+	msgbox SlateportCity_Harbor_Text_LunarSailorSendHome, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_Harbor_LunarSailorDecline:
+	msgbox SlateportCity_Harbor_Text_LunarSailorDecline, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_Harbor_SailToFullMoon:
+	closemessage
+	warp MAP_FULL_MOON_EXTERIOR, 14, 27
+	waitstate
+	end
+
+SlateportCity_Harbor_Text_LunarSailorFirstTrip:
+	.string "Ah... Você viu meu filho lá dentro?\p"
+	.string "Ele caiu nesse pesadelo terrível e\n"
+	.string "não acorda por nada.\p"
+	.string "Eu preciso ir até a Fullmoon Island\n"
+	.string "para conseguir uma Lunar Wing...\p"
+	.string "Por favor, você poderia vir comigo\n"
+	.string "e me ajudar? Meu barco já está\l"
+	.string "pronto!$"
+
+SlateportCity_Harbor_Text_LunarSailorRepeatTrip:
+	.string "Graças à sua ajuda, meu filho está\n"
+	.string "saudável outra vez!\p"
+	.string "Se quiser voltar para a Fullmoon\n"
+	.string "Island a qualquer momento, é só\l"
+	.string "me avisar que eu preparo o barco\l"
+	.string "na hora!$"
+
+SlateportCity_Harbor_Text_LunarSailorSendHome:
+	.string "Leve a Lunar Wing até o meu filho.\n"
+	.string "Assim que puder, vou para casa.$"
+
+SlateportCity_Harbor_Text_LunarSailorDecline:
+	.string "Tudo bem. Estarei aqui no porto.$"
 
 SlateportCity_Harbor_EventScript_ShowSSTidal::
 	clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_SS_TIDAL

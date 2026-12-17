@@ -33,6 +33,9 @@ const u16 gMetatileAttributes_Fallarbor[] = INCBIN_U16("data/tilesets/secondary/
 const u16 gMetatiles_Fortree[] = INCBIN_U16("data/tilesets/secondary/fortree/metatiles.bin");
 const u16 gMetatileAttributes_Fortree[] = INCBIN_U16("data/tilesets/secondary/fortree/metatile_attributes.bin");
 
+const u16 gMetatiles_NewMoon[] = INCBIN_U16("data/tilesets/secondary/new_moon/metatiles.bin");
+const u16 gMetatileAttributes_NewMoon[] = INCBIN_U16("data/tilesets/secondary/new_moon/metatile_attributes.bin");
+
 const u16 gMetatiles_Lilycove[] = INCBIN_U16("data/tilesets/secondary/lilycove/metatiles.bin");
 const u16 gMetatileAttributes_Lilycove[] = INCBIN_U16("data/tilesets/secondary/lilycove/metatile_attributes.bin");
 
@@ -125,6 +128,9 @@ const u16 gMetatileAttributes_Underwater[] = INCBIN_U16("data/tilesets/secondary
 
 const u16 gMetatiles_GenericBuilding[] = INCBIN_U16("data/tilesets/secondary/generic_building/metatiles.bin");
 const u16 gMetatileAttributes_GenericBuilding[] = INCBIN_U16("data/tilesets/secondary/generic_building/metatile_attributes.bin");
+
+const u16 gMetatiles_SlateportLunarHouse[] = INCBIN_U16("data/tilesets/secondary/slateport_lunar_house/metatiles.bin");
+const u16 gMetatileAttributes_SlateportLunarHouse[] = INCBIN_U16("data/tilesets/secondary/slateport_lunar_house/metatile_attributes.bin");
 
 const u16 gMetatiles_MauvilleGameCorner[] = INCBIN_U16("data/tilesets/secondary/mauville_game_corner/metatiles.bin");
 const u16 gMetatileAttributes_MauvilleGameCorner[] = INCBIN_U16("data/tilesets/secondary/mauville_game_corner/metatile_attributes.bin");

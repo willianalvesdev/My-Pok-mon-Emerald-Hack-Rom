@@ -499,24 +499,24 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
             info->category = gEncounteredRoamerIndex;
             return TRUE;
         }
-        else if (WE_OWE_FEEBAS_SPOTS && MetatileBehavior_IsWaterWildEncounter(metatileBehavior) && CheckFeebasAtCoords(x, y))
+        if (WE_OWE_FEEBAS_SPOTS && MetatileBehavior_IsWaterWildEncounter(metatileBehavior))
         {
-            CreateWildMon(gWildFeebas.species, ChooseWildMonLevel(&gWildFeebas, 0, WILD_AREA_FISHING));
-            info->category = OWE_CATEGORY_FEEBAS;
-            if (WE_OWE_PREVENT_FEEBAS_DESPAWN)
-                info->noDespawn = TRUE;
+            const struct WildPokemon *feebas = GetFeebasEncounterAtCoords(x, y);
+            if (feebas != NULL)
+            {
+                CreateWildMon(feebas->species, ChooseWildMonLevel(feebas, 0, 1));
+                info->category = OWE_CATEGORY_FEEBAS;
+                if (WE_OWE_PREVENT_FEEBAS_DESPAWN)
+                    info->noDespawn = TRUE;
 
-            return TRUE;
+                return TRUE;
+            }
         }
-        else if (DoMassOutbreakEncounterTest() && MetatileBehavior_IsLandWildEncounter(metatileBehavior))
+        if (DoMassOutbreakEncounterTest() && MetatileBehavior_IsLandWildEncounter(metatileBehavior))
         {
             SetUpMassOutbreakEncounter(0);
             info->category = OWE_CATEGORY_MASS_OUTBREAK;
             return TRUE;
-        }
-        else
-        {
-            return TryGenerateWildMon(wildMonInfo, wildArea, 0);
         }
     }
 

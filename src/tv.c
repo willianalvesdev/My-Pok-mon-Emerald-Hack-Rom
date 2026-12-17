@@ -1546,11 +1546,12 @@ static void TryStartRandomMassOutbreak(void)
         if (sCurTVShowSlot != -1)
         {
             TVShow *show = &gSaveBlock1Ptr->tvShows[sCurTVShowSlot];
+            if (!PrepareTvShowForRandomOutbreak(show))
+                return;
             show->massOutbreak.kind = TVSHOW_MASS_OUTBREAK;
             show->massOutbreak.active = TRUE;
             show->massOutbreak.daysBeforeOutbreak = 1;
             show->massOutbreak.language = gGameLanguage;
-            PrepareTvShowForRandomOutbreak(show);
             StorePlayerIdInNormalShow(show);
         }
     }

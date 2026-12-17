@@ -71,7 +71,8 @@ EventScript_BattleKecleon::
 	playmoncry SPECIES_KECLEON, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_KECLEON, 30
+	call_if_le VAR_0x8009, 5, EventScript_SetRoute120KecleonBattle
+	call_if_ge VAR_0x8009, 6, EventScript_SetRoute119KecleonBattle
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	dowildbattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -81,6 +82,14 @@ EventScript_BattleKecleon::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, EventScript_RemoveKecleon
 	release
 	end
+
+EventScript_SetRoute120KecleonBattle:
+	setwildbattle Scripted_Route120_DevonScope
+	return
+
+EventScript_SetRoute119KecleonBattle:
+	setwildbattle Scripted_Route119_DevonScope
+	return
 
 EventScript_RemoveKecleon::
 	goto Common_EventScript_RemoveStaticPokemon

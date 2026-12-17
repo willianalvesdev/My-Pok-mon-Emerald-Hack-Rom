@@ -8,7 +8,15 @@ SlateportCity_OnTransition:
 	call SlateportCity_EventScript_EnterSlateport
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_MovePeopleForSternInterview
 	call_if_eq VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 1, SlateportCity_EventScript_SetReadyForScottScene
+	call_if_set FLAG_DARKRAI_SAILOR_REACTION_PENDING, SlateportCity_PrepareDreamReaction
 	end
+
+SlateportCity_PrepareDreamReaction:
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 26, Common_EventScript_NopReturn
+	goto_if_ne VAR_0x8005, 44, Common_EventScript_NopReturn
+	setvar VAR_TEMP_4, 1
+	return
 
 SlateportCity_EventScript_EnterSlateport::
 	setflag FLAG_VISITED_SLATEPORT_CITY
@@ -47,8 +55,107 @@ SlateportCity_EventScript_MoveScottLeft::
 	return
 
 SlateportCity_OnFrame:
+	map_script_2 VAR_TEMP_4, 1, SlateportCity_EventScript_DreamReaction
 	map_script_2 VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 1, SlateportCity_EventScript_ScottScene
 	.2byte 0
+
+SlateportCity_EventScript_DreamReaction:
+	setvar VAR_TEMP_4, 0
+	lockall
+	getobjectxy LOCALID_SLATEPORT_DREAM_SAILOR, CURRENT_POSITION, VAR_TEMP_5, VAR_TEMP_6
+	playse SE_PIN
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, Common_Movement_ExclamationMark
+	waitmovement 0
+	call_if_eq VAR_TEMP_5, 28, SlateportCity_DreamSailorLeft
+	call_if_eq VAR_TEMP_5, 29, SlateportCity_DreamSailorLeftTwice
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, SlateportCity_Movement_DreamSailorApproach
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox SlateportCity_Text_DreamSailor, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, SlateportCity_Movement_DreamSailorStepBack
+	waitmovement 0
+	call_if_eq VAR_TEMP_5, 28, SlateportCity_DreamSailorRight
+	call_if_eq VAR_TEMP_5, 29, SlateportCity_DreamSailorRightTwice
+	clearflag FLAG_DARKRAI_SAILOR_REACTION_PENDING
+	releaseall
+	end
+
+SlateportCity_DreamSailorLeft:
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, SlateportCity_Movement_DreamSailorLeft
+	waitmovement 0
+	return
+
+SlateportCity_DreamSailorLeftTwice:
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, SlateportCity_Movement_DreamSailorLeftTwice
+	waitmovement 0
+	return
+
+SlateportCity_DreamSailorRight:
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, SlateportCity_Movement_DreamSailorRight
+	waitmovement 0
+	return
+
+SlateportCity_DreamSailorRightTwice:
+	applymovement LOCALID_SLATEPORT_DREAM_SAILOR, SlateportCity_Movement_DreamSailorRightTwice
+	waitmovement 0
+	return
+
+SlateportCity_Movement_DreamSailorLeftTwice:
+	walk_left
+SlateportCity_Movement_DreamSailorLeft:
+	walk_left
+	step_end
+
+SlateportCity_Movement_DreamSailorRightTwice:
+	walk_right
+SlateportCity_Movement_DreamSailorRight:
+	walk_right
+	step_end
+
+SlateportCity_Movement_DreamSailorApproach:
+	walk_up
+	face_left
+	step_end
+
+SlateportCity_Movement_DreamSailorStepBack:
+	walk_down
+	step_end
+
+SlateportCity_Text_DreamSailor:
+	.string "Cara, você dormiu por muito, muito\n"
+	.string "tempo... O que aconteceu com você?\p"
+	.string "E o que você estava fazendo aí???\n"
+	.string "Essa casa está abandonada há mais\l"
+	.string "de 50 anos.$"
+
+SlateportCity_EventScript_InnSign::
+	msgbox SlateportCity_Text_InnSign, MSGBOX_SIGN
+	end
+
+SlateportCity_EventScript_InnDoor::
+	lockall
+	goto_if_set FLAG_FINISHED_DREAM_DARKRAI, SlateportCity_InnDoorLocked
+	checkitem ITEM_MEMBER_CARD
+	goto_if_eq VAR_RESULT, FALSE, SlateportCity_InnDoorLocked
+	warpdoor MAP_SLATEPORT_CITY_HOUSE3, 0
+	waitstate
+	end
+
+SlateportCity_InnDoorLocked:
+	msgbox SlateportCity_Text_InnDoorLocked, MSGBOX_DEFAULT
+	releaseall
+	end
+
+SlateportCity_Text_InnSign:
+	.string "Pousada de Slateport...\p"
+	.string "O texto está apagado demais\n"
+	.string "para ler.$"
+
+SlateportCity_Text_InnDoorLocked:
+	.string "A porta está firmemente fechada.\p"
+	.string "Parece impossível abri-la.$"
 
 SlateportCity_EventScript_ScottScene::
 	lockall

@@ -1,4 +1,4 @@
-Route131_LaprasTradeHouse_MapScripts::
+Route131_DiverHouse_MapScripts::
 	.byte 0
 
 Route131_Diver_EventScript_Bento::

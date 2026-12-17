@@ -13,7 +13,7 @@ ScorchedSlab_Bottom_Interior_EventScript_Heatran::
 	playmoncry SPECIES_HEATRAN, CRY_MODE_ENCOUNTER
 	delay 30
 	waitmoncry
-	seteventmon SPECIES_HEATRAN, 70
+	seteventmon Scripted_ScorchedSlab_Bottom_Interior_Heatran
 	special BattleSetup_StartLegendaryBattle
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, ScorchedSlab_Bottom_Interior_FinishHeatran

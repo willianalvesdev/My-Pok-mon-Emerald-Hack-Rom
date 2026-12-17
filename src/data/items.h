@@ -12852,21 +12852,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_OvalCharm,
     },
 
-    [ITEM_DREAM_ORB] =
-    {
-        .name = ITEM_NAME("Dream Orb"),
-        .price = 0,
-        .importance = 1,
-        .description = COMPOUND_STRING("Uma esfera\n"
-        "sombria. Ela pulsa\n"
-        "perto da cama da"),
-        .pocket = POCKET_KEY_ITEMS,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_GriseousOrb,
-        .iconPalette = gItemIconPalette_GriseousOrb,
-    },
-
     [ITEM_SHINY_CHARM] =
     {
         .name = ITEM_NAME("Shiny Charm"),
@@ -13491,13 +13476,28 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING("Um cartão antigo\n"
         "com o nome de uma\n"
-        "hospedaria."),
+        "pousada."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .iconPic = gItemIcon_MemberCard,
         .iconPalette = gItemIconPalette_MemberCard,
+    },
+
+    [ITEM_LUNAR_WING] =
+    {
+        .name = ITEM_NAME("Lunar Wing"),
+        .price = 0,
+        .description = COMPOUND_STRING("Uma pena lunar que\n"
+        "brilha e afasta\n"
+        "pesadelos."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_LunarWing,
+        .iconPalette = gItemIconPalette_LunarWing,
     },
 
     [ITEM_OLD_SEA_MAP] =

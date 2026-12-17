@@ -267,6 +267,51 @@
 #define METATILE_Fortree_WoodBridge1_Bottom                0x29F
 #define METATILE_Fortree_WoodBridge1_Top                   0x297
 
+#define METATILE_NewMoon_RockLip_Dirt                       0x200
+#define METATILE_NewMoon_CliffSouth_Left_Dirt               0x201
+#define METATILE_NewMoon_CliffSouth_Middle_Dirt             0x202
+#define METATILE_NewMoon_CliffSouth_Right_Dirt              0x203
+#define METATILE_NewMoon_CliffEast_Dirt                     0x204
+#define METATILE_NewMoon_CliffWest_Dirt                     0x205
+#define METATILE_NewMoon_CliffNorth_Right_Dirt              0x206
+#define METATILE_NewMoon_CliffNorth_Left_Dirt               0x207
+#define METATILE_NewMoon_Pond_Northwest_Dirt                0x208
+#define METATILE_NewMoon_Pond_North_Dirt                    0x209
+#define METATILE_NewMoon_Pond_Northeast_Dirt                0x20A
+#define METATILE_NewMoon_Pond_Southwest_Dirt                0x20B
+#define METATILE_NewMoon_Pond_South_Dirt                    0x20C
+#define METATILE_NewMoon_Pond_Southeast_Dirt                0x20D
+#define METATILE_NewMoon_CliffFoot_Dirt                     0x20E
+#define METATILE_NewMoon_SmallBoulder_Dirt                  0x20F
+#define METATILE_NewMoon_LargeBoulder_Northwest_Dirt        0x214
+#define METATILE_NewMoon_LargeBoulder_Northeast_Dirt        0x215
+#define METATILE_NewMoon_LargeBoulder_Southwest_Dirt        0x216
+#define METATILE_NewMoon_LargeBoulder_Southeast_Dirt        0x217
+#define METATILE_NewMoon_ForestExit_TopLeft                 0x218
+#define METATILE_NewMoon_ForestExit_TopRight                0x219
+#define METATILE_NewMoon_ForestExit_BottomLeft              0x21A
+#define METATILE_NewMoon_ForestExit_BottomRight             0x21B
+
+#define METATILE_General_StairsDown_Left                   0x02A
+#define METATILE_General_StairsDown_Middle                 0x05C
+#define METATILE_General_StairsDown_Right                  0x135
+#define METATILE_General_RockLip_Sand                      0x13F
+
+#define METATILE_SlateportLunarHouse_WallTop                0x205
+#define METATILE_SlateportLunarHouse_WallBase               0x20D
+#define METATILE_SlateportLunarHouse_MatLeft                0x208
+#define METATILE_SlateportLunarHouse_MatRight               0x209
+#define METATILE_SlateportLunarHouse_Floor                  0x223
+
+#define METATILE_EverGrande_ScratchedBoulder_Northwest      0x283
+#define METATILE_EverGrande_ScratchedBoulder_Northeast      0x284
+#define METATILE_EverGrande_ScratchedBoulder_Southwest      0x285
+#define METATILE_EverGrande_ScratchedBoulder_Southeast      0x286
+#define METATILE_FlowerParadise_ScratchedBoulder_Northwest   0x283
+#define METATILE_FlowerParadise_ScratchedBoulder_Northeast   0x284
+#define METATILE_FlowerParadise_ScratchedBoulder_Southwest   0x285
+#define METATILE_FlowerParadise_ScratchedBoulder_Southeast   0x286
+
 // gTileset_FuchsiaCity
 #define METATILE_FuchsiaCity_Door                           0x2BF
 #define METATILE_FuchsiaCity_SafariZoneDoor                 0x2D2
@@ -330,6 +375,15 @@
 #define METATILE_General_YellowCaveOpen        0x1A9
 
 // gTileset_GenericBuilding
+#define METATILE_GenericBuilding_MayBed_TopLeft          0x311
+#define METATILE_GenericBuilding_MayBed_TopCenter        0x312
+#define METATILE_GenericBuilding_MayBed_TopRight         0x313
+#define METATILE_GenericBuilding_MayBed_MiddleLeft       0x314
+#define METATILE_GenericBuilding_MayBed_MiddleCenter     0x315
+#define METATILE_GenericBuilding_MayBed_MiddleRight      0x31C
+#define METATILE_GenericBuilding_MayBed_BottomLeft       0x31D
+#define METATILE_GenericBuilding_MayBed_BottomCenter     0x326
+#define METATILE_GenericBuilding_MayBed_BottomRight      0x335
 #define METATILE_GenericBuilding_TableEdge               0x2F1
 #define METATILE_GenericBuilding_TrickHouse_Door_Closed  0x21B
 #define METATILE_GenericBuilding_TrickHouse_Stairs_Down  0x219

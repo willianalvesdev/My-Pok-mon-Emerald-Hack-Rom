@@ -696,24 +696,6 @@ void Script_TryDonateFeebas(struct ScriptContext *ctx)
         FlagSet(FLAG_ROUTE124_FISHERMAN_RECEIVED_FEEBAS);
 }
 
-void Script_TryDonateDreamMon(struct ScriptContext *ctx)
-{
-    static const enum Species requestedSpecies[] = {SPECIES_CUBONE, SPECIES_BANETTE, SPECIES_SPIRITOMB};
-    u16 stage = VarGet(VAR_DREAM_WITCH_STAGE);
-
-    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE);
-    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || stage >= ARRAY_COUNT(requestedSpecies))
-    {
-        gSpecialVar_Result = MON_DONATION_ALREADY_REWARDED;
-        return;
-    }
-
-    enum Item reward = stage == ARRAY_COUNT(requestedSpecies) - 1 ? ITEM_DREAM_ORB : ITEM_NONE;
-    gSpecialVar_Result = TryDonatePartyMon(gSpecialVar_0x8004, gSpecialVar_0x8005, requestedSpecies[stage], reward, 1);
-    if (gSpecialVar_Result == MON_DONATION_OK && gSpecialVar_0x8005)
-        VarSet(VAR_DREAM_WITCH_STAGE, stage + 1);
-}
-
 void Script_GetChosenMonDefensiveEVs(void)
 {
     ConvertIntToDecimalStringN(gStringVar1, GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_HP_EV), STR_CONV_MODE_LEFT_ALIGN, 3);
